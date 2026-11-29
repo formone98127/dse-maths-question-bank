@@ -879,3 +879,39 @@ footer {
   color: var(--ink);
   font-weight: 600;
 }
+.unitseg[hidden] {
+  display: none !important;
+}
+/* ===== 數學分支頁返回主 Hub（2026-11-30 Kin：/hub/ 係跨科主頁、/hub/math/ 係數學分支）===== */
+.hub-back {
+  margin-left: auto;
+  font-size: 13.5px;
+  color: var(--mut);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.hub-back:hover {
+  color: var(--ink);
+  border-color: rgba(61, 139, 253, 0.55);
+  background: var(--acc-soft);
+}
+.branch-nav {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.branch-nav a {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--acc-soft);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+}
+.branch-nav a:hover {
+  border-color: rgba(61, 139, 253, 0.55);
+}

@@ -702,6 +702,11 @@ TOPIC_SLUG_BY_NAME[("math", "百分法")] = "percentages-interest"
 HUB_TITLE = "DSE 歷屆試題資料庫｜逐題題庫＋PDF 免費下載｜DSE Hub"
 HUB_DESC = "香港中學文憑（DSE）歷屆試題資料庫：數學必修＋M1／M2 逐題電子題庫（答案、題解、答對率），經濟、化學、生物、物理、英語等科目 PDF 免費下載，按年份或課題搜尋。"
 HUB_H1 = "香港中學文憑（DSE）歷屆試題資料庫"
+# 數學分支頁（/hub/math/）：同 Hub 同一個模板，preset 數學
+MATH_HUB = f"{SITE}/hub/math/"
+MATH_HUB_TITLE = "DSE 數學研究站｜歷屆試題・課題・答對率｜DSE 數學題庫"
+MATH_HUB_DESC = "DSE 數學必修歷屆試題、M1／M2 延伸部分，按年份或課題篩選，逐題可開來做。"
+MATH_HUB_H1 = "DSE 數學研究站"
 
 
 def esc(s):
@@ -1209,8 +1214,20 @@ def sort_rows(rows):
     )
 
 
-def make_hub(catalog, papers):
-    rows = attach_paths(catalog, papers)
+def make_hub(catalog, papers, preset=None):
+    """跨科 Hub（/hub/）同數學分支（/hub/math/）共用同一個模板。
+    preset="math" → 只列數學必修卷、科目預設數學、顯示 Core／M1／M2 三掣。"""
+    is_math = preset == "math"
+    rows = [r for r in attach_paths(catalog, papers) if not is_math or r["id"] == "math"]
+    page_url = MATH_HUB if is_math else HUB
+    page_title = MATH_HUB_TITLE if is_math else HUB_TITLE
+    page_desc = MATH_HUB_DESC if is_math else HUB_DESC
+    page_h1 = MATH_HUB_H1 if is_math else HUB_H1
+    page_brand = "數學題庫" if is_math else "hub"
+    page_brand_label = "DSE 數學題庫" if is_math else "DSE Hub"
+    page_body_attr = ' data-preset-subject="math"' if is_math else ""
+    unit_hidden = "" if is_math else " hidden"
+    out_path = ROOT / ("hub/math/index.html" if is_math else "hub/index.html")
     prerender = "\n".join(paper_row_html(r) for r in sort_rows(rows))
     item_list = {
         "@context": "https://schema.org",
@@ -1220,9 +1237,9 @@ def make_hub(catalog, papers):
                 "@id": f"{SITE}/#website",
                 "name": "DSE Hub",
                 "alternateName": ["DSE 歷屆試題資料庫", "香港中學文憑歷屆試題"],
-                "url": HUB,
+                "url": page_url,
                 "inLanguage": "zh-Hant-HK",
-                "description": HUB_DESC,
+                "description": page_desc,
                 "publisher": {"@id": f"{SITE}/#org"},
                 # SearchAction 要等站內真係有 ?q= 搜尋結果頁先加（目標 URL 冇功能會誤導 Google）
             },
@@ -1235,20 +1252,21 @@ def make_hub(catalog, papers):
             },
             {
                 "@type": "CollectionPage",
-                "@id": f"{HUB}#page",
-                "name": HUB_TITLE,
-                "description": HUB_DESC,
-                "url": HUB,
+                "@id": f"{page_url}#page",
+                "name": page_title,
+                "description": page_desc,
+                "url": page_url,
                 "inLanguage": "zh-Hant-HK",
                 "isPartOf": {"@id": f"{SITE}/#website"},
                 "about": [
-                    {"@type": "Thing", "name": s["name"]} for s in SUBJECTS
+                    {"@type": "Thing", "name": s["name"]}
+                    for s in (SUBJECTS if not is_math else [x for x in SUBJECTS if x["id"] == "math"])
                 ],
-                "mainEntity": {"@id": f"{HUB}#papers"},
+                "mainEntity": {"@id": f"{page_url}#papers"},
             },
             {
                 "@type": "ItemList",
-                "@id": f"{HUB}#papers",
+                "@id": f"{page_url}#papers",
                 "name": "DSE 歷屆試題科目",
                 "numberOfItems": 5,
                 "itemListElement": [
@@ -1263,34 +1281,35 @@ def make_hub(catalog, papers):
             },
             {
                 "@type": "FAQPage",
-                "mainEntity": faq_ld_entities(HUB_FAQS),
+                "mainEntity": faq_ld_entities([MATH_FAQ_FREE] + list(HUB_FAQS[1:]) if is_math else HUB_FAQS),
             },
         ],
     }
-    faq_html = faq_block(HUB_FAQS)
+    faq_html = faq_block([MATH_FAQ_FREE] + list(HUB_FAQS[1:]) if is_math else HUB_FAQS)
     footer_links = " · ".join(
         f'<a href="/{s["slug"]}/">{esc(s["short"])}</a>' for s in SUBJECTS
     )
-    add_sitemap(HUB, "1.0", "daily")
+    add_sitemap(page_url, "1.0" if not is_math else "0.9", "daily")
     page = f"""<!DOCTYPE html>
 <html lang="zh-Hant-HK">
 <head>
-{seo_head(HUB_TITLE, HUB_DESC, HUB)}
+{seo_head(page_title, page_desc, page_url)}
 {ld_json(item_list)}
 </head>
-<body>
+<body{page_body_attr}>
 <header class="top">
   <div class="top-row">
-    <p class="brand-lockup" aria-label="DSE Hub">
+    <p class="brand-lockup" aria-label="{page_brand_label}">
       <span class="brand-dse">DSE</span>
-      <span class="brand">hub</span>
-    </p>
-    <button type="button" class="install-btn" data-install-app title="安裝 DSE Hub 至主畫面">
+      <span class="brand">{page_brand}</span>
+    </p>{'<a class="hub-back" href="/hub/">← 返回主頁</a>' if is_math else ''}
+    <button type="button" class="install-btn" data-install-app title="安裝 {page_brand_label} 至主畫面">
       <span>安裝</span>
     </button>
   </div>
-  <h1>{esc(HUB_H1)}</h1>
+  <h1>{esc(page_h1)}</h1>
   <p class="tagline">即時睇題目／題解，自選按課題操卷——完全免費，真正方便用家既 Past Paper 收集平台。</p>
+  {'<p class="branch-nav"><a href="/hub/math/">數學題庫（逐題題庫・必修 Core／M1／M2）→</a></p>' if not is_math else ''}
   <div class="install-tip" id="installTip" hidden>
     <div class="install-tip-body">
       <strong>一鍵加入主畫面</strong>
@@ -1305,6 +1324,9 @@ def make_hub(catalog, papers):
     <div class="seg" id="modeSeg" role="tablist" aria-label="瀏覽方式">
       <button type="button" data-mode="year" class="on" role="tab" aria-selected="true">按年份</button>
       <button type="button" data-mode="topic" role="tab" aria-selected="false">按課題</button>
+    </div>
+    <div class="seg unitseg" id="unitSeg" role="group" aria-label="數學單元"{unit_hidden}>
+      <a href="/hub/math/" class="on">必修 Core</a><a href="/m1/">M1</a><a href="/m2/">M2</a>
     </div>
     <div class="topic-search" id="topicSearchWrap" hidden>
       <input type="search" id="topicSearch" placeholder="搜尋課題…" autocomplete="off" enterkeyhint="search" />
@@ -1354,14 +1376,17 @@ def make_hub(catalog, papers):
 </div>
 
 <script src="/data.js?v={VER}"></script>
+<script src="/hub/papers.js?v={VER}"></script>
+<script src="/hub/resources.js?v={VER}"></script>
 <script src="/hub/data.js?v={VER}"></script>
 <script src="/hub/app.js?v={VER}"></script>
 <script src="/pwa.js?v={VER}"></script>
 </body>
 </html>
 """
-    (ROOT / "hub/index.html").write_text(page, encoding="utf-8")
-    print("hub index", len(page))
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(page, encoding="utf-8")
+    print("hub index", out_path.relative_to(ROOT).as_posix(), len(page))
 
 
 def make_subject_pages(catalog, papers):
@@ -1486,7 +1511,17 @@ def make_subject_pages(catalog, papers):
 """
         dest = ROOT / s["slug"]
         dest.mkdir(exist_ok=True)
-        (dest / "index.html").write_text(page, encoding="utf-8")
+        target = dest / "index.html"
+        # 2026-11-30 Kin：/math/ 係手維護「三個單元」入口頁（必修 Core／M1／M2），
+        # 自動目錄頁唔可以覆蓋佢。
+        if (
+            s["id"] == "math"
+            and target.is_file()
+            and "DSE 數學科：三個單元" in target.read_text(encoding="utf-8")
+        ):
+            print("SKIP subject (hand page kept):", s["id"])
+            continue
+        target.write_text(page, encoding="utf-8")
         print("subject", s["slug"], len(rows), "papers", "years", len(years))
 
 
@@ -1803,6 +1838,42 @@ footer {
   background: var(--seg-on);
   color: var(--ink);
   font-weight: 600;
+}
+.unitseg[hidden] {
+  display: none !important;
+}
+/* ===== 數學分支頁返回主 Hub（2026-11-30 Kin：/hub/ 係跨科主頁、/hub/math/ 係數學分支）===== */
+.hub-back {
+  margin-left: auto;
+  font-size: 13.5px;
+  color: var(--mut);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.hub-back:hover {
+  color: var(--ink);
+  border-color: rgba(61, 139, 253, 0.55);
+  background: var(--acc-soft);
+}
+.branch-nav {
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.branch-nav a {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--acc-soft);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+}
+.branch-nav a:hover {
+  border-color: rgba(61, 139, 253, 0.55);
 }
 """
     if marker in text:
@@ -2343,6 +2414,10 @@ def faq_block(pairs):
     )
 
 
+MATH_FAQ_FREE = (
+    "DSE 數學題庫 係咪免費？",
+    "係，真正完全免費查閱香港中學文憑試數學歷屆試題、題解同答對率，唔使報名，亦唔使信用卡。",
+)
 FAQ_FREE = (
     "DSE Hub 係咪免費？",
     "係，真正完全免費查閱香港中學文憑試歷屆試題索引同題目，唔使報名，亦唔使信用卡。",
@@ -3832,8 +3907,18 @@ def sanity_check():
             VISUAL_TUTOR,
             "點樣搵某一年嘅 DSE past paper？",
             "brand-lockup",
+            "/hub/papers.js",           # 跨科主頁要有 PDF 下載卡（舊 hub 內容）
+            'href="/hub/math/"',        # 數學分支入口
         ],
-        ROOT / "math/index.html": ["免費 DSE 數學 past paper", "有冇英文卷可以操？"],
+        ROOT / "hub/math/index.html": [
+            'data-preset-subject="math"',
+            'id="unitSeg"',
+            'href="/m1/"',
+            'href="/m2/"',
+            'href="/hub/"',
+        ],
+        # /math/ 係手維護「三個單元」入口頁（Kin 2026-11-30）
+        ROOT / "math/index.html": ["DSE 數學科：三個單元", 'href="/hub/math/"', 'href="/m1/"', 'href="/m2/"'],
     }
     for fp, needles in samples.items():
         if not fp.is_file():
@@ -3844,6 +3929,9 @@ def sanity_check():
         for n in needles:
             if n not in text:
                 raise SystemExit(f"spot-check {fp} missing {n!r}")
+    math_hub = (ROOT / "hub/math/index.html").read_text(encoding="utf-8")
+    if re.search(r'id="unitSeg"[^>]*hidden', math_hub):
+        raise SystemExit("hub/math/index.html unitSeg is hidden")
     hub = (ROOT / "hub/index.html").read_text(encoding="utf-8")
     bad_hub = re.findall(r'href="https://hkdse\.exampaper\.cloud#[^"]+"', hub)
     if bad_hub:
@@ -3931,6 +4019,7 @@ def main():
     make_htaccess()
     make_robots()
     make_hub(catalog, papers)
+    make_hub(catalog, papers, preset="math")
     make_subject_pages(catalog, papers)
     make_strand_pages(catalog, questions, topics)
     n_year = make_year_pages(catalog, papers, questions)

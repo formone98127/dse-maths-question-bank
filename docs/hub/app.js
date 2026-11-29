@@ -247,7 +247,17 @@ function optionsFor(key) {
   ];
 
   if (key === "subject") {
-    return head.concat(subjectsInDb().map((s) => ({ value: s.id, label: s.name })));
+    /* 分支頁（/hub/math/）：科目鎖死，只可以留喺分支或返主 Hub */
+    if (PRESET_SUBJECT) {
+      const cur = subjectsInDb().find((s) => s.id === PRESET_SUBJECT);
+      return head.concat([{ value: PRESET_SUBJECT, label: cur ? cur.name : PRESET_SUBJECT }]);
+    }
+    /* M1／M2 係數學分支（/hub/math/）入面嘅掣，主 Hub 科目 reel 唔重複列 */
+    return head.concat(
+      subjectsInDb()
+        .filter((s) => s.id !== "m1" && s.id !== "m2")
+        .map((s) => ({ value: s.id, label: s.name }))
+    );
   }
   if (key === "year") {
     /* 年份清單：catalog + 該科 PDF 目錄（非數學科只有 PDF，靠 catalog 會冇年份可揀） */

@@ -252,12 +252,8 @@ function optionsFor(key) {
       const cur = subjectsInDb().find((s) => s.id === PRESET_SUBJECT);
       return head.concat([{ value: PRESET_SUBJECT, label: cur ? cur.name : PRESET_SUBJECT }]);
     }
-    /* M1／M2 係數學分支（/hub/math/）入面嘅掣，主 Hub 科目 reel 唔重複列 */
-    return head.concat(
-      subjectsInDb()
-        .filter((s) => s.id !== "m1" && s.id !== "m2")
-        .map((s) => ({ value: s.id, label: s.name }))
-    );
+    /* Kin 2026-11-30：主 Hub 揀數學必修／M1／M2 一律入數學分支 /hub/math/（見 commitReel） */
+    return head.concat(subjectsInDb().map((s) => ({ value: s.id, label: s.name })));
   }
   if (key === "year") {
     /* 年份清單：catalog + 該科 PDF 目錄（非數學科只有 PDF，靠 catalog 會冇年份可揀） */
@@ -762,8 +758,8 @@ function commitReel() {
         location.href = "/hub/";
         return;
       }
-      /* Kin 定案（2026-11-26）：喺 Hub 篩選揀「數學（必修部分）」→ 進入數學分支 /hub/math/ */
-      if (v === "math") {
+      /* Kin 定案（2026-11-26 / 2026-11-30）：揀數學必修／M1／M2 都入數學分支 /hub/math/ */
+      if (v === "math" || v === "m1" || v === "m2") {
         closeReel();
         location.href = "/hub/math/";
         return;

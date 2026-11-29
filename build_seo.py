@@ -3929,6 +3929,9 @@ def sanity_check():
         for n in needles:
             if n not in text:
                 raise SystemExit(f"spot-check {fp} missing {n!r}")
+    # 結構鎖：/hub/ = 跨科主頁（唔准 preset），/hub/math/ = 數學分支（一定要 preset）
+    if 'data-preset-subject' in (ROOT / "hub/index.html").read_text(encoding="utf-8"):
+        raise SystemExit("hub/index.html must stay cross-subject (no data-preset-subject)")
     math_hub = (ROOT / "hub/math/index.html").read_text(encoding="utf-8")
     if re.search(r'id="unitSeg"[^>]*hidden', math_hub):
         raise SystemExit("hub/math/index.html unitSeg is hidden")

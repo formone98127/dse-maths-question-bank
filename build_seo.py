@@ -1326,7 +1326,7 @@ def make_hub(catalog, papers, preset=None):
       <button type="button" data-mode="topic" role="tab" aria-selected="false">按課題</button>
     </div>
     <div class="seg unitseg" id="unitSeg" role="group" aria-label="數學單元"{unit_hidden}>
-      <a href="/hub/math/" class="on">必修 Core</a><a href="/m1/">M1</a><a href="/m2/">M2</a>
+            <a href="/hub/math/" data-unit="core" class="on">必修 Core</a><a href="/hub/math/?unit=m1" data-unit="m1">M1</a><a href="/hub/math/?unit=m2" data-unit="m2">M2</a>
     </div>
     <div class="topic-search" id="topicSearchWrap" hidden>
       <input type="search" id="topicSearch" placeholder="搜尋課題…" autocomplete="off" enterkeyhint="search" />
@@ -3916,6 +3916,8 @@ def sanity_check():
             'href="/m1/"',
             'href="/m2/"',
             'href="/hub/"',
+            'href="/hub/math/?unit=m1"',   # M1／M2 留喺分支，唔跳獨立頁
+            'href="/hub/math/?unit=m2"',
         ],
         # /math/ 係手維護「三個單元」入口頁（Kin 2026-11-30）
         ROOT / "math/index.html": ["DSE 數學科：三個單元", 'href="/hub/math/"', 'href="/m1/"', 'href="/m2/"'],

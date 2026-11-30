@@ -140,6 +140,8 @@ function subjectsInDb() {
 
 const SID_SUBJECT = {
   math: "數學",
+  m1: "數學",
+  m2: "數學",
   econ: "經濟",
   chem: "化學",
   bio: "生物",
@@ -247,10 +249,14 @@ function optionsFor(key) {
   ];
 
   if (key === "subject") {
-    /* 分支頁（/hub/math/）：科目鎖死，只可以留喺分支或返主 Hub */
+    /* 分支頁（/hub/math/）：只可以喺數學三個單元之間切換，或者返主 Hub */
     if (PRESET_SUBJECT) {
-      const cur = subjectsInDb().find((s) => s.id === PRESET_SUBJECT);
-      return head.concat([{ value: PRESET_SUBJECT, label: cur ? cur.name : PRESET_SUBJECT }]);
+      return head.concat(
+        UNIT_IDS.map((id) => {
+          const cur = subjectsInDb().find((s) => s.id === id);
+          return { value: id, label: cur ? cur.name : id };
+        })
+      );
     }
     /* Kin 2026-11-30：主 Hub 揀數學必修／M1／M2 一律入數學分支 /hub/math/（見 commitReel） */
     return head.concat(subjectsInDb().map((s) => ({ value: s.id, label: s.name })));
@@ -758,10 +764,11 @@ function commitReel() {
         location.href = "/hub/";
         return;
       }
-      /* Kin 定案（2026-11-26 / 2026-11-30）：揀數學必修／M1／M2 都入數學分支 /hub/math/ */
+      /* Kin 定案（2026-11-26 / 2026-11-30）：揀數學必修／M1／M2 都入數學分支，
+         而且要保留揀咗邊個單元（?unit=m1 / ?unit=m2），唔好跌落 Core */
       if (v === "math" || v === "m1" || v === "m2") {
         closeReel();
-        location.href = "/hub/math/";
+        location.href = v === "math" ? "/hub/math/" : `/hub/math/?unit=${v}`;
         return;
       }
     } else if (reelKey === "year") {
@@ -819,9 +826,15 @@ modeSeg.addEventListener("click", (e) => {
    掣本身係真連結（/hub/math/、/m1/、/m2/），冇 JS 都跳得；JS 只負責未揀數學時收埋。 */
 const unitSeg = $("unitSeg");
 
+const UNIT_IDS = ["math", "m1", "m2"];
+const UNIT_KEY = { math: "core", m1: "m1", m2: "m2" };
+
 function syncUnitSeg() {
   if (!unitSeg) return;
-  unitSeg.hidden = state.subject !== "math";
+  unitSeg.hidden = !UNIT_IDS.includes(state.subject);
+  unitSeg.querySelectorAll("a[data-unit]").forEach((a) => {
+    a.classList.toggle("on", a.dataset.unit === (UNIT_KEY[state.subject] || "core"));
+  });
 }
 
 
@@ -829,6 +842,8 @@ function syncUnitSeg() {
   const p = new URLSearchParams(location.search);
   const sid = p.get("subject");
   if (sid && SID_SUBJECT[sid]) state.subject = sid;
+  const unit = (p.get("unit") || "").toLowerCase();
+  if (PRESET_SUBJECT && (unit === "m1" || unit === "m2")) state.subject = unit;
   const mode = p.get("mode");
   if (mode === "topic" || mode === "year") state.mode = mode;
   const year = p.get("year");

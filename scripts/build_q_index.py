@@ -21,6 +21,15 @@ def topic_names():
     return out
 
 
+def _canonical_url(year, paper, qno):
+    """題目頁 canonical 一律 /hub/math/...；只有英文卷年份嘅 slug 係 paper-N-en。"""
+    for slug in (f"paper-{paper}", f"paper-{paper}-en", f"paper-{paper}-zh"):
+        u = f"/hub/math/{year}/{slug}/q{qno}/"
+        if (REPO / "docs" / u.lstrip("/") / "index.html").exists():
+            return u
+    return f"/hub/math/{year}/paper-{paper}/q{qno}/"
+
+
 def parse(page):
     html = page.read_text(encoding="utf-8")
     title = (re.search(r"<title>(.*?)</title>", html) or [None, ""])[1] if "<title>" in html else ""
@@ -66,7 +75,7 @@ def main():
             "year": year,
             "paper": paper,
             "qno": qno,
-            "url": f"/questions/math/{year}/paper-{paper}/q{qno}/",
+            "url": _canonical_url(year, paper, qno),
             "file": str(page.relative_to(REPO)).replace("\\", "/"),
             "langs": meta["langs"] or ["zh"],
             "has_solution": meta["has_ms"],

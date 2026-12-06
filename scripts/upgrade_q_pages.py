@@ -54,9 +54,12 @@ def pct_bar(pct: int) -> str:
 
 
 def new_title(year: str, paper: str, q: str, pct: int | None) -> str:
+    en = paper.endswith("-en")
     t = f"{year} DSE 數學 {PAPER_LABEL.get(paper, paper.upper())} Q{q} 答案＋詳解"
     if pct:
         t += f"｜答對率 {pct}%"
+    if en:
+        t += "（英文卷）"
     return t + "｜DSE Hub"
 
 
@@ -80,6 +83,8 @@ def process(path: pathlib.Path, pct_map: dict, write: bool) -> tuple[bool, str]:
     desc = f"{year_label} DSE 數學 {PAPER_LABEL.get(paper, paper.upper())} Q{q}：逐步詳解、正確答案、考點分析與常見錯誤"
     if pct:
         desc += f"，官方答對率 {pct}%"
+    if paper.endswith("-en"):
+        desc += "（英文卷版本）"
     s = re.sub(r'(<meta name="description" content=")[^"]*(")', rf"\g<1>{desc}\g<2>", s, count=1)
     s = re.sub(r'("headline"\s*:\s*")[^"]*(")', rf"\g<1>{title.replace('｜DSE Hub', '')}\g<2>", s, count=1)
 

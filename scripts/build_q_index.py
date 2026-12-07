@@ -91,13 +91,9 @@ def main():
     (QDIR / "_index.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
     print("index rows:", len(rows))
 
-    urls = [SITE + r["url"] for r in rows]
-    today = date.today().isoformat()
-    body = "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq></url>\n" for u in urls)
-    (REPO / "docs/sitemap-questions.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + body + "</urlset>\n", encoding="utf-8")
-    print("sitemap-questions urls:", len(urls))
+    # sitemap 由 scripts/gen_sitemaps.py 單一來源生成（git lastmod、canonical /hub/math/）
+    import subprocess, sys
+    subprocess.run([sys.executable, str(REPO / "scripts/gen_sitemaps.py"), "--write"], check=True)
 
 
 if __name__ == "__main__":

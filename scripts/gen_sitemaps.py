@@ -15,6 +15,7 @@ import argparse
 import datetime
 import pathlib
 import re
+import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -25,35 +26,62 @@ HEAD = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitema
 TAIL = "</urlset>\n"
 
 
-def url_entry(loc: str, priority: str, changefreq: str = "monthly") -> str:
+def git_lastmod_map() -> dict[str, str]:
+    """repo 相對路徑 → 最後一次 commit 日期（新→舊一次過掃 git log）。
+
+    lastmod 必須反映真實內容改動：舊版一律寫「今日」，令 1968 條 URL 每日都
+    自稱更新，Google 會學識忽略 lastmod，重新提交亦變成無意義嘅噪音。
+    """
+    out = subprocess.run(
+        ["git", "-C", str(ROOT), "log", "--pretty=format:%cs", "--name-only", "--"],
+        capture_output=True, text=True,
+    ).stdout
+    m: dict[str, str] = {}
+    date = TODAY
+    for line in out.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", line):
+            date = line
+        elif line not in m:  # 新→舊，所以第一次見到就係最新
+            m[line] = date
+    return m
+
+
+LASTMOD: dict[str, str] = {}
+
+
+def url_entry(loc: str, priority: str, changefreq: str = "monthly", src: str = "") -> str:
+    lastmod = LASTMOD.get(src, TODAY)
     return (
         "  <url>\n"
         f"    <loc>{loc}</loc>\n"
-        f"    <lastmod>{TODAY}</lastmod>\n"
+        f"    <lastmod>{lastmod}</lastmod>\n"
         f"    <changefreq>{changefreq}</changefreq>\n"
         f"    <priority>{priority}</priority>\n"
         "  </url>\n"
     )
 
 
-def question_urls() -> list[str]:
+def question_urls() -> list[tuple[str, str]]:
     out = []
     for f in sorted(DOCS.glob("hub/math/*/paper-*/q*/index.html")):
         rel = f.parent.relative_to(DOCS).as_posix()
-        out.append(f"{BASE}/{rel}/")
+        out.append((f"{BASE}/{rel}/", f.relative_to(ROOT).as_posix()))
     return out
 
 
-def topic_urls() -> list[str]:
+def topic_urls() -> list[tuple[str, str]]:
     out = []
     for d in sorted((DOCS / "topics").iterdir()):
         if d.is_dir() and (d / "index.html").exists() and re.fullmatch(r"[a-z0-9-]+", d.name):
-            out.append(f"{BASE}/topics/{d.name}/")
+            out.append((f"{BASE}/topics/{d.name}/", (d / "index.html").relative_to(ROOT).as_posix()))
     return out
 
 
-def build(urls: list[str], priority: str) -> str:
-    return HEAD + "".join(url_entry(u, priority) for u in urls) + TAIL
+def build(urls: list[tuple[str, str]], priority: str) -> str:
+    return HEAD + "".join(url_entry(u, priority, src=s) for u, s in urls) + TAIL
 
 
 def main() -> None:
@@ -63,6 +91,8 @@ def main() -> None:
 
     q = question_urls()
     t = topic_urls()
+    LASTMOD.clear()
+    LASTMOD.update(git_lastmod_map())
     jobs = {
         DOCS / "sitemap-questions.xml": build(q, "0.6"),
         DOCS / "sitemap-topics.xml": build(t, "0.7"),

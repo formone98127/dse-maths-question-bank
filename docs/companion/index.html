@@ -59,6 +59,7 @@ body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;background:var(--b
     <div class="fb" id="fb"></div>
   </div>
 </div>
+<script src="concepts.js" charset="utf-8"></script>
 <script src="/data.js" charset="utf-8"></script>
 <script src="/answers.js" charset="utf-8"></script>
 <script>
@@ -85,45 +86,24 @@ const save = () => localStorage.setItem(LS, JSON.stringify(S));
 const say = t => $id("say").textContent = "🌸 " + t;
 const pick = a => a[Math.floor(Math.random()*a.length)];
 
-// 隨機 MC 題池（數學必修 Paper 2，有標準答案）
-const MC = [];
-for (const q of (window.QB ? QB.questions : [])) {
-  if (q.type !== "題目" || !/Paper 2/.test(q.paper||"")) continue;
-  // 只做易題：排除乙部/Section B（後段難題）
-  if (q.section && /(乙部|Section B|M2)/i.test(q.section)) continue;
-  if (!/Paper 2/.test(q.section || "Paper 2") || (q.section || "").trim() === "") {}
-  if (q.section && !/^(Paper 2|.*甲)/.test(q.section)) continue;
-  if (window.ANS && ANS["數學"] && ANS["數學"][q.year] && ANS["數學"][q.year]["en"] && ANS["數學"][q.year]["en"][String(q.qno)]) MC.push(q);
-}
-function parseOpts(q){
-  const m = {};
-  const lines = ((q.text||"") + "\n" + (q.html||"").replace(/<[^>]+>/g,"\n")).split(/\n+/);
-  for (const ln of lines){
-    const mm = ln.match(/^\s*[-•*]?\s*([A-D])[.、.]\s*(.+)$/);
-    if (mm && !(mm[1] in m)) m[mm[1]] = mm[2].trim();
-  }
-  return m;
-}
+// 概念題池（每題一個基本知識點）
+const CONC = (window.CONCEPTS || []).map(c => ({...c}));
 
 function nextQ(){
-  cur = MC[Math.floor(Math.random()*MC.length)];
+  cur = CONC[Math.floor(Math.random()*CONC.length)];
   picked = null; locked = false;
-  const topic = (cur.tags||[]).filter(t=>t!=="評卷參考")[0] || "數學";
-  $id("qmeta").textContent = `${topic} · ${cur.year} Paper 2 第 ${cur.qno} 題`;
-  let body = (cur.html || cur.text);
-  body = body.replace(/(<br\s*\/?>)?\s*[-•*]?\s*[A-D][.、.]\s*[^\n<]*(<br\s*\/?>)?\s*/gi, "");
-  $id("qtext").innerHTML = body;
-  const opts = parseOpts(cur);
+  $id("qmeta").textContent = `${cur.domain} · ${cur.concept}`;
+  $id("qtext").innerHTML = cur.q;
   const box = $id("opts"); box.innerHTML = "";
-  for (const k of ["A","B","C","D"]){
+  cur.opts.forEach((t, i) => {
     const lb = document.createElement("label");
-    lb.innerHTML = `<input type="radio" name="opt" value="${k}"><b>${k}.</b> <span>${opts[k] || "…"}</span>`;
-    lb.dataset.k = k;
-    lb.onclick = () => { if (locked) return; picked = k;
+    lb.innerHTML = `<input type="radio" name="opt" value="${i}"><b>${"ABCD"[i]}.</b> <span>${t}</span>`;
+    lb.dataset.k = i;
+    lb.onclick = () => { if (locked) return; picked = i;
       for (const el of box.children) el.style.borderColor = "#2a3254";
       lb.style.borderColor = "var(--acc)"; };
     box.appendChild(lb);
-  }
+  });
   $id("fb").textContent = ""; $id("fb").className = "fb";
   $id("submit").style.display = ""; $id("next").style.display = "none";
   $id("reward").classList.remove("show");
@@ -138,12 +118,12 @@ function typeset(){
 }
 
 function submit(){
-  if (locked || !picked){ say("揀咗個選項先交呀～"); return; }
+  if (locked || picked === null){ say("揀咗個選項先交呀～"); return; }
   locked = true;
-  const ans = ANS["數學"][cur.year]["en"][String(cur.qno)];
+  const ans = cur.ans;
   for (const el of $id("opts").children){
-    if (el.dataset.k === ans) el.classList.add("correct");
-    else if (el.dataset.k === picked) el.classList.add("wrong");
+    if (+el.dataset.k === ans) el.classList.add("correct");
+    else if (+el.dataset.k === picked) el.classList.add("wrong");
   }
   const fb = $id("fb");
   if (picked === ans){
@@ -154,7 +134,7 @@ function submit(){
     say(pick(["好嘢！答啱✅","聰明！","就係咁樣～","無問題！"]));
   } else {
     S.streak = 0;
-    fb.textContent = `❌ 答案係 ${ans}。唔緊要，記住呢個位！`;
+    fb.textContent = `❌ 答案係 ${"ABCD"[ans]}。貼士：${cur.hint}`;
     fb.className = "fb bad";
     say(pick(["唔緊要，錯完先識得深","差少少咋，再嚟！","睇返答案，下條贏返"]));
   }

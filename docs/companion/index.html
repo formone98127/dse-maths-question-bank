@@ -123,8 +123,14 @@ function nextQ(){
   $id("fb").textContent = ""; $id("fb").className = "fb";
   $id("submit").style.display = ""; $id("next").style.display = "none";
   $id("reward").classList.remove("show");
-  if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise();
+  typeset();
   say(pick(["嚟啦，呢題睇你！","諗清楚先答～","唔急，慢慢諗。","我陪住你💪","呢個知識點要記住呀"]));
+}
+
+// MathJax 係 async 載入：未 ready 就等佢，之後每次都即刻 render
+function typeset(){
+  if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise();
+  else setTimeout(typeset, 400);
 }
 
 function submit(){
@@ -140,7 +146,7 @@ function submit(){
     S.ok++; S.streak++;
     fb.textContent = "✅ 答啱！";
     fb.className = "fb ok";
-    if (S.streak % 2 === 0) showReward();
+    showReward();
     say(pick(["好嘢！答啱✅","聰明！","就係咁樣～","無問題！"]));
   } else {
     S.streak = 0;

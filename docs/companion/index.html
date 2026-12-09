@@ -123,11 +123,13 @@ function submit(){
     else if (+el.dataset.k === picked) el.classList.add("wrong");
   }
   const fb = $id("fb");
+  // 先show「下一題」，保證無論之後咩事都唔會卡死喺畫面
+  $id("next").style.display = "";
   if (picked === ans){
     S.ok++; S.streak++;
     fb.textContent = "✅ 答啱！";
     fb.className = "fb ok";
-    showReward();
+    try { showReward(); } catch(e) { console.warn(e); }
     say(pick(["好嘢！答啱✅","聰明！","就係咁樣～","無問題！"]));
   } else {
     S.streak = 0;

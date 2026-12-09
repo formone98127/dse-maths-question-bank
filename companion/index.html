@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakura 伴讀模式 · DSE 數學</title>
+<script>window.MathJax = {tex: {inlineMath: [["$", "$"], ["\\(", "\\)"]], displayMath: [["$$", "$$"]]}, options: {skipHtmlTags: ["script","noscript","style","textarea","pre"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+:root{--bg:#0f1220;--card:#1a1f35;--acc:#7c9eff;--ok:#3ddc84;--bad:#ff6b6b;--gold:#ffd76b}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;background:var(--bg);color:#e8eaf6;overflow:hidden}
+.stage{height:100vh;display:flex;flex-direction:column;max-width:760px;margin:0 auto;padding:14px;gap:10px}
+.top{display:flex;align-items:center;gap:10px}
+.avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.say{font-size:.9rem;line-height:1.4;flex:1}
+.count{font-size:.75rem;color:#9aa3c7;white-space:nowrap}
+.qcard{background:var(--card);border-radius:14px;padding:14px 18px;line-height:1.6;overflow-y:auto;flex:1;min-height:0}
+.qcard::-webkit-scrollbar{width:6px}.qcard::-webkit-scrollbar-thumb{background:#2a3254;border-radius:3px}
+.qmeta{color:#9aa3c7;font-size:.75rem;margin-bottom:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.opts label{background:#141a30;border:1px solid #2a3254;border-radius:8px;padding:6px 9px;cursor:pointer;font-size:.82rem;overflow:hidden}
+.opts label span{display:block;max-height:3.4em;overflow:hidden}
+.opts input{margin-right:6px}
+.opts label.correct{border-color:var(--ok);background:#12331f}
+.opts label.wrong{border-color:var(--bad);background:#3a1a1a}
+.bottom{display:flex;gap:8px;align-items:center}
+.btn{background:var(--acc);color:#0d1024;border:none;border-radius:10px;padding:9px 20px;font-size:.95rem;cursor:pointer;font-weight:700}
+.btn.ghost{background:transparent;border:1px solid #2a3254;color:#cdd3f0;font-weight:400}
+.fb{flex:1;font-size:.85rem;min-height:1em}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.reward{display:none;border-top:1px solid #232a48;padding-top:10px;gap:10px;align-items:center}
+.reward.show{display:flex}
+.reward img{height:120px;border-radius:10px;border:2px solid var(--gold)}
+.reward .rname{font-size:.85rem;color:var(--gold)}
+@media (max-width:600px){.opts{grid-template-columns:1fr}.stage{padding:10px}}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99}
+.lightbox.show{display:flex}
+.lightbox img{max-width:88vw;max-height:82vh;border-radius:14px;border:3px solid var(--gold)}
+.lb-x{position:fixed;top:14px;right:20px;background:var(--card);color:#fff;border:1px solid #2a3254;border-radius:50%;width:44px;height:44px;font-size:1.3rem;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="top">
+    <img class="avatar" src="rewards/avatar.jpg" alt="Sakura">
+    <div class="say" id="say">🌸 哈囉！我係 Sakura，我會隨機問你 DSE 數學題，答啱有相獎勵！</div>
+    <div class="count">✅<b id="c-ok">0</b> 🔥<b id="c-streak">0</b> 🎁<b id="c-cards">0</b>/12</div>
+  </div>
+  <div class="qcard">
+    <div class="qmeta" id="qmeta"></div>
+    <div id="qtext"></div>
+    <div class="opts" id="opts"></div>
+  </div>
+  <div class="reward" id="reward">
+    <img id="rimg" src="" alt="" title="撳一下放大" style="cursor:zoom-in">
+    <div><div class="rname" id="rname"></div><div style="color:#9aa3c7;font-size:.78rem">已加入你的圖鑑 · 撳相可以放大</div></div>
+  </div>
+  <div class="bottom">
+    <button class="btn ghost" id="next" style="display:none">下一題 ➜</button>
+    <div class="fb" id="fb"></div>
+  </div>
+</div>
+<div class="lightbox" id="lightbox">
+  <button class="lb-x" id="lbx">✕</button>
+  <img id="lbimg" src="" alt="">
+</div>
+<script src="concepts.js" charset="utf-8"></script>
+<script src="/dse-maths-question-bank/data.js" charset="utf-8"></script>
+<script src="/dse-maths-question-bank/answers.js" charset="utf-8"></script>
+<script>
+const REWARDS = [
+  {id:"r01", name:"Sakura·自習室"},
+  {id:"r02", name:"Sakura·白板講課"},
+  {id:"r03", name:"Sakura·咖啡小息"},
+  {id:"r04", name:"Sakura·溫書夜"},
+  {id:"r05", name:"Sakura·數學筆記"},
+  {id:"r06", name:"Sakura·校園散步"},
+  {id:"r07", name:"Sakura·考試加油"},
+  {id:"r08", name:"Sakura·放學光芒"},
+  {id:"r09", name:"Sakura·櫻花樹下"},
+  {id:"r10", name:"Sakura·滿分笑容"},
+  {id:"r11", name:"Sakura·限定·夏祭"},
+  {id:"r12", name:"Sakura·SSR·星空伴讀"},
+];
+const LS = "sakura_companion_v2";
+let S = JSON.parse(localStorage.getItem(LS) || '{"ok":0,"streak":0,"cards":[]}');
+let cur = null, picked = null, locked = false;
+
+const $id = x => document.getElementById(x);
+const save = () => localStorage.setItem(LS, JSON.stringify(S));
+const say = t => $id("say").textContent = "🌸 " + t;
+const pick = a => a[Math.floor(Math.random()*a.length)];
+
+// 概念題池（每題一個基本知識點）
+const CONC = (window.CONCEPTS || []).map(c => ({...c}));
+
+function nextQ(){
+  cur = CONC[Math.floor(Math.random()*CONC.length)];
+  picked = null; locked = false;
+  $id("qmeta").textContent = `${cur.domain} · ${cur.concept}`;
+  $id("qtext").innerHTML = cur.q;
+  const box = $id("opts"); box.innerHTML = "";
+  cur.opts.forEach((t, i) => {
+    const lb = document.createElement("label");
+    lb.innerHTML = `<b>${"ABCD"[i]}.</b> <span>${t}</span>`;
+    lb.dataset.k = i;
+    lb.onclick = () => { if (locked) return; picked = i; submit(); };
+    box.appendChild(lb);
+  });
+  $id("fb").textContent = ""; $id("fb").className = "fb";
+  $id("next").style.display = "none";
+  $id("reward").classList.remove("show");
+  typeset();
+  say(pick(["嚟啦，呢題睇你！","諗清楚先答～","唔急，慢慢諗。","我陪住你💪","呢個知識點要記住呀"]));
+}
+
+// MathJax 係 async 載入：未 ready 就等佢，之後每次都即刻 render
+function typeset(){
+  if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise();
+  else setTimeout(typeset, 400);
+}
+
+function submit(){
+  if (locked || picked === null){ say("揀咗個選項先交呀～"); return; }
+  locked = true;
+  const ans = cur.ans;
+  for (const el of $id("opts").children){
+    if (+el.dataset.k === ans) el.classList.add("correct");
+    else if (+el.dataset.k === picked) el.classList.add("wrong");
+  }
+  const fb = $id("fb");
+  // 先show「下一題」，保證無論之後咩事都唔會卡死喺畫面
+  $id("next").style.display = "";
+  if (picked === ans){
+    S.ok++; S.streak++;
+    fb.textContent = "✅ 答啱！";
+    fb.className = "fb ok";
+    try { showReward(); } catch(e) { console.warn(e); }
+    say(pick(["好嘢！答啱✅","聰明！","就係咁樣～","無問題！"]));
+  } else {
+    S.streak = 0;
+    fb.textContent = `❌ 答案係 ${"ABCD"[ans]}。貼士：${cur.hint}`;
+    fb.className = "fb bad";
+    say(pick(["唔緊要，錯完先識得深","差少少咋，再嚟！","睇返答案，下條贏返"]));
+  }
+  $id("c-ok").textContent = S.ok; $id("c-streak").textContent = S.streak;
+  $id("c-cards").textContent = S.cards.length;
+  $id("next").style.display = "";
+  save();
+}
+
+function showReward(){
+  const lockedPool = REWARDS.filter(r => !S.cards.includes(r.id));
+  if (!lockedPool.length){ say("12 張卡開齊晒！你係傳說 🏆"); return; }
+  let r = (Math.random() < 0.05 && !S.cards.includes("r12"))
+    ? REWARDS.find(x => x.id === "r12")
+    : lockedPool[Math.floor(Math.random()*lockedPool.length)];
+  S.cards.push(r.id);
+  $id("rimg").src = `rewards/${r.id}.jpg`;
+  $id("rname").textContent = `${r.name} 🎁`;
+  $id("reward").classList.add("show");
+}
+
+$id("next").onclick = nextQ;
+// 撳獎勵相放大 lightbox，✕ 或撳黑位關閉
+$id("rimg").onclick = () => {
+  $id("lbimg").src = $id("rimg").src;
+  $id("lightbox").classList.add("show");
+};
+$id("lbx").onclick = () => $id("lightbox").classList.remove("show");
+$id("lightbox").onclick = e => { if (e.target.id === "lightbox") $id("lightbox").classList.remove("show"); };
+$id("c-ok").textContent = S.ok; $id("c-streak").textContent = S.streak;
+$id("c-cards").textContent = S.cards.length;
+nextQ();
+</script>
+</body>
+</html>

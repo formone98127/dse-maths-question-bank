@@ -35,6 +35,10 @@ body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;background:var(--b
 .reward img{height:120px;border-radius:10px;border:2px solid var(--gold)}
 .reward .rname{font-size:.85rem;color:var(--gold)}
 @media (max-width:600px){.opts{grid-template-columns:1fr}.stage{padding:10px}}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99}
+.lightbox.show{display:flex}
+.lightbox img{max-width:88vw;max-height:82vh;border-radius:14px;border:3px solid var(--gold)}
+.lb-x{position:fixed;top:14px;right:20px;background:var(--card);color:#fff;border:1px solid #2a3254;border-radius:50%;width:44px;height:44px;font-size:1.3rem;cursor:pointer}
 </style>
 </head>
 <body>
@@ -50,13 +54,17 @@ body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;background:var(--b
     <div class="opts" id="opts"></div>
   </div>
   <div class="reward" id="reward">
-    <img id="rimg" src="" alt="">
-    <div><div class="rname" id="rname"></div><div style="color:#9aa3c7;font-size:.78rem">已加入你的圖鑑</div></div>
+    <img id="rimg" src="" alt="" title="撳一下放大" style="cursor:zoom-in">
+    <div><div class="rname" id="rname"></div><div style="color:#9aa3c7;font-size:.78rem">已加入你的圖鑑 · 撳相可以放大</div></div>
   </div>
   <div class="bottom">
     <button class="btn ghost" id="next" style="display:none">下一題 ➜</button>
     <div class="fb" id="fb"></div>
   </div>
+</div>
+<div class="lightbox" id="lightbox">
+  <button class="lb-x" id="lbx">✕</button>
+  <img id="lbimg" src="" alt="">
 </div>
 <script src="concepts.js" charset="utf-8"></script>
 <script src="/data.js" charset="utf-8"></script>
@@ -156,6 +164,13 @@ function showReward(){
 }
 
 $id("next").onclick = nextQ;
+// 撳獎勵相放大 lightbox，✕ 或撳黑位關閉
+$id("rimg").onclick = () => {
+  $id("lbimg").src = $id("rimg").src;
+  $id("lightbox").classList.add("show");
+};
+$id("lbx").onclick = () => $id("lightbox").classList.remove("show");
+$id("lightbox").onclick = e => { if (e.target.id === "lightbox") $id("lightbox").classList.remove("show"); };
 $id("c-ok").textContent = S.ok; $id("c-streak").textContent = S.streak;
 $id("c-cards").textContent = S.cards.length;
 nextQ();

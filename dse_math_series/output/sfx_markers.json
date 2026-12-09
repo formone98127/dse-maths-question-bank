@@ -1,0 +1,107 @@
+{
+  "video": "EP.00 宏觀導論片：其實數學是什麼？暨 DSE 數學全景圖",
+  "pixel": "1920x1080",
+  "fps": 60,
+  "background": "#0D1117",
+  "total_seconds": 83.4,
+  "markers": [
+    {
+      "t": 0.45,
+      "event": "guide",
+      "sfx_tag": "intro_whoosh",
+      "line1": "歡迎嚟到 DSE 數學教學系列",
+      "line2": "EP.00 宏觀導論：其實數學係乜？"
+    },
+    {
+      "t": 12.85,
+      "event": "guide",
+      "sfx_tag": "guide_swish",
+      "line1": "數學唔係一堆公式",
+      "line2": "而係一套描述世界嘅語言"
+    },
+    {
+      "t": 16.15,
+      "event": "guide",
+      "sfx_tag": "section_chime_algebra",
+      "line1": "第一個範疇：數與代數",
+      "line2": "數線・方程・函數——變化嘅規律"
+    },
+    {
+      "t": 27.25,
+      "event": "guide",
+      "sfx_tag": "guide_swish",
+      "line1": "由具體數字，走到抽象規律",
+      "line2": "一條方程，講緊一個不變嘅關係"
+    },
+    {
+      "t": 30.35,
+      "event": "guide",
+      "sfx_tag": "section_chime_geometry",
+      "line1": "第二個範疇：度量、圖形與空間",
+      "line2": "圓・三角・立體——形狀嘅秩序"
+    },
+    {
+      "t": 39.65,
+      "event": "guide",
+      "sfx_tag": "guide_swish",
+      "line1": "量度世界嘅形狀",
+      "line2": "一個定理，講緊空間嘅鐵律"
+    },
+    {
+      "t": 42.75,
+      "event": "guide",
+      "sfx_tag": "section_chime_data",
+      "line1": "第三個範疇：數據處理",
+      "line2": "由混亂入面，搵出趨勢與規律"
+    },
+    {
+      "t": 49.75,
+      "event": "guide",
+      "sfx_tag": "guide_swish",
+      "line1": "數據唔係雜訊",
+      "line2": "係等待被解讀嘅故事"
+    },
+    {
+      "t": 52.85,
+      "event": "guide",
+      "sfx_tag": "extend_rise",
+      "line1": "必修以外，仲有延伸部分",
+      "line2": "單元一（微積分與統計）・單元二（代數與微積分）"
+    },
+    {
+      "t": 59.25,
+      "event": "guide",
+      "sfx_tag": "guide_swish",
+      "line1": "想行得更深，可以揀延伸",
+      "line2": "微積分同進階代數嘅世界"
+    },
+    {
+      "t": 62.35,
+      "event": "guide",
+      "sfx_tag": "cross_pulse",
+      "line1": "DSE 乙部：跨課題綜合題",
+      "line2": "一題入面，幾個範疇同時上場"
+    },
+    {
+      "t": 69.55,
+      "event": "guide",
+      "sfx_tag": "guide_swish",
+      "line1": "三個範疇唔係三扇門",
+      "line2": "而係同一幅地圖嘅三塊大陸"
+    },
+    {
+      "t": 72.65,
+      "event": "guide",
+      "sfx_tag": "map_assemble",
+      "line1": "之後每一集，都係呢幅全景圖嘅一格",
+      "line2": "我哋會由一個課題，行到下一個課題"
+    },
+    {
+      "t": 79.75,
+      "event": "guide",
+      "sfx_tag": "outro_chime",
+      "line1": "EP.00　完",
+      "line2": "下一集：數與代數・序章"
+    }
+  ]
+}

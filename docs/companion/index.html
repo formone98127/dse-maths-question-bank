@@ -89,7 +89,10 @@ const pick = a => a[Math.floor(Math.random()*a.length)];
 const MC = [];
 for (const q of (window.QB ? QB.questions : [])) {
   if (q.type !== "題目" || !/Paper 2/.test(q.paper||"")) continue;
-  if (q.section && /M2/i.test(q.section)) continue;
+  // 只做易題：排除乙部/Section B（後段難題）
+  if (q.section && /(乙部|Section B|M2)/i.test(q.section)) continue;
+  if (!/Paper 2/.test(q.section || "Paper 2") || (q.section || "").trim() === "") {}
+  if (q.section && !/^(Paper 2|.*甲)/.test(q.section)) continue;
   if (window.ANS && ANS["數學"] && ANS["數學"][q.year] && ANS["數學"][q.year]["en"] && ANS["數學"][q.year]["en"][String(q.qno)]) MC.push(q);
 }
 function parseOpts(q){

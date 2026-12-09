@@ -54,7 +54,6 @@ body{margin:0;font-family:"Noto Sans TC",system-ui,sans-serif;background:var(--b
     <div><div class="rname" id="rname"></div><div style="color:#9aa3c7;font-size:.78rem">已加入你的圖鑑</div></div>
   </div>
   <div class="bottom">
-    <button class="btn" id="submit">交答案</button>
     <button class="btn ghost" id="next" style="display:none">下一題 ➜</button>
     <div class="fb" id="fb"></div>
   </div>
@@ -97,15 +96,13 @@ function nextQ(){
   const box = $id("opts"); box.innerHTML = "";
   cur.opts.forEach((t, i) => {
     const lb = document.createElement("label");
-    lb.innerHTML = `<input type="radio" name="opt" value="${i}"><b>${"ABCD"[i]}.</b> <span>${t}</span>`;
+    lb.innerHTML = `<b>${"ABCD"[i]}.</b> <span>${t}</span>`;
     lb.dataset.k = i;
-    lb.onclick = () => { if (locked) return; picked = i;
-      for (const el of box.children) el.style.borderColor = "#2a3254";
-      lb.style.borderColor = "var(--acc)"; };
+    lb.onclick = () => { if (locked) return; picked = i; submit(); };
     box.appendChild(lb);
   });
   $id("fb").textContent = ""; $id("fb").className = "fb";
-  $id("submit").style.display = ""; $id("next").style.display = "none";
+  $id("next").style.display = "none";
   $id("reward").classList.remove("show");
   typeset();
   say(pick(["嚟啦，呢題睇你！","諗清楚先答～","唔急，慢慢諗。","我陪住你💪","呢個知識點要記住呀"]));
@@ -140,7 +137,7 @@ function submit(){
   }
   $id("c-ok").textContent = S.ok; $id("c-streak").textContent = S.streak;
   $id("c-cards").textContent = S.cards.length;
-  $id("submit").style.display = "none"; $id("next").style.display = "";
+  $id("next").style.display = "";
   save();
 }
 
@@ -156,7 +153,6 @@ function showReward(){
   $id("reward").classList.add("show");
 }
 
-$id("submit").onclick = submit;
 $id("next").onclick = nextQ;
 $id("c-ok").textContent = S.ok; $id("c-streak").textContent = S.streak;
 $id("c-cards").textContent = S.cards.length;

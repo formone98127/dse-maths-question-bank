@@ -190,7 +190,8 @@ def render_page(year: int, paper: int, qno: int, zh, en, topic_map: dict,
 
     # MS 區
     if ms_img:
-        ms_section = f'<div class="ms"><p><img src="{ms_img}" alt="MS Q{qno}" /></p></div>'
+        ms_alt = f"{year} DSE 數學 Paper {paper} 第 {qno} 題評卷參考 marking scheme"
+        ms_section = f'<div class="ms"><p><img src="{ms_img}" alt="{ms_alt}" /></p></div>'
     else:
         ms_section = '<p>評卷參考整理中。</p>'
 
@@ -206,6 +207,12 @@ def render_page(year: int, paper: int, qno: int, zh, en, topic_map: dict,
     else:
         report_section = ""
 
+    plain = re.sub(r"<[^>]+>", "", (zh_html or "") + (report or ""))
+    plain = re.sub(r"\s+", "", plain)
+    has_steps = any(k in ((report or "") + (zh_html or "")) for k in ("解題步驟", "逐步", "深度分析", "詳解"))
+    has_traps = any(k in ((report or "") + (zh_html or "")) for k in ("常錯", "常見錯誤", "常見失分", "陷阱", "誘答"))
+    robots = "index, follow" if (len(plain) >= 300 and has_steps and has_traps) else "noindex, follow"
+
     page = f"""<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -213,6 +220,7 @@ def render_page(year: int, paper: int, qno: int, zh, en, topic_map: dict,
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{title}</title>
 <meta name="description" content="{desc}" />
+<meta name="robots" content="{robots}" />
 <link rel="canonical" href="{qurl}" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="{title}" />

@@ -2,7 +2,7 @@
 """Resources index, Category B/C directory, and Chinese Language pages."""
 from .template import (
     AF_INDEX, CAT_A, CAT_B, CAT_C, PUB, EDB_TEXT, EDB_SET_INDEX,
-    COPYRIGHT_NOTE, card_link, official_links_html, render_page, toc,
+    COPYRIGHT_NOTE, card_link, official_links_html, render_page, study_desc, study_title, toc,
 )
 
 HUB = ("/hub/", "DSE Hub")
@@ -86,8 +86,8 @@ def page_resources_index():
 """
     return "/resources/", render_page(
         path="/resources/",
-        title="免費 DSE 全科溫習資源（甲類各科筆記同框架）｜DSE Hub",
-        description="為現行 HKDSE 甲類全部科目提供原創課題筆記、公式表同答題框架，並連去已有歷屆試題頁。真正完全免費。",
+        title=study_title("全科"),
+        description=study_desc("全科"),
         crumbs=_crumbs(("/resources/", None)),
         h1="DSE 全科溫習資源",
         tagline="按現行甲類科目行去原創筆記、公式表同答題框架；數學、經濟、化學、生物、物理仲可以連去已上線嘅歷屆試題。",
@@ -126,8 +126,8 @@ def page_apl_languages():
 """
     return "/resources/apl-languages/", render_page(
         path="/resources/apl-languages/",
-        title="DSE 乙類應用學習同丙類其他語言官方目錄｜DSE Hub",
-        description="整理 HKDSE 乙類應用學習同丙類其他語言嘅官方科目頁同成績匯報要點。唔包含自編詳細筆記。",
+        title=study_title("應用學習同其他語言"),
+        description=study_desc("應用學習同其他語言"),
         crumbs=_crumbs(("/resources/", "全科溫習資源"), ("/resources/apl-languages/", None)),
         h1="乙類應用學習同丙類其他語言",
         tagline="只提供官方目錄同匯報說明。科目名單同考試安排請以考評局同教育局最新公布為準。",
@@ -516,8 +516,8 @@ def page_chi_landing():
 """
     return "/chi/", render_page(
         path="/chi/",
-        title="免費 DSE 中國語文溫習資源（指定篇章同應試框架）｜DSE Hub",
-        description="為 DSE 中國語文提供指定文言篇章學習指引（不含全文），以及閱讀、實用寫作同命題寫作嘅原創應試框架。",
+        title=study_title("中國語文"),
+        description=study_desc("中國語文"),
         crumbs=_crumbs(("/chi/", None)),
         h1="DSE 中國語文溫習資源",
         tagline="由十二篇指定文言材料嘅主題同比較入手，再練習閱讀卷同寫作卷嘅作答框架。原文請到教育局查閱。",
@@ -570,8 +570,8 @@ def page_chi_texts_index():
 """
     return "/chi/prescribed-texts/", render_page(
         path="/chi/prescribed-texts/",
-        title="DSE 中文指定篇章十二篇學習指引總目｜DSE Hub",
-        description="按教育局現行名單整理 DSE 中文十二項指定文言經典學習材料，並提供各篇主題、手法同比較指引。不含全文。",
+        title=study_title("中國語文", "指定篇章"),
+        description=study_desc("中國語文", "指定篇章"),
         crumbs=_crumbs(("/chi/", "中國語文"), ("/chi/prescribed-texts/", None)),
         h1="指定文言篇章學習指引",
         tagline="篇目按教育局現行名單整理。呢度只談讀法同答題角度，原文請到教育局頁面查閱。",
@@ -624,8 +624,8 @@ def page_chi_text(t: dict):
     path = f"/chi/prescribed-texts/{t['slug']}/"
     return path, render_page(
         path=path,
-        title=f"DSE 中文指定篇章：{t['name']} 學習指引｜DSE Hub",
-        description=f"為指定文言材料「{t['name']}」整理主題、手法、比較角度同答題建議。不含全文，並連去教育局原文。",
+        title=study_title("中國語文", t["name"]),
+        description=study_desc("中國語文", t["name"]),
         crumbs=_crumbs(("/chi/", "中國語文"), ("/chi/prescribed-texts/", "指定篇章"), (path, None)),
         h1=t["name"],
         tagline=f"{t['source']}。只提供學習指引同應試角度，不刊登原文全文。",
@@ -693,8 +693,8 @@ def page_chi_skills():
 """
     return "/chi/exam-skills/", render_page(
         path="/chi/exam-skills/",
-        title="DSE 中國語文應試技巧（閱讀同寫作框架）｜DSE Hub",
-        description="原創整理 DSE 中文閱讀卷甲乙部、實用寫作同命題寫作嘅作答步驟，並說明指定篇章分析重點。",
+        title=study_title("中國語文", "應試技巧"),
+        description=study_desc("中國語文", "應試技巧"),
         crumbs=_crumbs(("/chi/", "中國語文"), ("/chi/exam-skills/", None)),
         h1="中國語文應試技巧",
         tagline="用任務導向嘅步驟處理閱讀分析、實用寫作同命題寫作。形式同比重請同時核對評核大綱。",

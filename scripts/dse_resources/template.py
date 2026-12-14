@@ -6,6 +6,7 @@ import json
 from typing import Iterable
 
 BANK = "https://hkdse.exampaper.cloud"
+EXAM_YEARS = "2026/2027"
 GA = "G-LTB27V0RGW"
 CSS_VER = "20261115b"
 TUTOR = "https://dsemaths.canonlessons.com/"
@@ -18,6 +19,37 @@ PUB = "https://www.hkeaa.edu.hk/tc/resources/publications/list_of_publications/h
 EDB_TEXT = "https://www.edb.gov.hk/tc/curriculum-development/kla/chi-edu/nss-lang/settext-text.html"
 EDB_SET_INDEX = "https://www.edb.gov.hk/tc/curriculum-development/kla/chi-edu/nss-lang/settext-index.html"
 SI = "https://www.hkeaa.edu.hk/DocLibrary/HKDSE/Subject_Information"
+
+
+def study_title(subject: str, topic: str | None = None) -> str:
+    """科目總覽同課題頁的搜尋標題。合規聲明留在頁底，唔放入標題。"""
+    if topic:
+        return f"{EXAM_YEARS} DSE {subject}「{topic}」溫習筆記｜課題公式、圖解及陷阱拆解｜DSE Hub"
+    if subject in ("數學", "數學（必修部分）"):
+        return f"{EXAM_YEARS} DSE 數學溫習筆記｜By-Topic 課題公式、圖解及陷阱拆解｜DSE Hub"
+    return f"{EXAM_YEARS} DSE {subject}溫習筆記｜按課題溫習、中英術語、圖解及常錯分析｜DSE Hub"
+
+
+def study_desc(subject: str, topic: str | None = None) -> str:
+    focus = f"{subject}「{topic}」" if topic else subject
+    return (
+        f"免費按課題溫習 DSE {focus}：中英術語對照、視覺圖解、公式重點同常錯分析，"
+        f"對準 {EXAM_YEARS} 考試範圍。"
+    )
+
+
+def _crumb_label(label: str | None, h1: str) -> str:
+    """麵包屑顯示正式中文名稱。目前這一層冇另外標籤時，用頁面標題。"""
+    if label is None:
+        name = h1.strip()
+        if name.endswith("溫習資源"):
+            name = name[: -len("溫習資源")].strip()
+        if name and not name.startswith("DSE"):
+            name = f"DSE {name}"
+        return name or h1
+    if label.startswith("DSE"):
+        return label
+    return f"DSE {label}"
 
 # Verified 2027 assessment-framework PDFs (HTTP 200, actual %PDF).
 # Chinese Literature and Literature in English: no stable direct PDF path found; use AF_INDEX.
@@ -210,25 +242,25 @@ def render_page(
     assert path.startswith("/") and path.endswith("/"), path
     canon = BANK + path
     kw = keywords or "DSE, 香港中學文憑, 溫習資源, 課題筆記, 答題框架, 免費"
+    # crumbs 係 (網址, 中文名稱)。最後一層名稱留空，代表「而家呢一頁」。
     crumb_ld = []
     crumb_html_parts = []
-    for i, (name, url) in enumerate(crumbs, 1):
-        if url:
-            crumb_ld.append({
-                "@type": "ListItem",
-                "position": i,
-                "name": name,
-                "item": BANK + url if url.startswith("/") else url,
-            })
-            crumb_html_parts.append(f'<a href="{html.escape(url, quote=True)}">{html.escape(name)}</a>')
-        else:
-            crumb_ld.append({
-                "@type": "ListItem",
-                "position": i,
-                "name": name,
-                "item": canon,
-            })
+    for i, (url, label) in enumerate(crumbs, 1):
+        is_current = label is None
+        name = _crumb_label(label, h1)
+        item = canon if is_current else (BANK + url if url.startswith("/") else url)
+        crumb_ld.append({
+            "@type": "ListItem",
+            "position": i,
+            "name": name,
+            "item": item,
+        })
+        if is_current:
             crumb_html_parts.append(f"<span>{html.escape(name)}</span>")
+        else:
+            crumb_html_parts.append(
+                f'<a href="{html.escape(url, quote=True)}">{html.escape(name)}</a>'
+            )
     crumb_html = '\n      <span aria-hidden="true">／</span>\n      '.join(crumb_html_parts)
 
     page_obj: dict = {

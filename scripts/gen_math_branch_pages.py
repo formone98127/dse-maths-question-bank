@@ -85,7 +85,7 @@ HERO = """<body class="subj-page">
     </nav>
   </div>
 </header>
-<main class="subj-main">
+{unitnav}<main class="subj-main">
 """
 
 FOOT = """</main>
@@ -110,7 +110,7 @@ def topic_names() -> dict[str, str]:
     return {k: (v.get("name") or k) for k, v in m.items() if isinstance(v, dict)}
 
 
-def jsonld(name, url, desc):
+def jsonld(name, url, desc, crumbs):
     data = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -122,19 +122,34 @@ def jsonld(name, url, desc):
         "breadcrumb": {
             "@type": "BreadcrumbList",
             "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "DSE Hub", "item": BASE + "/hub/"},
-                {"@type": "ListItem", "position": 2, "name": "數學", "item": BASE + "/math/"},
-                {"@type": "ListItem", "position": 3, "name": name, "item": url},
+                {"@type": "ListItem", "position": i, "name": n, "item": u}
+                for i, (n, u) in enumerate(crumbs, 1)
             ],
         },
     }
     return '<script type="application/ld+json">\n%s\n</script>\n' % json.dumps(data, ensure_ascii=False, indent=None)
 
 
+def unit_nav(active: str) -> str:
+    links = (("/hub/math/", "必修 Core", "core"), ("/m1/", "M1", "m1"), ("/m2/", "M2", "m2"))
+    cells = []
+    for href, label, key in links:
+        on = key == active
+        cells.append(
+            '<a href="%s" style="flex:0 0 auto;white-space:nowrap;text-align:center;padding:9px 18px;'
+            'border-radius:8px;text-decoration:none;font-size:14px;font-weight:%d;background:%s;color:%s;">%s</a>'
+            % (href, 600 if on else 500, "#1f6feb" if on else "#1b2333", "#fff" if on else "#9fb0c8", label)
+        )
+    return (
+        '<nav aria-label="數學單元" style="max-width:960px;margin:0 auto 18px;padding:0 16px;">'
+        '<div style="display:flex;gap:8px;justify-content:center;">%s</div></nav>\n' % "".join(cells)
+    )
+
+
 def build_math_index() -> str:
     url = BASE + "/math/"
-    title = "DSE 數學科總覽：必修單元、M1、M2 歷屆試題｜DSE Hub"
-    desc = "DSE 數學科三個部分的入口：必修單元（Core）、延伸單元一（M1）、延伸單元二（M2）。逐年逐題電子題庫，免費查閱。"
+    title = "2026/2027 DSE 數學溫習筆記｜By-Topic 課題公式、圖解及陷阱拆解｜DSE Hub"
+    desc = "免費按課題溫習 DSE 數學必修、延伸單元一（M1）同延伸單元二（M2）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
     core_years = year_dirs(DOCS / "hub" / "math")
     m1_years = year_dirs(DOCS / "m1")
     m2_years = year_dirs(DOCS / "m2")
@@ -144,7 +159,8 @@ def build_math_index() -> str:
         ("/math/m2/", "數學延伸單元二（M2）", "代數與微積分，%d 個年度。" % len(m2_years)),
     ]
     body = HERO.format(
-        crumbs='<span>/math/</span>',
+        crumbs='<span>DSE 數學</span>',
+        unitnav=unit_nav("core"),
         h1="DSE 數學科：三個單元",
         tagline="必修單元（Core）、延伸單元一（M1）、延伸單元二（M2）各自有獨立試卷同題目庫。先揀你要溫嘅單元。",
     )
@@ -159,20 +175,22 @@ def build_math_index() -> str:
         "</section>\n"
     )
     body += FOOT
-    return HEAD.format(title=title, desc=desc, url=url, base=BASE) + jsonld("DSE 數學科", url, desc) + body
+    crumbs_ld = [("DSE Hub", BASE + "/hub/"), ("DSE 數學", url)]
+    return HEAD.format(title=title, desc=desc, url=url, base=BASE) + jsonld("DSE 數學", url, desc, crumbs_ld) + body
 
 
 def build_core() -> str:
     url = BASE + "/math/core/"
-    title = "DSE 數學必修單元（Core）歷屆試題索引｜DSE Hub"
-    desc = "DSE 數學必修部分（Core）逐年試卷同逐題電子版索引：Paper 1、Paper 2、樣本試卷同練習卷，另附課題分類。"
+    title = "2026/2027 DSE 數學必修溫習筆記｜By-Topic 課題公式、圖解及陷阱拆解｜DSE Hub"
+    desc = "免費按課題溫習 DSE 數學必修部分：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
     years = [y for y in year_dirs(DOCS / "hub" / "math") if y.isdigit()]
     others = [y for y in year_dirs(DOCS / "hub" / "math") if not y.isdigit()]
     slugs = {p.name for p in (DOCS / "hub" / "math").iterdir() if p.is_dir()}
     names = topic_names()
     topics = sorted([(names.get(s, s), s) for s in slugs if s in names], key=lambda t: t[0])
     body = HERO.format(
-        crumbs='<a href="/math/">數學</a> <span aria-hidden="true">／</span> <span>/math/core/</span>',
+        crumbs='<a href="/math/">DSE 數學</a> <span aria-hidden="true">／</span> <span>必修單元</span>',
+        unitnav=unit_nav("core"),
         h1="DSE 數學必修單元（Core）歷屆試題",
         tagline="必修部分每屆設 Paper 1（長題目）同 Paper 2（多項選擇）。以下逐年入題目庫，逐題連評卷參考。",
     )
@@ -201,14 +219,19 @@ def build_core() -> str:
         "  </ul>\n</section>\n"
     )
     body += FOOT
-    return HEAD.format(title=title, desc=desc, url=url, base=BASE) + jsonld("DSE 數學必修單元", url, desc) + body
+    crumbs_ld = [
+        ("DSE Hub", BASE + "/hub/"),
+        ("DSE 數學", BASE + "/math/"),
+        ("DSE 數學必修單元", url),
+    ]
+    return HEAD.format(title=title, desc=desc, url=url, base=BASE) + jsonld("DSE 數學必修單元", url, desc, crumbs_ld) + body
 
 
 def build_unit(unit: str) -> str:
     if unit == "m1":
         url = BASE + "/math/m1/"
-        title = "DSE 數學延伸單元一（M1）歷屆試題索引｜DSE Hub"
-        desc = "DSE 數學延伸單元一（微積分與統計）逐年試卷同逐題電子版索引，另附單元公式表同課題筆記。"
+        title = "2026/2027 DSE 數學 M1 溫習筆記｜微積分與統計公式、圖解及陷阱拆解｜DSE Hub"
+        desc = "免費按課題溫習 DSE 數學延伸單元一（微積分與統計）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
         h1 = "DSE 數學延伸單元一（M1）歷屆試題"
         tagline = "單元一考微積分同統計。以下逐年入題目庫，逐題連評卷參考。"
         src = DOCS / "m1"
@@ -219,8 +242,8 @@ def build_unit(unit: str) -> str:
         )
     else:
         url = BASE + "/math/m2/"
-        title = "DSE 數學延伸單元二（M2）歷屆試題索引｜DSE Hub"
-        desc = "DSE 數學延伸單元二（代數與微積分）逐年試卷同逐題電子版索引，另附單元公式表同課題筆記。"
+        title = "2026/2027 DSE 數學 M2 溫習筆記｜代數與微積分公式、圖解及陷阱拆解｜DSE Hub"
+        desc = "免費按課題溫習 DSE 數學延伸單元二（代數與微積分）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
         h1 = "DSE 數學延伸單元二（M2）歷屆試題"
         tagline = "單元二考代數同微積分。以下逐年入題目庫，逐題連評卷參考。"
         src = DOCS / "m2"
@@ -230,8 +253,10 @@ def build_unit(unit: str) -> str:
             "考生必須同時報考必修部分，並且只可以選一個延伸單元。</p>\n"
         )
     years = year_dirs(src)
+    unit_label = "延伸單元一（M1）" if unit == "m1" else "延伸單元二（M2）"
     body = HERO.format(
-        crumbs='<a href="/math/">數學</a> <span aria-hidden="true">／</span> <span>/math/%s/</span>' % unit,
+        crumbs='<a href="/math/">DSE 數學</a> <span aria-hidden="true">／</span> <span>%s</span>' % unit_label,
+        unitnav=unit_nav(unit),
         h1=h1,
         tagline=tagline,
     )
@@ -246,7 +271,12 @@ def build_unit(unit: str) -> str:
     ) + "  </ul>\n</section>\n"
     body += FOOT
     name = "DSE 數學延伸單元一" if unit == "m1" else "DSE 數學延伸單元二"
-    return HEAD.format(title=title, desc=desc, url=url, base=BASE) + jsonld(name, url, desc) + body
+    crumbs_ld = [
+        ("DSE Hub", BASE + "/hub/"),
+        ("DSE 數學", BASE + "/math/"),
+        (name, url),
+    ]
+    return HEAD.format(title=title, desc=desc, url=url, base=BASE) + jsonld(name, url, desc, crumbs_ld) + body
 
 
 def main():

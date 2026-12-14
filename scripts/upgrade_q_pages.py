@@ -63,6 +63,50 @@ def new_title(year: str, paper: str, q: str, pct: int | None) -> str:
     return t + "｜DSE Hub"
 
 
+def page_is_rich(html: str) -> bool:
+    """有完整解題步驟同常錯分析，而且正文夠長，先准搜尋引擎收錄。"""
+    m = re.search(r"<main\b[^>]*>(.*)</main>", html, re.S | re.I)
+    chunk = m.group(1) if m else html
+    has_steps = any(k in chunk for k in ("解題步驟", "逐步", "深度分析", "詳解"))
+    has_traps = any(k in chunk for k in ("常錯", "常見錯誤", "常見失分", "陷阱", "誘答"))
+    text = re.sub(r"<script\b[^>]*>.*?</script>", " ", chunk, flags=re.S | re.I)
+    text = re.sub(r"<style\b[^>]*>.*?</style>", " ", text, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", "", text)
+    text = re.sub(r"\s+", "", text)
+    return len(text) >= 300 and has_steps and has_traps
+
+
+def apply_robots(html: str, rich: bool) -> str:
+    robots = "index, follow, max-image-preview:large" if rich else "noindex, follow"
+    gbot = "index, follow" if rich else "noindex, follow"
+    if re.search(r'<meta name="robots" content="', html):
+        html = re.sub(r'(<meta name="robots" content=")[^"]*(")', rf"\g<1>{robots}\g<2>", html, count=1)
+    else:
+        html = html.replace("</title>", f'</title>\n<meta name="robots" content="{robots}">', 1)
+    if re.search(r'<meta name="googlebot" content="', html):
+        html = re.sub(r'(<meta name="googlebot" content=")[^"]*(")', rf"\g<1>{gbot}\g<2>", html, count=1)
+    return html
+
+
+def fill_empty_alts(html: str, year: str, paper: str, q: str) -> str:
+    label = f"{year} DSE 數學 {PAPER_LABEL.get(paper, paper)} 第 {q} 題概念圖 concept diagram"
+    n = {"i": 0}
+
+    def repl(m):
+        tag = m.group(0)
+        n["i"] += 1
+        alt = label if n["i"] == 1 else f"{label}（圖 {n['i']} figure {n['i']}）"
+        if re.search(r'\balt\s*=\s*""', tag):
+            return re.sub(r'\balt\s*=\s*""', f'alt="{alt}"', tag, count=1)
+        if not re.search(r"\balt\s*=", tag):
+            if tag.endswith("/>"):
+                return tag[:-2] + f' alt="{alt}"/>'
+            return tag[:-1] + f' alt="{alt}">'
+        return tag
+
+    return re.sub(r"<img\b[^>]*>", repl, html, flags=re.I)
+
+
 def process(path: pathlib.Path, pct_map: dict, write: bool) -> tuple[bool, str]:
     rel = path.parent.relative_to(DOCS).as_posix()
     m = re.match(r"hub/math/([A-Za-z0-9]{2,4})/(paper-[a-z0-9-]+)/q(\d+)$", rel)
@@ -108,6 +152,9 @@ def process(path: pathlib.Path, pct_map: dict, write: bool) -> tuple[bool, str]:
     parts.append("</nav>")
     nav = NAV_START + "".join(parts) + NAV_END
     s = s.replace("</header>", "</header>\n" + nav, 1)
+
+    s = apply_robots(s, page_is_rich(orig))
+    s = fill_empty_alts(s, year, paper, q)
 
     if s != orig:
         if write:

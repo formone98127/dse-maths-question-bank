@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Math, M1, M2, Chemistry, Economics, Physics, Biology resource pages."""
-from .template import COPYRIGHT_NOTE, card_link, official_links_html, render_page
+from .template import COPYRIGHT_NOTE, card_link, official_links_html, render_page, study_desc, study_title
 
 HUB = ("/hub/", "DSE Hub")
 
@@ -15,30 +15,30 @@ def nav(links):
 
 
 MATH_TOPICS = [
-    ("/math/number-and-algebra/", "數與代數"),
-    ("/math/exponents-logarithms/", "指數與對數"),
-    ("/math/ratio-rate-proportion/", "比、率與比例"),
-    ("/math/polynomials-factorization/", "多項式與因式分解"),
-    ("/math/number-systems/", "數系"),
-    ("/math/equations-inequalities/", "方程與不等式"),
-    ("/math/percentages-interest/", "百分法與利息"),
-    ("/math/functions-graphs/", "函數與圖像"),
-    ("/math/sequences/", "數列"),
-    ("/math/variations/", "變分"),
-    ("/math/measures-shape-space/", "度量、圖形與空間"),
-    ("/math/trigonometry/", "三角學與解三角形"),
-    ("/math/coordinate-geometry-line/", "坐標幾何：直線"),
-    ("/math/coordinate-geometry-circle/", "坐標幾何：圓"),
-    ("/math/circle-geometry/", "圓形幾何"),
-    ("/math/geometric-transformations/", "幾何變換"),
-    ("/math/mensuration/", "求積法"),
-    ("/math/plane-geometry-similar-triangles/", "平面幾何與相似三角形"),
-    ("/math/data-handling/", "數據處理"),
-    ("/math/statistical-graphs/", "統計圖表"),
-    ("/math/central-tendency-dispersion/", "集中趨勢與離差"),
-    ("/math/probability/", "概率"),
-    ("/math/permutations-combinations/", "排列與組合"),
-    ("/math/calculator/", "Casio 計算機程式"),
+    ("/hub/math/number-and-algebra/", "數與代數"),
+    ("/hub/math/exponents-logarithms/", "指數與對數"),
+    ("/hub/math/ratio-rate-proportion/", "比、率與比例"),
+    ("/hub/math/polynomials-factorization/", "多項式與因式分解"),
+    ("/hub/math/number-systems/", "數系"),
+    ("/hub/math/equations-inequalities/", "方程與不等式"),
+    ("/hub/math/percentages-interest/", "百分法與利息"),
+    ("/hub/math/functions-graphs/", "函數與圖像"),
+    ("/hub/math/sequences/", "數列"),
+    ("/hub/math/variations/", "變分"),
+    ("/hub/math/measures-shape-space/", "度量、圖形與空間"),
+    ("/hub/math/trigonometry/", "三角學與解三角形"),
+    ("/hub/math/coordinate-geometry-line/", "坐標幾何：直線"),
+    ("/hub/math/coordinate-geometry-circle/", "坐標幾何：圓"),
+    ("/hub/math/circle-geometry/", "圓形幾何"),
+    ("/hub/math/geometric-transformations/", "幾何變換"),
+    ("/hub/math/mensuration/", "求積法"),
+    ("/hub/math/plane-geometry-similar-triangles/", "平面幾何與相似三角形"),
+    ("/hub/math/data-handling/", "數據處理"),
+    ("/hub/math/statistical-graphs/", "統計圖表"),
+    ("/hub/math/central-tendency-dispersion/", "集中趨勢與離差"),
+    ("/hub/math/probability/", "概率"),
+    ("/hub/math/permutations-combinations/", "排列與組合"),
+    ("/hub/math/calculator/", "Casio 計算機程式"),
 ]
 
 CHEM_TOPICS = [
@@ -126,21 +126,21 @@ def page_math_formulas():
     <li>卷一傳統題：抄題中關鍵條件、寫公式、代入、單位同所求，一步都唔好跳。答案要合理精確度。</li>
     <li>甲部(1)爭取全對；甲部(2)同乙部先計畫時間，遇到卡關題先寫已確定部分。</li>
     <li>卷二選擇題：先自己算出或縮小範圍，再對選項。圖像題先睇截距、斜率、頂點同定義域。</li>
-    <li>程式只供核對：見<a href="/math/calculator/">Casio 程式庫</a>。考試仍然要展示步驟。</li>
+    <li>程式只供核對：見<a href="/hub/math/calculator/">Casio 程式庫</a>。考試仍然要展示步驟。</li>
   </ul>
 </section>
 {official_links_html("math")}
 """
     return "/math/formulas/", render_page(
         path="/math/formulas/",
-        title="DSE 數學必修公式同應試技巧｜DSE Hub",
-        description="原創整理數學必修常見關係同卷一、卷二應試習慣，並連去現有課題筆記同 Casio 程式庫。請同時核對官方公式表。",
+        title=study_title("數學", "必修公式同應試技巧"),
+        description=study_desc("數學", "必修公式同應試技巧"),
         crumbs=C(("/math/", "數學"), ("/math/formulas/", None)),
         h1="數學必修：公式同應試技巧",
         tagline="用自己嘅措辭整理常考關係。正式考試請同時核對官方公式表，並寫出步驟。",
         body=body,
         schema_type="Article",
-        nav_html=nav([("/math/", "數學科目頁"), ("/math/formulas/", "公式同應試"), ("/math/calculator/", "計算機程式"), ("/m1/", "M1"), ("/m2/", "M2")]),
+        nav_html=nav([("/math/", "數學科目頁"), ("/math/formulas/", "公式同應試"), ("/hub/math/calculator/", "計算機程式"), ("/m1/", "M1"), ("/m2/", "M2")]),
         footer_back=("/math/", "返回數學科目頁"),
         keywords="DSE 數學公式, 應試技巧, 必修部分, 免費",
     )
@@ -166,8 +166,8 @@ def _ext_landing(slug, name, formal, intro, papers, links, af_key):
 """
     return f"/{slug}/", render_page(
         path=f"/{slug}/",
-        title=f"免費 DSE 數學{name}溫習資源｜DSE Hub",
-        description=f"為數學延伸部分{formal}提供原創公式溫習表同課題筆記。請同時核對官方公式表。",
+        title=study_title(f"數學{name}"),
+        description=study_desc(f"數學{name}"),
         crumbs=C((f"/{slug}/", None)),
         h1=f"DSE 數學{name}溫習資源",
         tagline=f"{formal}。呢度提供原創溫習清單同課題重點，並唔取代官方評核大綱或公式表。",
@@ -230,8 +230,8 @@ def page_m1_formulas():
 """
     return "/m1/formulas/", render_page(
         path="/m1/formulas/",
-        title="DSE 數學 M1 公式溫習表（微積分與統計）｜DSE Hub",
-        description="原創整理數學延伸單元一常見微積分同統計關係，並提示應試時要寫嘅步驟。請同時核對官方公式表。",
+        title=study_title("數學 M1", "公式溫習表"),
+        description=study_desc("數學 M1", "微積分與統計"),
         crumbs=C(("/m1/", "單元一"), ("/m1/formulas/", None)),
         h1="單元一公式溫習表",
         tagline="用自己嘅措辭整理導數、積分、分布同推斷統計。考試請同時核對官方公式表。",
@@ -268,8 +268,8 @@ def page_m1_notes():
 """
     return "/m1/notes/", render_page(
         path="/m1/notes/",
-        title="DSE 數學 M1 課題筆記（微積分與統計）｜DSE Hub",
-        description="原創整理單元一微積分應用同統計推斷嘅學習思路、常見陷阱同答題習慣。",
+        title=study_title("數學 M1", "課題筆記"),
+        description=study_desc("數學 M1", "微積分與統計"),
         crumbs=C(("/m1/", "單元一"), ("/m1/notes/", None)),
         h1="單元一課題筆記",
         tagline="由變化率、積分、概率分布到區間估計，用自己嘅話整理學習路線。",
@@ -308,8 +308,8 @@ def page_m2_formulas():
 """
     return "/m2/formulas/", render_page(
         path="/m2/formulas/",
-        title="DSE 數學 M2 公式溫習表（代數與微積分）｜DSE Hub",
-        description="原創整理數學延伸單元二矩陣、向量、歸納法同微積分常用關係。請同時核對官方公式表。",
+        title=study_title("數學 M2", "公式溫習表"),
+        description=study_desc("數學 M2", "代數與微積分"),
         crumbs=C(("/m2/", "單元二"), ("/m2/formulas/", None)),
         h1="單元二公式溫習表",
         tagline="用自己嘅措辭整理代數同微積分關係。考試請同時核對官方公式表。",
@@ -346,8 +346,8 @@ def page_m2_notes():
 """
     return "/m2/notes/", render_page(
         path="/m2/notes/",
-        title="DSE 數學 M2 課題筆記（代數與微積分）｜DSE Hub",
-        description="原創整理單元二歸納法、矩陣、向量同微積分技巧嘅學習路線同常見陷阱。",
+        title=study_title("數學 M2", "課題筆記"),
+        description=study_desc("數學 M2", "代數與微積分"),
         crumbs=C(("/m2/", "單元二"), ("/m2/notes/", None)),
         h1="單元二課題筆記",
         tagline="把嚴謹推導同計算技巧分開練習，再合成完整長題答案。",
@@ -398,8 +398,8 @@ def page_chem_formulas():
 """
     return "/chem/formulas/", render_page(
         path="/chem/formulas/",
-        title="DSE 化學公式、離子同答題框架｜DSE Hub",
-        description="原創整理化學計量步驟、常見離子溫習法，以及酸鹼、氧化還原同平衡等解釋題框架，並連去現有課題頁。",
+        title=study_title("化學", "公式、離子同答題框架"),
+        description=study_desc("化學", "公式與答題框架"),
         crumbs=C(("/chem/", "化學"), ("/chem/formulas/", None)),
         h1="化學：公式、離子同答題框架",
         tagline="計算先轉摩爾，解釋先寫原理。請同時核對課堂教材同官方評核大綱。",
@@ -451,8 +451,8 @@ def page_econ_skills():
 """
     return "/econ/exam-skills/", render_page(
         path="/econ/exam-skills/",
-        title="DSE 經濟資料回應同長題答題框架｜DSE Hub",
-        description="原創整理經濟科短題、資料回應同政策長題嘅作答步驟，並連去現有課題頁。請核對應考年份評核大綱。",
+        title=study_title("經濟", "資料回應同長題"),
+        description=study_desc("經濟", "資料回應同長題"),
         crumbs=C(("/econ/", "經濟"), ("/econ/exam-skills/", None)),
         h1="經濟科應試框架",
         tagline="用經濟學術語同準則去解釋資料，而唔係只複述圖表。",
@@ -523,8 +523,8 @@ def page_phys_formulas():
 """
     return "/phys/formulas/", render_page(
         path="/phys/formulas/",
-        title="DSE 物理公式溫習表｜DSE Hub",
-        description="原創整理物理必修常見關係：力學、熱與氣體、波動、電磁同放射，並提示答題格式。請同時核對官方公式表。",
+        title=study_title("物理", "公式溫習表"),
+        description=study_desc("物理", "公式溫習表"),
         crumbs=C(("/phys/", "物理"), ("/phys/formulas/", None)),
         h1="物理公式溫習表",
         tagline="用自己嘅措辭整理常考關係。正式考試請同時核對卷面公式表。",
@@ -582,8 +582,8 @@ def _topic_page(prefix, nav_html, parent_name, parent_path, slug, title, desc, s
     path = f"{parent_path}{slug}/"
     return path, render_page(
         path=path,
-        title=f"DSE {parent_name}課題筆記：{title}｜DSE Hub",
-        description=f"原創整理 DSE {parent_name}「{title}」溫習重點、常見陷阱同答題習慣。不含官方試題原文。",
+        title=study_title(parent_name, title),
+        description=study_desc(parent_name, title),
         crumbs=C((parent_path, parent_name), (path, None)),
         h1=title,
         tagline=desc,
@@ -668,8 +668,8 @@ def page_bio_skills():
 """
     return "/bio/exam-skills/", render_page(
         path="/bio/exam-skills/",
-        title="DSE 生物應試技巧同課題入口｜DSE Hub",
-        description="原創整理生物科傳統題、實驗題同圖表題答法，並連去細胞、遺傳、生理、生態等課題筆記。",
+        title=study_title("生物", "應試技巧"),
+        description=study_desc("生物", "應試技巧"),
         crumbs=C(("/bio/", "生物"), ("/bio/exam-skills/", None)),
         h1="生物應試技巧",
         tagline="用精確術語、實驗邏輯同圖表證據作答。課題細節見各篇筆記。",

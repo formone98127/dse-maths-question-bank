@@ -96,7 +96,7 @@ def figures(p):
     for img in p["imgs"]:
         num = re.sub(r"^0+", "", img.replace("Q", "").replace(".png", ""))
         lang = "（中文版）" if p["zh"] else ""
-        alt = f"{p['year']} DSE 數學卷一 Marking Scheme{lang} 第 {num} 題評卷參考"
+        alt = f"{p['year']} DSE 數學卷一 Marking Scheme{lang} 第 {num} 題評卷參考 marking scheme"
         out.append(
             f'<figure class="ms-fig"><a href="{img}" target="_blank" rel="noopener">'
             f'<img src="{img}" alt="{alt}" loading="lazy"></a>'

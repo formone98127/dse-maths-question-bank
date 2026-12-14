@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Landings, exam-skills and key-topic notes for remaining Category A electives."""
-from .template import COPYRIGHT_NOTE, card_link, official_links_html, render_page
+from .template import COPYRIGHT_NOTE, card_link, official_links_html, render_page, study_desc, study_title
 
 HUB = ("/hub/", "DSE Hub")
 
@@ -283,8 +283,8 @@ def _pages_for(item):
 """
     landing = (f"/{slug}/", render_page(
         path=f"/{slug}/",
-        title=f"免費 DSE {name}溫習資源（應試技巧同課題筆記）｜DSE Hub",
-        description=f"為 DSE {name}提供原創應試框架同課題溫習筆記，並連去考評局評核大綱同刊物頁。不含官方試題原文。",
+        title=study_title(name),
+        description=study_desc(name),
         crumbs=C((f"/{slug}/", None)),
         h1=f"DSE {name}溫習資源",
         tagline="原創筆記同答題框架，方便系統溫習。形式同比重請以當年評核大綱為準。",
@@ -311,8 +311,8 @@ def _pages_for(item):
 """
     skills = (f"/{slug}/exam-skills/", render_page(
         path=f"/{slug}/exam-skills/",
-        title=f"DSE {name}應試技巧同答題框架｜DSE Hub",
-        description=f"原創整理 DSE {name}常見題型嘅審題、結構同用語建議。請同時核對評核大綱。",
+        title=study_title(name, "應試技巧"),
+        description=study_desc(name, "應試技巧"),
         crumbs=C((f"/{slug}/", name), (f"/{slug}/exam-skills/", None)),
         h1=f"{name}應試技巧",
         tagline="用清晰步驟同準則作答，避免只背零散要點。",
@@ -335,8 +335,8 @@ def _pages_for(item):
 """
     notes = (f"/{slug}/notes/", render_page(
         path=f"/{slug}/notes/",
-        title=f"DSE {name}課題溫習筆記｜DSE Hub",
-        description=f"用自己嘅話整理 DSE {name}關鍵課題同溫習主線，配合應試框架使用。",
+        title=study_title(name, "課題筆記"),
+        description=study_desc(name, "課題筆記"),
         crumbs=C((f"/{slug}/", name), (f"/{slug}/notes/", None)),
         h1=f"{name}課題筆記",
         tagline="按主線整理概念，方便同應試框架一齊用。",

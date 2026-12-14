@@ -66,6 +66,9 @@ def main():
     sample = {}
     fixed = collections.Counter()
     for p in DOCS.rglob("*.html"):
+        # 本地預覽快取（例如 .hyperframes）唔係公開頁，唔計入死連結。
+        if any(part.startswith(".") for part in p.relative_to(DOCS).parts):
+            continue
         s = p.read_text(encoding="utf-8", errors="ignore")
         hrefs = set(re.findall(r'href="(/[^"#?]*)"', s))
         bad = [h for h in hrefs if not h.startswith("//") and not exists(h)]

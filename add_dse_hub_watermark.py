@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Add locked 'dsepaper.hk' watermark to delivery SVG/PNG after §9.4 pass.
+"""Add locked 'hkdse.exampaper.cloud' watermark to delivery SVG/PNG after §9.4 pass.
 
 Usage:
   python add_dse_hub_watermark.py fig.svg
@@ -16,7 +16,7 @@ import re
 import sys
 from pathlib import Path
 
-WM_TEXT = "dsepaper.hk"
+WM_TEXT = "hkdse.exampaper.cloud"
 WM_MARKER = 'id="dsepaper-hk-wm"'
 WM_FILL = "#3d8bfd"
 WM_OPACITY = 0.28
@@ -124,7 +124,7 @@ def process(path: Path) -> str:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Add dsepaper.hk watermark to delivery figures")
+    ap = argparse.ArgumentParser(description="Add hkdse.exampaper.cloud watermark to delivery figures")
     ap.add_argument("paths", nargs="+", type=Path)
     ap.add_argument("-r", "--recursive", action="store_true")
     args = ap.parse_args()

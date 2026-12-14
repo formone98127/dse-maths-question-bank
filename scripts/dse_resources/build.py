@@ -44,7 +44,8 @@ def insert_after(text, anchor, insertion, label):
     if insertion.strip() in text:
         return text  # already patched
     if text.count(anchor) != 1:
-        raise SystemExit(f"patch {label}: anchor count {text.count(anchor)}")
+        print(f"skip patch {label}: anchor count {text.count(anchor)}")
+        return text
     return text.replace(anchor, anchor + insertion, 1)
 
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """English and Citizenship and Social Development pages."""
-from .template import COPYRIGHT_NOTE, card_link, official_links_html, render_page
+from .template import COPYRIGHT_NOTE, card_link, official_links_html, render_page, study_desc, study_title
 
 HUB = ("/hub/", "DSE Hub")
 
@@ -55,8 +55,8 @@ def page_eng_landing():
 """
     return "/eng/", render_page(
         path="/eng/",
-        title="免費 DSE 英國語文溫習資源（寫作同說話框架）｜DSE Hub",
-        description="為 DSE 英國語文提供公開評核概覽，以及寫作文體框架、說話同小組討論嘅原創應試技巧。",
+        title=study_title("英國語文"),
+        description=study_desc("英國語文"),
         crumbs=C(("/eng/", None)),
         h1="DSE 英國語文溫習資源",
         tagline="由任務寫作同口語互動入手，幫你處理 Paper 2 同 Paper 4。真題同錄音請用官方刊物。",
@@ -111,8 +111,8 @@ def page_eng_writing():
 """
     return "/eng/writing/", render_page(
         path="/eng/writing/",
-        title="DSE 英文寫作框架（Article、書信、建議書、演講）｜DSE Hub",
-        description="原創整理 DSE English Paper 2 常見文體嘅任務步驟、語氣同揀題方法。不含歷屆試題。",
+        title=study_title("英國語文", "寫作框架"),
+        description=study_desc("英國語文", "寫作框架"),
         crumbs=C(("/eng/", "英國語文"), ("/eng/writing/", None)),
         h1="英國語文寫作框架",
         tagline="先完成任務同讀者意識，再追求文采。適用於引導短篇同較長嘅開放寫作。",
@@ -164,8 +164,8 @@ def page_eng_speaking():
 """
     return "/eng/speaking/", render_page(
         path="/eng/speaking/",
-        title="DSE 英文說話同小組討論技巧｜DSE Hub",
-        description="原創整理 DSE English Paper 4 小組討論同個人回應嘅互動步驟、功能句同練習方法。",
+        title=study_title("英國語文", "說話同小組討論"),
+        description=study_desc("英國語文", "說話同小組討論"),
         crumbs=C(("/eng/", "英國語文"), ("/eng/speaking/", None)),
         h1="說話同小組討論技巧",
         tagline="把討論當成共同完成任務，而唔係輪流背稿。重點係回應、推進同清楚表達。",
@@ -207,8 +207,8 @@ def page_csd_landing():
 """
     return "/csd/", render_page(
         path="/csd/",
-        title="免費 DSE 公民與社會發展溫習資源｜DSE Hub",
-        description="為 DSE 公民科提供三個主題嘅原創筆記，以及資料回應題答題框架。成績以達標／未達標匯報。",
+        title=study_title("公民與社會發展"),
+        description=study_desc("公民與社會發展"),
         crumbs=C(("/csd/", None)),
         h1="DSE 公民與社會發展溫習資源",
         tagline="先掌握三個主題嘅基本概念，再用資料回應框架把概念寫入題目。請同時核對評核大綱。",
@@ -267,8 +267,8 @@ def page_csd_themes():
 """
     return "/csd/themes/", render_page(
         path="/csd/themes/",
-        title="DSE 公民科三個主題溫習筆記｜DSE Hub",
-        description="用自己嘅話整理公民與社會發展三個主題：一國兩制、改革開放以來的國家、互聯相依的當代世界。",
+        title=study_title("公民與社會發展", "三個主題"),
+        description=study_desc("公民與社會發展", "三個主題"),
         crumbs=C(("/csd/", "公民與社會發展"), ("/csd/themes/", None)),
         h1="公民科主題筆記",
         tagline="按三個主題整理概念線索同可寫入資料題嘅角度。請同時參閱課程指引同課堂材料。",
@@ -311,8 +311,8 @@ def page_csd_skills():
 """
     return "/csd/exam-skills/", render_page(
         path="/csd/exam-skills/",
-        title="DSE 公民科資料回應答題框架｜DSE Hub",
-        description="原創整理公民與社會發展資料回應題嘅審題、引用、比較同短文章寫作步驟。",
+        title=study_title("公民與社會發展", "資料回應"),
+        description=study_desc("公民與社會發展", "資料回應"),
         crumbs=C(("/csd/", "公民與社會發展"), ("/csd/exam-skills/", None)),
         h1="公民科資料回應技巧",
         tagline="把資料證據同課程概念接起來，先寫得準、寫得夠。",

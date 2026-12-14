@@ -769,6 +769,25 @@ GA4_TAG = """<!-- Google tag (gtag.js) -->
 </script>"""
 
 
+EXAM_YEARS = "2026/2027"
+
+
+def study_title(subject: str, topic: str | None = None) -> str:
+    if topic:
+        return f"{EXAM_YEARS} DSE {subject}「{topic}」溫習筆記｜課題公式、圖解及陷阱拆解｜DSE Hub"
+    if subject in ("數學", "數學（必修部分）"):
+        return f"{EXAM_YEARS} DSE 數學溫習筆記｜By-Topic 課題公式、圖解及陷阱拆解｜DSE Hub"
+    return f"{EXAM_YEARS} DSE {subject}溫習筆記｜按課題溫習、中英術語、圖解及常錯分析｜DSE Hub"
+
+
+def study_desc(subject: str, topic: str | None = None) -> str:
+    focus = f"{subject}「{topic}」" if topic else subject
+    return (
+        f"免費按課題溫習 DSE {focus}：中英術語對照、視覺圖解、公式重點同常錯分析，"
+        f"對準 {EXAM_YEARS} 考試範圍。"
+    )
+
+
 def seo_head(
     title,
     description,
@@ -1393,7 +1412,10 @@ def make_subject_pages(catalog, papers):
     by_id = defaultdict(list)
     for r in papers:
         by_id[r["id"]].append(r)
-    for s in SUBJECTS:
+    for raw_s in SUBJECTS:
+        s = dict(raw_s)
+        s["title"] = study_title(s["short"])
+        s["description"] = study_desc(s["short"])
         rows = sort_rows(by_id[s["id"]])
         if not rows:
             # 非數學科已落線（catalog 只返數學卷）：唔好重新產生、保留現有 notice 頁
@@ -2624,7 +2646,7 @@ def strand_nav_html(sid, current=None):
         if st["subject_id"] != sid:
             continue
         cls = ' class="on"' if current == st["slug"] else ""
-        bits.append(f'<a href="/{st["subject_id"]}/{st["slug"]}/"{cls}>{esc(st["name"])}</a>')
+        bits.append(f'<a href="/{sid_base(st["subject_id"])}/{st["slug"]}/"{cls}>{esc(st["name"])}</a>')
     bits.append("</nav>")
     return "\n        ".join(bits)
 
@@ -2678,6 +2700,9 @@ def make_strand_pages(catalog, questions, topics):
     zeros = []
     for st in STRANDS:
         s = subject_meta(st["subject_id"])
+        st = dict(st)
+        st["title"] = study_title(s["short"], st["name"])
+        st["description"] = study_desc(s["short"], st["name"])
         keywords = topics[st["subject_id"]][st["name"]]
         blocks = []
         listed_items = []
@@ -2781,7 +2806,7 @@ def make_strand_pages(catalog, questions, topics):
             ],
         }
         siblings = " · ".join(
-            f'<a href="/{x["subject_id"]}/{x["slug"]}/">{esc(x["name"])}</a>'
+            f'<a href="/{sid_base(x["subject_id"])}/{x["slug"]}/">{esc(x["name"])}</a>'
             for x in STRANDS
             if x["subject_id"] == st["subject_id"]
         )
@@ -3240,8 +3265,28 @@ def make_paper_pages(catalog, papers, questions, analyses=None):
 
 def _embed_question_html(q):
     """data.js 嘅 html img src 係 docs 根相對路徑；子頁面要用絕對路徑先搵到圖。"""
-    html = q.get("html") or ""
-    return re.sub(r'(src=")(?!/|https?://)', r"\1/", html)
+    html_src = q.get("html") or ""
+    html_src = re.sub(r'(src=")(?!/|https?://)', r"\1/", html_src)
+    tags = "、".join((q.get("tags") or [])[:2])
+    alt = f"{q.get('year', '')} DSE 第 {q.get('qno', '')} 題"
+    if tags:
+        alt += f" {tags}"
+    alt += " 概念圖 concept diagram"
+    n = {"i": 0}
+
+    def repl(m):
+        tag = m.group(0)
+        n["i"] += 1
+        this = alt if n["i"] == 1 else f"{alt}（圖 {n['i']} figure {n['i']}）"
+        if re.search(r"\balt\s*=\s*\"[^\"]+\"", tag) and not re.search(r"\balt\s*=\s*\"\"", tag):
+            return tag
+        if re.search(r"\balt\s*=\s*\"\"", tag):
+            return re.sub(r"\balt\s*=\s*\"\"", f'alt="{esc(this)}"', tag, count=1)
+        if tag.endswith("/>"):
+            return tag[:-2] + f' alt="{esc(this)}"/>'
+        return tag[:-1] + f' alt="{esc(this)}">'
+
+    return re.sub(r"<img\b[^>]*>", repl, html_src, flags=re.I)
 
 
 def share_row_html(url, text, lang="zh"):
@@ -3656,8 +3701,8 @@ def make_topic_pages(catalog, questions, papers):
         url = SITE + path
         years = sorted({q_year(q) for q in rows}, key=year_sort_key)
         span = f"{years[0]}" if len(years) == 1 else f"{years[0]}–{years[-1]}"
-        title = tp["title"]
-        desc = tp["description"]
+        title = study_title(s["short"], tp["name"])
+        desc = study_desc(s["short"], tp["name"])
         h1 = tp["h1"]
         tagline = (
             f"{esc(tp['blurb'])} 想搵「DSE {esc(s['short'])} {esc(tp['name'])} past paper」"
@@ -3726,8 +3771,8 @@ def make_topic_pages(catalog, questions, papers):
         if tp.get("strand"):
             st = next((x for x in STRANDS if x["slug"] == tp["strand"] and x["subject_id"] == sid), None)
             if st:
-                crumbs.append((f"/{sid}/{st['slug']}/", st["name"]))
-                crumb_ld.append((f"/{sid}/{st['slug']}/", st["name"]))
+                crumbs.append((f"/{sid_base(sid)}/{st['slug']}/", st["name"]))
+                crumb_ld.append((f"/{sid_base(sid)}/{st['slug']}/", st["name"]))
         crumbs.append((None, tp["name"]))
         crumb_ld.append((url, tp["name"]))
         graph = {

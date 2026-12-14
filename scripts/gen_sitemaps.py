@@ -34,8 +34,8 @@ def git_lastmod_map() -> dict[str, str]:
     """
     out = subprocess.run(
         ["git", "-C", str(ROOT), "log", "--pretty=format:%cs", "--name-only", "--"],
-        capture_output=True, text=True,
-    ).stdout
+        capture_output=True, text=True, encoding="utf-8", errors="replace",
+    ).stdout or ""
     m: dict[str, str] = {}
     date = TODAY
     for line in out.splitlines():
@@ -66,9 +66,15 @@ def url_entry(loc: str, priority: str, changefreq: str = "monthly", src: str = "
 
 def question_urls() -> list[tuple[str, str]]:
     out = []
+    skipped = 0
     for f in sorted(DOCS.glob("hub/math/*/paper-*/q*/index.html")):
+        head = f.read_text(encoding="utf-8")[:4000]
+        if re.search(r'name="robots" content="[^"]*noindex', head):
+            skipped += 1
+            continue
         rel = f.parent.relative_to(DOCS).as_posix()
         out.append((f"{BASE}/{rel}/", f.relative_to(ROOT).as_posix()))
+    print(f"略過 noindex 單題頁 {skipped} 條")
     return out
 
 

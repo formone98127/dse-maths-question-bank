@@ -222,36 +222,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
-<url>
-    <loc>https://hkdse.exampaper.cloud/econ/efficiency-equity-government/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://hkdse.exampaper.cloud/econ/macro-problems-policy/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://hkdse.exampaper.cloud/econ/market-structure/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://hkdse.exampaper.cloud/econ/money-and-banking/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-<url>
-    <loc>https://hkdse.exampaper.cloud/econ/production-firms/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
   <url>
     <loc>https://hkdse.exampaper.cloud/elit/</loc>
     <lastmod>2026-12-16</lastmod>

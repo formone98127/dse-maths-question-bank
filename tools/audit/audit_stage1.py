@@ -42,6 +42,55 @@ except ImportError:  # pragma: no cover
 DEFAULT_MODEL = "Qwen3.8-27B"
 DEFAULT_TIMEOUT = 180.0
 
+# HTTP codes indicating Colab VM / Cloudflare tunnel is down or recycled
+VM_DOWN_HTTP_CODES: frozenset[int] = frozenset({404, 502, 503, 504, 520, 521, 522, 523, 524, 530})
+
+_VM_DOWN_MSG_PATTERNS = (
+    "http 530",
+    "http 404",
+    "http 502",
+    "http 503",
+    "http 504",
+    "http 520",
+    "http 521",
+    "http 522",
+    "http 523",
+    "http 524",
+    "connection refused",
+    "connection aborted",
+    "connection reset",
+    "failed to establish a new connection",
+    "name or service not known",
+    "getaddrinfo failed",
+    "nameresolutionerror",
+    "max retries exceeded",
+    "remote end closed connection",
+    "bad gateway",
+    "origin dns error",
+    "cloudflare tunnel error",
+)
+
+
+class VisionApiError(RuntimeError):
+    """Structured error raised on Vision API HTTP/network failures."""
+
+    def __init__(self, message: str, *, http_status: int | None = None, is_vm_down: bool | None = None) -> None:
+        super().__init__(message)
+        self.http_status = http_status
+        self.is_vm_down = (
+            is_vm_down
+            if is_vm_down is not None
+            else is_vm_down_error(status_code=http_status, error_msg=message)
+        )
+
+
+def is_vm_down_error(*, status_code: int | None = None, error_msg: str = "") -> bool:
+    """Return True if an HTTP status or exception message indicates Colab VM / tunnel is down."""
+    if status_code is not None and status_code in VM_DOWN_HTTP_CODES:
+        return True
+    low = (error_msg or "").lower()
+    return any(pat in low for pat in _VM_DOWN_MSG_PATTERNS)
+
 VALID_CATEGORIES = {
     "number_mismatch",
     "sign_or_op_mismatch",
@@ -149,37 +198,120 @@ def resolve_health_urls(base_url: str) -> list[str]:
     return [f"{server_root}/health", f"{v1_root}/models"]
 
 
+def probe_endpoint_detailed(
+    base_url: str,
+    api_key: str = "",
+    timeout: float = 10.0,
+) -> dict[str, Any]:
+    """Probe the vision API server (/health or /v1/models) with HTTP status classification."""
+    headers: dict[str, str] = {}
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
+
+    last_err = "no candidate URL"
+    last_status: int | None = None
+    any_vm_down = False
+    for candidate in resolve_health_urls(base_url):
+        try:
+            if _requests is not None:
+                resp = _requests.get(candidate, headers=headers, timeout=timeout)
+                last_status = resp.status_code
+                if 200 <= resp.status_code < 300:
+                    return {
+                        "ok": True,
+                        "status_code": resp.status_code,
+                        "is_vm_down": False,
+                        "message": f"OK ({resp.status_code}) at {candidate}",
+                    }
+                last_err = f"HTTP {resp.status_code} at {candidate}"
+                if resp.status_code in VM_DOWN_HTTP_CODES:
+                    any_vm_down = True
+            else:
+                req = urllib.request.Request(candidate, headers=headers, method="GET")
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    last_status = resp.status
+                    if 200 <= resp.status < 300:
+                        return {
+                            "ok": True,
+                            "status_code": resp.status,
+                            "is_vm_down": False,
+                            "message": f"OK ({resp.status}) at {candidate}",
+                        }
+                    last_err = f"HTTP {resp.status} at {candidate}"
+                    if resp.status in VM_DOWN_HTTP_CODES:
+                        any_vm_down = True
+        except urllib.error.HTTPError as exc:
+            last_status = exc.code
+            last_err = f"HTTP {exc.code} at {candidate}"
+            if exc.code in VM_DOWN_HTTP_CODES:
+                any_vm_down = True
+        except Exception as exc:
+            last_status = None
+            last_err = f"{candidate}: {exc}"
+            if is_vm_down_error(error_msg=last_err):
+                any_vm_down = True
+    return {
+        "ok": False,
+        "status_code": last_status,
+        "is_vm_down": any_vm_down or is_vm_down_error(status_code=last_status, error_msg=last_err),
+        "message": last_err,
+    }
+
+
 def probe_endpoint(
     base_url: str,
     api_key: str = "",
     timeout: float = 10.0,
 ) -> tuple[bool, str]:
     """Probe the vision API server (/health or /v1/models) before starting."""
-    headers: dict[str, str] = {}
-    if api_key:
-        headers["Authorization"] = f"Bearer {api_key}"
-
-    last_err = "no candidate URL"
-    for candidate in resolve_health_urls(base_url):
-        try:
-            if _requests is not None:
-                resp = _requests.get(candidate, headers=headers, timeout=timeout)
-                if 200 <= resp.status_code < 300:
-                    return True, f"OK ({resp.status_code}) at {candidate}"
-                last_err = f"HTTP {resp.status_code} at {candidate}"
-            else:
-                req = urllib.request.Request(candidate, headers=headers, method="GET")
-                with urllib.request.urlopen(req, timeout=timeout) as resp:
-                    if 200 <= resp.status < 300:
-                        return True, f"OK ({resp.status}) at {candidate}"
-                    last_err = f"HTTP {resp.status} at {candidate}"
-        except Exception as exc:
-            last_err = f"{candidate}: {exc}"
-    return False, last_err
+    res = probe_endpoint_detailed(base_url, api_key=api_key, timeout=timeout)
+    return bool(res["ok"]), str(res["message"])
 
 
 def _build_system_prompt(qno: int, doc_kind: str) -> str:
-    if doc_kind == "solution_ms":
+    if doc_kind in ("figure_svg", "figure_png"):
+        return (
+            "You are a strict HKDSE Mathematics diagram / figure auditor.\n"
+            f"The FIRST image(s) show the ORIGINAL exam paper page containing Question {qno}. "
+            "The LAST image is the CANDIDATE redrawn/cropped figure from the question bank.\n"
+            "Rules:\n"
+            f"1. Inspect ONLY the diagram for Question {qno} on the original page and compare it with the LAST candidate figure image.\n"
+            "2. Report ONLY substantive diagram discrepancies:\n"
+            "   - symbol_or_exp_mismatch (missing, swapped, or wrong vertex letters A/B/C/D/O, axis labels x/y, or symbols)\n"
+            "   - number_mismatch (wrong angle, length, coordinate, scale tick, or chart value)\n"
+            "   - math_structure_error (wrong geometric topology, wrong curve/line shape, or diagram belongs to a different question)\n"
+            "   - missing_or_extra_text (cropped/cut-off axis labels or text clipped at the border, or stray neighboring question text)\n"
+            "3. IGNORE minor aesthetic differences such as font style, line thickness, stroke color, or whitespace padding.\n"
+            "4. Quote concrete visual evidence in pdf_quote (what is on the original exam diagram) and md_quote (what is on the candidate figure).\n"
+            "5. Output valid JSON matching the schema ONLY. No markdown fences, no commentary.\n"
+            "Schema:\n"
+            "{\n"
+            '  "verdict": "pass" | "flag" | "uncertain",\n'
+            '  "confidence": 0.0,\n'
+            '  "issues": [\n'
+            "    {\n"
+            '      "category": "number_mismatch|sign_or_op_mismatch|symbol_or_exp_mismatch|math_structure_error|option_mismatch|missing_or_extra_text",\n'
+            '      "location": "figure | x-axis | vertex label | border crop | ...",\n'
+            '      "pdf_quote": "concrete detail seen on original exam diagram",\n'
+            '      "md_quote": "concrete detail seen on candidate figure",\n'
+            '      "explanation": "one concise sentence in Traditional Chinese"\n'
+            "    }\n"
+            "  ]\n"
+            "}"
+        )
+    if doc_kind == "solution_p2":
+        role_desc = (
+            "You are a strict HKDSE Mathematics Paper 2 Solution consistency auditor.\n"
+            f"Compare the ORIGINAL Paper 2 exam question image against the CANDIDATE solution Markdown for Question {qno} ONLY."
+        )
+        ignore_extra = (
+            "2. IGNORE extra pedagogical explanation, step-by-step working, and equivalent LaTeX styles "
+            "(\\frac vs \\dfrac, $...$ vs $$...$$ vs \\(...\\), bolding). "
+            "Focus on whether any quoted problem numbers, equations, options A/B/C/D, or stated final answer choice "
+            "contradict Question "
+            f"{qno} on the original exam image."
+        )
+    elif doc_kind == "solution_ms":
         role_desc = (
             "You are a strict HKDSE Mathematics Model Answer / Marking Scheme transcription auditor.\n"
             f"Compare the ORIGINAL official Model Answer image against the CANDIDATE Markdown transcription for Question {qno} ONLY."
@@ -287,8 +419,9 @@ def build_chat_payload(
     temperature: float = 0.0,
     top_p: float = 1.0,
     use_response_format: bool = True,
+    enable_thinking: bool = False,
 ) -> dict[str, Any]:
-    """Build the JSON request body for /v1/chat/completions."""
+    """Build the JSON request body for /v1/chat/completions (calibrated no-think default)."""
     payload: dict[str, Any] = {
         "model": model,
         "temperature": temperature,
@@ -298,7 +431,7 @@ def build_chat_payload(
     }
     if use_response_format:
         payload["response_format"] = {"type": "json_object"}
-    payload["chat_template_kwargs"] = {"enable_thinking": False}
+    payload["chat_template_kwargs"] = {"enable_thinking": bool(enable_thinking)}
     return payload
 
 
@@ -337,21 +470,31 @@ def call_vision_api(
         headers["Authorization"] = f"Bearer {api_key}"
 
     t0 = time.perf_counter()
-    status, text = _post_json(url, payload, headers, timeout)
+    try:
+        status, text = _post_json(url, payload, headers, timeout)
 
-    # Some OpenAI-compatible servers reject response_format on vision models; fallback cleanly.
-    if (
-        status in (400, 422)
-        and retry_without_response_format
-        and "response_format" in payload
-    ):
-        fallback_payload = {k: v for k, v in payload.items() if k != "response_format"}
-        status, text = _post_json(url, fallback_payload, headers, timeout)
+        # Some OpenAI-compatible servers reject response_format on vision models; fallback cleanly.
+        if (
+            status in (400, 422)
+            and retry_without_response_format
+            and "response_format" in payload
+        ):
+            fallback_payload = {k: v for k, v in payload.items() if k != "response_format"}
+            status, text = _post_json(url, fallback_payload, headers, timeout)
+    except Exception as exc:
+        msg = str(exc)
+        if is_vm_down_error(error_msg=msg):
+            raise VisionApiError(f"Vision API unreachable: {msg}", http_status=None, is_vm_down=True) from exc
+        raise
 
     latency_sec = round(time.perf_counter() - t0, 2)
 
     if not (200 <= status < 300):
-        raise RuntimeError(f"Vision API HTTP {status}: {text[:500]}")
+        raise VisionApiError(
+            f"Vision API HTTP {status}: {text[:500]}",
+            http_status=status,
+            is_vm_down=(status in VM_DOWN_HTTP_CODES),
+        )
 
     data = json.loads(text)
     choices = data.get("choices") or []
@@ -584,27 +727,38 @@ def audit_unit(
     timeout: float = DEFAULT_TIMEOUT,
     attempt: int = 1,
     prompt_ver: str = PROMPT_VERSION,
+    enable_thinking: bool = False,
+    batch: int | None = None,
+    source: str | None = None,
+    extra_meta: dict[str, Any] | None = None,
     mock_response: str | None = None,
 ) -> dict[str, Any]:
     """Audit a single QuestionUnit and return a complete checkpoint JSON record."""
     messages = build_stage1_messages(unit, image_paths=image_paths, pdf_pages=pdf_pages)
-    payload = build_chat_payload(messages, model=model)
+    payload = build_chat_payload(messages, model=model, enable_thinking=enable_thinking)
 
+    stage_name = "stage3_figure" if unit.doc_kind in ("figure_svg", "figure_png") else "stage1_transcribe"
     record: dict[str, Any] = {
         "unit_id": unit.unit_id,
         "paper_id": unit.paper_id,
         "qno": unit.qno,
+        "year": unit.year,
+        "paper": unit.paper,
+        "lang": unit.lang,
         "doc_kind": unit.doc_kind,
+        "batch": batch,
         "source_type": "md",
+        "source": source or unit.source_file,
         "source_file": unit.source_file,
         "source_line_start": unit.line_start,
         "source_line_end": unit.line_end,
         "md_sha256": unit.md_sha256,
+        "md_text": unit.audit_text,
         "pdf_id": str(pdf_id),
         "pdf_path": pdf_rel_path,
         "pdf_pages": list(pdf_pages),
         "images_used": [str(p) for p in image_paths],
-        "stage": "stage1_transcribe",
+        "stage": stage_name,
         "status": "error",
         "verdict": None,
         "severity": "P3",
@@ -617,9 +771,15 @@ def audit_unit(
         "tokens_out": None,
         "latency_sec": 0.0,
         "attempt": attempt,
+        "http_status": None,
+        "is_vm_down": False,
         "error": None,
         "ts": now_iso(),
     }
+    if extra_meta:
+        for k, v in extra_meta.items():
+            if k not in record:
+                record[k] = v
 
     try:
         if mock_response is not None:
@@ -651,15 +811,29 @@ def audit_unit(
                 "tokens_in": api_res.get("tokens_in"),
                 "tokens_out": api_res.get("tokens_out"),
                 "latency_sec": api_res.get("latency_sec", 0.0),
+                "http_status": 200,
+                "is_vm_down": False,
                 "error": None,
             }
         )
+    except VisionApiError as exc:
+        record["status"] = "vm_down" if exc.is_vm_down else "error"
+        record["http_status"] = exc.http_status
+        record["is_vm_down"] = exc.is_vm_down
+        record["error"] = str(exc)
     except TimeoutError as exc:
         record["status"] = "timeout"
+        record["is_vm_down"] = False
         record["error"] = str(exc)
     except Exception as exc:
         msg = str(exc)
-        record["status"] = "timeout" if "timed out" in msg.lower() else "error"
+        vm_down = is_vm_down_error(error_msg=msg)
+        if vm_down:
+            record["status"] = "vm_down"
+            record["is_vm_down"] = True
+        else:
+            record["status"] = "timeout" if "timed out" in msg.lower() else "error"
+            record["is_vm_down"] = False
         record["error"] = msg
 
     record["ts"] = now_iso()

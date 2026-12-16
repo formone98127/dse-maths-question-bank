@@ -27,7 +27,7 @@ from typing import Iterable, Sequence
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from tools.audit import MANIFEST_CSV, PDF_ROOT
+from tools.audit import DEFAULT_DPI, DEFAULT_MAX_SIDE, MANIFEST_CSV, PDF_ROOT
 
 
 def _import_pymupdf():
@@ -150,8 +150,8 @@ def render_pdf_pages(
     pdf_path: Path,
     out_dir: Path,
     pages: Iterable[int] | None = None,
-    dpi: int = 200,
-    max_side: int = 1568,
+    dpi: int = DEFAULT_DPI,
+    max_side: int = DEFAULT_MAX_SIDE,
     force: bool = False,
 ) -> list[RenderedPage]:
     """Render selected (or all) 1-based pages of a PDF to PNG files.
@@ -226,6 +226,39 @@ def render_pdf_pages(
     return results
 
 
+def render_svg_to_png(
+    svg_path: Path,
+    out_png: Path,
+    *,
+    max_side: int = 1400,
+    force: bool = False,
+) -> Path:
+    """Render an SVG vector diagram to a white-background PNG via PyMuPDF."""
+    svg_path = Path(svg_path)
+    out_png = Path(out_png)
+    if not svg_path.exists():
+        raise FileNotFoundError(f"SVG not found: {svg_path}")
+    out_png.parent.mkdir(parents=True, exist_ok=True)
+    if out_png.exists() and not force:
+        try:
+            _read_png_dimensions(out_png)
+            return out_png
+        except ValueError:
+            pass
+
+    pymupdf = _import_pymupdf()
+    with pymupdf.open(str(svg_path)) as svg_doc:
+        pdf_bytes = svg_doc.convert_to_pdf()
+    with pymupdf.open("pdf", pdf_bytes) as pdf_doc:
+        page = pdf_doc[0]
+        rect = page.rect
+        long_edge = max(rect.width, rect.height, 1.0)
+        zoom = min(3.0, max_side / long_edge) if max_side > 0 else 2.0
+        pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), alpha=False)
+        pix.save(str(out_png))
+    return out_png
+
+
 def encode_png_base64(png_path: Path) -> str:
     """Read a PNG file and return its raw base64 string."""
     data = Path(png_path).read_bytes()
@@ -268,12 +301,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         default=None,
         help="Optional 1-based page list/ranges, e.g. '2-5,10'. Default: all.",
     )
-    ap.add_argument("--dpi", type=int, default=200, help="Target render DPI.")
+    ap.add_argument("--dpi", type=int, default=DEFAULT_DPI, help=f"Target render DPI (default {DEFAULT_DPI}).")
     ap.add_argument(
         "--max-side",
         type=int,
-        default=1568,
-        help="Cap PNG long edge in pixels (0 = no cap). Default 1568.",
+        default=DEFAULT_MAX_SIDE,
+        help=f"Cap PNG long edge in pixels (0 = no cap). Default {DEFAULT_MAX_SIDE}.",
     )
     ap.add_argument(
         "--force",

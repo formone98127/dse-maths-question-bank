@@ -548,5 +548,319 @@ class TestRunBatch0EndToEndOffline(unittest.TestCase):
             self.assertEqual(queue["priority_count"], len(KNOWN_BATCH0_DEFECTS))
 
 
+class TestScopeCCorpusAndRunners(unittest.TestCase):
+    """Offline tests for Scope C build_corpus, run_audit, auto_loop, and proof_desk reports."""
+
+    def test_html_table_to_markdown_and_vm_down_classification(self) -> None:
+        from tools.audit.audit_stage1 import is_vm_down_error
+        from tools.audit.build_corpus import html_to_markdown_text
+
+        html_tbl = (
+            '<table class="ms-table"><tr><th>Solution</th><th>Marks</th><th>Remarks</th></tr>'
+            r'<tr><td>$\frac{(x^4 y^{-5})^3}{xy^2}$</td><td>1M</td><td>for $(a^m)^n$</td></tr></table>'
+        )
+        md = html_to_markdown_text(html_tbl)
+        self.assertIn("| Solution | Marks | Remarks |", md)
+        self.assertIn(r"$\frac{(x^4 y^{-5})^3}{xy^2}$", md)
+        self.assertIn("| 1M |", md)
+
+        # Calibrated no-think default in build_chat_payload
+        payload = build_chat_payload([{"role": "user", "content": "hi"}])
+        self.assertEqual(payload["chat_template_kwargs"], {"enable_thinking": False})
+        self.assertEqual(payload["max_tokens"], 3000)
+
+        # VM-down classification (530 / 404 / 502 / connection error) vs 400/500
+        self.assertTrue(is_vm_down_error(status_code=530))
+        self.assertTrue(is_vm_down_error(status_code=404))
+        self.assertTrue(is_vm_down_error(status_code=502))
+        self.assertTrue(is_vm_down_error(error_msg="Vision API HTTP 530: Origin DNS Error"))
+        self.assertTrue(is_vm_down_error(error_msg="Connection refused"))
+        self.assertFalse(is_vm_down_error(status_code=400, error_msg="Bad request"))
+        self.assertFalse(is_vm_down_error(status_code=200, error_msg=""))
+
+    def test_build_corpus_full_integrity_and_cleaned_pages(self) -> None:
+        from tools.audit import DEFAULT_AUDIT_ROOT
+        from tools.audit.build_corpus import build_corpus, load_corpus, write_corpus
+
+        corpus_path = DEFAULT_AUDIT_ROOT / "corpus.jsonl"
+        if corpus_path.exists():
+            records = load_corpus(corpus_path)
+        else:
+            records, summary = build_corpus(scan_png_edges=False)
+            with tempfile.TemporaryDirectory() as tmp:
+                write_corpus(records, Path(tmp) / "corpus.jsonl", summary)
+
+        # Must cover all 2,754 docs/data.js items + dse_src + extra root MDs
+        dj_count = sum(1 for r in records if str(r.get("source", "")).startswith("docs/data.js"))
+        self.assertEqual(dj_count, 2754)
+
+        by_uid = {r["unit_id"]: r for r in records}
+        # Unique unit_ids
+        self.assertEqual(len(by_uid), len(records))
+
+        # Every record must have required Scope C fields
+        for r in records:
+            self.assertTrue(r.get("paper_id"))
+            self.assertIn("qno", r)
+            self.assertIn("page", r)
+            self.assertTrue((r.get("md_text") or "").strip(), f"Empty md_text in {r['unit_id']}")
+            self.assertTrue(r.get("source"))
+            self.assertIn(r.get("batch"), (1, 2, 3, 4, 5))
+
+        # Verify all 5 batches (§5.3) are populated
+        batches_present = {r["batch"] for r in records}
+        self.assertEqual(batches_present, {1, 2, 3, 4, 5})
+
+        # Verify dse_src net-new 2012 M2 paper is included in Batch 4
+        self.assertIn("2012_M2_en_Q01", by_uid)
+        self.assertEqual(by_uid["2012_M2_en_Q01"]["batch"], 4)
+
+        # Verify cleaned* JSON exact pages (normal, shifted coverless 2023_P2_en, 2-up 2014_P2_zh, 2020_P2_zh Q38-39)
+        self.assertEqual(by_uid["2025_P2_zh_Q30"]["page"], 10)
+        self.assertEqual(by_uid["2025_P2_zh_Q30"]["batch"], 1)
+        self.assertEqual(by_uid["2024_P2_en_Q01"]["page_source"], "cleaned_json")
+        self.assertEqual(by_uid["2024_P2_en_Q01"]["page"], 2)
+        self.assertEqual(by_uid["2023_P2_en_Q01"]["page_source"], "cleaned_json_shifted")
+        self.assertEqual(by_uid["2023_P2_en_Q01"]["page"], 1)
+        self.assertEqual(by_uid["2023_P2_en_Q45"]["page"], 14)
+        self.assertEqual(by_uid["2014_P2_zh_Q01"]["page_source"], "cleaned_json_2up")
+        self.assertEqual(by_uid["2014_P2_zh_Q01"]["page"], 1)
+        self.assertEqual(by_uid["2014_P2_zh_Q45"]["page"], 8)
+        self.assertIsNotNone(by_uid["2020_P2_zh_Q38"]["page"])
+        self.assertIsNotNone(by_uid["2020_P2_zh_Q39"]["page"])
+
+        # Verify Batch 2, 3, 4, 5 examples
+        self.assertEqual(by_uid["2018_P1_en_Q02"]["batch"], 2)
+        self.assertEqual(by_uid["2012_P1_en_ms_Q01"]["batch"], 3)
+        self.assertEqual(by_uid["2025_M2_en_ms_Q01"]["batch"], 4)
+        self.assertEqual(by_uid["2025_M2_en_ms_Q01"]["page_source"], "m2_split_comment")
+
+    def test_run_audit_dry_run_mock_per_paper_and_proof_desk(self) -> None:
+        from tools.audit import DEFAULT_AUDIT_ROOT
+        from tools.audit.build_corpus import load_corpus, write_corpus
+        from tools.audit.run_audit import run_audit_once
+
+        full_corpus = load_corpus(DEFAULT_AUDIT_ROOT / "corpus.jsonl")
+        # Build a small representative multi-batch mini-corpus (Batches 1, 2, 3, 4, 5)
+        pick_uids = {
+            "2025_P2_zh_Q30",      # Batch 1 P2 zh (known defect -> qrev_pager)
+            "2025_P2_zh_Q45",      # Batch 1 P2 zh (known defect -> qrev_pager)
+            "2025_P1_en_ms_Q01",   # Batch 1 P1 MS (ms_desk)
+            "2018_P1_en_Q02",      # Batch 2 P1 en (known defect -> qrev_pager)
+            "2021_P1_zh_ms_Q14",   # Batch 2 P1 MS (known defect in mock -> ms_desk)
+            "2012_P1_en_ms_Q01",   # Batch 3 P1 MS
+            "2025_M2_en_ms_Q01",   # Batch 4 M2 MS
+        }
+        # Also include 1 Batch 5 SVG and 1 Batch 5 flagged PNG
+        b5_svg = next(r for r in full_corpus if r["batch"] == 5 and r["doc_kind"] == "figure_svg")
+        b5_png = next(r for r in full_corpus if r["batch"] == 5 and r["doc_kind"] == "figure_png")
+        mini = [r for r in full_corpus if r["unit_id"] in pick_uids] + [b5_svg, b5_png]
+        self.assertEqual(len(mini), 9)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            mini_corpus = work / "corpus.jsonl"
+            write_corpus(mini, mini_corpus)
+
+            # 1) Safety gate blocks live run when RUN_AUDIT is unset
+            env = os.environ.copy()
+            env.pop("RUN_AUDIT", None)
+            env.pop("RUN_BATCH0", None)
+            proc_safe = subprocess.run(
+                [
+                    sys.executable,
+                    str(REPO_ROOT / "tools/audit/run_audit.py"),
+                    "--corpus",
+                    str(mini_corpus),
+                    "--work-dir",
+                    str(work),
+                    "--batch",
+                    "1",
+                ],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                env=env,
+                check=False,
+            )
+            self.assertEqual(proc_safe.returncode, 0, proc_safe.stderr)
+            self.assertIn("[SAFE STOP]", proc_safe.stdout)
+            self.assertFalse((work / "papers").exists())
+
+            # 2) Dry-run across all 5 batches: renders 3000px pages + SVG, zero checkpoints written
+            rc_dry = run_audit_once(
+                corpus_path=mini_corpus,
+                work_dir=work,
+                batches=[1, 2, 3, 4, 5],
+                max_side=3000,
+                dry_run=True,
+            )
+            self.assertEqual(rc_dry, 0)
+            self.assertFalse((work / "papers" / "2025_P2_zh" / "checkpoint.jsonl").exists())
+            # Verify 3000px render created page PNG cleanly
+            p10 = work / "papers" / "2025_P2_zh" / "pages" / "p10.png"
+            self.assertTrue(p10.exists())
+            from tools.audit.render import _read_png_dimensions
+
+            w, h = _read_png_dimensions(p10)
+            self.assertGreater(max(w, h), 1800)  # full 200 DPI (>1568px old cap!)
+            self.assertLessEqual(max(w, h), 3000)
+
+            # 3) Mock run across all 5 batches -> per-paper subdirs + aggregated proof_desk reports
+            rc_mock = run_audit_once(
+                corpus_path=mini_corpus,
+                work_dir=work,
+                batches=[1, 2, 3, 4, 5],
+                max_side=3000,
+                mock=True,
+            )
+            self.assertEqual(rc_mock, 0)
+
+            # Per-paper isolated directories & reports exist
+            for pid in ("2025_P2_zh", "2018_P1_en", "2021_P1_zh_ms", "2025_M2_en_ms", b5_svg["paper_id"], b5_png["paper_id"]):
+                pdir = work / "papers" / pid
+                self.assertTrue((pdir / "checkpoint.jsonl").exists(), f"Missing checkpoint for {pid}")
+                self.assertTrue((pdir / "reports" / "summary.md").exists(), f"Missing summary for {pid}")
+                self.assertTrue((pdir / "reports" / "proof_desk_cards.json").exists(), f"Missing proof_desk_cards for {pid}")
+
+            # Aggregated proof_desk_queue.json routes items into qrev_pager, ms_desk, proof_desk_server
+            desk_q = json.loads((work / "reports" / "proof_desk_queue.json").read_text(encoding="utf-8"))
+            self.assertEqual(desk_q["schema"], "dse_audit_proof_desk_v1")
+            self.assertGreaterEqual(desk_q["route_counts"]["qrev_pager"], 3)
+            self.assertGreaterEqual(desk_q["route_counts"]["ms_desk"], 1)
+            self.assertGreaterEqual(desk_q["route_counts"]["proof_desk_server"], 1)
+            self.assertTrue((work / "reports" / "per_paper_index.json").exists())
+            self.assertTrue((work / "reports" / "batch1" / "summary.md").exists())
+
+            # 4) Idempotent resume: second mock run has 0 pending
+            from tools.audit.run_audit import inspect_batch_progress
+
+            prog = inspect_batch_progress(mini, work_dir=work)
+            self.assertEqual(sum(v["pending"] for v in prog.values()), 0)
+            self.assertEqual(sum(v["done"] for v in prog.values()), 9)
+
+    def test_run_audit_vm_down_530_does_not_burn_retries(self) -> None:
+        from tools.audit import DEFAULT_AUDIT_ROOT, EXIT_VM_DOWN
+        from tools.audit.build_corpus import load_corpus, write_corpus
+        from tools.audit.run_audit import run_audit_once
+
+        full_corpus = load_corpus(DEFAULT_AUDIT_ROOT / "corpus.jsonl")
+        one_item = [r for r in full_corpus if r["unit_id"] == "2025_P2_zh_Q30"]
+
+        def fake_audit_530(unit, **kwargs):
+            return {
+                "unit_id": unit.unit_id,
+                "paper_id": unit.paper_id,
+                "qno": unit.qno,
+                "status": "vm_down",
+                "http_status": 530,
+                "is_vm_down": True,
+                "error": "Vision API HTTP 530: Origin DNS Error",
+            }
+
+        old_run = os.environ.get("RUN_AUDIT")
+        try:
+            os.environ["RUN_AUDIT"] = "1"
+            with tempfile.TemporaryDirectory() as tmp:
+                work = Path(tmp)
+                cp_file = work / "corpus.jsonl"
+                write_corpus(one_item, cp_file)
+                rc = run_audit_once(
+                    corpus_path=cp_file,
+                    work_dir=work,
+                    batches=[1],
+                    base_url="https://dead.trycloudflare.com/v1",
+                    skip_health_check=True,
+                    audit_fn=fake_audit_530,
+                )
+                self.assertEqual(rc, EXIT_VM_DOWN)
+                # Checkpoint must NOT contain failed attempt or manual_fallback!
+                self.assertFalse((work / "papers" / "2025_P2_zh" / "checkpoint.jsonl").exists())
+        finally:
+            if old_run is None:
+                os.environ.pop("RUN_AUDIT", None)
+            else:
+                os.environ["RUN_AUDIT"] = old_run
+
+    def test_auto_loop_530_404_wait_url_reload_and_idle(self) -> None:
+        from tools.audit import DEFAULT_AUDIT_ROOT, EXIT_VM_DOWN
+        from tools.audit.auto_loop import run_auto_loop
+        from tools.audit.build_corpus import load_corpus, write_corpus
+        from tools.audit.run_audit import run_audit_once
+
+        full_corpus = load_corpus(DEFAULT_AUDIT_ROOT / "corpus.jsonl")
+        mini = [
+            r for r in full_corpus
+            if r["unit_id"] in ("2025_P2_zh_Q30", "2018_P1_en_Q02")
+        ]
+
+        sleeps: list[float] = []
+        seen_urls: list[str] = []
+        probe_calls = {"n": 0}
+        runner_calls = {"n": 0}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            cp_file = work / "corpus.jsonl"
+            url_file = work / "api_url.txt"
+            write_corpus(mini, cp_file)
+            url_file.write_text("https://old-dead.trycloudflare.com/v1\n", encoding="utf-8")
+
+            def fake_probe(url: str, api_key: str = ""):
+                probe_calls["n"] += 1
+                seen_urls.append(url)
+                if probe_calls["n"] == 1:
+                    # Cycle 1: Cloudflare Tunnel 530 -> should sleep 900s!
+                    return {"ok": False, "status_code": 530, "is_vm_down": True, "message": "HTTP 530"}
+                if probe_calls["n"] == 2:
+                    # Cycle 2: Colab tunnel expired 404 -> simulate Kin writing new URL before retry
+                    url_file.write_text("https://new-alive.trycloudflare.com/v1\n", encoding="utf-8")
+                    return {"ok": False, "status_code": 404, "is_vm_down": True, "message": "HTTP 404"}
+                return {"ok": True, "status_code": 200, "is_vm_down": False, "message": "OK (200)"}
+
+            def fake_runner(**kwargs):
+                runner_calls["n"] += 1
+                if runner_calls["n"] == 1:
+                    # Simulate mid-batch VM drop on first live batch call -> EXIT_VM_DOWN -> sleep 900s!
+                    return EXIT_VM_DOWN
+                # Subsequent calls run actual offline mock pass so checkpoints complete!
+                kw = dict(kwargs)
+                kw["mock"] = True
+                return run_audit_once(**kw)
+
+            old_run = os.environ.get("RUN_AUDIT")
+            try:
+                os.environ["RUN_AUDIT"] = "1"
+                res = run_auto_loop(
+                    corpus_path=cp_file,
+                    work_dir=work,
+                    batches=[1, 2],
+                    url_file=url_file,
+                    vm_retry_wait=900,
+                    idle_wait=300,
+                    batch_pause=10,
+                    max_cycles=6,
+                    sleep_fn=sleeps.append,
+                    probe_fn=fake_probe,
+                    runner_fn=fake_runner,
+                )
+            finally:
+                if old_run is None:
+                    os.environ.pop("RUN_AUDIT", None)
+                else:
+                    os.environ["RUN_AUDIT"] = old_run
+
+            # Expect: 530 (900s) -> 404 (900s) -> mid-batch EXIT_VM_DOWN (900s) -> Batch 1 ok (10s) -> Batch 2 ok (10s) -> idle (300s)
+            self.assertEqual(res["vm_down_waits"], 3)
+            self.assertEqual(res["idle_waits"], 1)
+            self.assertEqual(res["state"], "idle")
+            self.assertEqual(sleeps, [900, 900, 900, 10, 10, 300])
+            # Verify URL hot-reload from --url-file worked after 404!
+            self.assertIn("https://old-dead.trycloudflare.com/v1", seen_urls)
+            self.assertIn("https://new-alive.trycloudflare.com/v1", seen_urls)
+            self.assertTrue((work / "auto_loop_status.json").exists())
+            self.assertTrue((work / "auto_loop.log").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

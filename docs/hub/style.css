@@ -915,3 +915,11 @@ footer {
 .branch-nav a:hover {
   border-color: rgba(61, 139, 253, 0.55);
 }
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+.katex {
+  font-size: 1.05em;
+}

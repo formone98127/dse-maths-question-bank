@@ -842,8 +842,6 @@ function syncUnitSeg() {
   const p = new URLSearchParams(location.search);
   const sid = p.get("subject");
   if (sid && SID_SUBJECT[sid]) state.subject = sid;
-  const unit = (p.get("unit") || "").toLowerCase();
-  if (PRESET_SUBJECT && (unit === "m1" || unit === "m2")) state.subject = unit;
   const mode = p.get("mode");
   if (mode === "topic" || mode === "year") state.mode = mode;
   const year = p.get("year");

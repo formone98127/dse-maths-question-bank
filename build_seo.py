@@ -3,9 +3,11 @@
 """Build on-page SEO assets for hkdse.exampaper.cloud (run from this folder)."""
 from __future__ import annotations
 
+import atexit
 import html
 import json
 import re
+import subprocess
 from collections import defaultdict
 from datetime import date, datetime
 from pathlib import Path
@@ -1073,6 +1075,11 @@ Options -Indexes
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   RewriteCond %{HTTP_HOST} ^www\\.hkdse\\.exampaper\\.cloud$ [NC]
   RewriteRule ^ https://hkdse.exampaper.cloud%{REQUEST_URI} [L,R=301]
+  # 英式拼寫 maths → math（避免 /hub/maths 404）
+  RewriteRule ^hub/maths(/.*)?$ /hub/math$1 [R=301,L,NE]
+  RewriteRule ^maths/?$ /math/ [R=301,L,NE]
+  RewriteRule ^maths/(core|m1|m2)(/.*)?$ /math/$1$2 [R=301,L,NE]
+  RewriteRule ^maths/(.+)$ /hub/math/$1 [R=301,L,NE]
   # 舊 /questions/math/... 問題頁已併入新深度分析頁 /math/...（同 stub 嘅 canonical/meta-refresh 一致）
   RewriteRule ^questions/math/([0-9]{4})/(paper-[0-9][a-z]?(-en)?)/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/$1/$2/q$4/ [R=301,L,NE]
   # 數學分支搬到 /hub/math/ 之下（2026-11-26）；/math/、/math/core|m1|m2 係真頁，唔可以 301 走
@@ -1163,14 +1170,21 @@ def make_sitemap():
         if loc not in seen:
             seen.add(loc)
             urls.append((loc, "0.6", "monthly"))
-    # 保留呢個 build 唔會重新產生嘅舊條目（非數學科 notice 頁、bafs/chi 等手維護內容頁）：
-    # 檔案仍存在先保留，死鏈自然淘汰。
+    # 保留呢個 build 唔會重新產生嘅舊條目（bafs/chi 等手維護內容頁）：
+    # 檔案仍存在且非下線科目／非 noindex 先保留，死鏈與空殼頁自然淘汰。
     sm_path = ROOT / "sitemap.xml"
     if sm_path.is_file():
+        offline_prefixes = tuple(f"{SITE}/{s}/" for s in ("chem", "econ", "bio", "phys"))
         for loc in re.findall(r"<loc>(.*?)</loc>", sm_path.read_text(encoding="utf-8")):
             if loc in seen or loc.rstrip("/") == SITE or loc.endswith(".pdf"):
                 continue
-            if sitemap_local_path(loc).is_file():
+            if loc.startswith(offline_prefixes):
+                continue
+            lp = sitemap_local_path(loc)
+            if lp.is_file():
+                head_txt = lp.read_text(encoding="utf-8", errors="replace")[:4000].lower()
+                if "noindex" in head_txt:
+                    continue
                 seen.add(loc)
                 urls.append((loc, "0.5", "monthly"))
     urls.sort(key=lambda x: (0 if x[0] == HUB else 1, x[0]))
@@ -1345,7 +1359,7 @@ def make_hub(catalog, papers, preset=None):
       <button type="button" data-mode="topic" role="tab" aria-selected="false">按課題</button>
     </div>
     <div class="seg unitseg" id="unitSeg" role="group" aria-label="數學單元"{unit_hidden}>
-            <a href="/hub/math/" data-unit="core" class="on">必修 Core</a><a href="/hub/math/?unit=m1" data-unit="m1">M1</a><a href="/hub/math/?unit=m2" data-unit="m2">M2</a>
+            <a href="/hub/math/" data-unit="core" class="on">必修 Core</a><a href="/m1/" data-unit="m1">M1</a><a href="/m2/" data-unit="m2">M2</a>
     </div>
     <div class="topic-search" id="topicSearchWrap" hidden>
       <input type="search" id="topicSearch" placeholder="搜尋課題…" autocomplete="off" enterkeyhint="search" />
@@ -1896,6 +1910,14 @@ footer {
 }
 .branch-nav a:hover {
   border-color: rgba(61, 139, 253, 0.55);
+}
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+.katex {
+  font-size: 1.05em;
 }
 """
     if marker in text:
@@ -2741,7 +2763,8 @@ def make_strand_pages(catalog, questions, topics):
                 union.append(q)
         url = f"{SITE}/{sid_base(st['subject_id'])}/{st['slug']}/"
         subj_url = f"{SITE}/{st['subject_id']}/"
-        add_sitemap(url, "0.8", "weekly")
+        if matched_qs:
+            add_sitemap(url, "0.8", "weekly")
         unmatched = len(keywords) - len(matched_qs)
         tagline = (
             f"{st['blurb']} 想集中溫習 DSE {s['short']}「{st['name']}」past paper，"
@@ -2949,6 +2972,108 @@ def related_papers_for_years(papers, sid, years, limit=12):
     )
 
 
+_KATEX_PROC = None
+_KATEX_FAILED = False
+_KATEX_CACHE = {}
+_KATEX_SCRIPT = Path(__file__).resolve().parent / "tools" / "katex_pipe.mjs"
+
+
+def _get_katex_proc():
+    global _KATEX_PROC, _KATEX_FAILED
+    if _KATEX_FAILED:
+        return None
+    if _KATEX_PROC is not None and _KATEX_PROC.poll() is None:
+        return _KATEX_PROC
+    if not _KATEX_SCRIPT.is_file() or not (ROOT / "katex" / "katex.min.css").is_file():
+        _KATEX_FAILED = True
+        return None
+    try:
+        _KATEX_PROC = subprocess.Popen(
+            ["node", str(_KATEX_SCRIPT)],
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+            text=True,
+            encoding="utf-8",
+            bufsize=1,
+        )
+        atexit.register(lambda p=_KATEX_PROC: p.terminate() if p.poll() is None else None)
+        return _KATEX_PROC
+    except OSError:
+        _KATEX_FAILED = True
+        return None
+
+
+def _katex_render(tex, display_mode=False):
+    key = (tex, display_mode)
+    if key in _KATEX_CACHE:
+        return _KATEX_CACHE[key]
+    proc = _get_katex_proc()
+    if proc is None or proc.stdin is None or proc.stdout is None:
+        return None
+    try:
+        proc.stdin.write(json.dumps({"tex": tex, "displayMode": display_mode}, ensure_ascii=False) + "\n")
+        proc.stdin.flush()
+        line = proc.stdout.readline()
+        if not line:
+            return None
+        res = json.loads(line).get("html")
+        if res:
+            _KATEX_CACHE[key] = res
+        return res
+    except Exception:
+        return None
+
+
+_HTML_SKIP_RE = re.compile(
+    r"(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<pre\b[^>]*>.*?</pre>|<code\b[^>]*>.*?</code>|<[^>]+>)",
+    re.DOTALL | re.I,
+)
+_MATH_TOKEN_RE = re.compile(
+    r"(\$\$(.+?)\$\$|\\\[(.+?)\\\]|\\\((.+?)\\\)|(?<!\\)\$(?!\s)([^$\n]+?)(?<!\s)(?<!\\)\$)",
+    re.DOTALL,
+)
+
+
+def render_math_in_html(body_html):
+    """Pre-render LaTeX math in HTML text nodes using KaTeX. Returns (html_out, used_katex, has_unrendered_math)."""
+    if "$" not in body_html and "\\(" not in body_html and "\\[" not in body_html:
+        return body_html, False, False
+
+    used_katex = False
+    has_unrendered = False
+
+    def repl_math(m):
+        nonlocal used_katex, has_unrendered
+        if m.group(2) is not None:
+            raw, display = m.group(2), True
+        elif m.group(3) is not None:
+            raw, display = m.group(3), True
+        elif m.group(4) is not None:
+            raw, display = m.group(4), False
+        else:
+            raw, display = m.group(5), False
+            # Skip literal currency pairs like $100 ... $200
+            if re.fullmatch(r"[\d,.\s]+", raw.strip()):
+                return m.group(0)
+        tex = html.unescape(raw).strip()
+        if not tex:
+            return m.group(0)
+        rendered = _katex_render(tex, display)
+        if rendered:
+            used_katex = True
+            return rendered
+        has_unrendered = True
+        return m.group(0)
+
+    parts = _HTML_SKIP_RE.split(body_html)
+    for idx in range(0, len(parts), 2):
+        seg = parts[idx]
+        if "$" in seg or "\\(" in seg or "\\[" in seg:
+            parts[idx] = _MATH_TOKEN_RE.sub(repl_math, seg)
+    return "".join(parts), used_katex, has_unrendered
+
+
 def write_landing(
     path,
     title,
@@ -2964,16 +3089,26 @@ def write_landing(
     body_attrs="",
     extra_head="",
 ):
+    body_rendered, used_katex, has_unrendered = render_math_in_html(body_inner)
+    math_head = ""
+    if used_katex:
+        math_head += '<link rel="stylesheet" href="/katex/katex.min.css">\n'
+    if has_unrendered:
+        math_head += (
+            '<script>window.MathJax={tex:{inlineMath:[["$","$"],["\\\\(","\\\\)"]],displayMath:[["$$","$$"],["\\\\[","\\\\]"]]}};</script>\n'
+            '<script defer src="/mathjax/tex-chtml.js"></script>\n'
+        )
+    combined_extra = (math_head + (extra_head or "")).strip()
     page = (
         "<!DOCTYPE html>\n"
         f'<html lang="{esc(lang)}">\n'
         "<head>\n"
         f"{seo_head(title, description, canonical, lang=lang, og_locale=og_locale, alternates=alternates, og_image=og_image)}\n"
-        f"{extra_head}\n"
+        f"{combined_extra}\n"
         f"{ld_json(graph)}\n"
         "</head>\n"
         f'<body class="subj-page"{(" " + body_attrs) if body_attrs else ""}>\n'
-        f"{body_inner}\n"
+        f"{body_rendered}\n"
         f"{site_footer(footer_extra)}\n"
         "</body>\n"
         "</html>\n"
@@ -3961,8 +4096,6 @@ def sanity_check():
             'href="/m1/"',
             'href="/m2/"',
             'href="/hub/"',
-            'href="/hub/math/?unit=m1"',   # M1／M2 留喺分支，唔跳獨立頁
-            'href="/hub/math/?unit=m2"',
         ],
         # /math/ 係手維護「三個單元」入口頁（Kin 2026-11-30）
         ROOT / "math/index.html": ["DSE 數學科：三個單元", 'href="/hub/math/"', 'href="/m1/"', 'href="/m2/"'],

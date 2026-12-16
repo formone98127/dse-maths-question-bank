@@ -1,8 +1,6 @@
 # DSE Hub — HTTPS, apex host, static defaults
 DirectoryIndex index.html
 Options -Indexes
-AddDefaultCharset UTF-8
-AddType "application/javascript; charset=utf-8" .js
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -10,6 +8,11 @@ AddType "application/javascript; charset=utf-8" .js
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   RewriteCond %{HTTP_HOST} ^www\.hkdse\.exampaper\.cloud$ [NC]
   RewriteRule ^ https://hkdse.exampaper.cloud%{REQUEST_URI} [L,R=301]
+  # 英式拼寫 maths → math（避免 /hub/maths 404）
+  RewriteRule ^hub/maths(/.*)?$ /hub/math$1 [R=301,L,NE]
+  RewriteRule ^maths/?$ /math/ [R=301,L,NE]
+  RewriteRule ^maths/(core|m1|m2)(/.*)?$ /math/$1$2 [R=301,L,NE]
+  RewriteRule ^maths/(.+)$ /hub/math/$1 [R=301,L,NE]
   # 舊 /questions/math/... 問題頁已併入新深度分析頁 /math/...（同 stub 嘅 canonical/meta-refresh 一致）
   RewriteRule ^questions/math/([0-9]{4})/(paper-[0-9][a-z]?(-en)?)/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/$1/$2/q$4/ [R=301,L,NE]
   # 數學分支搬到 /hub/math/ 之下（2026-11-26）；/math/、/math/core|m1|m2 係真頁，唔可以 301 走

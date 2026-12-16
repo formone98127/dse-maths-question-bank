@@ -896,10 +896,17 @@ let curQ = null;
 function staticLink(q) {
   const y = Number(q.year);
   if (!Number.isFinite(y) || y < 2019 || y > 2025) return '';   // 靜態頁現只 cover 2019–2025
-  const pn = /Paper 2|卷二/i.test(q.paper || '') ? 2 : 1;
-  /* 只有英文卷的年份：靜態頁 slug 係 paper-N-en（2025 P1／2022 P2），冇 -en 就會 404 */
-  const enOnly = (y === 2025 && pn === 1) || (y === 2022 && pn === 2);
-  const href = `/hub/math/${y}/paper-${pn}${enOnly ? '-en' : ''}/q${q.qno}/`;
+  const p = q.paper || '';
+  let slug;
+  if (/Paper 1M/i.test(p)) slug = 'paper-1m-en';
+  else if (/Paper 2M/i.test(p)) slug = 'paper-2m-en';
+  else {
+    const pn = /Paper 2|卷二/i.test(p) ? 2 : 1;
+    /* 只有英文卷的年份：靜態頁 slug 係 paper-N-en（2025 P1／2022 P2），冇 -en 就會 404 */
+    const enOnly = (y === 2025 && pn === 1) || (y === 2022 && pn === 2);
+    slug = `paper-${pn}${enOnly ? '-en' : ''}`;
+  }
+  const href = `/hub/math/${y}/${slug}/q${q.qno}/`;
   return `<a class="perm-link" href="${href}" title="此題獨立頁面（可分享）">🔗 永久連結</a>`;
 }
 

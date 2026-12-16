@@ -1112,7 +1112,7 @@ Options -Indexes
   <FilesMatch "\\.(html|htm)$">
     Header set Cache-Control "public, max-age=60, must-revalidate"
   </FilesMatch>
-  <FilesMatch "\\.(css|js|json)$">
+  <FilesMatch "\\.(css|js|json|xml)$">
     Header set Cache-Control "public, max-age=300, must-revalidate"
   </FilesMatch>
   <FilesMatch "sw\\.js$">

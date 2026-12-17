@@ -800,6 +800,7 @@ def seo_head(
     og_locale="zh_HK",
     alternates=None,
     og_image=None,
+    robots="index, follow, max-image-preview:large",
 ):
     # alternates: [(hreflang, url), ...]；無 twin 時只出自身語言宣告，唔出同名 URL 嘅假 pair。
     if alternates is None:
@@ -813,7 +814,7 @@ def seo_head(
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <meta name="keywords" content="DSE, 香港中學文憑, 歷屆試題, past paper, DSE 數學, DSE 經濟, DSE 化學, DSE 生物, DSE 物理, 免費題庫, 按課題">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="{esc(robots)}">
 <meta name="googlebot" content="index, follow">
 <meta name="author" content="DSE Hub">
 <link rel="canonical" href="{esc(canonical)}">
@@ -2841,7 +2842,12 @@ def make_strand_pages(catalog, questions, topics):
                 "<!DOCTYPE html>",
                 '<html lang="zh-Hant-HK">',
                 "<head>",
-                seo_head(st["title"], st["description"], url),
+                seo_head(
+                    st["title"],
+                    st["description"],
+                    url,
+                    robots=("index, follow, max-image-preview:large" if matched_qs else "noindex, follow"),
+                ),
                 ld_json(graph),
                 "</head>",
                 '<body class="subj-page topic-page">',
@@ -3088,6 +3094,7 @@ def write_landing(
     og_image=None,
     body_attrs="",
     extra_head="",
+    robots="index, follow, max-image-preview:large",
 ):
     body_rendered, used_katex, has_unrendered = render_math_in_html(body_inner)
     math_head = ""
@@ -3103,7 +3110,7 @@ def write_landing(
         "<!DOCTYPE html>\n"
         f'<html lang="{esc(lang)}">\n'
         "<head>\n"
-        f"{seo_head(title, description, canonical, lang=lang, og_locale=og_locale, alternates=alternates, og_image=og_image)}\n"
+        f"{seo_head(title, description, canonical, lang=lang, og_locale=og_locale, alternates=alternates, og_image=og_image, robots=robots)}\n"
         f"{combined_extra}\n"
         f"{ld_json(graph)}\n"
         "</head>\n"

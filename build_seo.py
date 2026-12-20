@@ -3815,6 +3815,141 @@ def make_question_pages(catalog, papers, questions, analyses):
 
 
 
+def parse_m2_solutions():
+    """Return {(year_str, qno_int): solution_record} for Paper 2M from docs/data.js."""
+    text = (ROOT / "data.js").read_text(encoding="utf-8")
+    assign = text.index("=")
+    data, _ = json.JSONDecoder().raw_decode(text[assign + 1 :].lstrip())
+    out = {}
+    for q in data["questions"]:
+        if q.get("type") != "解答" or q.get("paper") != "Paper 2M":
+            continue
+        try:
+            key = (q_year(q), int(q.get("qno", -1)))
+        except ValueError:
+            continue
+        if key not in out:
+            out[key] = q
+    return out
+
+
+def make_m2_question_pages(catalog, papers, questions):
+    """Build static KaTeX-rendered SEO pages for M2 Paper 2M questions + official solutions."""
+    m2_qs = [q for q in questions if q.get("paper") == "Paper 2M" and q.get("type") == "題目"]
+    if not m2_qs:
+        print("m2 question pages 0")
+        return 0
+    sols = parse_m2_solutions()
+    by_year = defaultdict(list)
+    for q in m2_qs:
+        try:
+            qno = int(q.get("qno", -1))
+        except ValueError:
+            continue
+        if qno > 0:
+            by_year[q_year(q)].append((qno, q))
+    for y in by_year:
+        by_year[y].sort(key=lambda pair: pair[0])
+
+    paper_by_year = {}
+    for r in papers:
+        if r["id"] == "math" and r["paper_code"] == "paper-2m":
+            paper_by_year[str(r["year"])] = r
+
+    count = 0
+    for year in sorted(by_year.keys(), key=year_sort_key, reverse=True):
+        rows = by_year[year]
+        qnos = [n for n, _ in rows]
+        p_row = paper_by_year.get(year)
+        paper_path = p_row["path"] if p_row else f"/hub/math/{year}/paper-2m-en/"
+        for idx, (qno, q) in enumerate(rows):
+            path = f"/hub/math/{year}/paper-2m-en/q{qno}/"
+            url = SITE + path
+            tags = [t for t in (q.get("tags") or []) if t and t.upper() != "M2"]
+            topic_str = " / ".join(tags[:2])
+            title = f"{year} DSE Maths M2 Q{qno} Solution & Marking Scheme" + (f" ({topic_str})" if topic_str else "") + "｜DSE 數學題庫"
+            desc = (
+                f"{year} HKDSE Mathematics Extended Part Module 2 (M2) Question {qno}: "
+                + (f"topics {topic_str}, " if topic_str else "")
+                + "full question text with rendered math formulas and official marking scheme steps."
+            )
+            h1 = f"{year} DSE Maths M2 Q{qno}" + (f" · {topic_str}" if topic_str else "")
+            tagline = "HKDSE Mathematics Module 2 (Algebra and Calculus) · Question & Marking Scheme"
+            bank_href = f"https://hkdse.exampaper.cloud/#{year}P2MQ{qno}"
+            crumbs = [
+                ("/hub/", "DSE Hub"),
+                ("/m2/", "M2"),
+                (year_path("math", year), year),
+                (paper_path, "Paper 2M (EN)"),
+                (None, f"Q{qno}"),
+            ]
+            cta = (
+                f'<p class="page-cta open-cta"><a href="{esc(bank_href)}">Open in question bank</a>'
+                f' · <a href="{esc(paper_path)}">Back to {year} M2 Paper</a>'
+                f' · <a href="/m2/{esc(year)}/paper-1-en/">All {year} M2 Questions</a></p>'
+            )
+            sol = sols.get((year, qno))
+            sections = [
+                '<section class="kw-block" aria-label="Question">\n  <h2>Question</h2>\n'
+                f'  <div class="q-embed">{_embed_question_html(q)}</div>\n</section>',
+                share_row_html(url, f"{year} DSE Maths M2 Q{qno} Solution", lang="en"),
+            ]
+            if sol and (sol.get("html") or sol.get("text")):
+                sol_html = _embed_question_html(sol)
+                sections.append(
+                    '<section class="kw-section" aria-label="Marking Scheme & Solution">\n'
+                    '  <h2>Marking Scheme &amp; Solution</h2>\n'
+                    f'  <details class="ai-hint" open><summary>Official Marking Scheme (Click to toggle)</summary><div class="q-embed">{sol_html}</div></details>\n'
+                    '</section>'
+                )
+            bits = []
+            if idx > 0:
+                pq = qnos[idx - 1]
+                bits.append(f'<a href="/hub/math/{year}/paper-2m-en/q{pq}/" rel="prev">← Q{pq}</a>')
+            if idx + 1 < len(qnos):
+                nq = qnos[idx + 1]
+                bits.append(f'<a href="/hub/math/{year}/paper-2m-en/q{nq}/" rel="next">Q{nq} →</a>')
+            if bits:
+                sections.append('<nav class="q-prevnext" aria-label="Previous / Next question">' + "　".join(bits) + "</nav>")
+
+            qtext_clean = _clean_text(q.get("text"))[:500]
+            sol_clean = _clean_text((sol or {}).get("text") or "")[:1000]
+            qa_entity = {
+                "@type": "Question",
+                "name": f"{year} DSE Maths M2 Q{qno}",
+                "text": qtext_clean,
+                "educationalLevel": "HKDSE",
+                "answerCount": 1 if sol_clean else 0,
+            }
+            if sol_clean:
+                qa_entity["acceptedAnswer"] = {"@type": "Answer", "text": sol_clean}
+            graph = {
+                "@context": "https://schema.org",
+                "@graph": [
+                    ld_breadcrumb(crumbs),
+                    {"@type": "QAPage", "url": url, "inLanguage": "en", "mainEntity": qa_entity},
+                ],
+            }
+            body = hero_html(crumbs, h1, tagline, catalog, "math", cta=cta)
+            body += '<main class="subj-main">\n' + "\n".join(sections) + "\n</main>"
+            write_landing(
+                path,
+                title,
+                desc,
+                url,
+                graph,
+                body,
+                footer_extra=f'<a href="{esc(paper_path)}">Back to {year} M2 Paper</a> · <a href="/m2/">M2 Hub</a>',
+                lang="en",
+                og_locale="en_HK",
+                body_attrs=f'data-qpage data-topic="{esc(topic_str)}" data-year="{esc(year)}" data-paper="paper-2m" data-qno="{qno}" data-lang="en"',
+            )
+            add_sitemap(url, "0.8", "monthly")
+            count += 1
+    print("m2 question pages", count)
+    return count
+
+
 def make_topic_pages(catalog, questions, papers):
     count = 0
     by_subj = defaultdict(int)
@@ -4215,6 +4350,7 @@ def main():
     n_year = make_year_pages(catalog, papers, questions)
     n_paper = make_paper_pages(catalog, papers, questions, analyses)
     n_question = make_question_pages(catalog, papers, questions, analyses)
+    n_m2 = make_m2_question_pages(catalog, papers, questions)
     n_topic = make_topic_pages(catalog, questions, papers)
     upgrade_legacy_topic_pages()
     n_stub = make_question_redirect_stubs()

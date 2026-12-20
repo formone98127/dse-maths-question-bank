@@ -902,7 +902,7 @@ function staticLink(q) {
   const p = q.paper || '';
   let href;
   if (/Paper 1M/i.test(p)) href = `/hub/math/${y}/paper-1m-en/q${q.qno}/`;
-  else if (/Paper 2M/i.test(p)) href = `/hub/math/${y}/paper-2m-en/`;
+  else if (/Paper 2M/i.test(p)) href = `/hub/math/${y}/paper-2m-en/q${q.qno}/`;
   else {
     const pn = /Paper 2|卷二/i.test(p) ? 2 : 1;
     /* 只有英文卷的年份：靜態頁 slug 係 paper-N-en（2025 P1／2022 P2），冇 -en 就會 404 */

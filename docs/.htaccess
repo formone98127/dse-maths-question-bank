@@ -8,12 +8,18 @@ Options -Indexes
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   RewriteCond %{HTTP_HOST} ^www\.hkdse\.exampaper\.cloud$ [NC]
   RewriteRule ^ https://hkdse.exampaper.cloud%{REQUEST_URI} [L,R=301]
-  # 英式拼寫 maths → math（避免 /hub/maths 404）
-  RewriteRule ^hub/maths(/.*)?$ /hub/math$1 [R=301,L,NE]
+  # 英式拼寫 maths → math（一步到位，避免 /hub/maths 2-hop redirect chain）
+  RewriteRule ^hub/maths/?$ /hub/math/ [R=301,L,NE]
+  RewriteRule ^hub/maths/(.+)$ /hub/math/$1 [R=301,L,NE]
   RewriteRule ^maths/?$ /math/ [R=301,L,NE]
   RewriteRule ^maths/(core|m1|m2)(/.*)?$ /math/$1$2 [R=301,L,NE]
   RewriteRule ^maths/(.+)$ /hub/math/$1 [R=301,L,NE]
-  # 舊 /questions/math/... 問題頁已併入新深度分析頁 /math/...（同 stub 嘅 canonical/meta-refresh 一致）
+  # 2024 paper-2-zh 為重複舊路徑 → 統一 301 到 paper-2
+  RewriteRule ^hub/math/2024/paper-2-zh/?$ /hub/math/2024/paper-2/ [R=301,L,NE]
+  # 2022 P2 與 2025 P1 只有英文卷（避免 301 → 404）
+  RewriteRule ^questions/math/2022/paper-2/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/2022/paper-2-en/q$1/ [R=301,L,NE]
+  RewriteRule ^questions/math/2025/paper-1/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/2025/paper-1-en/q$1/ [R=301,L,NE]
+  # 舊 /questions/math/... 問題頁已併入新深度分析頁 /hub/math/...（同 stub 嘅 canonical/meta-refresh 一致）
   RewriteRule ^questions/math/([0-9]{4})/(paper-[0-9][a-z]?(-en)?)/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/$1/$2/q$4/ [R=301,L,NE]
   # 數學分支搬到 /hub/math/ 之下（2026-11-26）；/math/、/math/core|m1|m2 係真頁，唔可以 301 走
   RewriteCond %{REQUEST_URI} !^/math/(core|m1|m2)(/|$)

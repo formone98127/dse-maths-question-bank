@@ -23,7 +23,7 @@ TPL = """<!doctype html>
 <head>
 <meta charset="utf-8">
 {head}
-<script type="application/ld+json">{ld}</script>
+{ld}
 <style>
 :root{{--bg:#0f1420;--card:#1a2130;--line:#2b3446;--fg:#e8edf6;--mut:#9aa8bf;--gold:#ffd166}}
 *{{box-sizing:border-box}}
@@ -57,9 +57,9 @@ footer{{color:var(--mut);font-size:12px;padding:26px 0 0}}
 
 
 def q_href(year: str, qno) -> str:
-    """有深度分析頁（/math/<year>/paper-1m-en/qN/）就直連，否則返 reader 深連結。"""
-    if (ANALYSIS_DIR / year / "paper-1m" / f"q{qno}.json").is_file():
-        return f"/math/{year}/paper-1m-en/q{qno}/"
+    """有深度分析頁（/hub/math/<year>/paper-1m-en/qN/）就直連，否則返 reader 深連結。"""
+    if (ROOT / "hub" / "math" / year / "paper-1m-en" / f"q{qno}" / "index.html").is_file():
+        return f"/hub/math/{year}/paper-1m-en/q{qno}/"
     return f"/#{year}P1MQ{qno}"
 
 
@@ -98,7 +98,8 @@ def main(write: bool) -> int:
                         "@type": "BreadcrumbList",
                         "itemListElement": [
                             {"@type": "ListItem", "position": 1, "name": "DSE Hub", "item": f"{SITE_URL}/hub/"},
-                            {"@type": "ListItem", "position": 2, "name": "數學延伸 M1", "item": canonical},
+                            {"@type": "ListItem", "position": 2, "name": "數學延伸 M1", "item": f"{SITE_URL}/m1/"},
+                            {"@type": "ListItem", "position": 3, "name": f"M1 {y} Paper 1", "item": canonical},
                         ],
                     },
                     {

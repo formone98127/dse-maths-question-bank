@@ -24,7 +24,7 @@ TPL = """<!doctype html>
 <head>
 <meta charset="utf-8">
 {head}
-<script type="application/ld+json">{ld}</script>
+{ld}
 <style>
 :root{{--bg:#0f1420;--card:#1a2130;--line:#2b3446;--fg:#e8edf6;--mut:#9aa8bf;--gold:#ffd166}}
 *{{box-sizing:border-box}}
@@ -58,9 +58,9 @@ footer{{color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding
 
 
 def q_href(year: str, qno) -> str:
-    """有深度分析頁（/math/<year>/paper-2m-en/qN/）就直連，否則返 reader 深連結。"""
-    if (ANALYSIS_DIR / year / "paper-2m" / f"q{qno}.json").is_file():
-        return f"/math/{year}/paper-2m-en/q{qno}/"
+    """有靜態逐題頁（/hub/math/<year>/paper-2m-en/qN/）就直連，否則返 reader 深連結。"""
+    if (ROOT / "hub" / "math" / year / "paper-2m-en" / f"q{qno}" / "index.html").is_file():
+        return f"/hub/math/{year}/paper-2m-en/q{qno}/"
     return f"/#{year}P2MQ{qno}"
 
 
@@ -78,8 +78,8 @@ def main():
         rows = []
         for q in qs:
             qno = q["qno"]
-            has_deep = (ANALYSIS_DIR / year / "paper-2m" / f"q{qno}.json").is_file()
-            badge = '<span class="deep">深度分析</span>' if has_deep else ""
+            has_deep = (ROOT / "hub" / "math" / year / "paper-2m-en" / f"q{qno}" / "index.html").is_file()
+            badge = '<span class="deep">逐題詳解</span>' if has_deep else ""
             tags = "、".join(q.get("tags") or []) or "—"
             rows.append(
                 f'<li><a href="{q_href(year, qno)}"><span>第 {qno} 題</span>'
@@ -98,7 +98,8 @@ def main():
                         "@type": "BreadcrumbList",
                         "itemListElement": [
                             {"@type": "ListItem", "position": 1, "name": "DSE Hub", "item": f"{SITE_URL}/hub/"},
-                            {"@type": "ListItem", "position": 2, "name": "數學延伸 M2", "item": canonical},
+                            {"@type": "ListItem", "position": 2, "name": "數學延伸 M2", "item": f"{SITE_URL}/m2/"},
+                            {"@type": "ListItem", "position": 3, "name": f"M2 {year} Paper 1", "item": canonical},
                         ],
                     },
                     {

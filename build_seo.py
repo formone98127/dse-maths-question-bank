@@ -280,7 +280,6 @@ SITEMAP_URLS = []
 # 手維護、唔經呢個 build 產生嘅 landing 頁：手動列入 sitemap（檔案存在先會加）
 EXTRA_SITEMAP_PATHS = [
     "/hub/math/2020/paper-1/",      # 2020 中文卷一（手製頁，data.js 仲未有卷一題目）
-    "/hub/math/2024/paper-2-zh/",   # 舊中文卷路徑（同 paper-2 內容重複，保留過渡）
 ]
 
 PAPER_CODE = {
@@ -802,9 +801,11 @@ def seo_head(
     og_image=None,
     robots="index, follow, max-image-preview:large",
 ):
-    # alternates: [(hreflang, url), ...]；無 twin 時只出自身語言宣告，唔出同名 URL 嘅假 pair。
+    # alternates: [(hreflang, url), ...]；補齊 x-default 避免多語系宣告不完整。
     if alternates is None:
         alternates = [(lang, canonical)]
+    if not any(hl == "x-default" for hl, _ in alternates):
+        alternates = list(alternates) + [("x-default", canonical)]
     alt_html = "\n".join(
         f'<link rel="alternate" hreflang="{esc(hl)}" href="{esc(u)}">' for hl, u in alternates
     )
@@ -813,7 +814,6 @@ def seo_head(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-<meta name="keywords" content="DSE, 香港中學文憑, 歷屆試題, past paper, DSE 數學, DSE 經濟, DSE 化學, DSE 生物, DSE 物理, 免費題庫, 按課題">
 <meta name="robots" content="{esc(robots)}">
 <meta name="googlebot" content="index, follow">
 <meta name="author" content="DSE Hub">
@@ -845,7 +845,7 @@ def seo_head(
 <meta name="application-name" content="DSE Hub">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/hub/style.css?v={VER}">
 <link rel="alternate" type="application/rss+xml" title="DSE Hub 最新題目分析" href="{SITE}/feed.xml">
 {GA4_TAG}
@@ -1076,12 +1076,18 @@ Options -Indexes
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   RewriteCond %{HTTP_HOST} ^www\\.hkdse\\.exampaper\\.cloud$ [NC]
   RewriteRule ^ https://hkdse.exampaper.cloud%{REQUEST_URI} [L,R=301]
-  # 英式拼寫 maths → math（避免 /hub/maths 404）
-  RewriteRule ^hub/maths(/.*)?$ /hub/math$1 [R=301,L,NE]
+  # 英式拼寫 maths → math（一步到位，避免 /hub/maths 2-hop redirect chain）
+  RewriteRule ^hub/maths/?$ /hub/math/ [R=301,L,NE]
+  RewriteRule ^hub/maths/(.+)$ /hub/math/$1 [R=301,L,NE]
   RewriteRule ^maths/?$ /math/ [R=301,L,NE]
   RewriteRule ^maths/(core|m1|m2)(/.*)?$ /math/$1$2 [R=301,L,NE]
   RewriteRule ^maths/(.+)$ /hub/math/$1 [R=301,L,NE]
-  # 舊 /questions/math/... 問題頁已併入新深度分析頁 /math/...（同 stub 嘅 canonical/meta-refresh 一致）
+  # 2024 paper-2-zh 為重複舊路徑 → 統一 301 到 paper-2
+  RewriteRule ^hub/math/2024/paper-2-zh/?$ /hub/math/2024/paper-2/ [R=301,L,NE]
+  # 2022 P2 與 2025 P1 只有英文卷（避免 301 → 404）
+  RewriteRule ^questions/math/2022/paper-2/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/2022/paper-2-en/q$1/ [R=301,L,NE]
+  RewriteRule ^questions/math/2025/paper-1/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/2025/paper-1-en/q$1/ [R=301,L,NE]
+  # 舊 /questions/math/... 問題頁已併入新深度分析頁 /hub/math/...（同 stub 嘅 canonical/meta-refresh 一致）
   RewriteRule ^questions/math/([0-9]{4})/(paper-[0-9][a-z]?(-en)?)/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/$1/$2/q$4/ [R=301,L,NE]
   # 數學分支搬到 /hub/math/ 之下（2026-11-26）；/math/、/math/core|m1|m2 係真頁，唔可以 301 走
   RewriteCond %{REQUEST_URI} !^/math/(core|m1|m2)(/|$)
@@ -1293,8 +1299,9 @@ def make_hub(catalog, papers, preset=None):
                 "inLanguage": "zh-Hant-HK",
                 "isPartOf": {"@id": f"{SITE}/#website"},
                 "about": [
-                    {"@type": "Thing", "name": s["name"]}
-                    for s in (SUBJECTS if not is_math else [x for x in SUBJECTS if x["id"] == "math"])
+                    {"@type": "Thing", "name": "數學（必修部分）"},
+                    {"@type": "Thing", "name": "數學延伸部分單元一（M1）"},
+                    {"@type": "Thing", "name": "數學延伸部分單元二（M2）"},
                 ],
                 "mainEntity": {"@id": f"{page_url}#papers"},
             },
@@ -1302,15 +1309,11 @@ def make_hub(catalog, papers, preset=None):
                 "@type": "ItemList",
                 "@id": f"{page_url}#papers",
                 "name": "DSE 歷屆試題科目",
-                "numberOfItems": 5,
+                "numberOfItems": 3,
                 "itemListElement": [
-                    {
-                        "@type": "ListItem",
-                        "position": i,
-                        "name": s["name"],
-                        "url": f"{SITE}/{s['slug']}/",
-                    }
-                    for i, s in enumerate(SUBJECTS, 1)
+                    {"@type": "ListItem", "position": 1, "name": "數學（必修部分）", "url": f"{SITE}/math/"},
+                    {"@type": "ListItem", "position": 2, "name": "數學延伸單元一（M1）", "url": f"{SITE}/m1/"},
+                    {"@type": "ListItem", "position": 3, "name": "數學延伸單元二（M2）", "url": f"{SITE}/m2/"},
                 ],
             },
             {
@@ -1320,8 +1323,10 @@ def make_hub(catalog, papers, preset=None):
         ],
     }
     faq_html = faq_block([MATH_FAQ_FREE] + list(HUB_FAQS[1:]) if is_math else HUB_FAQS)
-    footer_links = " · ".join(
-        f'<a href="/{s["slug"]}/">{esc(s["short"])}</a>' for s in SUBJECTS
+    footer_links = (
+        '<a href="/math/">數學（必修）</a> · <a href="/m1/">M1</a> · '
+        '<a href="/m2/">M2</a> · <a href="/topics/">課題總覽</a> · '
+        '<a href="/blog/">溫習攻略</a>'
     )
     add_sitemap(page_url, "1.0" if not is_math else "0.9", "daily")
     page = f"""<!DOCTYPE html>
@@ -1342,7 +1347,7 @@ def make_hub(catalog, papers, preset=None):
     </button>
   </div>
   <h1>{esc(page_h1)}</h1>
-  <p class="tagline">即時睇題目／題解，自選按課題操卷——完全免費，真正方便用家既 Past Paper 收集平台。</p>
+  <p class="tagline">即時睇題目／題解，自選按課題操卷——完全免費，真正方便用家嘅 Past Paper 收集平台。</p>
   {'<p class="branch-nav"><a href="/hub/math/">數學題庫（逐題題庫・必修 Core／M1／M2）→</a></p>' if not is_math else ''}
   <div class="install-tip" id="installTip" hidden>
     <div class="install-tip-body">
@@ -1390,7 +1395,7 @@ def make_hub(catalog, papers, preset=None):
   </section>
 </main>
 {faq_html}
-<footer>站內只放索引、連結同課題標籤，唔存放試卷原卷 · 只顯示資料庫已有內容<br>科目：{footer_links}<br>相關：<a href="{esc(VISUAL_TUTOR)}" rel="noopener">{esc(VISUAL_TUTOR_LABEL)}</a></footer>
+<footer>站內提供歷屆試題電子題庫、課題標籤與相關 PDF 下載入口 · 試題版權屬考評局所有，僅供學習用途<br>科目：{footer_links}<br>相關：<a href="{esc(VISUAL_TUTOR)}" rel="noopener">{esc(VISUAL_TUTOR_LABEL)}</a></footer>
 
 <!-- 滾輪選擇器 -->
 <div class="reel-overlay" id="reel" hidden>
@@ -1409,12 +1414,11 @@ def make_hub(catalog, papers, preset=None):
   </div>
 </div>
 
-<script src="/data.js?v={VER}"></script>
-<script src="/hub/papers.js?v={VER}"></script>
-<script src="/hub/resources.js?v={VER}"></script>
-<script src="/hub/data.js?v={VER}"></script>
-<script src="/hub/app.js?v={VER}"></script>
-<script src="/pwa.js?v={VER}"></script>
+<script defer src="/hub/papers.js?v={VER}"></script>
+<script defer src="/hub/resources.js?v={VER}"></script>
+<script defer src="/hub/data.js?v={VER}"></script>
+<script defer src="/hub/app.js?v={VER}"></script>
+<script defer src="/pwa.js?v={VER}"></script>
 </body>
 </html>
 """
@@ -2346,8 +2350,11 @@ def topic_question_count(questions, sid, tp):
 
 
 def question_og_url(sid, year, code, qno):
-    # 逐題 OG 圖（make_question_og 生成），檔案路徑同 URL 必須一致
-    return f"{SITE}/og/{sid}/{year}/{str(code).lower()}/q{qno}.png"
+    # 逐題 OG 圖（make_question_og 生成）；檔案唔存在時 fallback 去預設圖，避免 404
+    rel = f"og/{sid}/{year}/{str(code).lower()}/q{qno}.png"
+    if (ROOT / rel).is_file():
+        return f"{SITE}/{rel}"
+    return OG
 
 
 def legacy_topic_map():
@@ -2489,7 +2496,7 @@ FAQ_MOBILE = (
 )
 FAQ_SUBJECTS = (
     "而家有邊啲科目？",
-    "而家有數學（必修部分）、經濟、化學、生物同物理。每科已上線嘅年份同卷別，以資料庫實際內容為準，科目頁會列出全部已有卷。",
+    "目前互動電子題庫集中涵蓋數學（必修部分、M1、M2），支援逐題作答、題解、課題篩選與答對率；其他多科（經濟、化學、生物、物理、中英文、歷史、地理等）另提供 PDF 下載索引。",
 )
 FAQ_OFFICIAL = (
     "呢度係咪官方原卷檔案庫？",
@@ -3036,9 +3043,10 @@ _HTML_SKIP_RE = re.compile(
     re.DOTALL | re.I,
 )
 _MATH_TOKEN_RE = re.compile(
-    r"(\$\$(.+?)\$\$|\\\[(.+?)\\\]|\\\((.+?)\\\)|(?<!\\)\$(?!\s)([^$\n]+?)(?<!\s)(?<!\\)\$)",
+    r"(\$\$(.+?)\$\$|\\\[(.+?)\\\]|\\\((.+?)\\\)|(?<!\\)\$(?!\s)([^$\n]+?)(?<!\\)\$)",
     re.DOTALL,
 )
+_ESCAPED_MATH_RE = re.compile(r"\\\$([^$\n]*\\[a-zA-Z]+[^$\n]*?)(?<!\\)\$")
 
 
 def render_math_in_html(body_html):
@@ -3076,6 +3084,8 @@ def render_math_in_html(body_html):
     for idx in range(0, len(parts), 2):
         seg = parts[idx]
         if "$" in seg or "\\(" in seg or "\\[" in seg:
+            if "\\$" in seg:
+                seg = _ESCAPED_MATH_RE.sub(r"$\1$", seg)
             parts[idx] = _MATH_TOKEN_RE.sub(repl_math, seg)
     return "".join(parts), used_katex, has_unrendered
 
@@ -3405,9 +3415,44 @@ def make_paper_pages(catalog, papers, questions, analyses=None):
     return count
 
 
+_IMG_DIM_CACHE = {}
+
+
+def _img_dims(src):
+    if src in _IMG_DIM_CACHE:
+        return _IMG_DIM_CACHE[src]
+    dims = None
+    if src.startswith("/") and not src.startswith("//"):
+        fp = ROOT / src.lstrip("/").split("?")[0]
+        if fp.is_file():
+            if fp.suffix.lower() == ".svg":
+                st = fp.read_text(encoding="utf-8", errors="ignore")[:1000]
+                mw = re.search(r'\bwidth="([\d.]+)', st)
+                mh = re.search(r'\bheight="([\d.]+)', st)
+                if mw and mh:
+                    dims = (int(float(mw.group(1))), int(float(mh.group(1))))
+                else:
+                    mv = re.search(r'viewBox="[\d.\s-]+\s+([\d.]+)\s+([\d.]+)"', st)
+                    if mv:
+                        dims = (int(float(mv.group(1))), int(float(mv.group(2))))
+            else:
+                try:
+                    with Image.open(fp) as im:
+                        dims = im.size
+                except Exception:
+                    dims = None
+    _IMG_DIM_CACHE[src] = dims
+    return dims
+
+
 def _embed_question_html(q):
-    """data.js 嘅 html img src 係 docs 根相對路徑；子頁面要用絕對路徑先搵到圖。"""
+    """data.js 嘅 html img src 係 docs 根相對路徑；子頁面要用絕對路徑、補 width/height/alt、防 duplicate H1 同 **Tags:** 外洩。"""
     html_src = q.get("html") or ""
+    # 清除 M2 題目內外洩的原始 Markdown **Tags:** 行
+    html_src = re.sub(r"<p>\s*\*\*Tags:\*\*[^<]*</p>\s*", "", html_src, flags=re.I)
+    html_src = re.sub(r"^\s*\*\*Tags:\*\*[^\n]*\n?", "", html_src, flags=re.I)
+    # 避免試卷尾部 END OF PAPER 等誤用 <h1> 導致重複 H1
+    html_src = re.sub(r"<h1(\b[^>]*)>(.*?)</h1>", r'<p class="end-of-paper"\1>\2</p>', html_src, flags=re.I | re.S)
     html_src = re.sub(r'(src=")(?!/|https?://)', r"\1/", html_src)
     tags = "、".join((q.get("tags") or [])[:2])
     alt = f"{q.get('year', '')} DSE 第 {q.get('qno', '')} 題"
@@ -3420,13 +3465,24 @@ def _embed_question_html(q):
         tag = m.group(0)
         n["i"] += 1
         this = alt if n["i"] == 1 else f"{alt}（圖 {n['i']} figure {n['i']}）"
-        if re.search(r"\balt\s*=\s*\"[^\"]+\"", tag) and not re.search(r"\balt\s*=\s*\"\"", tag):
-            return tag
-        if re.search(r"\balt\s*=\s*\"\"", tag):
-            return re.sub(r"\balt\s*=\s*\"\"", f'alt="{esc(this)}"', tag, count=1)
-        if tag.endswith("/>"):
-            return tag[:-2] + f' alt="{esc(this)}"/>'
-        return tag[:-1] + f' alt="{esc(this)}">'
+        self_close = tag.endswith("/>")
+        inner = tag[:-2] if self_close else tag[:-1]
+        if not (re.search(r'\balt\s*=\s*"[^"]+"', inner) and not re.search(r'\balt\s*=\s*""', inner)):
+            if re.search(r'\balt\s*=\s*""', inner):
+                inner = re.sub(r'\balt\s*=\s*""', f'alt="{esc(this)}"', inner, count=1)
+            else:
+                inner += f' alt="{esc(this)}"'
+        sm = re.search(r'\bsrc="([^"]+)"', inner, re.I)
+        if sm and not (re.search(r"\bwidth\s*=", inner, re.I) and re.search(r"\bheight\s*=", inner, re.I)):
+            dims = _img_dims(sm.group(1))
+            if dims:
+                inner += f' width="{dims[0]}" height="{dims[1]}"'
+        # 首張圖唔加 loading="lazy"，改用 fetchpriority="high" 改善 LCP
+        if n["i"] == 1:
+            inner = re.sub(r'\s*loading="lazy"', "", inner, flags=re.I)
+            if "fetchpriority=" not in inner.lower():
+                inner += ' fetchpriority="high"'
+        return inner + ("/>" if self_close else ">")
 
     return re.sub(r"<img\b[^>]*>", repl, html_src, flags=re.I)
 
@@ -3469,8 +3525,12 @@ def _analysis_section_html(analysis):
     hints = [h for h in (a.get("scaffolding_hints") or []) if isinstance(h, str) and h.strip()]
     labels = ("提示 1（啟發）", "提示 2（知識）", "提示 3（破題）")
     for i, h in enumerate(hints[:3]):
+        h_clean = h.strip()
+        if "\\" in h_clean and "$" not in h_clean and re.search(r"\\[a-zA-Z]+", h_clean):
+            # 僅將獨立 LaTeX 指令串包入 $...$，避免破壞中文句子
+            h_clean = re.sub(r"((?:\\[a-zA-Z]+(?:\{[^{}]*\})*|\s|[A-Za-z0-9=+\-*/^_.,()<>])+\\[a-zA-Z]+(?:\{[^{}]*\})*(?:\s*[A-Za-z0-9=+\-*/^_.,()<>])*)", lambda mm: f"${mm.group(1).strip()}$", h_clean)
         hint_items.append(
-            f'<details class="ai-hint"><summary>{labels[i]}</summary><div>{esc(h)}</div></details>'
+            f'<details class="ai-hint"><summary>{labels[i]}</summary><div>{esc(h_clean)}</div></details>'
         )
     rows = []
     for L in "ABCD":
@@ -3495,7 +3555,13 @@ def _analysis_section_html(analysis):
         strategy = f'<p class="ai-strategy"><strong>速解策略：</strong>{esc(a["quick_solution_strategy"])}</p>'
     formulas = ""
     if md.get("required_formulas"):
-        fs = "、".join(esc(str(x)) for x in md["required_formulas"])
+        f_parts = []
+        for x in md["required_formulas"]:
+            sx = str(x).strip()
+            if "\\" in sx and "$" not in sx and not re.search(r"[\u4e00-\u9fff]", sx):
+                sx = f"${sx}$"
+            f_parts.append(esc(sx))
+        fs = "、".join(f_parts)
         formulas = f'<p>核心公式／定理：{fs}</p>'
     return (
         '<section class="kw-section" aria-label="深度分析">\n  <h2>深度分析</h2>\n'
@@ -3624,13 +3690,14 @@ def make_question_pages(catalog, papers, questions, analyses):
             zh_url = SITE + zh_path
             zh_url_by_key[akey] = zh_url
             qzh = paper_zh_label(code)
-            tt = f"【{topic}】" if topic else ""
-            title = f"DSE {s['short']} {year} {qzh} 第 {qno} 題{tt}深度分析＋答案｜DSE Hub"
+            t_short = topic.split(" (")[0].strip() if topic else ""
+            tt = f"【{t_short}】" if t_short else ""
+            title = f"{year} DSE {s['short']} {qzh} Q{qno}{tt}詳解｜DSE 數學題庫"
             desc = (
-                f"DSE {s['short']} {year} {qzh} 第 {qno} 題深度解析：考點"
-                + (f"「{topic}」" if topic else "")
-                + "、三層解題提示、每個錯誤選項嘅思考盲點逆向工程同速解策略，附正確答案。"
-            )
+                f"{year} DSE {s['short']} {qzh} 第 {qno} 題解析："
+                + (f"考點「{t_short}」、" if t_short else "")
+                + "三層提示、錯誤選項分析與速解策略，附正確答案。"
+            )[:155]
             h1 = f"DSE {s['short']} {year} {qzh} 第 {qno} 題{tt}深度分析"
             tagline = "考點圖譜 · 布魯姆認知層次 · 三層鷹架提示 · 誘答項逆向工程"
             bank_href = question_href(qzh_q)
@@ -3720,16 +3787,16 @@ def make_question_pages(catalog, papers, questions, analyses):
             continue
         pl = paper_en_label(code)
         subj_en = en_short.get(sid, s["en"])
+        t_en = (topic.split(" (")[0].strip()[:22] if topic else "")
         title = (
-            f"DSE {subj_en} {year} {pl} Question {qno}"
-            + (f" — {topic}" if topic else "")
-            + " — Answer, Traps & Speed Solution | DSE Hub"
+            f"{year} DSE {subj_en} {pl} Q{qno}"
+            + (f" ({t_en})" if t_en else "")
+            + " Solution｜DSE"
         )
         desc = (
-            f"Free worked answer for DSE {subj_en} {year} {pl} Question {qno}: the correct answer,"
-            " why each wrong option traps candidates, and a fast solving strategy."
+            f"Worked solution for {year} DSE {subj_en} {pl} Q{qno}: answer, option traps, and speed strategy."
             + (f" Topic: {topic}." if topic else "")
-        )
+        )[:155]
         h1 = f"DSE {subj_en} {year} {pl} Question {qno}"
         tagline = "Correct answer · Option traps · Speed strategy · Detailed analysis in Chinese"
         bank_href = question_href(qen_q)
@@ -3793,7 +3860,12 @@ def make_question_pages(catalog, papers, questions, analyses):
             sections_en.append(pn)
         body = hero_html(crumbs, h1, tagline, catalog, sid, cta=cta)
         body += '<main class="subj-main">\n' + "\n".join(sections_en) + "\n</main>"
-        alternates = [("en", en_url)] + ([("zh-Hant-HK", zh_link)] if zh_link else [])
+        alternates = [("en", en_url)] + ([("zh-Hant-HK", zh_link)] if zh_link else []) + [("x-default", zh_link or en_url)]
+        if not (ROOT / f"og/{sid}/{year}/{str(code).lower()}/q{qno}.png").is_file():
+            make_question_og(
+                sid, year, code, qno,
+                subject_short=subj_en, paper_label=pl, topic=topic, marks=md.get("marks"),
+            )
         write_landing(
             en_path,
             title,
@@ -3867,12 +3939,12 @@ def make_m2_question_pages(catalog, papers, questions):
             url = SITE + path
             tags = [t for t in (q.get("tags") or []) if t and t.upper() != "M2"]
             topic_str = " / ".join(tags[:2])
-            title = f"{year} DSE Maths M2 Q{qno} Solution & Marking Scheme" + (f" ({topic_str})" if topic_str else "") + "｜DSE 數學題庫"
+            title = f"{year} DSE M2 Q{qno}" + (f" ({topic_str[:16]})" if topic_str else "") + " Solution｜DSE 數學題庫"
             desc = (
-                f"{year} HKDSE Mathematics Extended Part Module 2 (M2) Question {qno}: "
-                + (f"topics {topic_str}, " if topic_str else "")
-                + "full question text with rendered math formulas and official marking scheme steps."
-            )
+                f"{year} HKDSE Maths M2 Q{qno}: "
+                + (f"{topic_str}, " if topic_str else "")
+                + "full question with rendered formulas and official marking scheme steps."
+            )[:155]
             h1 = f"{year} DSE Maths M2 Q{qno}" + (f" · {topic_str}" if topic_str else "")
             tagline = "HKDSE Mathematics Module 2 (Algebra and Calculus) · Question & Marking Scheme"
             bank_href = f"https://hkdse.exampaper.cloud/#{year}P2MQ{qno}"
@@ -3912,7 +3984,8 @@ def make_m2_question_pages(catalog, papers, questions):
             if bits:
                 sections.append('<nav class="q-prevnext" aria-label="Previous / Next question">' + "　".join(bits) + "</nav>")
 
-            qtext_clean = _clean_text(q.get("text"))[:500]
+            qtext_raw = re.sub(r"^\s*\*\*Tags:\*\*[^\n]*\n?", "", str(q.get("text") or ""), flags=re.I)
+            qtext_clean = _clean_text(qtext_raw)[:500]
             sol_clean = _clean_text((sol or {}).get("text") or "")[:1000]
             qa_entity = {
                 "@type": "Question",
@@ -4125,9 +4198,13 @@ def make_question_redirect_stubs():
         target_rel = rel[len("questions/") : -len("index.html")]
         target_rel = "hub/" + target_rel  # 2026-11-26 數學頁搬到 /hub/math/
         if not (ROOT / target_rel / "index.html").is_file():
-            # 新深度分析頁未出（無 analysis JSON）— 舊頁保留原樣，唔好 301 去 404
-            skipped += 1
-            continue
+            # 2022 P2、2025 P1 等只有 -en 版本：fallback 到 -en 避免 301 → 404
+            m_en = re.match(r"^(hub/math/\d{4}/paper-\d[a-z]?)/q(\d+)/$", target_rel)
+            if m_en and (ROOT / f"{m_en.group(1)}-en/q{m_en.group(2)}/index.html").is_file():
+                target_rel = f"{m_en.group(1)}-en/q{m_en.group(2)}/"
+            else:
+                skipped += 1
+                continue
         url = f"{SITE}/{target_rel}"
         stub = (
             "<!DOCTYPE html>\n"
@@ -4150,6 +4227,11 @@ def make_redirects():
     """Cloudflare Pages 用嘅 _redirects（Hostinger 301 由 make_htaccess 出）。"""
     (ROOT / "_redirects").write_text(
         "# 舊 /questions/math/ 問題頁併入新深度分析頁（Pages 301）\n"
+        "/hub/maths  /hub/math/  301\n"
+        "/hub/maths/*  /hub/math/:splat  301\n"
+        "/hub/math/2024/paper-2-zh/  /hub/math/2024/paper-2/  301\n"
+        "/questions/math/2022/paper-2/q:qno/  /hub/math/2022/paper-2-en/q:qno/  301\n"
+        "/questions/math/2025/paper-1/q:qno/  /hub/math/2025/paper-1-en/q:qno/  301\n"
         "/questions/math/:year/:paper/q:qno/  /hub/math/:year/:paper/q:qno/  301\n",
         encoding="utf-8",
     )
@@ -4290,6 +4372,9 @@ def sanity_check():
         if rel == "index.html" or rel.startswith(OFFLINE_PREFIXES):
             continue
         if not rel.startswith(OWNED_PREFIXES):
+            continue
+        head_txt = p.read_text(encoding="utf-8", errors="replace")[:4000].lower()
+        if "noindex" in head_txt:
             continue
         expected.add(f"{SITE}/{p.parent.relative_to(ROOT).as_posix()}/".replace("\\", "/"))
     locs = set(re.findall(r"<loc>(.*?)</loc>", sm))

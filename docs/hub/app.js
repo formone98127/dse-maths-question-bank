@@ -179,6 +179,20 @@ function paperLabelFromPdf(p) {
   return "Paper " + s;
 }
 
+let _qbLoading = null;
+function ensureQB() {
+  if (window.QB && Array.isArray(window.QB.questions)) return Promise.resolve();
+  if (_qbLoading) return _qbLoading;
+  _qbLoading = new Promise((resolve, reject) => {
+    const sc = document.createElement("script");
+    sc.src = "/data.js?v=" + (document.querySelector('script[src*="/hub/app.js"]')?.src.split("v=")[1] || "1");
+    sc.onload = () => resolve();
+    sc.onerror = () => { _qbLoading = null; reject(new Error("data.js load failed")); };
+    document.head.appendChild(sc);
+  });
+  return _qbLoading;
+}
+
 function bankQuestions(sid) {
   const subj = sidToSubject(sid);
   const qs = (window.QB && Array.isArray(window.QB.questions)) ? window.QB.questions : [];
@@ -552,8 +566,21 @@ function renderYear() {
   /* 卷數以「年度＋卷」計（中英文版本算同一張卷）——CATALOG 每行 = 一個語言版本，
      直接數行數會把同一張卷重複計（例：必修 57 個版本其實只有 30 張卷）。 */
   const nVol = new Set(rows.filter((r) => !r.pdf).map((r) => `${r.year}|${r.paper}`)).size;
+  const nPdf = rows.length - nBank;
+  const unfiltered = (state.subject === PLACE || state.subject === ALL)
+    && (state.year === PLACE || state.year === ALL)
+    && (state.paper === PLACE || state.paper === ALL);
   const volTxt = nVol === nBank ? `${nVol} 卷` : `${nVol} 卷（${nBank} 個語言版本）`;
-  const count = `<p class="list-count">共 ${rows.length} 項（電子題庫 ${volTxt} · PDF 下載 ${rows.length - nBank} 份）</p>`;
+  const count = `<p class="list-count">共 ${rows.length} 項（電子題庫 ${volTxt} · PDF 下載 ${nPdf} 份）</p>`;
+  if (unfiltered && !state.showAllPdf && nPdf > 0) {
+    const bankOnly = rows.filter((r) => !r.pdf);
+    resultEl.innerHTML = count
+      + bankOnly.map((r) => rowHtml(r)).join("")
+      + `<p class="list-count" style="padding:12px 16px;text-align:center;"><button type="button" class="install-btn" id="showAllPdfBtn">展開全部 ${nPdf} 份 PDF 下載</button></p>`;
+    const btn = document.getElementById("showAllPdfBtn");
+    if (btn) btn.addEventListener("click", () => { state.showAllPdf = true; renderYear(); });
+    return;
+  }
   resultEl.innerHTML = count + rows.map((r) => (r.pdf ? pdfRowHtml(r) : rowHtml(r))).join("");
 }
 
@@ -561,6 +588,14 @@ function renderTopic() {
   fPaper.style.display = "none";
   l2.textContent = "課題";
   btns.year.dataset.key = "topic";
+
+  if (!window.QB || !Array.isArray(window.QB.questions)) {
+    resultEl.innerHTML = emptyHtml("正在載入課題題庫資料…");
+    ensureQB().then(() => { if (state.mode === "topic") renderTopic(); }).catch(() => {
+      resultEl.innerHTML = emptyHtml("題庫資料載入失敗，請重新整理頁面。");
+    });
+    return;
+  }
 
   const sid = state.subject === PLACE || state.subject === ALL ? null : state.subject;
 

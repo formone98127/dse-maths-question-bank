@@ -12,7 +12,7 @@
   "metadata": {
    "primary_topic": "期望值計算",
    "secondary_topics": [
-    "機率分佈",
+    "概率分佈",
     "隨機變數定義"
    ],
    "required_formulas": [
@@ -32,7 +32,7 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "加法錯誤",
-    "student_thought_process": "學生正確列出機率項，但在計算分子總和時出錯：30+15+25+50=120，卻誤算成 24，導致結果為 4。"
+    "student_thought_process": "學生正確列出概率項，但在計算分子總和時出錯：30+15+25+50=120，卻誤算成 24，導致結果為 4。"
    },
    "C": {
     "is_correct": true,
@@ -44,13 +44,13 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "忽略重複數字",
-    "student_thought_process": "學生假設四個數字等機率（各 1/4），計算 (10+15+25+50)/4=25，忘記盒子中有三張 2。"
+    "student_thought_process": "學生假設四個數字等概率（各 1/4），計算 (10+15+25+50)/4=25，忘記盒子中有三張 2。"
    }
   },
   "scaffolding_hints": [
    "定義隨機變數：令 Y 為所得代幣數，其取決於抽到的數字 X。",
-   "計算機率時需考慮紙卡總數（6 張）及重複情況（如 2 出現 3 次）。",
-   "應用期望值公式 E(Y) = \\sum y_i P(X=x_i)，將正確機率與代幣數代入。"
+   "計算概率時需考慮紙卡總數（6 張）及重複情況（如 2 出現 3 次）。",
+   "應用期望值公式 E(Y) = \\sum y_i P(X=x_i)，將正確概率與代幣數代入。"
   ],
   "quick_solution_strategy": "E(Y) = 10*(3/6) + 15*(1/6) + 25*(1/6) + 50*(1/6) = (30+15+25+50)/6 = 20"
  },

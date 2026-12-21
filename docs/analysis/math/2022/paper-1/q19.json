@@ -36,7 +36,7 @@
    },
    {
     "step": 2,
-    "what": "利用圓半徑求切線長 AP，再求 P、Q 座標（或利用幾何關係）。",
+    "what": "利用圓半徑求切線長 AP，再求 P、Q 坐標（或利用幾何關係）。",
     "marks": 1,
     "common_error": "未計算半徑直接假設坐標，或混淆切線長公式。",
     "error_category": "Methodological"
@@ -50,7 +50,7 @@
    },
    {
     "step": 4,
-    "what": "利用 P、Q 座標求 PQ 中點 M 及半徑 PM，寫出內切圓方程。",
+    "what": "利用 P、Q 坐標求 PQ 中點 M 及半徑 PM，寫出內切圓方程。",
     "marks": 2,
     "common_error": "混淆內心與外心位置，或計算半徑時未考慮幾何比例。",
     "error_category": "Calculation"

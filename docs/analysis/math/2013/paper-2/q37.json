@@ -17,7 +17,7 @@
    ],
    "required_formulas": [
     "直線方程式 $Ax + By = C$",
-    "兩直線交點座標公式",
+    "兩直線交點坐標公式",
     "目標函數 $Z = 3y - 4x + 15$"
    ],
    "bloom_taxonomy_level": "應用",
@@ -28,7 +28,7 @@
     "is_correct": false,
     "error_category": "Reading-Formatting",
     "error_tag": "忽略常數項影響",
-    "student_thought_process": "學生算出頂點座標後，僅計算 $3y-4x$ 部分（如得 -12），忘記加上 +15，或誤以為最大值為 0。"
+    "student_thought_process": "學生算出頂點坐標後，僅計算 $3y-4x$ 部分（如得 -12），忘記加上 +15，或誤以為最大值為 0。"
    },
    "B": {
     "is_correct": false,
@@ -52,7 +52,7 @@
   "scaffolding_hints": [
    "線性規劃問題中，目標函數的最大值通常出現在可行域的頂點上。",
    "請先繪製或描繪出由四個不等式所圍成的多邊形區域 $D$。",
-   "找出該多邊形的所有頂點座標，並分別代入目標函數 $3y-4x+15$ 計算。"
+   "找出該多邊形的所有頂點坐標，並分別代入目標函數 $3y-4x+15$ 計算。"
   ],
   "quick_solution_strategy": "繪製可行域找頂點，代入 $3y-4x+15$ 比較大小。"
  },

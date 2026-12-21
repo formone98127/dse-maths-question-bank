@@ -56,7 +56,7 @@
     "step": 5,
     "what": "比較 (a) 部中位數與新中位數是否相同並解釋原因。",
     "marks": 1,
-    "common_error": "僅回答「不同」卻未說明數據分布改變導致位置偏移。",
+    "common_error": "僅回答「不同」卻未說明數據分佈改變導致位置偏移。",
     "error_category": "Conceptual"
    },
    {

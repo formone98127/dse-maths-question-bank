@@ -14,7 +14,7 @@
    "secondary_topics": [
     "圓的標準式與一般式轉換",
     "兩點間距離公式",
-    "中點座標公式"
+    "中點坐標公式"
    ],
    "required_formulas": [
     "圓的一般式：$x^2+y^2+Dx+Ey+F=0$"
@@ -33,7 +33,7 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "坐標互換錯誤",
-    "student_thought_process": "算出中點為 (6,8) 後，誤將 x 與 y 座標搞混，寫成 (x-8)^2+(y-6)^2。"
+    "student_thought_process": "算出中點為 (6,8) 後，誤將 x 與 y 坐標搞混，寫成 (x-8)^2+(y-6)^2。"
    },
    "C": {
     "is_correct": false,
@@ -45,12 +45,12 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "坐標與半徑雙重錯誤",
-    "student_thought_process": "同時犯了中點座標互換與半徑平方計算錯誤，將 (6,8) 寫成 (8,6) 且 r^2 算成 100。"
+    "student_thought_process": "同時犯了中點坐標互換與半徑平方計算錯誤，將 (6,8) 寫成 (8,6) 且 r^2 算成 100。"
    }
   },
   "scaffolding_hints": [
    "首先將圓的方程式配方，找出圓心與半徑，並確認直線過原點。",
-   "聯立直線與圓的方程式，利用幾何性質（圓心到弦的距離）或代數法求出交點 M, N 的座標關係。",
+   "聯立直線與圓的方程式，利用幾何性質（圓心到弦的距離）或代數法求出交點 M, N 的坐標關係。",
    "計算線段 MN 的中點作為新圓圓心，並利用半徑公式 r = 1/2|MN| 寫出新圓方程式。"
   ],
   "quick_solution_strategy": "配方原圓得圓心 (2,11)，求弦中點即為新圓圓心，再算半徑平方。"

@@ -52,7 +52,7 @@
   "scaffolding_hints": [
    "回憶線面夾角的定義：直線與其在平面上的投影所成的銳角。",
    "正四面體中，取 $PQ$ 的中點 $M$，連接 $RM$，則 $RM \\perp PQ$ 且 $RM$ 在平面 $QRS$ 上嗎？不，需找 $PQ$ 在 $\\Delta QRS$ 上的投影。",
-   "利用向量法：設邊長為 1，建立座標系或直接用向量點積公式計算 $\\cos \\theta = \\frac{|\\vec{PQ} \\cdot \\vec{n}|}{|\\vec{PQ}| |\\vec{n}|}$，其中 $\\vec{n}$ 為平面法線，再轉化為線面夾角公式 $\\sin \\theta = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| |\\vec{n}|}$。"
+   "利用向量法：設邊長為 1，建立坐標系或直接用向量點積公式計算 $\\cos \\theta = \\frac{|\\vec{PQ} \\cdot \\vec{n}|}{|\\vec{PQ}| |\\vec{n}|}$，其中 $\\vec{n}$ 為平面法線，再轉化為線面夾角公式 $\\sin \\theta = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| |\\vec{n}|}$。"
   ],
   "quick_solution_strategy": "設邊長 1，向量 $\\vec{PQ}$ 與平面法線 $\\vec{n}$ 夾角餘弦為 $\\frac{\\sqrt{2}}{2}\\times \\frac{\\sqrt{3}}{\\sqrt{6}}$？不，直接算線面夾角正弦值：$\\sin \\theta = \\frac{|\\vec{PQ} \\cdot \\vec{n}|}{|\\vec{PQ}| |\\vec{n}|}$。正四面體高 $h=\\sqrt{2/3}$，底面積法線與側棱夾角正弦即為所求線面夾角正弦？不，應找投影。簡化：$\\sin \\theta = \\frac{\\text{高}}{\\text{斜邊}}$ 不對。正確思路：向量 $\\vec{PQ}$ 與平面法線 $\\vec{n}$ 夾角為 $\\phi$，則線面夾角 $\\theta = 90^\\circ - \\phi$。正四面體側棱與底面法線夾角餘弦為 $1/\\sqrt{3}$，故正弦為 $\\sqrt{2/3}$？不，重算：設頂點 $P(0,0,h)$, $Q,R,S$ 在 $z=0$。$\\vec{PQ}=(x,y,-h)$。平面法線 $(0,0,1)$。$\\cos \\phi = \\frac{|-h|}{\\sqrt{x^2+y^2+h^2}} = \\frac{h}{L}$。$\\sin \\theta = \\cos \\phi = \\frac{h}{L} = \\frac{\\sqrt{2/3}a}{a} = \\sqrt{2/3} \\approx 0.816$，$\\theta \\approx 54.7^\\circ$。"
  },

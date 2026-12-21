@@ -28,7 +28,7 @@
     "step": 1,
     "what": "利用標準正態分佈表計算 \\int_{0}^{0.5} e^{-x^2/2} dx 的數值。",
     "marks": 2,
-    "common_error": "忘記乘以 \\sqrt{2\\pi} 或誤讀表格中的機率值。",
+    "common_error": "忘記乘以 \\sqrt{2\\pi} 或誤讀表格中的概率值。",
     "error_category": "Conceptual"
    },
    {
@@ -67,7 +67,7 @@
     "error_category": "Methodological"
    }
   ],
-  "exam_report_insight": "此題結合微積分與統計表，考評報告常強調學生需熟練運用標準正態分佈函數與機率密度函數之間的轉換關係，避免機械式計算而忽略概念連結。",
+  "exam_report_insight": "此題結合微積分與統計表，考評報告常強調學生需熟練運用標準正態分佈函數與概率密度函數之間的轉換關係，避免機械式計算而忽略概念連結。",
   "scaffolding_hints": [
    "Recall that \\phi(z) = e^{-z^2/2} and the CDF relates to the integral.",
    "Split the integrand (2x-1)e^{-x^2/2} into 2e^{-x^2/2} - e^{-x^2/2}.",

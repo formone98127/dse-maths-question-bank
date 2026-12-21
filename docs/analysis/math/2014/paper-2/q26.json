@@ -40,7 +40,7 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "圓心坐標計算錯誤",
-    "student_thought_process": "將 -8x 的係數誤算為圓心 x 座標 +4，導致圓心位置偏差，進而算錯斜率關係。"
+    "student_thought_process": "將 -8x 的係數誤算為圓心 x 坐標 +4，導致圓心位置偏差，進而算錯斜率關係。"
    },
    "D": {
     "is_correct": false,

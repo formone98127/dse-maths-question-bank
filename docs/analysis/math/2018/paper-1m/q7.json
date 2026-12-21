@@ -56,14 +56,14 @@
    },
    {
     "step": 5,
-    "what": "令 dy/dx = 0，解出對應的 x 座標。",
+    "what": "令 dy/dx = 0，解出對應的 x 坐標。",
     "marks": 1,
     "common_error": "解一元二次方程時遺漏根號內的負號或計算錯誤。",
     "error_category": "Calculation"
    },
    {
     "step": 6,
-    "what": "代回原方程式求 y 座標，寫下最大點坐標及水平切線方程。",
+    "what": "代回原方程式求 y 坐標，寫下最大點坐標及水平切線方程。",
     "marks": 0,
     "common_error": "忘記將 x 值代入求 y，或水平切線方程寫錯格式。",
     "error_category": "Calculation"
@@ -75,7 +75,7 @@
    "Remember chain rule for sqrt(h-x): derivative of (h-x) is -1.",
    "Set derivative to zero to find stationary points."
   ],
-  "quick_solution_strategy": "先求導數含 h，代入 x=4, dy/dx=30 解出 h=20。再代回求極值點令導數為 0，最後寫下座標與切線方程。"
+  "quick_solution_strategy": "先求導數含 h，代入 x=4, dy/dx=30 解出 h=20。再代回求極值點令導數為 0，最後寫下坐標與切線方程。"
  },
  "skills": {
   "topic_id": "T-EQN",

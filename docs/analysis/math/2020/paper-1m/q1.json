@@ -64,11 +64,11 @@
   ],
   "exam_report_insight": "此題測試學生對離散隨機變數基本性質（總和為 1、期望線性性質、變異數縮放性質）的綜合應用能力，屬中階難度計算題。",
   "scaffolding_hints": [
-   "回憶概率分佈的基本定義：所有機率之和必須等於 1。",
+   "回憶概率分佈的基本定義：所有概率之和必須等於 1。",
    "熟記 Var(cX+d)=c^2Var(X) 與 E(cX+d)=cE(X)+d 的公式差異。",
    "先將題目給出的等式用 a,p 表示出來，再結合第一步結果求解。"
   ],
-  "quick_solution_strategy": "先由總機率=1 得 a+4p=1；再算 Var(2X+a^2)=4Var(X)，E(aX-1)=aE(X)-1，代入數值解方程組。"
+  "quick_solution_strategy": "先由總概率=1 得 a+4p=1；再算 Var(2X+a^2)=4Var(X)，E(aX-1)=aE(X)-1，代入數值解方程組。"
  },
  "skills": {
   "topic_id": "T-PROB",

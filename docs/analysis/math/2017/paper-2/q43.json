@@ -26,14 +26,14 @@
    "A": {
     "is_correct": false,
     "error_category": "Calculation",
-    "error_tag": "誤算擲中 4 次的機率",
-    "student_thought_process": "學生直接計算擲中 4 次的機率 $0.7^4 = 0.2401$，忘記題目要求是「至多 3 次」，將此值當作答案。"
+    "error_tag": "誤算擲中 4 次的概率",
+    "student_thought_process": "學生直接計算擲中 4 次的概率 $0.7^4 = 0.2401$，忘記題目要求是「至多 3 次」，將此值當作答案。"
    },
    "B": {
     "is_correct": false,
     "error_category": "Reading-Formatting",
     "error_tag": "誤解「至多」的含義",
-    "student_thought_process": "學生正確計算出擲中 4 次的機率 $0.2401$，但誤以為題目問的就是這個特定情況，或是混淆了「恰好」與「至多」的概念。"
+    "student_thought_process": "學生正確計算出擲中 4 次的概率 $0.2401$，但誤以為題目問的就是這個特定情況，或是混淆了「恰好」與「至多」的概念。"
    },
    "C": {
     "is_correct": true,
@@ -45,7 +45,7 @@
     "is_correct": false,
     "error_category": "Methodological",
     "error_tag": "未考慮互斥事件加總",
-    "student_thought_process": "學生嘗試將擲中 1、2、3、4 次的機率全部算出並相加，但計算過程出錯，或是誤將 $1 - 0.7^4$ 算成其他數字。"
+    "student_thought_process": "學生嘗試將擲中 1、2、3、4 次的概率全部算出並相加，但計算過程出錯，或是誤將 $1 - 0.7^4$ 算成其他數字。"
    }
   },
   "scaffolding_hints": [
@@ -53,7 +53,7 @@
    "直接計算 $P(X=0)+P(X=1)+P(X=2)+P(X=3)$ 非常繁瑣，有沒有更簡單的邏輯可以利用？",
    "考慮到所有可能性的總和為 1，「至多 3 次」的補集是什麼情況？請利用補集法則求解。"
   ],
-  "quick_solution_strategy": "計算擲中 4 次的機率，再用 1 減去該值即可。"
+  "quick_solution_strategy": "計算擲中 4 次的概率，再用 1 減去該值即可。"
  },
  "skills": {
   "topic_id": "T-PROB",

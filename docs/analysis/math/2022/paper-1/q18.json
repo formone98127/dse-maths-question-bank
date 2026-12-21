@@ -41,7 +41,7 @@
    },
    {
     "step": 3,
-    "what": "確認 M 為 QR 中點，計算 PM 長度（需先求其他角或座標）。",
+    "what": "確認 M 為 QR 中點，計算 PM 長度（需先求其他角或坐標）。",
     "marks": 1,
     "common_error": "誤以為 PM 垂直於 QR，直接假設直角三角形。",
     "error_category": "Conceptual"
@@ -67,7 +67,7 @@
    "提示：正弦公式求角時，若對邊較小需注意解的唯一性。",
    "提示：PM 僅為中線而非高線，除非三角形等腰。"
   ],
-  "quick_solution_strategy": "先用餘弦定理算 QR，再正弦定理算角；注意 PM 非垂線，需透過座標或角度關係求傾角。"
+  "quick_solution_strategy": "先用餘弦定理算 QR，再正弦定理算角；注意 PM 非垂線，需透過坐標或角度關係求傾角。"
  },
  "skills": {
   "topic_id": "T-TRI",

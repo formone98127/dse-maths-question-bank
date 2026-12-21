@@ -12,7 +12,7 @@
   "metadata": {
    "primary_topic": "圓的標準式與一般式轉換",
    "secondary_topics": [
-    "圓心座標公式",
+    "圓心坐標公式",
     "半徑計算公式",
     "圓周長公式"
    ],
@@ -29,7 +29,7 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "點與圓位置關係誤判",
-    "student_thought_process": "學生未將原點座標代入圓方程左側，或算出 $F > 0$ 後誤以為原点在圓外。正確應為 $5(0)^2+5(0)^2-30(0)+10(0)+6 = 6 > 0$，因 $r^2=4$，故原點在圓外。"
+    "student_thought_process": "學生未將原點坐標代入圓方程左側，或算出 $F > 0$ 後誤以為原点在圓外。正確應為 $5(0)^2+5(0)^2-30(0)+10(0)+6 = 6 > 0$，因 $r^2=4$，故原點在圓外。"
    },
    "B": {
     "is_correct": false,

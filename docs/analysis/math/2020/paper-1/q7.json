@@ -57,7 +57,7 @@
     "step": 5,
     "what": "確認答案為 x 截距而非頂點坐標或其他點。",
     "marks": 1,
-    "common_error": "誤將頂點座標或與 y 軸交點當作 x 截距。",
+    "common_error": "誤將頂點坐標或與 y 軸交點當作 x 截距。",
     "error_category": "Conceptual"
    }
   ],

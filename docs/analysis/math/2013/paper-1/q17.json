@@ -27,7 +27,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "利用配方法將 f(x) 化為頂點式，直接讀出頂點座標。",
+    "what": "利用配方法將 f(x) 化為頂點式，直接讀出頂點坐標。",
     "marks": 2,
     "common_error": "忘記除以 a=36 或計算錯誤導致頂點坐標不正確。",
     "error_category": "Calculation"

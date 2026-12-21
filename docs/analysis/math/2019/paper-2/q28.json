@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "組合機率與連續整數",
+   "primary_topic": "組合概率與連續整數",
    "secondary_topics": [
     "樣本空間計算",
     "有利事件計數"
@@ -27,7 +27,7 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "混淆排列與組合或誤算連續數對",
-    "student_thought_process": "學生可能將總事件數算成 $9 \\times 8$ (排列) 而有利事件算成 $8$，得到 $\\frac{1}{9}$ 後約簡錯誤；或直接猜測一半機率。"
+    "student_thought_process": "學生可能將總事件數算成 $9 \\times 8$ (排列) 而有利事件算成 $8$，得到 $\\frac{1}{9}$ 後約簡錯誤；或直接猜測一半概率。"
    },
    "B": {
     "is_correct": false,
@@ -53,7 +53,7 @@
    "接著列出所有可能的「連續整數」配對（例如 1 與 2, 2 與 3...），並計算共有多少對。",
    "最後將「有利事件數」除以「總事件數」，並檢查是否可以約分得到正確答案。"
   ],
-  "quick_solution_strategy": "總組合 $\\binom{9}{2}=36$；連續對有 $(1,2)$ 至 $(8,9)$ 共 8 對；機率 $=8/36=2/9$"
+  "quick_solution_strategy": "總組合 $\\binom{9}{2}=36$；連續對有 $(1,2)$ 至 $(8,9)$ 共 8 對；概率 $=8/36=2/9$"
  },
  "skills": {
   "topic_id": "T-COM",

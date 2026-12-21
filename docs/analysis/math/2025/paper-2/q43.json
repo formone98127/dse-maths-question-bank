@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "組合計數與條件機率",
+   "primary_topic": "組合計數與條件概率",
    "secondary_topics": [
     "超幾何分佈 (Hypergeometric Distribution)",
     "互斥事件加法原理",

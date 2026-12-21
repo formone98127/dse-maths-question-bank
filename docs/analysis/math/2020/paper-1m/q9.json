@@ -12,7 +12,7 @@
   "metadata": {
    "primary_topic": "正態分佈",
    "secondary_topics": [
-    "條件機率",
+    "條件概率",
     "二項分佈"
    ],
    "required_formulas": [
@@ -36,7 +36,7 @@
     "step": 2,
     "what": "計算 Mary 到達時間 Y，利用 P(Y<7:30)=0.6328 求其標準差。(1)",
     "marks": 1,
-    "common_error": "混淆 Mary 與 Tom 的機率值；未正確反推 Z 分數。",
+    "common_error": "混淆 Mary 與 Tom 的概率值；未正確反推 Z 分數。",
     "error_category": "Conceptual"
    },
    {
@@ -48,16 +48,16 @@
    },
    {
     "step": 4,
-    "what": "設定二項分佈模型，n=4, k=2, p=P(G)，計算機率。(1)",
+    "what": "設定二項分佈模型，n=4, k=2, p=P(G)，計算概率。(1)",
     "marks": 1,
     "common_error": "搞錯 n 與 k 的定義；遺漏組合數 \\(\\binom{4}{2}\\)。",
     "error_category": "Conceptual"
    },
    {
     "step": 5,
-    "what": "計算 Mary 抓 7:30 班的條件機率，作為最終答案。(1)",
+    "what": "計算 Mary 抓 7:30 班的條件概率，作為最終答案。(1)",
     "marks": 1,
-    "common_error": "混淆條件機率定義；未使用 P(A|B) = P(AB)/P(B)。",
+    "common_error": "混淆條件概率定義；未使用 P(A|B) = P(AB)/P(B)。",
     "error_category": "Conceptual"
    },
    {
@@ -68,13 +68,13 @@
     "error_category": "Calculation"
    }
   ],
-  "exam_report_insight": "正態分佈應用題常考標準化變數轉換與條件機率結合，考生需熟練查表及二項分佈公式，避免混淆獨立事件與條件事件。",
+  "exam_report_insight": "正態分佈應用題常考標準化變數轉換與條件概率結合，考生需熟練查表及二項分佈公式，避免混淆獨立事件與條件事件。",
   "scaffolding_hints": [
    "先將所有時間統一換算成分鐘，以 7:10 為基準點 0。",
    "利用標準正態分佈表反推 Mary 的標準差，注意 P(Z<1)=0.8413, P(Z<2)=0.9772 等關鍵值。",
-   "同車事件需考慮兩人各自抓車的機率交集，再套用二項分佈計算第 4 天第 2 次發生。"
+   "同車事件需考慮兩人各自抓車的概率交集，再套用二項分佈計算第 4 天第 2 次發生。"
   ],
-  "quick_solution_strategy": "先算 Tom 與 Mary 的到達時間範圍，求同車機率 p，再用 \\(\\binom{4}{2}p^2(1-p)^2\\) 解 (i)，最後用條件機率公式解 (ii)。"
+  "quick_solution_strategy": "先算 Tom 與 Mary 的到達時間範圍，求同車概率 p，再用 \\(\\binom{4}{2}p^2(1-p)^2\\) 解 (i)，最後用條件概率公式解 (ii)。"
  },
  "skills": {
   "topic_id": "T-PROB",

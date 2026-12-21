@@ -33,7 +33,7 @@
    },
    {
     "step": 2,
-    "what": "查表求 P(Z > z) 之機率值。",
+    "what": "查表求 P(Z > z) 之概率值。",
     "marks": 1,
     "common_error": "查表時看錯尾數或符號方向錯誤。",
     "error_category": "Reading-Formatting"

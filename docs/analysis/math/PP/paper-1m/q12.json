@@ -59,24 +59,24 @@
     "step": 5,
     "what": "定義一週內「擁擠」事件次數 Y~B(5, p) (c)(ii)",
     "marks": 1,
-    "common_error": "混淆二項分佈參數，未將單日概率轉為二項試驗成功機率。",
+    "common_error": "混淆二項分佈參數，未將單日概率轉為二項試驗成功概率。",
     "error_category": "Conceptual"
    },
    {
     "step": 6,
-    "what": "計算條件機率 P(Y=2 or Y=4 | Y≥2) (c)(ii)",
+    "what": "計算條件概率 P(Y=2 or Y=4 | Y≥2) (c)(ii)",
     "marks": 4,
-    "common_error": "忽略條件機率定義，直接算 P(Y=2)+P(Y=4) 而未除以 P(Y≥2)。",
+    "common_error": "忽略條件概率定義，直接算 P(Y=2)+P(Y=4) 而未除以 P(Y≥2)。",
     "error_category": "Methodological"
    }
   ],
-  "exam_report_insight": "此題涵蓋統計核心概念：從頻率表估計參數、構建置信區間及應用泊松分佈於條件機率，強調對「條件機率」與「二項分佈」定義的準確理解。",
+  "exam_report_insight": "此題涵蓋統計核心概念：從頻率表估計參數、構建置信區間及應用泊松分佈於條件概率，強調對「條件概率」與「二項分佈」定義的準確理解。",
   "scaffolding_hints": [
    "Hint1: 期望值 = (Σx·f) / n，注意頻率總和應為 100。",
    "Hint2: 置信區間公式中 z=1.96，標準誤為 sqrt(p̂(1-p̂)/n)。",
-   "Hint3: 條件機率 P(A|B) = P(A∩B)/P(B)，此處 A 為特定擁擠模式，B 為至少擁擠 2 天。"
+   "Hint3: 條件概率 P(A|B) = P(A∩B)/P(B)，此處 A 為特定擁擠模式，B 為至少擁擠 2 天。"
   ],
-  "quick_solution_strategy": "先算總訪診數得 λ；再算小於 4 之頻率得 p̂；用泊松公式求 P(X>3)；最後用二項分佈條件機率公式計算最終答案。"
+  "quick_solution_strategy": "先算總訪診數得 λ；再算小於 4 之頻率得 p̂；用泊松公式求 P(X>3)；最後用二項分佈條件概率公式計算最終答案。"
  },
  "skills": {
   "topic_id": "T-PROB",

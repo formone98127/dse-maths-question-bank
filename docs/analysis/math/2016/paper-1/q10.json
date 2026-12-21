@@ -33,14 +33,14 @@
    },
    {
     "step": 2,
-    "what": "找出直線與 x 軸交點 H 的座標",
+    "what": "找出直線與 x 軸交點 H 的坐標",
     "marks": 1,
     "common_error": "令 y=0 時計算錯誤",
     "error_category": "Calculation"
    },
    {
     "step": 3,
-    "what": "找出直線與 y 軸交點 K 的座標",
+    "what": "找出直線與 y 軸交點 K 的坐標",
     "marks": 1,
     "common_error": "令 x=0 時計算錯誤",
     "error_category": "Calculation"

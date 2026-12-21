@@ -63,7 +63,7 @@
    },
    {
     "step": 6,
-    "what": "標準化變換求 Z 分數並查表估算機率",
+    "what": "標準化變換求 Z 分數並查表估算概率",
     "marks": 1,
     "common_error": "Z 值計算錯誤或查表方向反了",
     "error_category": "Calculation"

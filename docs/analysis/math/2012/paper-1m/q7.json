@@ -12,8 +12,8 @@
   "metadata": {
    "primary_topic": "泊松分佈",
    "secondary_topics": [
-    "獨立事件機率",
-    "累積機率計算"
+    "獨立事件概率",
+    "累積概率計算"
    ],
    "required_formulas": [
     "$P(X=k) = \\frac{e^{-\\lambda} \\lambda^k}{k!}$",
@@ -26,14 +26,14 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "利用 k=0 機率公式建立方程求解 λ",
+    "what": "利用 k=0 概率公式建立方程求解 λ",
     "marks": 2,
     "common_error": "忘記 e^(-λ) 或算錯對數值導致精度不足",
     "error_category": "Calculation"
    },
    {
     "step": 2,
-    "what": "計算單場進球少於 3 個的機率 (k=0,1,2)",
+    "what": "計算單場進球少於 3 個的概率 (k=0,1,2)",
     "marks": 1,
     "common_error": "漏算 k=0 或 k=2 的情況",
     "error_category": "Methodological"
@@ -47,9 +47,9 @@
    },
    {
     "step": 4,
-    "what": "利用獨立性計算各情況機率並求和",
+    "what": "利用獨立性計算各情況概率並求和",
     "marks": 1,
-    "common_error": "直接將兩場少於 3 的機率相乘",
+    "common_error": "直接將兩場少於 3 的概率相乘",
     "error_category": "Conceptual"
    }
   ],

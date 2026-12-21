@@ -27,7 +27,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "利用機率總和為 1 建立 a+b=0.5 的方程。",
+    "what": "利用概率總和為 1 建立 a+b=0.5 的方程。",
     "marks": 1,
     "common_error": "忘記將已知數值相加導致方程錯誤。",
     "error_category": "Calculation"
@@ -41,21 +41,21 @@
    },
    {
     "step": 3,
-    "what": "計算 P(F) 即 X 大於等於 4 的機率總和。",
+    "what": "計算 P(F) 即 X 大於等於 4 的概率總和。",
     "marks": 1,
     "common_error": "不等號方向搞錯，把小於 4 的加進去。",
     "error_category": "Reading-Formatting"
    },
    {
     "step": 4,
-    "what": "計算 P(G) 即 X 小於 8 的機率總和。",
+    "what": "計算 P(G) 即 X 小於 8 的概率總和。",
     "marks": 1,
     "common_error": "範圍界定錯誤，例如把 9 也算進去了。",
     "error_category": "Reading-Formatting"
    },
    {
     "step": 5,
-    "what": "找出 F 與 G 的交集事件並計算其機率。",
+    "what": "找出 F 與 G 的交集事件並計算其概率。",
     "marks": 1,
     "common_error": "交集範圍判斷錯誤，未同時滿足兩個條件。",
     "error_category": "Conceptual"
@@ -74,7 +74,7 @@
    "Use the definition of Expected Value: E(X) = Σ(x * P(x)).",
    "Check the ranges carefully for events F and G."
   ],
-  "quick_solution_strategy": "先由總和為 1 得 a+b=0.5，再代入期望公式解方程組；接著分別計算 F、G 及交集機率，最後比較乘積與交集值。"
+  "quick_solution_strategy": "先由總和為 1 得 a+b=0.5，再代入期望公式解方程組；接著分別計算 F、G 及交集概率，最後比較乘積與交集值。"
  },
  "skills": {
   "topic_id": "T-PROB",

@@ -27,7 +27,7 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "半徑平方計算錯誤",
-    "student_thought_process": "算出圓心 (-4,3)，代入 (0,3) 得 r=4。展開時將 r^2=16 誤算為 9，可能是混淆了點 (0,3) 的 y 座標或計算半徑時出错。"
+    "student_thought_process": "算出圓心 (-4,3)，代入 (0,3) 得 r=4。展開時將 r^2=16 誤算為 9，可能是混淆了點 (0,3) 的 y 坐標或計算半徑時出错。"
    },
    "B": {
     "is_correct": false,
@@ -44,12 +44,12 @@
    "D": {
     "is_correct": false,
     "error_category": "Reading-Formatting",
-    "error_tag": "圓心座標符號判斷錯誤",
-    "student_thought_process": "看到圓心 x 座標為 -4，在標準式中寫成 (x-4)^2 或展開時係數變號錯誤，導致一次項係數變成 +8。"
+    "error_tag": "圓心坐標符號判斷錯誤",
+    "student_thought_process": "看到圓心 x 坐標為 -4，在標準式中寫成 (x-4)^2 或展開時係數變號錯誤，導致一次項係數變成 +8。"
    }
   },
   "scaffolding_hints": [
-   "回想圓的標準方程 $(x-h)^2+(y-k)^2=r^2$，其中 $h,k$ 為圓心座標。",
+   "回想圓的標準方程 $(x-h)^2+(y-k)^2=r^2$，其中 $h,k$ 為圓心坐標。",
    "利用已知點 $(0,3)$ 與圓心 $(-4,3)$ 計算半徑 $r$ 的長度。",
    "將標準式展開並整理成 $x^2+y^2+Dx+Ey+F=0$ 的形式，注意常數項的符號變化。"
   ],

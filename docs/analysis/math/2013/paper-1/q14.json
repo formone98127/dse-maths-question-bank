@@ -64,7 +64,7 @@
     "step": 6,
     "what": "利用同高三角形面積比等於底邊比（PQ:QR）求解。",
     "marks": 0,
-    "common_error": "忽略兩三角形共用 O 到直線 PR 的高，直接算座標距離。",
+    "common_error": "忽略兩三角形共用 O 到直線 PR 的高，直接算坐標距離。",
     "error_category": "Conceptual"
    }
   ],

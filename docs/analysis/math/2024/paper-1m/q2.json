@@ -33,7 +33,7 @@
    },
    {
     "step": 2,
-    "what": "利用 $P(F \\cap G') = P(F|G')P(G')$ 計算女性不戴眼鏡的機率。",
+    "what": "利用 $P(F \\cap G') = P(F|G')P(G')$ 計算女性不戴眼鏡的概率。",
     "marks": 1,
     "common_error": "忘記將 $P(F|G')$ 乘以 $P(G')$，直接當作聯合概率。",
     "error_category": "Conceptual"
@@ -47,7 +47,7 @@
    },
    {
     "step": 4,
-    "what": "利用互斥事件性質求總機率（戴或不戴眼鏡）以驗證或求解未知量。",
+    "what": "利用互斥事件性質求總概率（戴或不戴眼鏡）以驗證或求解未知量。",
     "marks": 1,
     "common_error": "忘記檢查 $P(G) + P(G') = 1$ 的完整性。",
     "error_category": "Methodological"
@@ -59,7 +59,7 @@
    "記住公式：$P(F \\cap G') = P(F|G') \\times P(G')$。",
    "利用 $P(G) + P(G') = 1$ 找出關鍵未知數。"
   ],
-  "quick_solution_strategy": "先算出 $P(G')=2/5$，再求 $P(F \\cap G') = (3/20)(2/5)=3/50$；接著由總機率反推女性戴眼鏡比例。"
+  "quick_solution_strategy": "先算出 $P(G')=2/5$，再求 $P(F \\cap G') = (3/20)(2/5)=3/50$；接著由總概率反推女性戴眼鏡比例。"
  },
  "skills": {
   "topic_id": "T-PROB",

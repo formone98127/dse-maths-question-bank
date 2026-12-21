@@ -12,7 +12,7 @@
   "metadata": {
    "primary_topic": "直線與圓的幾何性質",
    "secondary_topics": [
-    "座標軸截距",
+    "坐標軸截距",
     "垂直平分線方程式",
     "圓的一般式"
    ],
@@ -46,11 +46,11 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "中點坐標計算錯誤",
-    "student_thought_process": "求 $AB$ 中點時，將 $5+0$ 算成 $-5$ 或 $y$ 座標符號弄反，導致圓心位置偏移。"
+    "student_thought_process": "求 $AB$ 中點時，將 $5+0$ 算成 $-5$ 或 $y$ 坐標符號弄反，導致圓心位置偏移。"
    }
   },
   "scaffolding_hints": [
-   "首先找出直線與 $x$ 軸、$y$ 軸的交點 $A$ 和 $B$ 的座標。",
+   "首先找出直線與 $x$ 軸、$y$ 軸的交點 $A$ 和 $B$ 的坐標。",
    "滿足 $AP = BP$ 的點 $P$ 的軌跡是線段 $AB$ 的垂直平分線，而非圓。",
    "利用中點公式求 $AB$ 中點，再利用斜率乘積為 $-1$ 求垂直線的斜率，最後寫出方程式。"
   ],

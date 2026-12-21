@@ -27,18 +27,18 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "計算單人獲獎機率：全概率公式 $P(B) = P(A)P(B|A) + P(B')P(B|B')$",
+    "what": "計算單人獲獎概率：全概率公式 $P(B) = P(A)P(B|A) + P(B')P(B|B')$",
     "marks": 1,
-    "common_error": "忘記乘以選袋機率，或混淆紅藍球數量。",
+    "common_error": "忘記乘以選袋概率，或混淆紅藍球數量。",
     "error_category": "Methodological"
    },
    {
     "step": 2,
-    "what": "計算無人獲獎機率：$P(\\text{none}) = (1-P(B))^2$"
+    "what": "計算無人獲獎概率：$P(\\text{none}) = (1-P(B))^2$"
    },
    {
     "step": 3,
-    "what": "利用補集法求至少一人獲獎時兩人都獲獎之條件機率",
+    "what": "利用補集法求至少一人獲獎時兩人都獲獎之條件概率",
     "marks": 2,
     "common_error": "直接除總樣本空間而非條件樣本空間。",
     "error_category": "Conceptual"
@@ -59,13 +59,13 @@
     "what": "檢查數值合理性及單位"
    }
   ],
-  "exam_report_insight": "此題測試學生對全概率公式、條件概率補集法及二項期望概念的綜合應用，常見錯誤在於混淆「獲獎」與「特定袋子」的機率關係。",
+  "exam_report_insight": "此題測試學生對全概率公式、條件概率補集法及二項期望概念的綜合應用，常見錯誤在於混淆「獲獎」與「特定袋子」的概率關係。",
   "scaffolding_hints": [
    "先畫樹狀圖理清選袋與抽球的階層結構。",
    "記住 $P(\\text{both}|\\text{at least one}) = \\frac{P(\\text{both})}{P(\\text{at least one})}$。",
-   "期望值公式為「總人數 $\\times$ 單一成功機率」。"
+   "期望值公式為「總人數 $\\times$ 單一成功概率」。"
   ],
-  "quick_solution_strategy": "先算單人獲獎率 $p$，再用 $1-(1-p)^2$ 得至少一人；條件機率用 $p^2 / [1-(1-p)^2]$；期望為 $60 \\times P(\\text{blue}|A)$。"
+  "quick_solution_strategy": "先算單人獲獎率 $p$，再用 $1-(1-p)^2$ 得至少一人；條件概率用 $p^2 / [1-(1-p)^2]$；期望為 $60 \\times P(\\text{blue}|A)$。"
  },
  "skills": {
   "topic_id": "T-PROB",

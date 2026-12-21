@@ -43,7 +43,7 @@
     "step": 3,
     "what": "計算 P(Y=6) = (1-p)^5 * p，其中 p 為第 1 步結果",
     "marks": 2,
-    "common_error": "指數寫成 6 而非 5，或忘記乘上成功機率 p",
+    "common_error": "指數寫成 6 而非 5，或忘記乘上成功概率 p",
     "error_category": "Calculation"
    },
    {
@@ -56,9 +56,9 @@
   ],
   "exam_report_insight": "此題測試學生將實際情境轉化為二項及幾何分佈模型的能力，特別是處理「超過某數值」的補集計算及幾何分佈定義。",
   "scaffolding_hints": [
-   "Hint1: 先算出單盒有超過 1 個壞蛋的機率 p_success。",
+   "Hint1: 先算出單盒有超過 1 個壞蛋的概率 p_success。",
    "Hint2: 第 (b)(i) 問是「第一次成功發生在第 6 次」，符合幾何分佈定義。",
-   "Hint3: 幾何分佈期望公式簡單，只需代入步驟 1 算出的機率即可。"
+   "Hint3: 幾何分佈期望公式簡單，只需代入步驟 1 算出的概率即可。"
   ],
   "quick_solution_strategy": "先算 P(X>1)，設此為 p。則 (i) 為 (1-p)^5 * p，(ii) 為 1/p。注意幾何分佈指數是 k-1。"
  },

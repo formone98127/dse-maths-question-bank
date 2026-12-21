@@ -13,7 +13,7 @@
    "primary_topic": "百分比與集合運算",
    "secondary_topics": [
     "假設數值法",
-    "條件機率基礎概念"
+    "條件概率基礎概念"
    ],
    "required_formulas": [
     "$P(A \\cup B) = P(A) + P(B)$ (互斥事件加法)",

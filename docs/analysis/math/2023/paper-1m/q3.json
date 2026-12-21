@@ -34,7 +34,7 @@
    },
    {
     "step": 2,
-    "what": "列出已知機率：P(X)=9/20, P(C|X)=4/7, P(Y|E)=14/41",
+    "what": "列出已知概率：P(X)=9/20, P(C|X)=4/7, P(Y|E)=14/41",
     "marks": 1,
     "common_error": "抄錯題目數字或條件概率的分子分母位置。",
     "error_category": "Reading-Formatting"
@@ -48,7 +48,7 @@
    },
    {
     "step": 4,
-    "what": "利用全概率公式求總機率 P(E) = P(E∩X) + P(E∩Y)",
+    "what": "利用全概率公式求總概率 P(E) = P(E∩X) + P(E∩Y)",
     "marks": 1,
     "common_error": "忘記加上 P(E∩Y) 項，或計算 P(Y) 時出錯。",
     "error_category": "Calculation"
@@ -64,7 +64,7 @@
     "step": 6,
     "what": "應用條件概率公式求 (b) P(E|Y) 與 (c) P(Y|C)",
     "marks": 1,
-    "common_error": "混淆分子分母，或忘記用總機率 P(C) 而非部分交集。",
+    "common_error": "混淆分子分母，或忘記用總概率 P(C) 而非部分交集。",
     "error_category": "Methodological"
    }
   ],
@@ -74,7 +74,7 @@
    "注意 P(E|X) = 1 - P(C|X)，這是關鍵轉換步驟。",
    "全概率公式中，P(E) 包含來自隧道 X 與 Y 的兩部分貢獻。"
   ],
-  "quick_solution_strategy": "先求 P(X∩E)=P(E|X)P(X)，再求 P(Y)，接著用全概率得 P(E)，最後分別求條件機率。"
+  "quick_solution_strategy": "先求 P(X∩E)=P(E|X)P(X)，再求 P(Y)，接著用全概率得 P(E)，最後分別求條件概率。"
  },
  "skills": {
   "topic_id": "T-PROB",

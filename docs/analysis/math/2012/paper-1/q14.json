@@ -55,7 +55,7 @@
    },
    {
     "step": 5,
-    "what": "利用幾何對稱性或座標法求兩個三角形面積比。",
+    "what": "利用幾何對稱性或坐標法求兩個三角形面積比。",
     "marks": 5,
     "common_error": "未簡化計算直接代入數值導致繁瑣錯誤。",
     "error_category": "Methodological"

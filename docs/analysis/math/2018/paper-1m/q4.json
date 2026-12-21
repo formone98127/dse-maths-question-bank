@@ -32,14 +32,14 @@
     "step": 1,
     "what": "利用總概率為 1 求出 p 與 m 的關係式。",
     "marks": 2,
-    "common_error": "忘記將所有機率相加等於 1，或計算錯誤導致關係式錯誤。",
+    "common_error": "忘記將所有概率相加等於 1，或計算錯誤導致關係式錯誤。",
     "error_category": "Reading-Formatting"
    },
    {
     "step": 2,
     "what": "計算 $\\text{E}(Y)$ 和 $\\text{E}(Y^2)$ 的表達式（含 m）。",
     "marks": 1,
-    "common_error": "漏乘對應的機率，或平方項計算錯誤。",
+    "common_error": "漏乘對應的概率，或平方項計算錯誤。",
     "error_category": "Calculation"
    },
    {
@@ -67,7 +67,7 @@
     "step": 6,
     "what": "聯立 (a) 結果與 (b) 條件解方程求 m 並驗證合理性。",
     "marks": 0,
-    "common_error": "解二次方程遺漏根，或求出負機率值未檢查。",
+    "common_error": "解二次方程遺漏根，或求出負概率值未檢查。",
     "error_category": "Calculation"
    }
   ],

@@ -12,7 +12,7 @@
   "metadata": {
    "primary_topic": "三維幾何與三角函數",
    "secondary_topics": [
-    "球座標系轉換",
+    "球坐標系轉換",
     "線段長度公式"
    ],
    "required_formulas": [
@@ -50,7 +50,7 @@
   },
   "scaffolding_hints": [
    "觀察圖形中 \\triangle OAB，找出 AB 與 OA、OB 之間的三角函數關係。",
-   "考慮將三維座標轉換為球座標系，利用 \\rho, \\theta, \\phi 表達各線段長度。",
+   "考慮將三維坐標轉換為球坐標系，利用 \\rho, \\theta, \\phi 表達各線段長度。",
    "結合上述兩步結果，化簡 \\frac{AB}{CD} 的比值，注意 \\sin\\phi 與 \\cos\\phi 的區別。"
   ],
   "quick_solution_strategy": "在 \\triangle OAB 中用 \\tan\\theta 表 AB/OA；在 \\triangle OCD 中用 \\sin\\phi 表 CD/OC，再結合 OA=OC 化簡。"

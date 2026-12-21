@@ -17,7 +17,7 @@
     "相似三角形"
    ],
    "required_formulas": [
-    "內心座標公式 $I = (\\frac{ax_A+bx_B+cx_C}{a+b+c}, \\frac{ay_A+by_B+cy_C}{a+b+c})$",
+    "內心坐標公式 $I = (\\frac{ax_A+bx_B+cx_C}{a+b+c}, \\frac{ay_A+by_B+cy_C}{a+b+c})$",
     "直線斜率與截距"
    ],
    "bloom_taxonomy_level": "應用",
@@ -27,7 +27,7 @@
    "A": {
     "is_correct": false,
     "error_category": "Conceptual",
-    "error_tag": "混淆內心與外心座標公式",
+    "error_tag": "混淆內心與外心坐標公式",
     "student_thought_process": "學生可能誤用外心或重心公式，將邊長權重搞錯，導致計算出錯誤比例。"
    },
    "B": {
@@ -50,11 +50,11 @@
    }
   },
   "scaffolding_hints": [
-   "回憶三角形內心座標的定義：內角平分線的交點，或是利用邊長加權平均的公式。",
-   "計算 $\\triangle OPQ$ 三邊長度 $OP=p, OQ=q, PQ=\\sqrt{p^2+q^2}$，並寫出內心 $I$ 的座標表達式。",
+   "回憶三角形內心坐標的定義：內角平分線的交點，或是利用邊長加權平均的公式。",
+   "計算 $\\triangle OPQ$ 三邊長度 $OP=p, OQ=q, PQ=\\sqrt{p^2+q^2}$，並寫出內心 $I$ 的坐標表達式。",
    "將內心 $I$ 代入直線方程式 $3x+4y=3p$，化簡後解出 $p$ 與 $q$ 的關係比。"
   ],
-  "quick_solution_strategy": "利用內心座標公式 $I(\\frac{p \\cdot 0 + q \\cdot p + \\sqrt{p^2+q^2} \\cdot 0}{p+q+\\sqrt{p^2+q^2}}, \\dots)$ 代入直線式化簡。"
+  "quick_solution_strategy": "利用內心坐標公式 $I(\\frac{p \\cdot 0 + q \\cdot p + \\sqrt{p^2+q^2} \\cdot 0}{p+q+\\sqrt{p^2+q^2}}, \\dots)$ 代入直線式化簡。"
  },
  "skills": {
   "topic_id": "T-LIN",

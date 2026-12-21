@@ -12,7 +12,7 @@
   "metadata": {
    "primary_topic": "期望值計算",
    "secondary_topics": [
-    "條件機率",
+    "條件概率",
     "隨機變數定義"
    ],
    "required_formulas": [
@@ -26,7 +26,7 @@
    "A": {
     "is_correct": false,
     "error_category": "Calculation",
-    "error_tag": "忽略黃球機率",
+    "error_tag": "忽略黃球概率",
     "student_thought_process": "只計算紅球與白球的期望貢獻，完全遺漏了數量最多的黃球（3 個）對總期望值的影響，導致結果偏小。"
    },
    "B": {
@@ -45,13 +45,13 @@
     "is_correct": false,
     "error_category": "Methodological",
     "error_tag": "直接加總代幣數",
-    "student_thought_process": "未考慮抽到各顏色球的機率，直接將所有可能的代幣數（90+20+10）相加，忽略了這是一個隨機實驗而非必發生事件。"
+    "student_thought_process": "未考慮抽到各顏色球的概率，直接將所有可能的代幣數（90+20+10）相加，忽略了這是一個隨機實驗而非必發生事件。"
    }
   },
   "scaffolding_hints": [
-   "期望值的定義是每個可能結果的值乘以其發生的機率後的總和。",
-   "首先計算抽到紅、黃、白三種顏色球的機率各是多少？",
-   "將每個顏色的代幣數乘以對應的機率，然後將這三個結果相加即可得到答案。"
+   "期望值的定義是每個可能結果的值乘以其發生的概率後的總和。",
+   "首先計算抽到紅、黃、白三種顏色球的概率各是多少？",
+   "將每個顏色的代幣數乘以對應的概率，然後將這三個結果相加即可得到答案。"
   ],
   "quick_solution_strategy": "計算 $P(\\text{紅})\\times90 + P(\\text{黃})\\times20 + P(\\text{白})\\times10$"
  },

@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "機率與整除性",
+   "primary_topic": "概率與整除性",
    "secondary_topics": [
     "一進制表示法",
     "同餘定理"
@@ -33,7 +33,7 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "誤以為分母為除數 7",
-    "student_thought_process": "學生直覺地認為在連續整數中，被 7 整除的機率是 1/7。他們忽略了這裡的數字並非連續整數序列，而是特定結構 $5\\blacklozenge2$ 的限制，導致錯誤套用一般規律。"
+    "student_thought_process": "學生直覺地認為在連續整數中，被 7 整除的概率是 1/7。他們忽略了這裡的數字並非連續整數序列，而是特定結構 $5\\blacklozenge2$ 的限制，導致錯誤套用一般規律。"
    },
    "C": {
     "is_correct": false,

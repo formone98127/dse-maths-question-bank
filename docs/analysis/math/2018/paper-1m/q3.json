@@ -33,7 +33,7 @@
    },
    {
     "step": 2,
-    "what": "確立 $X$ 為幾何分佈，識別成功機率 $p$。",
+    "what": "確立 $X$ 為幾何分佈，識別成功概率 $p$。",
     "marks": 1,
     "common_error": "混淆二項分佈與幾何分佈的定義。",
     "error_category": "Conceptual"
@@ -53,13 +53,13 @@
     "error_category": "Conceptual"
    }
   ],
-  "exam_report_insight": "此題結合正態分佈與幾何分佈，測試學生將連續變數轉化為離散試驗的成功機率，並應用幾何分佈性質的能力，屬典型綜合應用題。",
+  "exam_report_insight": "此題結合正態分佈與幾何分佈，測試學生將連續變數轉化為離散試驗的成功概率，並應用幾何分佈性質的能力，屬典型綜合應用題。",
   "scaffolding_hints": [
    "先畫出正態曲線標註 $\\mu=9, \\sigma=0.125$ 與目標值 $9.16$。",
    "回憶幾何分佈定義：首次成功所需試驗次數，期望為 $1/p$。",
-   "將複雜問題拆解：先求單次成功機率，再套入離散分佈公式。"
+   "將複雜問題拆解：先求單次成功概率，再套入離散分佈公式。"
   ],
-  "quick_solution_strategy": "標準化求 $p \\approx 0.9772$；幾何分佈 $E(X)=1/p$；累加前三項機率。"
+  "quick_solution_strategy": "標準化求 $p \\approx 0.9772$；幾何分佈 $E(X)=1/p$；累加前三項概率。"
  },
  "skills": {
   "topic_id": "T-PROB",

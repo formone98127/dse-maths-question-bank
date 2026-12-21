@@ -13,8 +13,8 @@
    "primary_topic": "泊松分佈",
    "secondary_topics": [
     "變異數性質",
-    "獨立事件機率計算",
-    "條件機率與序列事件"
+    "獨立事件概率計算",
+    "條件概率與序列事件"
    ],
    "required_formulas": [
     "$\\text{Var}(X) = \\lambda$",
@@ -34,7 +34,7 @@
    },
    {
     "step": 2,
-    "what": "計算前兩分鐘內總人數為 3 人的機率（$\\lambda=3.6$）。",
+    "what": "計算前兩分鐘內總人數為 3 人的概率（$\\lambda=3.6$）。",
     "marks": 1,
     "common_error": "忘記將兩分鐘的 $\\lambda$ 相加，仍用單分鐘的 $1.8$。",
     "error_category": "Calculation"
@@ -48,7 +48,7 @@
    },
    {
     "step": 4,
-    "what": "計算第 3 分鐘人數少於 4 人的機率（$1-P(X\\ge4)$）。",
+    "what": "計算第 3 分鐘人數少於 4 人的概率（$1-P(X\\ge4)$）。",
     "marks": 1,
     "common_error": "直接算 $P(X<4)$ 卻忘記補上 $X=0,1,2,3$ 的完整加總。",
     "error_category": "Methodological"
@@ -68,13 +68,13 @@
     "error_category": "Calculation"
    }
   ],
-  "exam_report_insight": "此題測試學生對泊松分佈基本性質的掌握，以及將時間區間合併與分解處理機率的能力，屬典型應用題型。",
+  "exam_report_insight": "此題測試學生對泊松分佈基本性質的掌握，以及將時間區間合併與分解處理概率的能力，屬典型應用題型。",
   "scaffolding_hints": [
    "Hint1: 泊松分佈中，變異數 $\\text{Var}(X)$ 等於平均值 $\\lambda$。",
    "Hint2: 若將多個連續分鐘合併計算，新的平均率為各分鐘之和。",
    "Hint3: 「第二門剛開」代表前兩分鐘條件已滿足，且第三分鐘尚未觸發新條件。"
   ],
-  "quick_solution_strategy": "先寫變異數；再算前兩分鐘總人數=3 的機率；最後乘上第三分鐘<4 人的機率。"
+  "quick_solution_strategy": "先寫變異數；再算前兩分鐘總人數=3 的概率；最後乘上第三分鐘<4 人的概率。"
  },
  "skills": {
   "topic_id": "T-PROB",

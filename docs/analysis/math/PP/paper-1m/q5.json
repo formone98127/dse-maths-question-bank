@@ -26,7 +26,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "聯立兩方程解出交點的 x 座標",
+    "what": "聯立兩方程解出交點的 x 坐標",
     "marks": 2,
     "common_error": "忽略負根或計算指數對數錯誤",
     "error_category": "Calculation"

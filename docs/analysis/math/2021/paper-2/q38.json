@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "平面幾何與座標解析",
+   "primary_topic": "平面幾何與坐標解析",
    "secondary_topics": [
     "相似三角形性質",
     "畢氏定理",
@@ -45,16 +45,16 @@
    "D": {
     "is_correct": false,
     "error_category": "Methodological",
-    "error_tag": "座標設定方向錯誤或計算筆誤",
-    "student_thought_process": "學生在設定座標時，可能將 $B$ 點設為原點但搞錯 $x,y$ 軸的正負方向，或者在計算 $H$ 點坐標後代入畢氏定理時出現簡單的加法/乘法筆誤，導致結果比正確值大 1。"
+    "error_tag": "坐標設定方向錯誤或計算筆誤",
+    "student_thought_process": "學生在設定坐標時，可能將 $B$ 點設為原點但搞錯 $x,y$ 軸的正負方向，或者在計算 $H$ 點坐標後代入畢氏定理時出現簡單的加法/乘法筆誤，導致結果比正確值大 1。"
    }
   },
   "scaffolding_hints": [
-   "提示 1：建立直角座標系，令 $B$ 為原點 $(0,0)$，寫出 $A, C, D$ 及 $E, F, G$ 的坐標。",
+   "提示 1：建立直角坐標系，令 $B$ 為原點 $(0,0)$，寫出 $A, C, D$ 及 $E, F, G$ 的坐標。",
    "提示 2：利用兩點式寫出直線 $AF$ 與 $EG$ 的方程式，並聯立求解交點 $H$ 的精確坐標（保留分數形式以減少誤差）。",
    "提示 3：計算 $D$ 到 $H$ 的距離時，使用畢氏定理，最後再對結果進行四捨五入至最接近的整數。"
   ],
-  "quick_solution_strategy": "設定座標系求交點 $H$ 坐標，再用畢氏定理算 $DH$ 長度並四捨五入。"
+  "quick_solution_strategy": "設定坐標系求交點 $H$ 坐標，再用畢氏定理算 $DH$ 長度並四捨五入。"
  },
  "skills": {
   "topic_id": "T-MEN",

@@ -1069,6 +1069,8 @@ def make_htaccess():
         """# DSE Hub — HTTPS, apex host, static defaults
 DirectoryIndex index.html
 Options -Indexes
+AddDefaultCharset UTF-8
+AddType "application/javascript; charset=utf-8" .js
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -1313,8 +1315,8 @@ def make_hub(catalog, papers, preset=None):
                 "numberOfItems": 3,
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "數學（必修部分）", "url": f"{SITE}/math/"},
-                    {"@type": "ListItem", "position": 2, "name": "數學延伸單元一（M1）", "url": f"{SITE}/m1/"},
-                    {"@type": "ListItem", "position": 3, "name": "數學延伸單元二（M2）", "url": f"{SITE}/m2/"},
+                    {"@type": "ListItem", "position": 2, "name": "數學延伸部分單元一（M1）", "url": f"{SITE}/m1/"},
+                    {"@type": "ListItem", "position": 3, "name": "數學延伸部分單元二（M2）", "url": f"{SITE}/m2/"},
                 ],
             },
             {
@@ -1366,7 +1368,7 @@ def make_hub(catalog, papers, preset=None):
       <button type="button" data-mode="topic" role="tab" aria-selected="false">按課題</button>
     </div>
     <div class="seg unitseg" id="unitSeg" role="group" aria-label="數學單元"{unit_hidden}>
-            <a href="/hub/math/" data-unit="core" class="on">必修 Core</a><a href="/m1/" data-unit="m1">M1</a><a href="/m2/" data-unit="m2">M2</a>
+            <a href="/hub/math/" data-unit="core" class="on">必修 Core</a><a href="/hub/math/?unit=m1" data-unit="m1">M1</a><a href="/hub/math/?unit=m2" data-unit="m2">M2</a>
     </div>
     <div class="topic-search" id="topicSearchWrap" hidden>
       <input type="search" id="topicSearch" placeholder="搜尋課題…" autocomplete="off" enterkeyhint="search" />
@@ -2011,6 +2013,8 @@ function viewHrefFor(r) {
   const p = new URLSearchParams(location.search);
   const sid = p.get("subject");
   if (sid && SID_SUBJECT[sid]) state.subject = sid;
+  const unit = (p.get("unit") || "").toLowerCase();
+  if (PRESET_SUBJECT && (unit === "m1" || unit === "m2")) state.subject = unit;
   const mode = p.get("mode");
   if (mode === "topic" || mode === "year") state.mode = mode;
   const year = p.get("year");
@@ -4352,12 +4356,16 @@ def sanity_check():
         ROOT / "hub/math/index.html": [
             'data-preset-subject="math"',
             'id="unitSeg"',
-            'href="/m1/"',
-            'href="/m2/"',
+            'href="/hub/math/?unit=m1"',
+            'href="/hub/math/?unit=m2"',
             'href="/hub/"',
         ],
         # /math/ 係手維護「三個單元」入口頁（Kin 2026-11-30）
         ROOT / "math/index.html": ["DSE 數學科：三個單元", 'href="/hub/math/"', 'href="/m1/"', 'href="/m2/"'],
+        ROOT / ".htaccess": [
+            "AddDefaultCharset UTF-8",
+            'AddType "application/javascript; charset=utf-8" .js',
+        ],
     }
     for fp, needles in samples.items():
         if not fp.is_file():
@@ -4374,7 +4382,22 @@ def sanity_check():
     math_hub = (ROOT / "hub/math/index.html").read_text(encoding="utf-8")
     if re.search(r'id="unitSeg"[^>]*hidden', math_hub):
         raise SystemExit("hub/math/index.html unitSeg is hidden")
+    unitseg_m = re.search(r'<div[^>]*id="unitSeg"[^>]*>(.*?)</div>', math_hub, re.S)
+    if not unitseg_m:
+        raise SystemExit("hub/math/index.html missing unitSeg block")
+    unitseg_html = unitseg_m.group(1)
+    for req_link in ('href="/hub/math/"', 'href="/hub/math/?unit=m1"', 'href="/hub/math/?unit=m2"'):
+        if req_link not in unitseg_html:
+            raise SystemExit(f"hub/math/index.html unitSeg missing {req_link}")
+    for bad_link in ('href="/m1/"', 'href="/m2/"'):
+        if bad_link in unitseg_html:
+            raise SystemExit(f"hub/math/index.html unitSeg has forbidden link {bad_link}")
     hub = (ROOT / "hub/index.html").read_text(encoding="utf-8")
+    hub_unitseg_m = re.search(r'<div[^>]*id="unitSeg"[^>]*>(.*?)</div>', hub, re.S)
+    if hub_unitseg_m:
+        for bad_link in ('href="/m1/"', 'href="/m2/"'):
+            if bad_link in hub_unitseg_m.group(1):
+                raise SystemExit(f"hub/index.html unitSeg has forbidden link {bad_link}")
     bad_hub = re.findall(r'href="https://hkdse\.exampaper\.cloud#[^"]+"', hub)
     if bad_hub:
         raise SystemExit(f"hub still has bank hash links: {bad_hub[:5]}")
@@ -4517,11 +4540,18 @@ def brand_math_pages():
     print("math brand pages", n)
 
 
+UNIT_SEG_LINKS = (
+    ("/hub/math/", "core", "必修 Core"),
+    ("/hub/math/?unit=m1", "m1", "M1"),
+    ("/hub/math/?unit=m2", "m2", "M2"),
+)
+
+
 def _unit_seg_html(active="core", hidden=False, indent="    "):
     parts = []
-    for href, label in UNIT_LINKS:
-        on = ' class="on"' if href.endswith({"core": "/hub/math/", "m1": "/m1/", "m2": "/m2/"}[active]) else ""
-        parts.append(f'<a href="{href}"{on}>{label}</a>')
+    for href, key, label in UNIT_SEG_LINKS:
+        on = ' class="on"' if key == active else ""
+        parts.append(f'<a href="{href}" data-unit="{key}"{on}>{label}</a>')
     hide = " hidden" if hidden else ""
     return (
         f'{indent}<div class="seg unitseg" id="unitSeg" role="group" aria-label="數學單元"{hide}>\n'

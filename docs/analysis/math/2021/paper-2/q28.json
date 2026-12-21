@@ -27,13 +27,13 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "誤解概率定義",
-    "student_thought_process": "學生可能誤以為下四分位數將數據分為兩半，故機率為 1/2，或混淆了 Q1 與中位數的意義，隨意選了分母較小的選項。"
+    "student_thought_process": "學生可能誤以為下四分位數將數據分為兩半，故概率為 1/2，或混淆了 Q1 與中位數的意義，隨意選了分母較小的選項。"
    },
    "B": {
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "Q1 位置計算錯誤",
-    "student_thought_process": "學生算出 n=24，但可能錯誤地將 Q1 定位在第 5.75 個數據附近，數錯滿足條件的數據個數（例如只數了 6 個），導致機率為 6/24=1/4 或類似錯誤。"
+    "student_thought_process": "學生算出 n=24，但可能錯誤地將 Q1 定位在第 5.75 個數據附近，數錯滿足條件的數據個數（例如只數了 6 個），導致概率為 6/24=1/4 或類似錯誤。"
    },
    "C": {
     "is_correct": false,
@@ -53,7 +53,7 @@
    "下四分位數 $Q_1$ 的位置位於第 $\\frac{n+1}{4}$ 個數據處，請計算該位置對應的具體體重數值。",
    "最後，統計體重大於或等於 $Q_1$ 的工人人數，並用此數字除以總人數 $n$ 即可得到答案。"
   ],
-  "quick_solution_strategy": "算出 n=24，Q1 為第 6.75 個數據 (68)，滿足條件者有 20 人，機率 20/24 = 5/6。"
+  "quick_solution_strategy": "算出 n=24，Q1 為第 6.75 個數據 (68)，滿足條件者有 20 人，概率 20/24 = 5/6。"
  },
  "skills": {
   "topic_id": "T-PROB",

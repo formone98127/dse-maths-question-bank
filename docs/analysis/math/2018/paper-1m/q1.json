@@ -28,7 +28,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "計算互補事件機率 P(A') 與交集 P(A ∩ B)",
+    "what": "計算互補事件概率 P(A') 與交集 P(A ∩ B)",
     "marks": 1,
     "common_error": "忘記計算 P(A') = 1 - P(A) 導致後續錯誤",
     "error_category": "Calculation"
@@ -37,7 +37,7 @@
     "step": 2,
     "what": "利用全概率公式求 P(B)",
     "marks": 1,
-    "common_error": "混淆條件機率與普通機率，直接相加而非加權平均",
+    "common_error": "混淆條件概率與普通概率，直接相加而非加權平均",
     "error_category": "Conceptual"
    },
    {
@@ -51,7 +51,7 @@
     "step": 4,
     "what": "代入貝氏公式求 P(A|B)",
     "marks": 1,
-    "common_error": "分子分母顛倒或忘記除以總機率 P(B)",
+    "common_error": "分子分母顛倒或忘記除以總概率 P(B)",
     "error_category": "Calculation"
    },
    {
@@ -62,11 +62,11 @@
     "error_category": "Methodological"
    }
   ],
-  "exam_report_insight": "此題測試學生對條件機率與貝氏定理的掌握，常見失分點在於混淆全概率公式的加權邏輯。",
+  "exam_report_insight": "此題測試學生對條件概率與貝氏定理的掌握，常見失分點在於混淆全概率公式的加權邏輯。",
   "scaffolding_hints": [
    "先畫文氏圖理解事件關係",
    "回憶全概率公式結構：P(B) = P(B|A)P(A) + P(B|A')P(A')",
-   "貝氏定理核心是將後驗機率轉為前驗機率"
+   "貝氏定理核心是將後驗概率轉為前驗概率"
   ],
   "quick_solution_strategy": "先算 P(A') 與 P(A∩B)，再依序求 P(B)、P(A|B)、P(A∪B)，注意公式應用順序。"
  },

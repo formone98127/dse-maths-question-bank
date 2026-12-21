@@ -26,7 +26,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "列出 n=20 時，得 1 次反面與 3 次反面的機率公式。",
+    "what": "列出 n=20 時，得 1 次反面與 3 次反面的概率公式。",
     "marks": 1,
     "common_error": "忘記組合數符號或指數寫錯，如將 p^1 寫成 p。",
     "error_category": "Methodological"
@@ -40,7 +40,7 @@
    },
    {
     "step": 3,
-    "what": "將 p 值代入 n=k 的模型，計算得 0 次反面的機率。",
+    "what": "將 p 值代入 n=k 的模型，計算得 0 次反面的概率。",
     "marks": 1,
     "common_error": "忘記用 1-P(反面=0) 來表示至少一次反面。",
     "error_category": "Conceptual"

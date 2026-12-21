@@ -51,7 +51,7 @@
     "step": 4,
     "what": "標準化變數，利用標準正態分佈表找出對應的 z 值。",
     "marks": 1,
-    "common_error": "查錯表格或搞錯單側機率對應的 z 值符號。",
+    "common_error": "查錯表格或搞錯單側概率對應的 z 值符號。",
     "error_category": "Reading-Formatting"
    },
    {
@@ -69,11 +69,11 @@
     "error_category": "Methodological"
    }
   ],
-  "exam_report_insight": "此題結合估計與假設檢定概念，考生需熟練運用正態近似處理大樣本比例問題，並能正確查表處理單側機率不等式。",
+  "exam_report_insight": "此題結合估計與假設檢定概念，考生需熟練運用正態近似處理大樣本比例問題，並能正確查表處理單側概率不等式。",
   "scaffolding_hints": [
    "回憶 95% 置信區間對應的臨界值 z 為何？",
    "二項分佈在大 n 時可用何種分佈近似？",
-   "單側機率 0.05 對應的正態分佈臨界值是多少？"
+   "單側概率 0.05 對應的正態分佈臨界值是多少？"
   ],
   "quick_solution_strategy": "先算 \\hat{p}=0.4，用 1.96\\sqrt{\\frac{0.4\\times0.6}{200}} 得區間；第二部分設 P(Z > z_0) < 0.05，取 z_0=1.645，解不等式求 n。"
  },

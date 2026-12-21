@@ -42,14 +42,14 @@
    },
    {
     "step": 3,
-    "what": "利用對稱性合併兩側尾部的機率",
+    "what": "利用對稱性合併兩側尾部的概率",
     "marks": 1,
-    "common_error": "未將兩側尾部機率相加，誤以為是單側",
+    "common_error": "未將兩側尾部概率相加，誤以為是單側",
     "error_category": "Conceptual"
    },
    {
     "step": 4,
-    "what": "查表求對應於總機率的 Z 分數值",
+    "what": "查表求對應於總概率的 Z 分數值",
     "marks": 1,
     "common_error": "查表錯誤或混淆\\Phi^{-1}(0.8665)與\\Phi^{-1}(0.1335)",
     "error_category": "Calculation"
@@ -59,7 +59,7 @@
   "scaffolding_hints": [
    "回顧泊松分佈 E(X)=Var(X)=n\\lambda 的定義",
    "注意中央極限定理要求標準化時除以\\sqrt{n\\lambda}",
-   "利用正態分佈對稱性，將 P(178 \\le \\overline{X} \\le 182)轉為尾部機率之和"
+   "利用正態分佈對稱性，將 P(178 \\le \\overline{X} \\le 182)轉為尾部概率之和"
   ],
   "quick_solution_strategy": "先算一小時\\lambda=180，再標準化邊界值，查表得 Z 值，解不等式求 n。"
  },

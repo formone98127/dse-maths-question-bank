@@ -47,7 +47,7 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "振幅與週期雙重誤判",
-    "student_thought_process": "學生同時犯下兩個錯誤：一是認為 $a$ 應為正（忽略圖像翻轉），二是將週期誤算為整個座標軸長度而非圖像顯示的單一波長。導致選出 $a=2, b=360$ 的錯誤組合。"
+    "student_thought_process": "學生同時犯下兩個錯誤：一是認為 $a$ 應為正（忽略圖像翻轉），二是將週期誤算為整個坐標軸長度而非圖像顯示的單一波長。導致選出 $a=2, b=360$ 的錯誤組合。"
    }
   },
   "scaffolding_hints": [

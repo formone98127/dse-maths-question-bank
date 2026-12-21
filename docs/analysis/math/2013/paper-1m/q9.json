@@ -49,16 +49,16 @@
    },
    {
     "step": 4,
-    "what": "查表求兩個 Z 值之間的機率並相加/相減得出最終答案。",
+    "what": "查表求兩個 Z 值之間的概率並相加/相減得出最終答案。",
     "marks": 1,
-    "common_error": "忘記將兩邊機率相減 (P(Z<z2) - P(Z<z1)) 而直接相加。",
+    "common_error": "忘記將兩邊概率相減 (P(Z<z2) - P(Z<z1)) 而直接相加。",
     "error_category": "Conceptual"
    },
    {
     "step": 5,
     "what": "設定不等式 $P(\\bar{X} > 28500) \\geq 0.985$，轉換為關於 n 的不等式。",
     "marks": 1,
-    "common_error": "混淆「超過」與「低於」的機率關係，導致不等號方向錯誤。",
+    "common_error": "混淆「超過」與「低於」的概率關係，導致不等號方向錯誤。",
     "error_category": "Conceptual"
    },
    {
@@ -73,9 +73,9 @@
   "scaffolding_hints": [
    "Hint1: 回憶正態分佈曲線下面積為 0.9641 時對應的 Z 值大約是多少？",
    "Hint2: 樣本平均數的分佈標準差（Standard Error）公式是什麼？記得有根號 n。",
-   "Hint3: 當機率大於 0.5 時，Z 值應為正；解不等式時注意不等號方向與取整規則。"
+   "Hint3: 當概率大於 0.5 時，Z 值應為正；解不等式時注意不等號方向與取整規則。"
   ],
-  "quick_solution_strategy": "先由 (a) 定出 $\\mu$；(b) 用 CLT 公式算標準誤後查表；(c) 設不等式，將機率轉為 Z 值，解出 n 並向上取整。"
+  "quick_solution_strategy": "先由 (a) 定出 $\\mu$；(b) 用 CLT 公式算標準誤後查表；(c) 設不等式，將概率轉為 Z 值，解出 n 並向上取整。"
  },
  "skills": {
   "topic_id": "T-PROB",

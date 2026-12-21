@@ -26,7 +26,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "聯立兩方程，化簡後解二次方程求交點 x 座標",
+    "what": "聯立兩方程，化簡後解二次方程求交點 x 坐標",
     "marks": 2,
     "common_error": "指數運算錯誤或忘記 e^4 項導致方程組無解。",
     "error_category": "Calculation"

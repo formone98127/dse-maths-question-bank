@@ -67,8 +67,8 @@ def patch_landings():
   <nav class="strand-nav">
     <a href="/math/formulas/">公式同應試技巧</a>
     <a href="/math/calculator/">Casio 計算機程式</a>
-    <a href="/m1/">數學延伸單元一</a>
-    <a href="/m2/">數學延伸單元二</a>
+    <a href="/m1/">數學延伸部分單元一</a>
+    <a href="/m2/">數學延伸部分單元二</a>
     <a href="/resources/">全科溫習資源</a>
   </nav>
 </section>

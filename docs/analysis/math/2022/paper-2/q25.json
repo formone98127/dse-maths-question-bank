@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "極座標與直角座標轉換",
+   "primary_topic": "極坐標與直角坐標轉換",
    "secondary_topics": [
     "順時針旋轉矩陣",
     "三角函數值"
@@ -28,19 +28,19 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "旋轉方向搞反",
-    "student_thought_process": "學生可能忘記順時針旋轉公式，誤用逆時針 $(x,y)\\to(-y,x)$ 或僅調整角度而未考慮座標變號，導致算出 $60^\\circ$。"
+    "student_thought_process": "學生可能忘記順時針旋轉公式，誤用逆時針 $(x,y)\\to(-y,x)$ 或僅調整角度而未考慮坐標變號，導致算出 $60^\\circ$。"
    },
    "B": {
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "角度計算錯誤",
-    "student_thought_process": "學生正確轉換座標至 $(-4, -4\\sqrt{3})$，但在計算反正切時搞錯象限或忘記加上 $180^\\circ$，誤算成 $120^\\circ$。"
+    "student_thought_process": "學生正確轉換坐標至 $(-4, -4\\sqrt{3})$，但在計算反正切時搞錯象限或忘記加上 $180^\\circ$，誤算成 $120^\\circ$。"
    },
    "C": {
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "旋轉角度理解偏差",
-    "student_thought_process": "學生可能將直角座標轉換極座標後，直接加上 $90^\\circ$ 而不考慮旋轉是順時針（應減去 $90^\\circ$），導致結果偏大。"
+    "student_thought_process": "學生可能將直角坐標轉換極坐標後，直接加上 $90^\\circ$ 而不考慮旋轉是順時針（應減去 $90^\\circ$），導致結果偏大。"
    },
    "D": {
     "is_correct": true,

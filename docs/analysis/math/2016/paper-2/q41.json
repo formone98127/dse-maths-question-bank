@@ -34,7 +34,7 @@
     "is_correct": false,
     "error_category": "Reading-Formatting",
     "error_tag": "方程式配方失誤",
-    "student_thought_process": "將圓方程式 $x^2+y^2-8y-14=0$ 配方時，把 $-8y$ 變成 $(y-4)^2$ 後忘記減去常數項 $16$，直接令 $r^2=-14+16=2$。此步驟正確，但後續求中點時，可能誤讀題目或計算圓心座標出錯，將 $y$ 坐標算成 $-2$。"
+    "student_thought_process": "將圓方程式 $x^2+y^2-8y-14=0$ 配方時，把 $-8y$ 變成 $(y-4)^2$ 後忘記減去常數項 $16$，直接令 $r^2=-14+16=2$。此步驟正確，但後續求中點時，可能誤讀題目或計算圓心坐標出錯，將 $y$ 坐標算成 $-2$。"
    },
    "C": {
     "is_correct": true,
@@ -46,7 +46,7 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "忽略垂直關係",
-    "student_thought_process": "直接將直線 $y=2x-6$ 與圓聯立解二元一次方程組，求出兩個交點座標後取平均數。由於計算量大且容易出錯，學生可能因不耐煩而隨意猜測或算錯符號，得到 $4$"
+    "student_thought_process": "直接將直線 $y=2x-6$ 與圓聯立解二元一次方程組，求出兩個交點坐標後取平均數。由於計算量大且容易出錯，學生可能因不耐煩而隨意猜測或算錯符號，得到 $4$"
    }
   },
   "scaffolding_hints": [

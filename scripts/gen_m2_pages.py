@@ -88,7 +88,7 @@ def main():
         items = "".join(rows)
         canonical = f"{SITE_URL}/m2/{year}/paper-1-en/"
         title = f"DSE 數學延伸部分 M2 {year} Paper 1（英文）｜{len(qs)} 題｜DSE Hub"
-        desc = f"HKDSE 數學延伸單元二（M2，代數與微積分）{year} 年 Paper 1 英文卷，共 {len(qs)} 題，逐題可開來做，附課題標籤同深度分析。"
+        desc = f"HKDSE 數學延伸部分單元二（M2，代數與微積分）{year} 年 Paper 1 英文卷，共 {len(qs)} 題，逐題可開來做，附課題標籤同深度分析。"
         head = seo_head(title, desc, canonical)
         ld = ld_json(
             {

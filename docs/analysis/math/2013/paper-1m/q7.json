@@ -28,7 +28,7 @@
     "step": 1,
     "what": "利用 $E(Y)=2.4$ 建立方程解出 $m$",
     "marks": 2,
-    "common_error": "忘記將所有 $y$ 值乘以對應機率再相加",
+    "common_error": "忘記將所有 $y$ 值乘以對應概率再相加",
     "error_category": "Calculation"
    },
    {
@@ -40,7 +40,7 @@
    },
    {
     "step": 3,
-    "what": "計算 $P(A)$ 為上述組合機率之和",
+    "what": "計算 $P(A)$ 為上述組合概率之和",
     "marks": 1,
     "common_error": "未考慮 $X,Y$ 獨立性直接相加而非相乘",
     "error_category": "Conceptual"
@@ -49,14 +49,14 @@
     "step": 4,
     "what": "計算 $P(B)$ 即 $P(X=0)$",
     "marks": 1,
-    "common_error": "誤讀表格將 $X=0$ 機率搞錯",
+    "common_error": "誤讀表格將 $X=0$ 概率搞錯",
     "error_category": "Reading-Formatting"
    }
   ],
   "exam_report_insight": "此題測試學生對離散隨機變數期望值的定義掌握程度，以及能否正確運用獨立事件定義判斷兩事件關係，屬卷一經典綜合題型。",
   "scaffolding_hints": [
-   "提示 1: 期望值是每個結果乘以其機率後的總和。",
-   "提示 2: 獨立變數 $X,Y$ 的聯合機率為各自機率的乘積。",
+   "提示 1: 期望值是每個結果乘以其概率後的總和。",
+   "提示 2: 獨立變數 $X,Y$ 的聯合概率為各自概率的乘積。",
    "提示 3: 判斷獨立需比較 $P(A \\cap B)$ 與 $P(A)P(B)$ 是否相等。"
   ],
   "quick_solution_strategy": "先由期望公式解 $m$；再枚舉滿足 $X+Y\\le2$ 的 $(x,y)$ 對算 $P(A)$；最後比較 $P(A \\cap B)$ 與 $P(A)P(B)$。"

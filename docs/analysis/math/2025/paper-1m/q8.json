@@ -54,9 +54,9 @@
    },
    {
     "step": 5,
-    "what": "解出另一個極值點的 x 座標，並代回原式求 y",
+    "what": "解出另一個極值點的 x 坐標，並代回原式求 y",
     "marks": 1,
-    "common_error": "只寫出 x 座標而忘記計算對應的 y 座標。",
+    "common_error": "只寫出 x 坐標而忘記計算對應的 y 坐標。",
     "error_category": "Methodological"
    }
   ],

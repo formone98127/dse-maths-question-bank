@@ -44,7 +44,7 @@
    "D": {
     "is_correct": false,
     "error_category": "Conceptual",
-    "error_tag": "混淆對稱軸與頂點座標",
+    "error_tag": "混淆對稱軸與頂點坐標",
     "student_thought_process": "學生誤以為對稱軸是水平直線，寫成 y=... 的形式，顯示未理解拋物線對稱軸為垂直於 x 軸的直線。"
    }
   },

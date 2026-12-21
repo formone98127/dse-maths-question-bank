@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "座標幾何變換",
+   "primary_topic": "坐標幾何變換",
    "secondary_topics": [
     "關於 y 軸的反射",
     "繞原點順時針旋轉 90 度"
@@ -39,19 +39,19 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "旋轉後坐標順序混亂",
-    "student_thought_process": "知道要換 x,y，但混淆了順時針與逆時針的座標互換規則，錯誤地將 y 值直接當做 x 值且符號未調整。"
+    "student_thought_process": "知道要換 x,y，但混淆了順時針與逆時針的坐標互換規則，錯誤地將 y 值直接當做 x 值且符號未調整。"
    },
    "D": {
     "is_correct": false,
     "error_category": "Reading-Formatting",
     "error_tag": "忽略反射步驟",
-    "student_thought_process": "完全跳過反射步驟，直接對 P(7,-5) 進行順時針旋轉，導致 x 坐標變成 -(-5)=5，但此處選 D 代表學生可能算出 R 的 y 坐標或是單純記錯原座標。"
+    "student_thought_process": "完全跳過反射步驟，直接對 P(7,-5) 進行順時針旋轉，導致 x 坐標變成 -(-5)=5，但此處選 D 代表學生可能算出 R 的 y 坐標或是單純記錯原坐標。"
    }
   },
   "scaffolding_hints": [
    "首先，請寫下點 P(7, -5) 關於 y 軸反射後的坐標 Q 是甚麼？",
-   "回憶一下，在平面直角座標系中，順時針旋轉 90 度，點 (x, y) 會變成什麼新的座標 (x', y')？",
-   "將上一步得到的 Q 點座標代入旋轉公式，計算出 R 點的 x 坐標即可。"
+   "回憶一下，在平面直角坐標系中，順時針旋轉 90 度，點 (x, y) 會變成什麼新的坐標 (x', y')？",
+   "將上一步得到的 Q 點坐標代入旋轉公式，計算出 R 點的 x 坐標即可。"
   ],
   "quick_solution_strategy": "先反射得 Q(-7,-5)，再順時針轉 90 度變為 (y, -x) 即 (-5, 7)，故 x 為 -5。"
  },

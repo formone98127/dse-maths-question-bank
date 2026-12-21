@@ -36,7 +36,7 @@
     "step": 2,
     "what": "由 B 向上平移 t 單位，寫出 C 的坐標。",
     "marks": 1,
-    "common_error": "忘記只變 y 座標，誤將 x 也改變。",
+    "common_error": "忘記只變 y 坐標，誤將 x 也改變。",
     "error_category": "Reading-Formatting"
    },
    {
@@ -50,7 +50,7 @@
   "exam_report_insight": "考生常誤解共線條件，將「斜率相同」混淆為「距離相等」，需強調向量或斜率定義。",
   "scaffolding_hints": [
    "順時針轉 90：(x,y)→(y,-x)",
-   "向上平移只改 y 座標",
+   "向上平移只改 y 坐標",
    "共線⇒斜率相同或向量成比例"
   ],
   "quick_solution_strategy": "先寫 B(y,-x)，再設 C(y, -x+t)，用 A,O,C 斜率相等列式解 t。"

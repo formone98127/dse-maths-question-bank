@@ -69,7 +69,7 @@
     "step": 6,
     "what": "利用底高比或相似性質求 ΔGHR:ΔIPQ 面積比。",
     "marks": 2,
-    "common_error": "誤算座標導致面積公式代入錯誤，忽略共線縮放。",
+    "common_error": "誤算坐標導致面積公式代入錯誤，忽略共線縮放。",
     "error_category": "Calculation"
    }
   ],

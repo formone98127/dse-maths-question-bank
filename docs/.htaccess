@@ -1,6 +1,8 @@
 # DSE Hub — HTTPS, apex host, static defaults
 DirectoryIndex index.html
 Options -Indexes
+AddDefaultCharset UTF-8
+AddType "application/javascript; charset=utf-8" .js
 
 <IfModule mod_rewrite.c>
   RewriteEngine On

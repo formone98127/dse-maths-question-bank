@@ -34,7 +34,7 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "頂點位置計算錯誤",
-    "student_thought_process": "學生算出頂點 x 座標正確，但將 y 座標代入時忽略 a 的負號影響，導致頂點偏高。"
+    "student_thought_process": "學生算出頂點 x 坐標正確，但將 y 坐標代入時忽略 a 的負號影響，導致頂點偏高。"
    },
    "C": {
     "is_correct": false,

@@ -38,7 +38,7 @@
    "C": {
     "is_correct": false,
     "error_category": "Conceptual",
-    "error_tag": "忽略圓心座標的正負號影響",
+    "error_tag": "忽略圓心坐標的正負號影響",
     "student_thought_process": "學生正確算出距離平方為 16，但未能將圓半徑 $r^2 = 8-k$ 與距離平方等式聯立時，正確處理 $k$ 的符號，誤以為 $k=8$"
    },
    "D": {

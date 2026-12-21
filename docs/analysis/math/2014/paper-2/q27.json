@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "機率基礎",
+   "primary_topic": "概率基礎",
    "secondary_topics": [
     "分數化簡",
     "一次方程式"
@@ -48,11 +48,11 @@
    }
   },
   "scaffolding_hints": [
-   "回想機率的基本定義：有利結果除以總可能結果。",
+   "回想概率的基本定義：有利結果除以總可能結果。",
    "本題中有利結果是黃球數量 m，總結果是黃球與黑球之和 (m+20)。",
    "建立方程式後，請檢查分數是否已化簡至最簡形式以匹配題目給出的 1/m"
   ],
-  "quick_solution_strategy": "列出機率公式 m/(m+20) = 1/m，交叉相乘解一元一次方程式即可。"
+  "quick_solution_strategy": "列出概率公式 m/(m+20) = 1/m，交叉相乘解一元一次方程式即可。"
  },
  "skills": {
   "topic_id": "T-PROB",

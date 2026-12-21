@@ -35,16 +35,16 @@
    },
    {
     "step": 2,
-    "what": "列出已知機率：P(F)=0.04, P(F|A)=0.02, P(G|B)=2/3。",
+    "what": "列出已知概率：P(F)=0.04, P(F|A)=0.02, P(G|B)=2/3。",
     "marks": 1,
-    "common_error": "誤讀題目將「正常」與「故障」機率混淆。",
+    "common_error": "誤讀題目將「正常」與「故障」概率混淆。",
     "error_category": "Reading-Formatting"
    },
    {
     "step": 3,
     "what": "利用全概率公式求 P(A) 與 P(B)。",
     "marks": 1,
-    "common_error": "忘記將故障與正常兩部分機率相加。",
+    "common_error": "忘記將故障與正常兩部分概率相加。",
     "error_category": "Methodological"
    },
    {
@@ -58,7 +58,7 @@
     "step": 5,
     "what": "計算 (b)：P(A) = P(F|A)P(A) + P(G|A)P(A)。",
     "marks": 1,
-    "common_error": "未將 A 線故障與正常機率合併。",
+    "common_error": "未將 A 線故障與正常概率合併。",
     "error_category": "Calculation"
    },
    {
@@ -73,7 +73,7 @@
   "scaffolding_hints": [
    "先畫樹狀圖或文氏圖釐清事件關係。",
    "注意題目給出的是「正常產品中 B 線佔比」而非「B 線產品正常率」。",
-   "全概率公式是連接總機率與條件機率的橋樑。"
+   "全概率公式是連接總概率與條件概率的橋樑。"
   ],
   "quick_solution_strategy": "先求 P(B)，再乘 P(G|B) 得 (a)；用 1-P(B) 得 (b)；(c) 即題目已給之 P(G|B)。"
  },

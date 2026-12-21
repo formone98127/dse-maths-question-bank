@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "機率",
+   "primary_topic": "概率",
    "secondary_topics": [
     "奇偶性分析",
     "組合計數"
@@ -33,7 +33,7 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "分數化簡錯誤",
-    "student_thought_process": "計算出有利事件 12 與總事件 49，但誤將分母當作 7 或混淆機率公式，得出 12/7 後約分錯誤。"
+    "student_thought_process": "計算出有利事件 12 與總事件 49，但誤將分母當作 7 或混淆概率公式，得出 12/7 後約分錯誤。"
    },
    "C": {
     "is_correct": false,

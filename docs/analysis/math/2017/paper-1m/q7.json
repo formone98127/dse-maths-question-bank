@@ -43,7 +43,7 @@
     "step": 3,
     "what": "設切點坐標為 (x_0, y_0) 並代入原函數",
     "marks": 1,
-    "common_error": "混淆切點與已知點 (9,0) 的座標角色",
+    "common_error": "混淆切點與已知點 (9,0) 的坐標角色",
     "error_category": "Reading-Formatting"
    },
    {

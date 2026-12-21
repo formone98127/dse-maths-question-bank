@@ -49,7 +49,7 @@
     "step": 4,
     "what": "查表取得 t 臨界值 (df=9, α=0.03)",
     "marks": 1,
-    "common_error": "單尾與雙尾機率混淆導致 t 值錯誤",
+    "common_error": "單尾與雙尾概率混淆導致 t 值錯誤",
     "error_category": "Reading-Formatting"
    },
    {

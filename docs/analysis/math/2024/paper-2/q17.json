@@ -34,7 +34,7 @@
    "B": {
     "is_correct": false,
     "error_category": "Methodological",
-    "error_tag": "錯誤設定座標或比例",
+    "error_tag": "錯誤設定坐標或比例",
     "student_thought_process": "設正方形邊長為 4，但將 $AE:ED=3:1$ 誤解為 $E$ 在 $CD$ 上，導致後續相似比計算全錯。"
    },
    "C": {
@@ -52,7 +52,7 @@
   },
   "scaffolding_hints": [
    "利用平行線 $EF // AM$ 與正方形性質，推導出 $\\Delta BMH$ 與其他相關三角形的相似關係。",
-   "設正方形邊長為 $4x$，將所有點座標化或長度比例化，找出 $G, H$ 的位置比例。",
+   "設正方形邊長為 $4x$，將所有點坐標化或長度比例化，找出 $G, H$ 的位置比例。",
    "梯形 $AEGH$ 面積可視為大梯形 $ABGE$ 減去 $\\Delta ABH$，或直接利用相似比求高與底後代入公式。"
   ],
   "quick_solution_strategy": "設邊長 4，由平行得相似比，求 $AH:HM$ 與 $EG$，再算梯形面積。"

@@ -34,7 +34,7 @@
    },
    {
     "step": 2,
-    "what": "利用配方法將 f(x) 轉為頂點式求 Q 座標",
+    "what": "利用配方法將 f(x) 轉為頂點式求 Q 坐標",
     "marks": 1,
     "common_error": "配方計算錯誤或忘記除以 a",
     "error_category": "Calculation"
@@ -43,7 +43,7 @@
     "step": 3,
     "what": "由 f(x) 構造 g(x)=27-f(x) 並求頂點 R",
     "marks": 1,
-    "common_error": "忽略負號影響頂點位置或 y 座標計算錯",
+    "common_error": "忽略負號影響頂點位置或 y 坐標計算錯",
     "error_category": "Calculation"
    },
    {

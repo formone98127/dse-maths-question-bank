@@ -80,8 +80,8 @@ HERO = """<body class="subj-page">
     <nav class="strand-nav" aria-label="數學各單元">
       <a href="/math/">數學總覽</a>
       <a href="/math/core/">必修單元</a>
-      <a href="/math/m1/">延伸單元一</a>
-      <a href="/math/m2/">延伸單元二</a>
+      <a href="/math/m1/">延伸部分單元一</a>
+      <a href="/math/m2/">延伸部分單元二</a>
     </nav>
   </div>
 </header>
@@ -149,20 +149,20 @@ def unit_nav(active: str) -> str:
 def build_math_index() -> str:
     url = BASE + "/math/"
     title = "2026/2027 DSE 數學溫習筆記｜By-Topic 課題公式、圖解及陷阱拆解｜DSE Hub"
-    desc = "免費按課題溫習 DSE 數學必修、延伸單元一（M1）同延伸單元二（M2）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
+    desc = "免費按課題溫習 DSE 數學必修、延伸部分單元一（M1）同延伸部分單元二（M2）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
     core_years = year_dirs(DOCS / "hub" / "math")
     m1_years = year_dirs(DOCS / "m1")
     m2_years = year_dirs(DOCS / "m2")
     units = [
         ("/math/core/", "數學必修單元（Core）", "Paper 1 同 Paper 2，%d 個年度，另設樣本試卷同練習卷。" % len([y for y in core_years if y.isdigit()])),
-        ("/math/m1/", "數學延伸單元一（M1）", "微積分與統計，%d 個年度。" % len(m1_years)),
-        ("/math/m2/", "數學延伸單元二（M2）", "代數與微積分，%d 個年度。" % len(m2_years)),
+        ("/math/m1/", "數學延伸部分單元一（M1）", "微積分與統計，%d 個年度。" % len(m1_years)),
+        ("/math/m2/", "數學延伸部分單元二（M2）", "代數與微積分，%d 個年度。" % len(m2_years)),
     ]
     body = HERO.format(
         crumbs='<span>DSE 數學</span>',
         unitnav=unit_nav("core"),
         h1="DSE 數學科：三個單元",
-        tagline="必修單元（Core）、延伸單元一（M1）、延伸單元二（M2）各自有獨立試卷同題目庫。先揀你要溫嘅單元。",
+        tagline="必修單元（Core）、延伸部分單元一（M1）、延伸部分單元二（M2）各自有獨立試卷同題目庫。先揀你要溫嘅單元。",
     )
     body += '<section class="res-sec">\n  <h2>揀單元</h2>\n  <div class="unit-grid">\n'
     for u, n, d in units:
@@ -170,8 +170,8 @@ def build_math_index() -> str:
     body += "  </div>\n</section>\n"
     body += (
         '<section class="res-sec">\n  <h2>單元關係</h2>\n'
-        "<p>必修部分係所有考生的基礎；延伸單元一以微積分同統計為主，延伸單元二以代數同微積分為主。"
-        "考生只可以報考其中一個延伸單元，而且必須同時報考必修部分。所以三個單元分開收錄，各自有逐年試題頁。</p>\n"
+        "<p>必修部分係所有考生的基礎；延伸部分單元一以微積分同統計為主，延伸部分單元二以代數同微積分為主。"
+        "考生只可以報考其中一個延伸部分單元，而且必須同時報考必修部分。所以三個單元分開收錄，各自有逐年試題頁。</p>\n"
         "</section>\n"
     )
     body += FOOT
@@ -213,8 +213,8 @@ def build_core() -> str:
     body += (
         '<section class="res-sec" aria-label="相關資源">\n  <h2>相關</h2>\n  <ul>\n'
         '    <li><a href="/hub/math/formulas/">必修公式表</a></li>\n'
-        '    <li><a href="/math/m1/">數學延伸單元一（M1）</a></li>\n'
-        '    <li><a href="/math/m2/">數學延伸單元二（M2）</a></li>\n'
+        '    <li><a href="/math/m1/">數學延伸部分單元一（M1）</a></li>\n'
+        '    <li><a href="/math/m2/">數學延伸部分單元二（M2）</a></li>\n'
         '    <li><a href="/topics/">全部課題索引</a></li>\n'
         "  </ul>\n</section>\n"
     )
@@ -231,29 +231,29 @@ def build_unit(unit: str) -> str:
     if unit == "m1":
         url = BASE + "/math/m1/"
         title = "2026/2027 DSE 數學 M1 溫習筆記｜微積分與統計公式、圖解及陷阱拆解｜DSE Hub"
-        desc = "免費按課題溫習 DSE 數學延伸單元一（微積分與統計）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
-        h1 = "DSE 數學延伸單元一（M1）歷屆試題"
+        desc = "免費按課題溫習 DSE 數學延伸部分單元一（微積分與統計）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
+        h1 = "DSE 數學延伸部分單元一（M1）歷屆試題"
         tagline = "單元一考微積分同統計。以下逐年入題目庫，逐題連評卷參考。"
         src = DOCS / "m1"
         extra = '<li><a href="/m1/formulas/">單元一公式溫習表</a></li>\n    <li><a href="/m1/notes/">單元一課題筆記</a></li>\n'
         scope = (
-            "<p>單元一以微積分（極限、導數、積分）同統計（概率分布、二項及常態分布、置信區間）為主，"
-            "全部屬傳統長題。考生必須同時報考必修部分，並且只可以選一個延伸單元。</p>\n"
+            "<p>單元一以微積分（極限、導數、積分）同統計（概率分佈、二項及正態分佈、置信區間）為主，"
+            "全部屬傳統長題。考生必須同時報考必修部分，並且只可以選一個延伸部分單元。</p>\n"
         )
     else:
         url = BASE + "/math/m2/"
         title = "2026/2027 DSE 數學 M2 溫習筆記｜代數與微積分公式、圖解及陷阱拆解｜DSE Hub"
-        desc = "免費按課題溫習 DSE 數學延伸單元二（代數與微積分）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
-        h1 = "DSE 數學延伸單元二（M2）歷屆試題"
+        desc = "免費按課題溫習 DSE 數學延伸部分單元二（代數與微積分）：中英術語對照、視覺圖解、公式重點同常錯分析，對準 2026/2027 考試範圍。"
+        h1 = "DSE 數學延伸部分單元二（M2）歷屆試題"
         tagline = "單元二考代數同微積分。以下逐年入題目庫，逐題連評卷參考。"
         src = DOCS / "m2"
         extra = '<li><a href="/m2/formulas/">單元二公式溫習表</a></li>\n    <li><a href="/m2/notes/">單元二課題筆記</a></li>\n'
         scope = (
             "<p>單元二以矩陣、向量、三角學、代數方程同微積分為主，計法較重推導同嚴謹表達。"
-            "考生必須同時報考必修部分，並且只可以選一個延伸單元。</p>\n"
+            "考生必須同時報考必修部分，並且只可以選一個延伸部分單元。</p>\n"
         )
     years = year_dirs(src)
-    unit_label = "延伸單元一（M1）" if unit == "m1" else "延伸單元二（M2）"
+    unit_label = "延伸部分單元一（M1）" if unit == "m1" else "延伸部分單元二（M2）"
     body = HERO.format(
         crumbs='<a href="/math/">DSE 數學</a> <span aria-hidden="true">／</span> <span>%s</span>' % unit_label,
         unitnav=unit_nav(unit),
@@ -267,10 +267,10 @@ def build_unit(unit: str) -> str:
     body += '<section class="res-sec">\n  <h2>考核範圍</h2>\n  ' + scope + "</section>\n"
     body += '<section class="res-sec" aria-label="相關資源">\n  <h2>相關</h2>\n  <ul>\n    ' + extra + (
         '<li><a href="/math/core/">數學必修單元（Core）</a></li>\n'
-        '    <li><a href="/math/%s/">數學%s</a></li>\n' % (("m2", "延伸單元二（M2）") if unit == "m1" else ("m1", "延伸單元一（M1）"))
+        '    <li><a href="/math/%s/">數學%s</a></li>\n' % (("m2", "延伸部分單元二（M2）") if unit == "m1" else ("m1", "延伸部分單元一（M1）"))
     ) + "  </ul>\n</section>\n"
     body += FOOT
-    name = "DSE 數學延伸單元一" if unit == "m1" else "DSE 數學延伸單元二"
+    name = "DSE 數學延伸部分單元一" if unit == "m1" else "DSE 數學延伸部分單元二"
     crumbs_ld = [
         ("DSE Hub", BASE + "/hub/"),
         ("DSE 數學", BASE + "/math/"),

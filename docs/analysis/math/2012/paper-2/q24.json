@@ -45,7 +45,7 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "誤解點集形狀",
-    "student_thought_process": "學生可能認為滿足條件的點只有有限個（例如只考慮整數座標），進而將這些離散點錯誤地連結成三角形，或是完全無法想像連續軌跡的概念。"
+    "student_thought_process": "學生可能認為滿足條件的點只有有限個（例如只考慮整數坐標），進而將這些離散點錯誤地連結成三角形，或是完全無法想像連續軌跡的概念。"
    }
   },
   "scaffolding_hints": [

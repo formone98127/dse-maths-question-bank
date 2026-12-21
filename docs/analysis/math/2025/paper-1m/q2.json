@@ -26,14 +26,14 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "利用 y=0 的機率公式建立方程，解出 n 與 p 的關係",
+    "what": "利用 y=0 的概率公式建立方程，解出 n 與 p 的關係",
     "marks": 1,
     "common_error": "忘記二項係數或混淆 (1-p) 的指數",
     "error_category": "Methodological"
    },
    {
     "step": 2,
-    "what": "代入已知機率值解出 n 的具體數值",
+    "what": "代入已知概率值解出 n 的具體數值",
     "marks": 1,
     "common_error": "計算錯誤導致 n 非整數或負數",
     "error_category": "Calculation"

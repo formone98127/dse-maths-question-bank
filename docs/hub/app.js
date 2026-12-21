@@ -161,7 +161,7 @@ function sidToSubject(sid) {
 
 function paperNo(paper) {
   const raw = String(paper || "").trim();
-  const m1 = raw.match(/^M(\d+)$/i);        /* "M1" → "1M"（延伸單元） */
+  const m1 = raw.match(/^M(\d+)$/i);        /* "M1" → "1M"（延伸部分單元） */
   if (m1) return "1M";
   if (/^Paper\s*1M$/i.test(raw)) return "1M";
   const m = raw.match(/(\d+[A-Za-z]?)/);
@@ -858,7 +858,7 @@ modeSeg.addEventListener("click", (e) => {
 });
 
 /* ===== 數學三掣：必修 Core／M1／M2（2026-11-27 Kin 指定）=====
-   掣本身係真連結（/hub/math/、/m1/、/m2/），冇 JS 都跳得；JS 只負責未揀數學時收埋。 */
+   掣本身係真連結（/hub/math/、/hub/math/?unit=m1、/hub/math/?unit=m2），冇 JS 都跳得；JS 只負責未揀數學時收埋。 */
 const unitSeg = $("unitSeg");
 
 const UNIT_IDS = ["math", "m1", "m2"];
@@ -877,6 +877,8 @@ function syncUnitSeg() {
   const p = new URLSearchParams(location.search);
   const sid = p.get("subject");
   if (sid && SID_SUBJECT[sid]) state.subject = sid;
+  const unit = (p.get("unit") || "").toLowerCase();
+  if (PRESET_SUBJECT && (unit === "m1" || unit === "m2")) state.subject = unit;
   const mode = p.get("mode");
   if (mode === "topic" || mode === "year") state.mode = mode;
   const year = p.get("year");

@@ -27,7 +27,7 @@
     "is_correct": false,
     "error_category": "Calculation",
     "error_tag": "圓心坐標計算錯誤",
-    "student_thought_process": "將 $-6x$ 配對時，誤認為圓心橫座標是 $+3$ 或符號搞反，導致圓心 $(3, -c/2)$ 算錯，進而距離公式代入出錯。"
+    "student_thought_process": "將 $-6x$ 配對時，誤認為圓心橫坐標是 $+3$ 或符號搞反，導致圓心 $(3, -c/2)$ 算錯，進而距離公式代入出錯。"
    },
    "B": {
     "is_correct": false,

@@ -27,14 +27,14 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "標準化變數並查表求單名選手超過 12.1 秒之機率 p",
+    "what": "標準化變數並查表求單名選手超過 12.1 秒之概率 p",
     "marks": 2,
-    "common_error": "Z 分數計算錯誤或查表時混淆左尾右尾機率",
+    "common_error": "Z 分數計算錯誤或查表時混淆左尾右尾概率",
     "error_category": "Calculation"
    },
    {
     "step": 2,
-    "what": "設定二項分佈參數 n=8, p(步驟 1), 計算至少 6 人之機率",
+    "what": "設定二項分佈參數 n=8, p(步驟 1), 計算至少 6 人之概率",
     "marks": 3,
     "common_error": "忘記加上 r=6 與 r=7,r=8 三種情況之總和",
     "error_category": "Methodological"
@@ -50,31 +50,31 @@
     "step": 4,
     "what": "計算 Peter 為第 3 名時，前 2 人快於他且後 5 人任意",
     "marks": 2,
-    "common_error": "忽略前 2 人必須小於 12.1 秒之條件機率限制",
+    "common_error": "忽略前 2 人必須小於 12.1 秒之條件概率限制",
     "error_category": "Conceptual"
    },
    {
     "step": 5,
-    "what": "計算第 3 名總數 (6 組) 並求 Peter 為特定第 3 名機率",
+    "what": "計算第 3 名總數 (6 組) 並求 Peter 為特定第 3 名概率",
     "marks": 2,
     "common_error": "分母應為所有可能成為第 3 名之選手總數而非 48",
     "error_category": "Reading-Formatting"
    },
    {
     "step": 6,
-    "what": "整合 (d) 部分邏輯，確認進級與淘汰條件之機率計算",
+    "what": "整合 (d) 部分邏輯，確認進級與淘汰條件之概率計算",
     "marks": 2,
     "common_error": "題目截斷導致無法完整計算 (d)(ii)，僅能處理前幾小問",
     "error_category": "Reading-Formatting"
    }
   ],
-  "exam_report_insight": "此題結合正態分佈與二項分佈應用，考驗學生將連續變數轉化為離散事件機率之能力，屬中四至中五階段常考綜合題型。",
+  "exam_report_insight": "此題結合正態分佈與二項分佈應用，考驗學生將連續變數轉化為離散事件概率之能力，屬中四至中五階段常考綜合題型。",
   "scaffolding_hints": [
    "先畫出正態分佈曲線標記 12.1 位置，確認需算右尾面積。",
-   "二項分佈公式中 n=8, p 為步驟 1 求得之機率，注意 r 可取 6,7,8。",
-   "第 k 名問題關鍵在於比較大小關係，非單純時間排序，需考慮條件機率。"
+   "二項分佈公式中 n=8, p 為步驟 1 求得之概率，注意 r 可取 6,7,8。",
+   "第 k 名問題關鍵在於比較大小關係，非單純時間排序，需考慮條件概率。"
   ],
-  "quick_solution_strategy": "先算單人機率 p，再用二項公式求 (b)；(c) 用排列數除以總可能排列數；注意題目截斷影響 (d)。"
+  "quick_solution_strategy": "先算單人概率 p，再用二項公式求 (b)；(c) 用排列數除以總可能排列數；注意題目截斷影響 (d)。"
  },
  "skills": {
   "topic_id": "T-EQN",

@@ -27,7 +27,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "求 $L_1$ 斜率及 $y$ 軸截距點 $B$ 座標",
+    "what": "求 $L_1$ 斜率及 $y$ 軸截距點 $B$ 坐標",
     "marks": 2,
     "common_error": "計算斜率時符號錯誤，或混淆 $y$ 軸截距定義。",
     "error_category": "Calculation"
@@ -41,7 +41,7 @@
    },
    {
     "step": 3,
-    "what": "聯立 $L_1$ 與 $L_2$ 方程解出交點 $A$ 座標",
+    "what": "聯立 $L_1$ 與 $L_2$ 方程解出交點 $A$ 坐標",
     "marks": 1,
     "common_error": "代入消元法計算錯誤，或解錯二元一次方程組。",
     "error_category": "Calculation"
@@ -55,7 +55,7 @@
    },
    {
     "step": 5,
-    "what": "利用 $A$、$B$ 中點座標及 $AB$ 斜率寫出 $\\Gamma$ 方程",
+    "what": "利用 $A$、$B$ 中點坐標及 $AB$ 斜率寫出 $\\Gamma$ 方程",
     "marks": 1,
     "common_error": "中點公式計算錯誤，或垂直平分線斜率取反失敗。",
     "error_category": "Calculation"

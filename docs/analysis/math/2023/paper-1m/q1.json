@@ -30,7 +30,7 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "利用總機率為 1 求 k",
+    "what": "利用總概率為 1 求 k",
     "marks": 2,
     "common_error": "忘記將所有概率相加等於 1，或計算錯誤",
     "error_category": "Reading-Formatting"

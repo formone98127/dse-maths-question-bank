@@ -16,7 +16,7 @@
     "頂點式方程式"
    ],
    "required_formulas": [
-    "y = a(x-h)^2 + k (其中 h, k 為頂點座標，a 決定開口方向)"
+    "y = a(x-h)^2 + k (其中 h, k 為頂點坐標，a 決定開口方向)"
    ],
    "bloom_taxonomy_level": "理解",
    "estimated_time_seconds": 45
@@ -32,7 +32,7 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "誤判 q 的符號",
-    "student_thought_process": "學生正確判斷圖形向下延伸故 p>0，但錯誤地將頂點 y 座標視為負數，忽略頂點其實在 x 軸上方。"
+    "student_thought_process": "學生正確判斷圖形向下延伸故 p>0，但錯誤地將頂點 y 坐標視為負數，忽略頂點其實在 x 軸上方。"
    },
    "C": {
     "is_correct": true,
@@ -44,12 +44,12 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "誤判 q 的符號",
-    "student_thought_process": "學生正確判斷 p>0，但完全誤解頂點 y 座標為負值，未觀察到頂點位於 x 軸上方。"
+    "student_thought_process": "學生正確判斷 p>0，但完全誤解頂點 y 坐標為負值，未觀察到頂點位於 x 軸上方。"
    }
   },
   "scaffolding_hints": [
    "二次函數 $y=(px+5)^2+q$ 的圖形頂點坐標為何？",
-   "比較圖中頂點的 y 座標與 x 軸的位置關係，判斷 q 的正負。",
+   "比較圖中頂點的 y 坐標與 x 軸的位置關係，判斷 q 的正負。",
    "將方程式展開或代入特殊點驗證 p 的符號是否合理。"
   ],
   "quick_solution_strategy": "由頂點 $( -5/p, q )$ 知 $q>0$；圖形向下延伸故 $p>0$"

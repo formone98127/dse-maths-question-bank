@@ -41,16 +41,16 @@
    },
    {
     "step": 3,
-    "what": "利用內分點公式計算 M 的 x 座標 (以 k 表示)",
+    "what": "利用內分點公式計算 M 的 x 坐標 (以 k 表示)",
     "marks": 1,
     "common_error": "內分點公式順序搞反，應是靠近 A 還是 B 弄錯",
     "error_category": "Methodological"
    },
    {
     "step": 4,
-    "what": "利用內分點公式計算 M 的 y 座標 (以 k 表示)",
+    "what": "利用內分點公式計算 M 的 y 坐標 (以 k 表示)",
     "marks": 1,
-    "common_error": "代入數值時抄錯 A 或 B 的 y 座標",
+    "common_error": "代入數值時抄錯 A 或 B 的 y 坐標",
     "error_category": "Calculation"
    }
   ],

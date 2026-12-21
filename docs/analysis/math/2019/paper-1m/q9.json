@@ -12,9 +12,9 @@
   "metadata": {
    "primary_topic": "泊松分佈與正態分佈",
    "secondary_topics": [
-    "條件機率",
+    "條件概率",
     "獨立事件",
-    "全機率公式"
+    "全概率公式"
    ],
    "required_formulas": [
     "$P(X=k) = \\frac{e^{-\\lambda}\\lambda^k}{k!}$",
@@ -27,14 +27,14 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "計算正態分佈下得分超過70分的機率 p。",
+    "what": "計算正態分佈下得分超過70分的概率 p。",
     "marks": 1,
     "common_error": "未標準化 Z 值或查表錯誤導致 p 值算錯。",
     "error_category": "Calculation"
    },
    {
     "step": 2,
-    "what": "計算泊松分佈下勝場數 k=0 至 5 的機率總和。",
+    "what": "計算泊松分佈下勝場數 k=0 至 5 的概率總和。",
     "marks": 1,
     "common_error": "忘記 e^{-3} 或階乘計算錯誤導致總和不等於 1。",
     "error_category": "Calculation"
@@ -43,17 +43,17 @@
     "step": 3,
     "what": "定義事件 B 為獲獎（勝場且得分>70），計算 P(B)。",
     "marks": 1,
-    "common_error": "誤以為每場獲獎機率固定，未考慮勝場數變化。",
+    "common_error": "誤以為每場獲獎概率固定，未考慮勝場數變化。",
     "error_category": "Conceptual"
    }
   ],
-  "exam_report_insight": "此題結合離散與連續變量，考評報告常強調學生需釐清「條件獨立性」，即獲獎機率取決於該季實際勝場數而非固定值。",
+  "exam_report_insight": "此題結合離散與連續變量，考評報告常強調學生需釐清「條件獨立性」，即獲獎概率取決於該季實際勝場數而非固定值。",
   "scaffolding_hints": [
-   "先算單場獲獎機率 p = P(得分>70)。",
+   "先算單場獲獎概率 p = P(得分>70)。",
    "若勝 k 場，獲獎次數 X~B(k, p)，注意 k<6 時需分段討論。",
-   "第 (iii) 問需用全機率公式：P(Bonus|Wins<6) = Σ P(Bonus|k)P(k|Wins<6)。"
+   "第 (iii) 問需用全概率公式：P(Bonus|Wins<6) = Σ P(Bonus|k)P(k|Wins<6)。"
   ],
-  "quick_solution_strategy": "先求單場獲獎率 p，再依勝場數 k=0..5 分別計算條件機率並加權平均。"
+  "quick_solution_strategy": "先求單場獲獎率 p，再依勝場數 k=0..5 分別計算條件概率並加權平均。"
  },
  "skills": {
   "topic_id": "T-EQN",

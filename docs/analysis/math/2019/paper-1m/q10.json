@@ -48,7 +48,7 @@
    },
    {
     "step": 4,
-    "what": "定義成功機率 p 並設定負二項分佈條件",
+    "what": "定義成功概率 p 並設定負二項分佈條件",
     "marks": 1,
     "common_error": "混淆二項與負二項公式結構",
     "error_category": "Conceptual"
@@ -67,7 +67,7 @@
    "Hint2: 置信區間寬度公式為 $2 \\times z \\times \\frac{\\sigma}{\\sqrt{n}}$。",
    "Hint3: 「超過 6 家」意味著失敗次數（非普通家庭）少於 4 次。"
   ],
-  "quick_solution_strategy": "先算樣本平均數，再用固定 z 值 (1.96/2.807) 套公式；第二部分用負二項累積機率計算。"
+  "quick_solution_strategy": "先算樣本平均數，再用固定 z 值 (1.96/2.807) 套公式；第二部分用負二項累積概率計算。"
  },
  "skills": {
   "topic_id": "T-EQN",

@@ -46,16 +46,16 @@
    "D": {
     "is_correct": false,
     "error_category": "Methodological",
-    "error_tag": "未建立座標系",
+    "error_tag": "未建立坐標系",
     "student_thought_process": "嘗試用純幾何法則求解，忽略空間向量坐標化的優勢，導致運算過於複雜而出錯。"
    }
   },
   "scaffolding_hints": [
-   "設 $C$ 為原點 $(0,0,0)$，建立長方體座標系，寫出 $A, B, C, D, F, H, Q$ 的座標。",
-   "利用中點公式求 $P$ 的座標，並計算向量 $\\vec{PF}$ 與 $\\vec{QF}$ 的分量。",
+   "設 $C$ 為原點 $(0,0,0)$，建立長方體坐標系，寫出 $A, B, C, D, F, H, Q$ 的坐標。",
+   "利用中點公式求 $P$ 的坐標，並計算向量 $\\vec{PF}$ 與 $\\vec{QF}$ 的分量。",
    "先求兩向量的夾角餘弦值 $\\cos \\angle PFQ$，再利用三角恆等式轉換為正弦值。"
   ],
-  "quick_solution_strategy": "建立座標系 -> 求向量 -> 用點積求餘弦 -> 轉餘弦為正弦。"
+  "quick_solution_strategy": "建立坐標系 -> 求向量 -> 用點積求餘弦 -> 轉餘弦為正弦。"
  },
  "skills": {
   "topic_id": "T-TRI",

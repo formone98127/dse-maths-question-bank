@@ -31,14 +31,14 @@
     "step": 1,
     "what": "利用總概率為 1 求 k",
     "marks": 2,
-    "common_error": "忘記加總所有機率等於 1，或算錯 k 值",
+    "common_error": "忘記加總所有概率等於 1，或算錯 k 值",
     "error_category": "Calculation"
    },
    {
     "step": 2,
     "what": "計算 E(X) 的數值",
     "marks": 1,
-    "common_error": "漏乘對應機率或平方項錯誤",
+    "common_error": "漏乘對應概率或平方項錯誤",
     "error_category": "Calculation"
    },
    {
@@ -72,7 +72,7 @@
   ],
   "exam_report_insight": "此題測試考生對離散隨機變數基本性質的掌握，特別是期望與方差的線性轉換規則，常為學生混淆之處。",
   "scaffolding_hints": [
-   "先由總機率 1 解出 k",
+   "先由總概率 1 解出 k",
    "記得 Var(aX+b) 中 b 不影響方差",
    "E(aX+b) 需加上 b"
   ],

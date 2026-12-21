@@ -17,7 +17,7 @@
     "頂點坐標計算"
    ],
    "required_formulas": [
-    "$y = ax^2 + bx + c$ 的頂點 $x$ 座標為 $-\\frac{b}{2a}$",
+    "$y = ax^2 + bx + c$ 的頂點 $x$ 坐標為 $-\\frac{b}{2a}$",
     "$f(kx)$ 表示水平壓縮與變換"
    ],
    "bloom_taxonomy_level": "應用",
@@ -33,8 +33,8 @@
    "B": {
     "is_correct": false,
     "error_category": "Calculation",
-    "error_tag": "頂點 y 座標計算失誤",
-    "student_thought_process": "學生算出正確頂點 x，但代入時忘記負號或平方運算錯誤，導致 y 座標變成 $5m^2$ 而非正確值。"
+    "error_tag": "頂點 y 坐標計算失誤",
+    "student_thought_process": "學生算出正確頂點 x，但代入時忘記負號或平方運算錯誤，導致 y 坐標變成 $5m^2$ 而非正確值。"
    },
    "C": {
     "is_correct": false,

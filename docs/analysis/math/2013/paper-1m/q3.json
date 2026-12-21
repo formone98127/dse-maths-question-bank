@@ -34,7 +34,7 @@
    },
    {
     "step": 2,
-    "what": "聯立 $C$ 與 $L$ 方程解出兩個交點的 $x$ 座標",
+    "what": "聯立 $C$ 與 $L$ 方程解出兩個交點的 $x$ 坐標",
     "marks": 2,
     "common_error": "忘記檢查原點是否為交點，或解三次方程時漏根",
     "error_category": "Reading-Formatting"

@@ -34,7 +34,7 @@
    },
    {
     "step": 2,
-    "what": "列出 X 的機率分佈表 (x, P(X=x))",
+    "what": "列出 X 的概率分佈表 (x, P(X=x))",
     "marks": 1,
     "common_error": "遺漏某個 x 值或 k 未代入",
     "error_category": "Reading-Formatting"
@@ -43,7 +43,7 @@
     "step": 3,
     "what": "計算 E(X) = sum(x * P(X=x))",
     "marks": 1,
-    "common_error": "忘記乘以對應的機率 P(X=x)",
+    "common_error": "忘記乘以對應的概率 P(X=x)",
     "error_category": "Calculation"
    },
    {

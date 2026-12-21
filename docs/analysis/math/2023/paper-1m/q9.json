@@ -14,7 +14,7 @@
    "secondary_topics": [
     "置信區間",
     "標準誤差",
-    "累積機率"
+    "累積概率"
    ],
    "required_formulas": [
     "$\\bar{x} \\pm z_{\\alpha/2} \\frac{s}{\\sqrt{n}}$",
@@ -43,7 +43,7 @@
     "step": 3,
     "what": "利用上界公式解出 z 分數，再查表求 \\alpha%",
     "marks": 2,
-    "common_error": "混淆單尾與雙尾機率，或 z 值查表錯誤。",
+    "common_error": "混淆單尾與雙尾概率，或 z 值查表錯誤。",
     "error_category": "Conceptual"
    },
    {
@@ -55,7 +55,7 @@
    },
    {
     "step": 5,
-    "what": "若 (c)(ii) 存在，計算樣本平均的 Z 分數機率",
+    "what": "若 (c)(ii) 存在，計算樣本平均的 Z 分數概率",
     "marks": 2,
     "common_error": "混淆總體標準差 \\sigma 與標準誤差 \\frac{\\sigma}{\\sqrt{n}}。",
     "error_category": "Conceptual"
@@ -72,9 +72,9 @@
   "scaffolding_hints": [
    "Hint1: 樣本平均數需使用加權平均公式 \\frac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1+n_2}。",
    "Hint2: 置信區間上界公式為 \\bar{x} + z \\frac{\\sigma}{\\sqrt{n}}，注意 \\sigma=20。",
-   "Hint3: (c) 部分只需計算單個公民的機率，直接使用 \\mu=76, \\sigma=20。"
+   "Hint3: (c) 部分只需計算單個公民的概率，直接使用 \\mu=76, \\sigma=20。"
   ],
-  "quick_solution_strategy": "先算合併樣本平均，代入置信區間上界公式反求 z，再查表得 \\alpha；(c) 直接標準化計算右尾機率。"
+  "quick_solution_strategy": "先算合併樣本平均，代入置信區間上界公式反求 z，再查表得 \\alpha；(c) 直接標準化計算右尾概率。"
  },
  "skills": {
   "topic_id": "T-EQN",

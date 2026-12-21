@@ -10,7 +10,7 @@
  "generated": "2026-11-23",
  "analysis": {
   "metadata": {
-   "primary_topic": "機率 (Probability)",
+   "primary_topic": "概率 (Probability)",
    "secondary_topics": [
     "棒形圖解讀",
     "分數運算"
@@ -44,13 +44,13 @@
     "is_correct": false,
     "error_category": "Conceptual",
     "error_tag": "概念混淆 (將總人數當分子)",
-    "student_thought_process": "學生誤解機率定義，將擁有 3 條鑰匙的學生數 (2) 當作分子，卻用擁有 2 條鑰匙的學生數 (4) 或總人數做分母邏輯混亂。"
+    "student_thought_process": "學生誤解概率定義，將擁有 3 條鑰匙的學生數 (2) 當作分子，卻用擁有 2 條鑰匙的學生數 (4) 或總人數做分母邏輯混亂。"
    }
   },
   "scaffolding_hints": [
    "第一步：仔細觀察棒形圖，確認橫軸代表什麼（鑰匙數），縱軸代表什麼（人數）。",
    "第二步：將所有欄位的高度相加，計算該班學生的總人數。",
-   "第三步：找出擁有 3 條鑰匙的學生人數，並套入機率公式 $P = \\frac{\\text{目標人數}}{\\text{總人數}}$"
+   "第三步：找出擁有 3 條鑰匙的學生人數，並套入概率公式 $P = \\frac{\\text{目標人數}}{\\text{總人數}}$"
   ],
   "quick_solution_strategy": "先加總各欄高度得總人數 11，再取擁有 3 把鑰匙之人数 2，計算 2/11。"
  },

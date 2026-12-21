@@ -30,7 +30,7 @@
     "step": 1,
     "what": "定義事件並計算單月獲利總概率 (全概率公式)",
     "marks": 2,
-    "common_error": "混淆條件概率與聯合概率，或遺漏互補事件機率",
+    "common_error": "混淆條件概率與聯合概率，或遺漏互補事件概率",
     "error_category": "Conceptual"
    },
    {
@@ -44,7 +44,7 @@
     "step": 3,
     "what": "確認每月獲利為獨立事件並識別二項分佈參數 n=12, p=0.65",
     "marks": 1,
-    "common_error": "誤以為事件相關，或計算單月機率時算錯 p 值",
+    "common_error": "誤以為事件相關，或計算單月概率時算錯 p 值",
     "error_category": "Methodological"
    },
    {
@@ -61,7 +61,7 @@
    "記住公式：P(折扣|獲利) = P(獲利|折扣)P(折扣) / P(獲利)。",
    "最後一步是二項分佈累積概率，注意題目是「至少」而非「恰好」。"
   ],
-  "quick_solution_strategy": "先算單月獲利機率 0.65，再用二項式求和 k=2..12。"
+  "quick_solution_strategy": "先算單月獲利概率 0.65，再用二項式求和 k=2..12。"
  },
  "skills": {
   "topic_id": "T-PROB",

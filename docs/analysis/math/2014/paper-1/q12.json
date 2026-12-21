@@ -48,14 +48,14 @@
    },
    {
     "step": 4,
-    "what": "求 AG 中點座標及斜率，進而寫出 Γ 的方程",
+    "what": "求 AG 中點坐標及斜率，進而寫出 Γ 的方程",
     "marks": 2,
     "common_error": "中點坐標算錯，或垂直線斜率 k' = -1/k 搞錯。",
     "error_category": "Calculation"
    },
    {
     "step": 5,
-    "what": "聯立圓 C 與直線 Γ 方程，解出交點 Q, R 座標",
+    "what": "聯立圓 C 與直線 Γ 方程，解出交點 Q, R 坐標",
     "marks": 1,
     "common_error": "代數運算複雜導致解不出正確交點。",
     "error_category": "Calculation"

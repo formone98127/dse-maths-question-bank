@@ -27,30 +27,30 @@
   "mark_steps": [
    {
     "step": 1,
-    "what": "定義事件：D=患病，T+=測試陽性，T-=測試陰性。列出已知機率。",
+    "what": "定義事件：D=患病，T+=測試陽性，T-=測試陰性。列出已知概率。",
     "marks": 1,
     "common_error": "混淆 P(T+|D) 與 P(D|T+)，或忘記將百分比轉為小數。",
     "error_category": "Reading-Formatting"
    },
    {
     "step": 2,
-    "what": "計算正確結果機率：P(正確)=P(T+|D)P(D)+P(T-|非 D)P(非 D)。",
+    "what": "計算正確結果概率：P(正確)=P(T+|D)P(D)+P(T-|非 D)P(非 D)。",
     "marks": 1,
     "common_error": "遺漏 P(非 D) 的計算，或加減錯誤導致小於 0.5。",
     "error_category": "Calculation"
    },
    {
     "step": 3,
-    "what": "計算測試陽性總機率 P(T+)：使用全概率公式展開兩項。",
+    "what": "計算測試陽性總概率 P(T+)：使用全概率公式展開兩項。",
     "marks": 1,
-    "common_error": "忘記乘以先驗機率 P(D) 或 P(非 D)，直接相加條件機率。",
+    "common_error": "忘記乘以先驗概率 P(D) 或 P(非 D)，直接相加條件概率。",
     "error_category": "Methodological"
    },
    {
     "step": 4,
-    "what": "應用貝氏定理計算 P(D|T+)，即已知陽性下實際患病的機率。",
+    "what": "應用貝氏定理計算 P(D|T+)，即已知陽性下實際患病的概率。",
     "marks": 1,
-    "common_error": "分母寫錯為 P(T+|D)，而非總機率 P(T+)。",
+    "common_error": "分母寫錯為 P(T+|D)，而非總概率 P(T+)。",
     "error_category": "Conceptual"
    },
    {
@@ -68,11 +68,11 @@
     "error_category": "Calculation"
    }
   ],
-  "exam_report_insight": "此題測試學生對條件概率與貝氏定理的理解，常見失分點在於混淆先驗機率與後驗機率，以及無法正確應用全概率公式計算總機率。",
+  "exam_report_insight": "此題測試學生對條件概率與貝氏定理的理解，常見失分點在於混淆先驗概率與後驗概率，以及無法正確應用全概率公式計算總概率。",
   "scaffolding_hints": [
    "先畫樹狀圖或文氏圖釐清事件關係。",
    "記住 P(正確) = 真陽性率×患病率 + 真陰性率×非患病率。",
-   "貝氏定理的關鍵在於分母是總機率 P(T+)，而非單一條件機率。"
+   "貝氏定理的關鍵在於分母是總概率 P(T+)，而非單一條件概率。"
   ],
   "quick_solution_strategy": "先算 P(正確)=0.97×0.12+0.89×0.88；再算 P(T+)=P(T+|D)P(D)+P(T+|非 D)P(非 D)；最後用貝氏定理求 P(D|T+) 並與 0.6 比較。"
  },

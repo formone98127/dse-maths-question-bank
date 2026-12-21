@@ -56,7 +56,7 @@
     "step": 5,
     "what": "代入極值條件解出 $C$，寫出完整 $f(x)$ 表達式。",
     "marks": 1,
-    "common_error": "代入數值時計算錯誤或誤用極值點座標。",
+    "common_error": "代入數值時計算錯誤或誤用極值點坐標。",
     "error_category": "Calculation"
    },
    {

@@ -1289,6 +1289,7 @@ def make_hub(catalog, papers, preset=None):
                 "name": "DSE Hub",
                 "url": HUB,
                 "logo": f"{SITE}/icons/icon-512.png",
+                "sameAs": [VISUAL_TUTOR],
             },
             {
                 "@type": "CollectionPage",
@@ -1326,7 +1327,7 @@ def make_hub(catalog, papers, preset=None):
     footer_links = (
         '<a href="/math/">數學（必修）</a> · <a href="/m1/">M1</a> · '
         '<a href="/m2/">M2</a> · <a href="/topics/">課題總覽</a> · '
-        '<a href="/blog/">溫習攻略</a>'
+        '<a href="/trap/">常見陷阱</a> · <a href="/blog/">溫習攻略</a>'
     )
     add_sitemap(page_url, "1.0" if not is_math else "0.9", "daily")
     page = f"""<!DOCTYPE html>
@@ -2526,6 +2527,36 @@ def nav_pills(items, current=None, label="相關連結"):
     return "\n        ".join(bits)
 
 
+_STATIC_Q_CACHE = {}
+
+
+def static_question_href(q, topic=None):
+    """優先返回已存在嘅靜態逐題頁 URL，將內連權重灌入可索引頁面；否則 fallback 去 SPA。"""
+    if q.get("subject") != "數學":
+        return question_href(q, topic)
+    y = q_year(q)
+    code = paper_code_of(q.get("paper"))
+    try:
+        qno = int(q.get("qno", -1))
+    except ValueError:
+        return question_href(q, topic)
+    if qno <= 0:
+        return question_href(q, topic)
+    lang = infer_lang(q.get("file") or "")
+    key = (y, code, lang, qno)
+    if key in _STATIC_Q_CACHE:
+        return _STATIC_Q_CACHE[key] or question_href(q, topic)
+    if code in ("paper-1m", "paper-2m"):
+        cands = [f"hub/math/{y}/{code}-en/q{qno}/"]
+    elif lang == "英文":
+        cands = [f"hub/math/{y}/{code}-en/q{qno}/", f"hub/math/{y}/{code}/q{qno}/"]
+    else:
+        cands = [f"hub/math/{y}/{code}/q{qno}/", f"hub/math/{y}/{code}-en/q{qno}/"]
+    found = next((f"/{c}" for c in cands if (ROOT / c / "index.html").is_file()), None)
+    _STATIC_Q_CACHE[key] = found
+    return found or question_href(q, topic)
+
+
 def q_list_html(rows, topic=None, analyses=None, paper_path=None):
     items = []
     for q in rows:
@@ -2533,7 +2564,7 @@ def q_list_html(rows, topic=None, analyses=None, paper_path=None):
         title = (q.get("title") or "").strip()
         extra = f" — {esc(title)}" if title else ""
         badge = ""
-        href = question_href(q, topic)
+        href = static_question_href(q, topic)
         akey = None
         if analyses is not None:
             akey = (q.get("subject"), q_year(q), paper_code_of(q.get("paper")), int(q.get("qno", -1)))
@@ -2699,7 +2730,7 @@ def _kw_match_html(kw, rows, sid, tag_counts=None):
         title = (q.get("title") or "").strip()
         extra = f" — {esc(title)}" if title else ""
         items.append(
-            f'    <li><a href="{esc(question_href(q, kw))}"><span class="q-meta">{esc(label)}</span>{extra}</a></li>'
+            f'    <li><a href="{esc(static_question_href(q, kw))}"><span class="q-meta">{esc(label)}</span>{extra}</a></li>'
         )
     links = []
     if topic_href:
@@ -3046,7 +3077,7 @@ _MATH_TOKEN_RE = re.compile(
     r"(\$\$(.+?)\$\$|\\\[(.+?)\\\]|\\\((.+?)\\\)|(?<!\\)\$(?!\s)([^$\n]+?)(?<!\\)\$)",
     re.DOTALL,
 )
-_ESCAPED_MATH_RE = re.compile(r"\\\$([^$\n]*\\[a-zA-Z]+[^$\n]*?)(?<!\\)\$")
+_ESCAPED_MATH_RE = re.compile(r"\\\$([^$\n]*\\[a-zA-Z]+[^$\n]*?)(?:\\\$|(?<!\\)\$)")
 
 
 def render_math_in_html(body_html):
@@ -3454,6 +3485,8 @@ def _embed_question_html(q):
     # 避免試卷尾部 END OF PAPER 等誤用 <h1> 導致重複 H1
     html_src = re.sub(r"<h1(\b[^>]*)>(.*?)</h1>", r'<p class="end-of-paper"\1>\2</p>', html_src, flags=re.I | re.S)
     html_src = re.sub(r'(src=")(?!/|https?://)', r"\1/", html_src)
+    # 2013 P1 只有 docs/2013P1_zh_figs/ 存有 Q07/Q17/Q18.png，原路徑 /2013P1_figs/ 為 404
+    html_src = html_src.replace('src="/2013P1_figs/', 'src="/2013P1_zh_figs/')
     tags = "、".join((q.get("tags") or [])[:2])
     alt = f"{q.get('year', '')} DSE 第 {q.get('qno', '')} 題"
     if tags:
@@ -3793,6 +3826,8 @@ def make_question_pages(catalog, papers, questions, analyses):
             + (f" ({t_en})" if t_en else "")
             + " Solution｜DSE"
         )
+        if len(title) > 62:
+            title = f"{year} DSE {subj_en} {pl} Q{qno} Solution｜DSE"
         desc = (
             f"Worked solution for {year} DSE {subj_en} {pl} Q{qno}: answer, option traps, and speed strategy."
             + (f" Topic: {topic}." if topic else "")

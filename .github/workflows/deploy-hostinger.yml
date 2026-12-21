@@ -21,9 +21,13 @@ on:
   workflow_dispatch:
     inputs:
       full_mirror:
-        description: "全站鏡像（慢，只在懷疑站上檔案不同步時用）"
+        description: "全站鏡像（只在懷疑站上檔案不同步時用）"
         type: boolean
         default: false
+      since_sha:
+        description: "可選：只上傳 since_sha..HEAD 改過嘅 docs/ 檔案（例如 65ad1030）"
+        type: string
+        default: ""
 
 concurrency:
   group: hostinger-full-deploy
@@ -35,6 +39,7 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     env:
       FTP_HOST: 147.93.109.152
       FTP_USER: u187459660.hkdseupload
@@ -58,11 +63,16 @@ jobs:
         run: |
           set -euo pipefail
           FULL="${{ github.event.inputs.full_mirror }}"
+          SINCE="${{ github.event.inputs.since_sha }}"
           BEFORE="${{ github.event.before }}"
           SHA="${{ github.sha }}"
           : > /tmp/upload.txt
           : > /tmp/delete.txt
-          if [ "$FULL" = "true" ] || [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] \
+          if [ -n "$SINCE" ] && git cat-file -e "${SINCE}^{commit}" 2>/dev/null; then
+            echo "mode=since ($SINCE..$SHA)"
+            git diff --name-only --diff-filter=ACMR "$SINCE" "$SHA" -- docs/ | sed 's#^docs/##' > /tmp/upload.txt
+            git diff --name-only --diff-filter=D "$SINCE" "$SHA" -- docs/ | sed 's#^docs/##' > /tmp/delete.txt
+          elif [ "$FULL" = "true" ] || [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] \
              || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
             echo "mode=full"
             git ls-files docs/ | sed 's#^docs/##' > /tmp/upload.txt
@@ -71,8 +81,8 @@ jobs:
             git diff --name-only --diff-filter=ACMR "$BEFORE" "$SHA" -- docs/ | sed 's#^docs/##' > /tmp/upload.txt
             git diff --name-only --diff-filter=D "$BEFORE" "$SHA" -- docs/ | sed 's#^docs/##' > /tmp/delete.txt
           fi
-          # 使用者即刻見到的檔一律重上，即使這個 commit 冇改
-          for f in data.js hub/data.js hub/index.html hub/app.js hub/style.css index.html sw.js pwa.js; do
+          # 使用者與 SEO 關鍵檔一律重上，即使這個 commit 冇改
+          for f in data.js hub/data.js hub/index.html hub/app.js hub/style.css index.html sw.js pwa.js robots.txt sitemap.xml .htaccess; do
             [ -f "docs/$f" ] && echo "$f" >> /tmp/upload.txt
           done
           # 所有年／卷頁一律重上：卷數與導覽改動最易被「只上傳改動檔」漏掉
@@ -87,19 +97,60 @@ jobs:
           set -uo pipefail
           H=147.93.109.152
           U=u187459660.hkdseupload
-          ok=0; bad=0
+          total=$(grep -c . /tmp/upload.txt || echo 0)
+          echo "Preparing staging tree for $total file(s)..."
+          rm -rf /tmp/stage && mkdir -p /tmp/stage
           while IFS= read -r r; do
             [ -z "$r" ] && continue
             [ -f "docs/$r" ] || continue
-            code=$(curl -sS -o /dev/null -w '%{http_code}' --connect-timeout 20 --max-time 120                      -k --ssl-reqd --ftp-create-dirs -T "docs/$r" "ftp://${U}:${P}@${H}/${r}") || code="ERR$?"
-            if [ "$code" = "226" ]; then ok=$((ok+1)); else bad=$((bad+1)); echo "FAIL $r ($code)"; fi
+            mkdir -p "/tmp/stage/$(dirname "$r")"
+            ln "docs/$r" "/tmp/stage/$r" 2>/dev/null || cp "docs/$r" "/tmp/stage/$r"
           done < /tmp/upload.txt
-          echo "uploaded=$ok failed=$bad"
-          while IFS= read -r r; do
-            [ -z "$r" ] && continue
-            curl -sS -o /dev/null -k --ssl-reqd --connect-timeout 20 --max-time 60               -Q "DELE /$r" "ftp://${U}:${P}@${H}/" || true
-          done < /tmp/delete.txt
-          if [ "$bad" -gt 0 ] && [ "$bad" -eq "$(grep -c . /tmp/upload.txt)" ]; then exit 1; fi
+
+          if [ "$total" -gt 0 ]; then
+            echo "Uploading via lftp (persistent connections, parallel=6)..."
+            lftp_ok=1
+            lftp -u "$U","$P" "$H" <<LFTP_EOF || lftp_ok=0
+          set ssl:verify-certificate no
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set ftp:passive-mode true
+          set net:timeout 25
+          set net:max-retries 3
+          set net:reconnect-interval-base 3
+          set mirror:parallel-directories true
+          set cmd:fail-exit true
+          mirror -R --parallel=6 --ignore-time --no-perms /tmp/stage /
+          bye
+          LFTP_EOF
+            if [ "$lftp_ok" -eq 1 ]; then
+              echo "lftp upload succeeded ($total file(s))"
+            else
+              echo "lftp failed; falling back to parallel curl (-P 6)..."
+              export H U P
+              fail_log=/tmp/curl_fail.txt; : > "$fail_log"
+              xargs -r -P 6 -I{} bash -c '
+                r="$1"
+                [ -f "docs/$r" ] || exit 0
+                code=$(curl -sS -o /dev/null -w "%{http_code}" --connect-timeout 20 --max-time 90 --retry 2 --retry-delay 2 -k --ssl-reqd --ftp-create-dirs -T "docs/$r" "ftp://${U}:${P}@${H}/${r}") || code="ERR$?"
+                if [ "$code" != "226" ]; then
+                  echo "FAIL $r ($code)" >> /tmp/curl_fail.txt
+                fi
+              ' _ {} < /tmp/upload.txt
+              bad=$(wc -l < "$fail_log" || echo 0)
+              [ "$bad" -gt 0 ] && head -n 30 "$fail_log"
+              echo "curl fallback finished: failed=$bad / $total"
+              if [ "$bad" -gt 0 ] && [ "$bad" -eq "$total" ]; then exit 1; fi
+            fi
+          fi
+
+          if [ -s /tmp/delete.txt ]; then
+            export H U P
+            xargs -r -P 4 -I{} bash -c '
+              r="$1"
+              curl -sS -o /dev/null -k --ssl-reqd --connect-timeout 20 --max-time 60 -Q "DELE /$r" "ftp://${U}:${P}@${H}/" || true
+            ' _ {} < /tmp/delete.txt
+          fi
 
       - name: IndexNow ping (Bing / Yandex / Seznam)
         # 令新／改動頁即時俾 Bing 知（Bing 餵 Yahoo＋多個 AI 搜尋後端）。

@@ -263,6 +263,14 @@ def run_auto_loop(
 
             # Resolve dynamic URL (supports hot-swapping trycloudflare URL via --url-file)
             live_url = resolve_dynamic_base_url(base_url=base_url, url_file=url_file)
+            # Hot-reload API key too (each VM revival generates a new key; sibling
+            # orchestrator writes the fresh key next to the url file)
+            key_file = Path(url_file).with_name("api_key.txt") if url_file else None
+            if key_file is not None and key_file.exists():
+                fresh_key = key_file.read_text(encoding="utf-8").strip()
+                if fresh_key and fresh_key != api_key:
+                    api_key = fresh_key
+                    cfg_base = get_api_config(base_url=base_url, api_key=api_key, model=model, timeout=timeout)
             if not mock and not live_url:
                 state = "vm_down_wait"
                 vm_down_waits += 1

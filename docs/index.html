@@ -531,38 +531,42 @@ function solExpandHtml(q, expanded) {
     return '';
   }
   const sol = findSolution(q);
+  const hasVid = !!videoSolBoxHtml(q, false);
   const rep = reportHtml(q);
-  if (!sol && !rep) {
+  if (!sol && !hasVid && !rep) {
     return `<div class="sol-pending-row"><span class="sol-pending">待建立題解</span></div>`;
   }
-  const open = !!expanded && !!sol;
-  const solBtn = sol ? `<button type="button" class="sol-toggle" id="solToggle" aria-expanded="${open ? 'true' : 'false'}">
-          <span class="sol-toggle-label">${open ? '收起題解' : '題解'}</span>
+  const hasSolOrVid = !!sol || hasVid;
+  const open = !!expanded && hasSolOrVid;
+  const solBtn = hasSolOrVid ? `<button type="button" class="sol-toggle" id="solToggle" aria-expanded="${open ? 'true' : 'false'}">
+          <span class="sol-toggle-label">${open ? (hasVid ? '收起解題影片' : '收起題解') : (hasVid ? '解題影片' : '題解')}</span>
           <span class="sol-chevron" aria-hidden="true"></span>
         </button>` : '';
   const repBtn = rep ? `<button type="button" class="sol-toggle rep-toggle" id="repToggle" aria-expanded="false">
           <span class="rep-toggle-label">考評報告</span>
           <span class="sol-chevron" aria-hidden="true"></span>
         </button>` : '';
-  const animBtn = (sol && sol.anim) ? `<button type="button" class="sol-toggle anim-toggle" id="animToggle" aria-expanded="false">
+  const animBtn = (!hasVid && sol && sol.anim) ? `<button type="button" class="sol-toggle anim-toggle" id="animToggle" aria-expanded="false">
           <span class="anim-toggle-label">視覺解題</span>
           <span class="sol-chevron" aria-hidden="true"></span>
         </button>` : '';
-  const aiBtn = isMcQuestion(q) ? `<button type="button" class="sol-toggle ai-toggle" id="aiToggle"
+  const aiBtn = (!hasVid && isMcQuestion(q)) ? `<button type="button" class="sol-toggle ai-toggle" id="aiToggle"
           style="display:none" aria-expanded="false">
           <span class="ai-toggle-label">深度分析</span>
           <span class="sol-chevron" aria-hidden="true"></span>
         </button>` : '';
+  const bodyInner = hasVid
+    ? videoSolBoxHtml(q, open).replace('margin-top:14px;', 'margin-top:0;')
+    : (sol ? `<div class="sol-content">${sol.html}</div>` : '');
   return `
     <div class="sol-panel${open ? ' open' : ''}" id="solPanel" data-expanded="${open ? 'true' : 'false'}">
       <div class="sol-btnrow">${solBtn}${animBtn}${repBtn}${aiBtn}</div>
-      ${(sol && sol.anim) ? `<div class="anim-body" id="animBody" hidden>
+      ${(!hasVid && sol && sol.anim) ? `<div class="anim-body" id="animBody" hidden>
         <img class="anim-gif" src="${sol.anim}" alt="視覺解題示範" loading="lazy">
         <p class="anim-note">視覺解題為按題意改寫之示範，非重現試題。</p>
       </div>` : ''}
-      ${sol ? `<div class="sol-body" id="solBody"${open ? '' : ' hidden'}>
-        <div class="sol-content">${sol.html}</div>
-        ${videoSolBoxHtml(q, open)}
+      ${hasSolOrVid ? `<div class="sol-body" id="solBody"${open ? '' : ' hidden'}>
+        ${bodyInner}
       </div>` : ''}
       ${rep ? `<div class="rep-body" id="repBody" hidden>${rep}</div>` : ''}
     </div>`;
@@ -649,7 +653,8 @@ function wireSolToggle(q) {
     body.hidden = !open;
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     const label = toggle.querySelector('.sol-toggle-label');
-    if (label) label.textContent = open ? '收起題解' : '題解';
+    const isVid = !!document.getElementById('ytSolPanel');
+    if (label) label.textContent = open ? (isVid ? '收起解題影片' : '收起題解') : (isVid ? '解題影片' : '題解');
     history.replaceState(null, '', location.pathname + location.search + '#' + hashFor(q, open));
     if (!open) return;
     /* 展開「題解」時同步顯示本題對應影片（唔使再多撳一次） */

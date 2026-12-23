@@ -378,6 +378,17 @@ function viewHrefFor(r) {
 
 const SUBJECT_EN = { "數學": "Maths", "經濟": "Econ", "化學": "Chem",
   "生物": "Bio", "物理": "Phys", "英語": "Eng" };
+/* 全卷解題影片對應表：key = `${r.id}|${r.year}|${r.paper}|${r.lang}` */
+const PAPER_VIDEOS = {
+  "math|2012|卷一|中文": {
+    id: "WhnJGLglfwY",
+    url: "https://youtu.be/WhnJGLglfwY",
+    embed: "https://www.youtube-nocookie.com/embed/WhnJGLglfwY",
+    title: "2012 DSE Maths Core Paper 1 數學必修部分 卷一全卷 Q1–Q19 解題方法分析｜Dr.hkdse",
+    label: "全卷解題影片 13:27",
+    note: "原創同構題拆解（甲部 Q1–Q14＋乙部 Q15–Q19 慢速及解題思路提示）· 本頻道獨立教學，與考評局無關。",
+  },
+};
 function rowHtml(r) {
   const en = r.lang === "英文";
   const paperEn = String(r.paper).replace("卷", "Paper ")
@@ -389,22 +400,52 @@ function rowHtml(r) {
   const title = en
     ? `DSE ${sn} · ${paperEn} (English)`
     : `文憑試 DSE ${sn} · ${r.paper}（${r.lang}）`;
+  const vid = PAPER_VIDEOS[`${r.id}|${r.year}|${r.paper}|${r.lang}`];
+  const vidTag = vid
+    ? `<span class="tag" style="background:rgba(243,211,107,0.16);color:#F3D36B;border:0.5px solid rgba(243,211,107,0.45);">▶ ${esc(vid.label)}</span>`
+    : "";
   const rowBody = `
       <span class="paper-year">${YEAR_LABEL[r.year] || r.year}</span>
       <span class="paper-body">
         <span class="paper-tags">
           <span class="tag subj">${esc(sn)}</span>
           <span class="tag paper">${esc(paperLbl)}</span>
-          <span class="tag lang">${esc(langLbl)}</span>
+          <span class="tag lang">${esc(langLbl)}</span>${vidTag}
         </span>
         <span class="paper-title">${esc(title)}</span>
       </span>`;
   /* 未有落地板（例如 M1 掃描緊）：render 做靜態行，唔好出 404 死鏈 */
   if (!href) return `<div class="paper-row is-static" title="即將上線">${rowBody}</div>`;
-  return `
+  if (!vid) {
+    return `
     <a class="paper-row" href="${href}" title="檢視 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl}">${rowBody}
       <span class="paper-chev" aria-hidden="true"></span>
     </a>`;
+  }
+  const vidPanelId = `vid-${esc(r.id)}-${esc(String(r.year))}-${esc(vid.id)}`;
+  return `
+    <div class="paper-card-with-video" style="border-top:0.5px solid var(--hair);">
+      <div style="display:flex;align-items:center;gap:8px;padding-right:12px;">
+        <a class="paper-row" href="${href}" style="flex:1;min-width:0;border-top:0;" title="檢視 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl}">${rowBody}
+          <span class="paper-chev" aria-hidden="true"></span>
+        </a>
+        <button type="button" class="video-toggle-btn" data-video-target="${vidPanelId}" aria-expanded="false"
+          style="flex-shrink:0;cursor:pointer;border:0.5px solid rgba(243,211,107,0.55);background:rgba(243,211,107,0.14);color:#F3D36B;font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:999px;white-space:nowrap;">
+          ▶ 解題影片
+        </button>
+      </div>
+      <div id="${vidPanelId}" class="video-panel" hidden style="padding:0 14px 14px;">
+        <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0b1220;border:0.5px solid rgba(243,211,107,0.28);">
+          <iframe data-src="${esc(vid.embed)}" title="${esc(vid.title)}"
+            loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+        </div>
+        <p style="margin:8px 0 0;font-size:12px;line-height:1.5;color:rgba(255,255,255,0.72);">
+          ${esc(vid.note)}
+          <a href="${esc(vid.url)}" target="_blank" rel="noopener" style="color:#F3D36B;margin-left:6px;white-space:nowrap;">喺 YouTube 觀看 →</a>
+        </p>
+      </div>
+    </div>`;
 }
 
 function questionRowHtml(q, topic) {
@@ -893,3 +934,24 @@ function syncUnitSeg() {
 })();
 
 render();
+
+if (resultEl) {
+  resultEl.addEventListener("click", (e) => {
+    const btn = e.target.closest(".video-toggle-btn");
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const panel = document.getElementById(btn.dataset.videoTarget);
+    if (!panel) return;
+    const opening = panel.hidden;
+    panel.hidden = !opening;
+    btn.setAttribute("aria-expanded", String(opening));
+    btn.textContent = opening ? "收起影片 ▲" : "▶ 解題影片";
+    if (opening) {
+      const iframe = panel.querySelector("iframe");
+      if (iframe && !iframe.getAttribute("src") && iframe.dataset.src) {
+        iframe.setAttribute("src", iframe.dataset.src);
+      }
+    }
+  });
+}

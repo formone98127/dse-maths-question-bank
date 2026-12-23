@@ -956,6 +956,7 @@ footer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   font: inherit;
   font-size: 12.5px;
   font-weight: 600;
@@ -966,6 +967,26 @@ footer {
   text-decoration: none;
   cursor: pointer;
   transition: background 0.15s ease, border-color 0.15s ease;
+}
+.card-action-btn .btn-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.card-action-btn .btn-icon-play {
+  width: 12px;
+  height: 12px;
+}
+.tag.tag-video {
+  gap: 4px;
+  background: rgba(243, 211, 107, 0.16);
+  color: #F3D36B;
+  border: 0.5px solid rgba(243, 211, 107, 0.45);
+}
+.tag.tag-video .btn-icon-play {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
 }
 .paper-open-btn {
   border: 0.5px solid rgba(10, 132, 255, 0.55);

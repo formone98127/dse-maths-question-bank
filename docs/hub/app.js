@@ -5,6 +5,9 @@ const PLACE = "";       // 請選擇
 const ALL = "__ALL__";  // 所有
 
 const ICON_SEARCH = `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>`;
+const ICON_BOOK = `<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`;
+const ICON_PLAY = `<svg class="btn-icon btn-icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 4.5 20 12 6.5 19.5z"/></svg>`;
+const ICON_UP = `<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>`;
 
 const PRESET_SUBJECT = (document.body && document.body.dataset.presetSubject) ? document.body.dataset.presetSubject.trim() : "";
 
@@ -424,7 +427,7 @@ function rowHtml(r) {
   const vid = PAPER_VIDEOS[`${r.id}|${r.year}|${r.paper}`]
     || PAPER_VIDEOS[`${r.id}|${r.year}|${r.paper}|${r.lang}`];
   const vidTag = vid
-    ? `<span class="tag" style="background:rgba(243,211,107,0.16);color:#F3D36B;border:0.5px solid rgba(243,211,107,0.45);">▶ ${esc(vid.label)}</span>`
+    ? `<span class="tag tag-video">${ICON_PLAY}<span>${esc(vid.label)}</span></span>`
     : "";
   const rowBody = `
       <span class="paper-year">${YEAR_LABEL[r.year] || r.year}</span>
@@ -451,8 +454,8 @@ function rowHtml(r) {
       <div class="paper-card-head">
         <a class="paper-row paper-row-main" href="${href}" title="檢視 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl}">${rowBody}</a>
         <div class="paper-card-actions">
-          <a class="card-action-btn paper-open-btn" href="${href}" title="開啟 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl} 題目內容">題目內容</a>
-          <button type="button" class="card-action-btn video-toggle-btn" data-video-target="${vidPanelId}" aria-expanded="false">▶ 解題影片</button>
+          <a class="card-action-btn paper-open-btn" href="${href}" title="開啟 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl} 題目內容">${ICON_BOOK}<span>題目內容</span></a>
+          <button type="button" class="card-action-btn video-toggle-btn" data-video-target="${vidPanelId}" aria-expanded="false">${ICON_PLAY}<span>解題影片</span></button>
         </div>
       </div>
       <div id="${vidPanelId}" class="video-panel" hidden style="padding:0 14px 14px;">
@@ -967,7 +970,7 @@ if (resultEl) {
     const opening = panel.hidden;
     panel.hidden = !opening;
     btn.setAttribute("aria-expanded", String(opening));
-    btn.textContent = opening ? "收起影片 ▲" : "▶ 解題影片";
+    btn.innerHTML = opening ? `${ICON_UP}<span>收起影片</span>` : `${ICON_PLAY}<span>解題影片</span>`;
     if (opening) {
       const iframe = panel.querySelector("iframe");
       if (iframe && !iframe.getAttribute("src") && iframe.dataset.src) {

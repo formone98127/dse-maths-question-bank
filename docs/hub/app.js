@@ -399,9 +399,9 @@ function viewHrefFor(r) {
 
 const SUBJECT_EN = { "數學": "Maths", "經濟": "Econ", "化學": "Chem",
   "生物": "Bio", "物理": "Phys", "英語": "Eng" };
-/* 全卷解題影片對應表：key = `${r.id}|${r.year}|${r.paper}|${r.lang}` */
+/* 全卷解題影片對應表：key = `${r.id}|${r.year}|${r.paper}`（影片涵蓋中英，中英文卷卡片共用） */
 const PAPER_VIDEOS = {
-  "math|2012|卷一|中文": {
+  "math|2012|卷一": {
     id: "WhnJGLglfwY",
     url: "https://youtu.be/WhnJGLglfwY",
     embed: "https://www.youtube-nocookie.com/embed/WhnJGLglfwY",
@@ -421,7 +421,8 @@ function rowHtml(r) {
   const title = en
     ? `DSE ${sn} · ${paperEn} (English)`
     : `文憑試 DSE ${sn} · ${r.paper}（${r.lang}）`;
-  const vid = PAPER_VIDEOS[`${r.id}|${r.year}|${r.paper}|${r.lang}`];
+  const vid = PAPER_VIDEOS[`${r.id}|${r.year}|${r.paper}`]
+    || PAPER_VIDEOS[`${r.id}|${r.year}|${r.paper}|${r.lang}`];
   const vidTag = vid
     ? `<span class="tag" style="background:rgba(243,211,107,0.16);color:#F3D36B;border:0.5px solid rgba(243,211,107,0.45);">▶ ${esc(vid.label)}</span>`
     : "";
@@ -443,7 +444,8 @@ function rowHtml(r) {
       <span class="paper-chev" aria-hidden="true"></span>
     </a>`;
   }
-  const vidPanelId = `vid-${esc(r.id)}-${esc(String(r.year))}-${esc(vid.id)}`;
+  const paperSlug = String(paperEn).toLowerCase().replace(/[^a-z0-9]+/g, "");
+  const vidPanelId = `vid-${esc(r.id)}-${esc(String(r.year))}-${esc(paperSlug)}-${en ? "en" : "zh"}-${esc(vid.id)}`;
   return `
     <div class="paper-card-with-video">
       <div class="paper-card-head">

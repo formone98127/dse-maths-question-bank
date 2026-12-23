@@ -445,15 +445,13 @@ function rowHtml(r) {
   }
   const vidPanelId = `vid-${esc(r.id)}-${esc(String(r.year))}-${esc(vid.id)}`;
   return `
-    <div class="paper-card-with-video" style="border-top:0.5px solid var(--hair);">
-      <div style="display:flex;align-items:center;gap:8px;padding-right:12px;">
-        <a class="paper-row" href="${href}" style="flex:1;min-width:0;border-top:0;" title="檢視 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl}">${rowBody}
-          <span class="paper-chev" aria-hidden="true"></span>
-        </a>
-        <button type="button" class="video-toggle-btn" data-video-target="${vidPanelId}" aria-expanded="false"
-          style="flex-shrink:0;cursor:pointer;border:0.5px solid rgba(243,211,107,0.55);background:rgba(243,211,107,0.14);color:#F3D36B;font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:999px;white-space:nowrap;">
-          ▶ 解題影片
-        </button>
+    <div class="paper-card-with-video">
+      <div class="paper-card-head">
+        <a class="paper-row paper-row-main" href="${href}" title="檢視 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl}">${rowBody}</a>
+        <div class="paper-card-actions">
+          <a class="card-action-btn paper-open-btn" href="${href}" title="開啟 ${sn} ${YEAR_LABEL[r.year] || r.year} ${paperLbl} 題目內容">題目內容</a>
+          <button type="button" class="card-action-btn video-toggle-btn" data-video-target="${vidPanelId}" aria-expanded="false">▶ 解題影片</button>
+        </div>
       </div>
       <div id="${vidPanelId}" class="video-panel" hidden style="padding:0 14px 14px;">
         <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0b1220;border:0.5px solid rgba(243,211,107,0.28);">

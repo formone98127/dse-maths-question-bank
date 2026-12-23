@@ -930,3 +930,79 @@ footer {
 .katex {
   font-size: 1.05em;
 }
+/* ===== 含解題影片試卷卡：左「題目內容」／右「解題影片」 ===== */
+.paper-card-with-video {
+  border-top: 0.5px solid var(--hair);
+}
+.paper-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 12px;
+}
+.paper-card-head .paper-row-main {
+  flex: 1;
+  min-width: 0;
+  border-top: 0;
+  grid-template-columns: auto 1fr;
+}
+.paper-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.card-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 7px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.paper-open-btn {
+  border: 0.5px solid rgba(10, 132, 255, 0.55);
+  background: var(--acc-fill);
+  color: var(--acc-ink);
+}
+.paper-open-btn:hover {
+  background: rgba(10, 132, 255, 0.26);
+}
+.paper-open-btn:active {
+  background: rgba(10, 132, 255, 0.32);
+}
+.video-toggle-btn {
+  border: 0.5px solid rgba(243, 211, 107, 0.55);
+  background: rgba(243, 211, 107, 0.14);
+  color: #F3D36B;
+}
+.video-toggle-btn:hover {
+  background: rgba(243, 211, 107, 0.24);
+}
+.video-toggle-btn:active {
+  background: rgba(243, 211, 107, 0.32);
+}
+@media (max-width: 560px) {
+  .paper-card-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-right: 0;
+  }
+  .paper-card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 0 14px 12px;
+  }
+  .card-action-btn {
+    padding: 9px 12px;
+  }
+}

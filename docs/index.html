@@ -487,7 +487,7 @@ const YT_2012_P1_TS = {
   11: [397, '06:37'], 12: [435, '07:15'], 13: [473, '07:54'], 14: [515, '08:35'],
   15: [559, '09:19'], 16: [608, '10:08'], 17: [656, '10:57'], 18: [705, '11:45'], 19: [752, '12:33'],
 };
-function videoSolBoxHtml(q) {
+function videoSolBoxHtml(q, autoOpen) {
   if (!q || q.subject !== '數學' || String(q.year) !== '2012' || pno(q.paper) !== '1') return '';
   const hit = YT_2012_P1_TS[Number(q.qno)];
   if (!hit) return '';
@@ -503,16 +503,16 @@ function videoSolBoxHtml(q) {
       <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
         <span style="font-size:13px;font-weight:700;color:#F3D36B;">▶ 呢題解題影片（由 ${ts} 開始）${isSecB ? ' · 含思路提示' : ''}</span>
         <div style="display:flex;gap:8px;align-items:center;">
-          <button type="button" id="ytSolToggle" aria-expanded="false"
+          <button type="button" id="ytSolToggle" aria-expanded="${autoOpen ? 'true' : 'false'}"
             style="cursor:pointer;border:0.5px solid rgba(243,211,107,0.55);background:rgba(243,211,107,0.16);color:#F3D36B;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;">
-            展開影片
+            ${autoOpen ? '收起影片' : '展開影片'}
           </button>
           <a href="${url}" target="_blank" rel="noopener" style="font-size:12px;color:#F3D36B;text-decoration:none;white-space:nowrap;">YouTube 跳轉 →</a>
         </div>
       </div>
-      <div id="ytSolPanel" hidden style="margin-top:10px;">
+      <div id="ytSolPanel"${autoOpen ? '' : ' hidden'} style="margin-top:10px;">
         <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#0b1220;">
-          <iframe id="ytSolFrame" data-src="${embed}" title="2012 DSE 數學 卷一 Q${q.qno} 解題影片（${ts}）"
+          <iframe id="ytSolFrame" ${autoOpen ? `src="${embed}"` : ''} data-src="${embed}" title="2012 DSE 數學 卷一 Q${q.qno} 解題影片（${ts}）"
             loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
         </div>
@@ -562,7 +562,7 @@ function solExpandHtml(q, expanded) {
       </div>` : ''}
       ${sol ? `<div class="sol-body" id="solBody"${open ? '' : ' hidden'}>
         <div class="sol-content">${sol.html}</div>
-        ${videoSolBoxHtml(q)}
+        ${videoSolBoxHtml(q, open)}
       </div>` : ''}
       ${rep ? `<div class="rep-body" id="repBody" hidden>${rep}</div>` : ''}
     </div>`;
@@ -652,6 +652,15 @@ function wireSolToggle(q) {
     if (label) label.textContent = open ? '收起題解' : '題解';
     history.replaceState(null, '', location.pathname + location.search + '#' + hashFor(q, open));
     if (!open) return;
+    /* 展開「題解」時同步顯示本題對應影片（唔使再多撳一次） */
+    const ytP2 = document.getElementById('ytSolPanel');
+    const ytT2 = document.getElementById('ytSolToggle');
+    const ytF2 = document.getElementById('ytSolFrame');
+    if (ytP2 && ytP2.hidden) {
+      ytP2.hidden = false;
+      if (ytT2) { ytT2.setAttribute('aria-expanded', 'true'); ytT2.textContent = '收起影片'; }
+      if (ytF2 && !ytF2.getAttribute('src') && ytF2.dataset.src) ytF2.setAttribute('src', ytF2.dataset.src);
+    }
     const go = () => scrollSolIntoView(panel);
     const MJ = window.MathJax;
     if (MJ?.typesetPromise) {

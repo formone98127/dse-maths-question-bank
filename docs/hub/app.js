@@ -43,14 +43,35 @@ function pdfSubjects() {
 const QB_SUBJECT = { math: "數學", econ: "經濟", chem: "化學", bio: "生物", phys: "物理",
                      eng: "英語", chi: "中文", bafs: "企會財", geog: "地理", hist: "歷史",
                      chist: "中史", ict: "ICT", toursm: "旅遊與款待", m1: "M1" };
+const CATALOG_PAPER_MAP = {
+  "卷一": "Paper 1",
+  "卷二": "Paper 2",
+  "卷三": "Paper 3",
+  "卷一甲": "Paper 1A",
+  "卷一乙": "Paper 1B",
+};
 function bankPapers(sid, year) {
   const out = new Set();
+  const yStr = String(year);
+  /* 1) 先由已同步載入的 CATALOG（hub/data.js）判斷該卷是否已有線上即時睇 */
+  if (typeof CATALOG !== "undefined" && Array.isArray(CATALOG)) {
+    for (const r of CATALOG) {
+      if (String(r.id) !== String(sid) || String(r.year) !== yStr) continue;
+      if (sid === "m1") { out.add("Paper 1M"); continue; }
+      if (sid === "m2") { out.add("Paper 2M"); continue; }
+      const mapped = CATALOG_PAPER_MAP[r.paper];
+      if (mapped) { out.add(mapped); continue; }
+      if (/^Paper\s+/i.test(String(r.paper))) out.add(String(r.paper));
+    }
+  }
+  /* 2) 若 window.QB 已載入，亦一併併入 */
   const names = new Set([QB_SUBJECT[sid], sid].filter(Boolean));
   const qs = (window.QB && window.QB.questions) || [];
   for (const q of qs) {
-    if (String(q.year) !== String(year)) continue;
+    if (String(q.year) !== yStr) continue;
     /* M1／M2 延伸部分：以 paper 認，唔靠 subject（兩者 subject 都係「數學」） */
     if (sid === "m1") { if (q.paper === "Paper 1M") out.add("Paper 1M"); continue; }
+    if (sid === "m2") { if (q.paper === "Paper 2M") out.add("Paper 2M"); continue; }
     if (names.has(q.subject)) out.add(String(q.paper));
   }
   return out;

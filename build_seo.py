@@ -1265,8 +1265,8 @@ def make_hub(catalog, papers, preset=None):
     page_title = MATH_HUB_TITLE if is_math else HUB_TITLE
     page_desc = MATH_HUB_DESC if is_math else HUB_DESC
     page_h1 = MATH_HUB_H1 if is_math else HUB_H1
-    page_brand = "數學題庫" if is_math else "hub"
-    page_brand_label = "DSE 數學題庫" if is_math else "DSE Hub"
+    page_brand = "hub"
+    page_brand_label = "DSE Hub"
     page_body_attr = ' data-preset-subject="math"' if is_math else ""
     unit_hidden = "" if is_math else " hidden"
     out_path = ROOT / ("hub/math/index.html" if is_math else "hub/index.html")
@@ -4531,9 +4531,20 @@ def brand_math_pages():
             continue
         for f in base.rglob("*.html"):
             text = f.read_text(encoding="utf-8")
-            new_text = text.replace(MATH_BRAND_OLD, MATH_BRAND_NEW).replace(
-                '<span class="brand">hub</span>', '<span class="brand">數學題庫</span>'
-            )
+            if f == ROOT / "hub/math/index.html":
+                # /hub/math/ 頂部 logo／安裝按鈕保留同 /hub/ 一模一樣嘅 DSE hub
+                new_text = (
+                    text.replace(MATH_BRAND_OLD, MATH_BRAND_NEW)
+                    .replace(f'aria-label="{MATH_BRAND_NEW}"', f'aria-label="{MATH_BRAND_OLD}"')
+                    .replace(
+                        f'title="安裝 {MATH_BRAND_NEW} 至主畫面"',
+                        f'title="安裝 {MATH_BRAND_OLD} 至主畫面"',
+                    )
+                )
+            else:
+                new_text = text.replace(MATH_BRAND_OLD, MATH_BRAND_NEW).replace(
+                    '<span class="brand">hub</span>', '<span class="brand">數學題庫</span>'
+                )
             if new_text != text:
                 f.write_text(new_text, encoding="utf-8")
                 n += 1

@@ -102,7 +102,14 @@ def _write_status(status_path: Path, payload: dict[str, Any]) -> None:
     status_path.parent.mkdir(parents=True, exist_ok=True)
     tmp = status_path.with_suffix(".tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(status_path)
+    try:
+        tmp.replace(status_path)
+    except PermissionError:
+        # another writer (sibling instance) briefly holds the target; fall back
+        try:
+            status_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        except PermissionError:
+            pass  # skip this status update rather than crash the loop
 
 
 def _log_line(log_path: Path, message: str) -> None:

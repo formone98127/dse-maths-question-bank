@@ -60,6 +60,13 @@ header.top { padding: 18px 16px 6px; max-width: var(--max); width: 100%; margin:
   margin: 0;
   min-width: 0;
   font-family: Arial, Helvetica, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.brand-lockup:focus-visible {
+  outline: 2px solid #0a84ff;
+  outline-offset: 4px;
+  border-radius: 6px;
 }
 .brand-dse {
   color: #ffffff;

@@ -1341,10 +1341,10 @@ def make_hub(catalog, papers, preset=None):
 <body{page_body_attr}>
 <header class="top">
   <div class="top-row">
-    <p class="brand-lockup" aria-label="{page_brand_label}">
+    <a class="brand-lockup" href="/hub/" aria-label="{page_brand_label}（返回主頁）">
       <span class="brand-dse">DSE</span>
       <span class="brand">{page_brand}</span>
-    </p>{'<a class="hub-back" href="/hub/">← 返回主頁</a>' if is_math else ''}
+    </a>{'<a class="hub-back" href="/hub/">← 返回主頁</a>' if is_math else ''}
     <button type="button" class="install-btn" data-install-app title="安裝 {page_brand_label} 至主畫面">
       <span>安裝</span>
     </button>
@@ -4535,7 +4535,7 @@ def brand_math_pages():
                 # /hub/math/ 頂部 logo／安裝按鈕保留同 /hub/ 一模一樣嘅 DSE hub
                 new_text = (
                     text.replace(MATH_BRAND_OLD, MATH_BRAND_NEW)
-                    .replace(f'aria-label="{MATH_BRAND_NEW}"', f'aria-label="{MATH_BRAND_OLD}"')
+                    .replace(f'aria-label="{MATH_BRAND_NEW}', f'aria-label="{MATH_BRAND_OLD}')
                     .replace(
                         f'title="安裝 {MATH_BRAND_NEW} 至主畫面"',
                         f'title="安裝 {MATH_BRAND_OLD} 至主畫面"',

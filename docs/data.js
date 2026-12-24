@@ -1,6 +1,6 @@
 window.QB = {
  "generated": "2026-12-24 restore",
- "count": 3910,
+ "count": 3913,
  "questions": [
   {
    "subject": "數學",
@@ -64207,6 +64207,52 @@ window.QB = {
    "text": "设  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。将  $2 \\times 2$  單位矩阵记为  $I$  。 (a) 利用数學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n{\\binom{0}{0}}$  。(4分) (b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。 (i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。 (ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n{\\binom{2}{- 4}}$ (iii)是否存在正整数  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。 (8分) [附圖] [附圖]",
    "html": "<p>设  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。将  $2 \\times 2$  單位矩阵记为  $I$  。</p>\n<p>(a) 利用数學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n{\\binom{0}{0}}$  。(4分)</p>\n<p>(b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。</p>\n<p>(i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。</p>\n<p>(ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n{\\binom{2}{- 4}}$</p>\n<p>(iii)是否存在正整数  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2017zh/q12_1.jpg\" alt=\"DSE 2017 M2 第 12 題附圖\">\n<img src=\"M2_figs/2017zh/q12_2.jpg\" alt=\"DSE 2017 M2 第 12 題附圖\">",
    "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "12. Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ . (a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ . (3 marks) (b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ . (i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ . Hence find  $FG:GO$ . (ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ . Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ . (9 marks)",
+   "html": "<p>12. IMG:q12_1.jpg</p>\n<p>Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ .</p>\n<p>(a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ .</p>\n<p>(3 marks)</p>\n<p>(b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ .</p>\n<p>(i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ .</p>\n<p>Hence find  $FG:GO$ .</p>\n<p>(ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ .</p>\n<p>Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ .</p>\n<p>(9 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "13. (a) (i) Suppose  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ , where  $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$ . Show that  $u = \\frac{-\\pi}{5}$ . (ii) Suppose  $\\tan \\nu = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ . Find  $\\nu$ , where  $\\frac{-\\pi}{2} < \\nu < \\frac{\\pi}{2}$ . (4 marks) (b) (i) Express  $x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1$  in the form  $(x + a)^{2} + b^{2}$ , where  $a$  and  $b$  are constants. (ii) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{2\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1}\\mathrm{d}x$ . (6 marks) (c) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{7\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{7\\pi}{5}} + 1}\\mathrm{d}x$ . (3 marks)",
+   "html": "<p>13. (a) (i) Suppose  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ , where  $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$ . Show that  $u = \\frac{-\\pi}{5}$ .</p>\n<p>(ii) Suppose  $\\tan \\nu = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ . Find  $\\nu$ , where  $\\frac{-\\pi}{2} < \\nu < \\frac{\\pi}{2}$ .</p>\n<p>(4 marks)</p>\n<p>(b) (i) Express  $x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1$  in the form  $(x + a)^{2} + b^{2}$ , where  $a$  and  $b$  are constants.</p>\n<p>(ii) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{2\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1}\\mathrm{d}x$ .</p>\n<p>(6 marks)</p>\n<p>(c) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{7\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{7\\pi}{5}} + 1}\\mathrm{d}x$ .</p>\n<p>(3 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "14",
+   "title": "第 14 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "14. Consider the curve  $\\Gamma \\colon y = k x^{k}$  , where  $k > 0$  ,  $p > 0$  . In Figure 7, the tangent to  $\\Gamma$  at  $A(a,k a^{p})$  cuts the  $\\pmb{x}$  -axis at  $B(-a,0)$  , where  $a > 0$  . (a) Show that  $p = \\frac{1}{2}$ (3 marks) (b) Suppose that  $a = 1$  . As shown in Figure 8, the circle  $C$  , with radius 2 and centre on the  $y$  -axis, touches  $\\Gamma$  at point  $_{A}$  . (i) Show that  $k = \\frac{2\\sqrt{3}}{3}$ (ii) Find the area of the shaded region bounded by  $\\Gamma$  ,  $C$  and the  $y$  -axis. (9 marks)",
+   "html": "<p>14. Consider the curve  $\\Gamma \\colon y = k x^{k}$  , where  $k > 0$  ,  $p > 0$  . In Figure 7, the tangent to  $\\Gamma$  at  $A(a,k a^{p})$  cuts the  $\\pmb{x}$  -axis at  $B(-a,0)$  , where  $a > 0$  .</p>\n<img src=\"M2_figs/2012/q14_1.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(a) Show that  $p = \\frac{1}{2}$</p>\n<p>(3 marks)</p>\n<p>(b) Suppose that  $a = 1$  . As shown in Figure 8, the circle  $C$  , with radius 2 and centre on the  $y$  -axis, touches  $\\Gamma$  at point  $_{A}$  .</p>\n<img src=\"M2_figs/2012/q14_2.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(i) Show that  $k = \\frac{2\\sqrt{3}}{3}$</p>\n<p>(ii) Find the area of the shaded region bounded by  $\\Gamma$  ,  $C$  and the  $y$  -axis.</p>\n<p>(9 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
   }
  ]
 };

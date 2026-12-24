@@ -114,7 +114,8 @@ window.QB = {
    "text": "圖 3(a) 顯示底半徑為 $48\\, \\text{cm}$ 及高為 $96\\, \\text{cm}$ 的實心金屬直立圓錐體。\n\n![Figure Q12](2012P1_zh_figs/Q12.png)\n\n![Figure Q12(b)](2012P1_zh_figs/Q12b.png)\n\n(a) 求該圓錐體的體積，答案以 $\\pi$ 表示。 (2 分)\n\n(b) 把半徑為 $60\\, \\text{cm}$ 的半球形容器鉛垂置於一水平面上。該容器載滿牛奶。\n\n(i) 求該容器內牛奶的體積，答案以 $\\pi$ 表示。 (5 分)\n\n(ii) 現把該圓錐體鉛垂置於該容器內，如圖 3(b) 所示。某工匠宣稱剩下在該容器內的牛奶的體積大於 $0.3\\, \\text{m}^3$。你是否同意？試解釋你的答案。",
    "html": "<p>圖 3(a) 顯示底半徑為 $48\\, \\text{cm}$ 及高為 $96\\, \\text{cm}$ 的實心金屬直立圓錐體。</p>\n<p><img alt=\"Figure Q12\" src=\"2012P1_zh_figs/Q12.png\" /></p>\n<p><img alt=\"Figure Q12(b)\" src=\"2012P1_zh_figs/Q12b.png\" /></p>\n<p>(a) 求該圓錐體的體積，答案以 $\\pi$ 表示。 (2 分)</p>\n<p>(b) 把半徑為 $60\\, \\text{cm}$ 的半球形容器鉛垂置於一水平面上。該容器載滿牛奶。</p>\n<p>(i) 求該容器內牛奶的體積，答案以 $\\pi$ 表示。 (5 分)</p>\n<p>(ii) 現把該圓錐體鉛垂置於該容器內，如圖 3(b) 所示。某工匠宣稱剩下在該容器內的牛奶的體積大於 $0.3\\, \\text{m}^3$。你是否同意？試解釋你的答案。</p>",
    "file": "2012_P1_題目中文卷.md",
-   "report": "甚佳。少數考生的答案遺漏了π。良好。部分考生錯誤地計算球體的體積而非半球體的體積。甚差。大部分考生誤以為剩下在該容器內的牛奶的體積等於該圓錐體體積與該半球體體積之差。"
+   "report": "甚佳。少數考生的答案遺漏了π。良好。部分考生錯誤地計算球體的體積而非半球體的體積。甚差。大部分考生誤以為剩下在該容器內的牛奶的體積等於該圓錐體體積與該半球體體積之差。",
+   "fig_desc": "立體圖（圖 3(a) 及圖 3(b)）：一個直立圓錐體置於半球形碗內，圓錐尖頂突出於碗口上方，水平圓底位於碗內壁（以實線及虛線橢圓表示碗口與圓錐底面及其水面圓截面）。"
   },
   {
    "subject": "數學",
@@ -131,7 +132,8 @@ window.QB = {
    "text": "Figure 3(a) shows a solid metal right circular cone of base radius 48 cm and height 96 cm.\n\n![Figure Q12 as printed](2012P1_figs/Q12.png)\n\n(a) Find the volume of the circular cone in terms of π. (2 marks)\n\n(b) A hemispherical vessel of radius 60 cm is held vertically on a horizontal surface. The vessel is fully filled with milk.\n\n(i) Find the volume of the milk in the vessel in terms of π. (2 marks)\n\n(ii) The circular cone is now held vertically in the vessel as shown in Figure 3(b). A craftsman claims that the volume of the milk remaining in the vessel is greater than 0.3 m³. Do you agree? Explain your answer. (5 marks)",
    "html": "<p>Figure 3(a) shows a solid metal right circular cone of base radius 48 cm and height 96 cm.</p>\n<p><img alt=\"Figure Q12 as printed\" src=\"2012P1_figs/Q12.png\" /></p>\n<p>(a) Find the volume of the circular cone in terms of π. (2 marks)</p>\n<p>(b) A hemispherical vessel of radius 60 cm is held vertically on a horizontal surface. The vessel is fully filled with milk.</p>\n<p>(i) Find the volume of the milk in the vessel in terms of π. (2 marks)</p>\n<p>(ii) The circular cone is now held vertically in the vessel as shown in Figure 3(b). A craftsman claims that the volume of the milk remaining in the vessel is greater than 0.3 m³. Do you agree? Explain your answer. (5 marks)</p>",
    "file": "2012_P1_題目英文卷.md",
-   "report": "Very good. A few candidates omitted π in the answer.Good. Some candidates wrongly calculated the volume of the sphere instead of the volume of the hemisphere.Poor. Most candidates mistakenly thought that the volume of the milk remaining in the vessel was equal to the difference of the volume of the circular cone and volume of the hemisphere"
+   "report": "Very good. A few candidates omitted π in the answer.Good. Some candidates wrongly calculated the volume of the sphere instead of the volume of the hemisphere.Poor. Most candidates mistakenly thought that the volume of the milk remaining in the vessel was equal to the difference of the volume of the circular cone and volume of the hemisphere",
+   "fig_desc": "3D diagram of a right circular cone placed upright with its base inside a hemispherical bowl (curved opening at top; cone apex above the bowl rim). Dashed ovals show the hidden lower circular rim and the cone base seated horizontally inside the hemisphere."
   },
   {
    "subject": "數學",
@@ -148,7 +150,8 @@ window.QB = {
    "text": "(a) 求 $k$ 的值使得 $x-2$ 爲 $kx^3-21x^2+24x-4$ 的因式。 (2 分)\n\n(b) 圖 4 顯示 $y=15x^2-63x+72$ 的圖像。$Q$ 爲第一象限內圖像上的可變點。$P$ 及 $R$ 分別為由 $Q$ 至 $x$ 軸及 $y$ 軸的垂足。\n\n![Figure Q13](2012P1_zh_figs/Q13.png)\n\n(i) 設 $(m,0)$ 爲 $P$ 的坐標。以 $m$ 表長方形 $OPQR$ 的面積。\n\n(ii) $Q$ 是否有三個不同的位置使得長方形 $OPQR$ 的面積為 12？試解釋你的答案。 (5 分)",
    "html": "<p>(a) 求 $k$ 的值使得 $x-2$ 爲 $kx^3-21x^2+24x-4$ 的因式。 (2 分)</p>\n<p>(b) 圖 4 顯示 $y=15x^2-63x+72$ 的圖像。$Q$ 爲第一象限內圖像上的可變點。$P$ 及 $R$ 分別為由 $Q$ 至 $x$ 軸及 $y$ 軸的垂足。</p>\n<p><img alt=\"Figure Q13\" src=\"2012P1_zh_figs/Q13.png\" /></p>\n<p>(i) 設 $(m,0)$ 爲 $P$ 的坐標。以 $m$ 表長方形 $OPQR$ 的面積。</p>\n<p>(ii) $Q$ 是否有三個不同的位置使得長方形 $OPQR$ 的面積為 12？試解釋你的答案。 (5 分)</p>",
    "file": "2012_P1_題目中文卷.md",
-   "report": "甚佳。大部分考生能利用因式定理得出k的正確值。平平。很多考生未能以m表長方形OPQR的面積。平平。很多考生未能利用(a)的結果完成本部,而部分考生錯誤考慮二次方程的判別式。"
+   "report": "甚佳。大部分考生能利用因式定理得出k的正確值。平平。很多考生未能以m表長方形OPQR的面積。平平。很多考生未能利用(a)的結果完成本部,而部分考生錯誤考慮二次方程的判別式。",
+   "fig_desc": "直角坐標系中的拋物線 y = 15x² - 63x + 72（開口向上，原點為 O）。點 Q 位於第一象限拋物線上（頂點左側），從 Q 分別向 x 軸及 y 軸作垂線（附直角記號），垂足為 P 及 R，構成矩形 OPQR。"
   },
   {
    "subject": "數學",
@@ -164,7 +167,8 @@ window.QB = {
    "text": "(a) Find the value of \\( k \\) such that \\( x-2 \\) is a factor of \\( kx^3 - 21x^2 + 24x - 4 \\). (2 marks)\n\n(b) Figure 4 shows the graph of \\( y = 15x^2 - 63x + 72 \\). \\( Q \\) is a variable point on the graph in the first quadrant. \\( P \\) and \\( R \\) are the feet of the perpendiculars from \\( Q \\) to the \\( x \\)-axis and the \\( y \\)-axis respectively.\n\n![Figure Q13 as printed](2012P1_figs/Q13.png)\n\n\n\n(i) Let \\( (m, 0) \\) be the coordinates of \\( P \\). Express the area of the rectangle \\( OPQR \\) in terms of \\( m \\).\n\n(ii) Are there three different positions of \\( Q \\) such that the area of the rectangle \\( OPQR \\) is 12? Explain your answer. (5 marks)",
    "html": "<p>(a) Find the value of ( k ) such that ( x-2 ) is a factor of ( kx^3 - 21x^2 + 24x - 4 ). (2 marks)</p>\n<p>(b) Figure 4 shows the graph of ( y = 15x^2 - 63x + 72 ). ( Q ) is a variable point on the graph in the first quadrant. ( P ) and ( R ) are the feet of the perpendiculars from ( Q ) to the ( x )-axis and the ( y )-axis respectively.</p>\n<p><img alt=\"Figure Q13 as printed\" src=\"2012P1_figs/Q13.png\" /></p>\n<p>(i) Let ( (m, 0) ) be the coordinates of ( P ). Express the area of the rectangle ( OPQR ) in terms of ( m ).</p>\n<p>(ii) Are there three different positions of ( Q ) such that the area of the rectangle ( OPQR ) is 12? Explain your answer. (5 marks)</p>",
    "file": "2012_P1_題目英文卷.md",
-   "report": "Very good. Most candidates were able to obtain the correct value of k by using the factor theorem.Fair. Many candidates were unable to express the area of the rectangle OPQR in terms of m.Fair. Many candidates were unable to use the result of (a) to complete this part while some candidates mistakenly considered the discriminant of the quadratic equation"
+   "report": "Very good. Most candidates were able to obtain the correct value of k by using the factor theorem.Fair. Many candidates were unable to express the area of the rectangle OPQR in terms of m.Fair. Many candidates were unable to use the result of (a) to complete this part while some candidates mistakenly considered the discriminant of the quadratic equation",
+   "fig_desc": "Graph of the upward-opening parabola y = 15x^2 - 63x + 72 in the xy-plane (origin O). Point Q lies on the parabola in the first quadrant to the left of its vertex; dashed perpendiculars from Q meet the x-axis at P and the y-axis at R (with right-angle marks at R and P), forming rectangle OPQR."
   },
   {
    "subject": "數學",
@@ -315,7 +319,8 @@ window.QB = {
    "text": "圖 5(a) 顯示以正方形為底的直立角錐體 VABCD ，其中 ∠VAB = 72° 。該底的邊長為 20 cm 。設 P 及 Q 分別為 VA 及 VD 上的點使得 PQ 平行於 BC 且 ∠PBA = 60° 。從 VABCD 切去角錐體 VPBCQ 造成一幾何模型，如圖 5(b) 所示。\n\n![Figure Q18](2012P1_zh_figs/Q18.png)\n\n![Figure Q18(b)](2012P1_zh_figs/Q18b.png)\n\n(a) 求 AP 的長度。 (2 分)\n\n(b) 設 α 爲平面 PBCQ 與底 ABCD 間之交角。\n\n(i) 求 α 。 (3 分)\n\n(ii) 設 β 爲 PB 與底 ABCD 間之交角。α 與 β 哪一個較大？試解釋你的答案。 (6 分)",
    "html": "<p>圖 5(a) 顯示以正方形為底的直立角錐體 VABCD ，其中 ∠VAB = 72° 。該底的邊長為 20 cm 。設 P 及 Q 分別為 VA 及 VD 上的點使得 PQ 平行於 BC 且 ∠PBA = 60° 。從 VABCD 切去角錐體 VPBCQ 造成一幾何模型，如圖 5(b) 所示。</p>\n<p><img alt=\"Figure Q18\" src=\"2012P1_zh_figs/Q18.png\" /></p>\n<p><img alt=\"Figure Q18(b)\" src=\"2012P1_zh_figs/Q18b.png\" /></p>\n<p>(a) 求 AP 的長度。 (2 分)</p>\n<p>(b) 設 α 爲平面 PBCQ 與底 ABCD 間之交角。</p>\n<p>(i) 求 α 。 (3 分)</p>\n<p>(ii) 設 β 爲 PB 與底 ABCD 間之交角。α 與 β 哪一個較大？試解釋你的答案。 (6 分)</p>",
    "file": "2012_P1_題目中文卷.md",
-   "report": "良好。部分考生誤以爲 $\\angle AVB = 72^\\circ$ 而非 $\\angle VAB = 72^\\circ$ 。甚差。大部分考生不知道如何求 $\\alpha$ 。甚差。大部分考生未能指出 $\\beta$ 是哪一個角,部分考生誤以爲 $\\beta$ 是 $\\angle PBA$ 。"
+   "report": "良好。部分考生誤以爲 $\\angle AVB = 72^\\circ$ 而非 $\\angle VAB = 72^\\circ$ 。甚差。大部分考生不知道如何求 $\\alpha$ 。甚差。大部分考生未能指出 $\\beta$ 是哪一個角,部分考生誤以爲 $\\beta$ 是 $\\angle PBA$ 。",
+   "fig_desc": "立體圖（圖 5(a) 及圖 5(b)）：底面為四邊形 ABCD 的截頭棱錐體 ABCDPQ，上方以點線延長出原棱錐頂點 V（點線 VP、VB、VC 及虛線 QD）。實線邊為 AB、BC、AP、PB、PQ、QC；後方底邊 AD、CD 及棱 DQ 為虛線。"
   },
   {
    "subject": "數學",
@@ -332,7 +337,8 @@ window.QB = {
    "text": "Figure 5(a) shows a right pyramid \\( VABCD \\) with a square base, where \\( \\angle VAB = 72^\\circ \\). The length of a side of the base is \\( 20 \\text{ cm} \\). Let \\( P \\) and \\( Q \\) be the points lying on \\( VA \\) and \\( VD \\) respectively such that \\( PQ \\) is parallel to \\( BC \\) and \\( \\angle PBA = 60^\\circ \\). A geometric model is made by cutting off the pyramid \\( VPBCQ \\) from \\( VABCD \\) as shown in Figure 5(b).\n\n\n\n![Figure Q18](2012P1_figs/Q18.png)\n\n\n(a) Find the length of \\( AP \\). (2 marks)\n\n(b) Let \\( \\alpha \\) be the angle between the plane \\( PBCQ \\) and the base \\( ABCD \\).\n\n(i) Find \\( \\alpha \\).\n\n(ii) Let \\( \\beta \\) be the angle between \\( PB \\) and the base \\( ABCD \\). Which one of \\( \\alpha \\) and \\( \\beta \\) is greater? Explain your answer. (6 marks)",
    "html": "<p>Figure 5(a) shows a right pyramid ( VABCD ) with a square base, where ( \\angle VAB = 72^\\circ ). The length of a side of the base is ( 20 \\text{ cm} ). Let ( P ) and ( Q ) be the points lying on ( VA ) and ( VD ) respectively such that ( PQ ) is parallel to ( BC ) and ( \\angle PBA = 60^\\circ ). A geometric model is made by cutting off the pyramid ( VPBCQ ) from ( VABCD ) as shown in Figure 5(b).</p>\n<p><img alt=\"Figure Q18\" src=\"2012P1_figs/Q18.png\" /></p>\n<p>(a) Find the length of ( AP ).</p>\n<p>(b) Let ( \\alpha ) be the angle between the plane ( PBCQ ) and the base ( ABCD ).</p>\n<p>(i) Find ( \\alpha ).</p>\n<p>(ii) Let ( \\beta ) be the angle between ( PB ) and the base ( ABCD ). Which one of ( \\alpha ) and ( \\beta ) is greater? Explain your answer.</p>",
    "file": "2012_P1_題目英文卷.md",
-   "report": "Good. Some candidates mistakenly thought that $\\angle AVB = 72^\\circ$ instead of $\\angle VAB = 72^\\circ$.Poor. Most candidates did not know how to find $\\alpha$.Poor. Most candidates were unable to identify $\\beta$ and some candidates mistakenly thought that $\\beta$ was $\\angle PBA$"
+   "report": "Good. Some candidates mistakenly thought that $\\angle AVB = 72^\\circ$ instead of $\\angle VAB = 72^\\circ$.Poor. Most candidates did not know how to find $\\alpha$.Poor. Most candidates were unable to identify $\\beta$ and some candidates mistakenly thought that $\\beta$ was $\\angle PBA$",
+   "fig_desc": "3D frustum ABCDPQ (triangular/rectangular base ABCD) shown with its original pyramid apex V extended above by dotted lines VP, VB, VC, and dashed line DQ. Solid edges are AB, BC, AP, PB, PQ, QC; hidden base edges AD, CD and rear edge DQ are dashed."
   },
   {
    "subject": "數學",
@@ -543,7 +549,8 @@ window.QB = {
    "text": "下面的框線圖顯示某田徑學會的一大群學生完成 100 m 賽跑的所需時間的分佈：\n\n\n\n![Figure Q7](2012P1_zh_figs/Q07.png)\n\n\n該分佈的四分位數間距及分佈域分別為 $3.2 \\text{ s}$ 及 $6.8 \\text{ s}$。\n\n(a) 求 $a$ 及 $b$。\n\n(b) 該些學生參與某訓練課程。現知在訓練後，該些學生完成 100 m 賽跑的最長所需時間較訓練前少 $2.9 \\text{ s}$。教練宣稱在訓練後，至少 $25\\%$ 的學生完成 100 m 賽跑的所需時間有改善。你是否同意？試解釋你的答案。 (4 分)",
    "html": "<p>下面的框線圖顯示某田徑學會的一大群學生完成 100 m 賽跑的所需時間的分佈：</p>\n<p><img alt=\"Figure Q7\" src=\"2012P1_zh_figs/Q07.png\" /></p>\n<p>該分佈的四分位數間距及分佈域分別為 $3.2 \\text{ s}$ 及 $6.8 \\text{ s}$。</p>\n<p>(a) 求 $a$ 及 $b$。</p>\n<p>(b) 該些學生參與某訓練課程。現知在訓練後，該些學生完成 100 m 賽跑的最長所需時間較訓練前少 $2.9 \\text{ s}$。教練宣稱在訓練後，至少 $25\\%$ 的學生完成 100 m 賽跑的所需時間有改善。你是否同意？試解釋你的答案。 (4 分)</p>",
    "file": "2012_P1_題目中文卷.md",
-   "report": "（a）甚佳。少數考生誤以爲 $b=13.2+3.2$ 或 $b=18.1-3.2$ 。\n\n（b）平平。很多考生未能給出正確解釋來完成本部。"
+   "report": "（a）甚佳。少數考生誤以爲 $b=13.2+3.2$ 或 $b=18.1-3.2$ 。\n\n（b）平平。很多考生未能給出正確解釋來完成本部。",
+   "fig_desc": "水平箱形圖，橫軸標示「時間 (s)」。左端點（最小值）= a，下四分位數 = 12.1，中位數 = 13.2，上四分位數 = b，右端點（最大值）= 18.1。"
   },
   {
    "subject": "數學",
@@ -560,7 +567,8 @@ window.QB = {
    "text": "The box-and-whisker diagram below shows the distribution of the times taken by a large group of students of an athletic club to finish a 100 m race:\n\n\n\n![Figure Q7](2012P1_figs/Q07.png)\n\n\nThe inter-quartile range and the range of the distribution are 3.2 s and 6.8 s respectively.\n\n(a) Find \\(a\\) and \\(b\\).\n\n(b) The students join a training program. It is found that the longest time taken by the students to finish a 100 m race after the training is 2.9 s less than that before the training. The trainer claims that at least 25% of the students show improvement in the time taken to finish a 100 m race after the training. Do you agree? Explain your answer. (4 marks)",
    "html": "<p>The box-and-whisker diagram below shows the distribution of the times taken by a large group of students of an athletic club to finish a 100 m race:</p>\n<p><img alt=\"Figure Q7\" src=\"2012P1_figs/Q07.png\" /></p>\n<p>The inter-quartile range and the range of the distribution are 3.2 s and 6.8 s respectively.</p>\n<p>(a) Find (a) and (b).</p>\n<p>(b) The students join a training program. It is found that the longest time taken by the students to finish a 100 m race after the training is 2.9 s less than that before the training. The trainer claims that at least 25% of the students show improvement in the time taken to finish a 100 m race after the training. Do you agree? Explain your answer. (4 marks)</p>",
    "file": "2012_P1_題目英文卷.md",
-   "report": "（a）Very good. A few candidates wrongly thought that b = 13.2 + 3.2 or b = 18.1 - 3.2 .\n\n（b）Fair. Many candidates were unable to complete this part by giving a correct explanation"
+   "report": "（a）Very good. A few candidates wrongly thought that b = 13.2 + 3.2 or b = 18.1 - 3.2 .\n\n（b）Fair. Many candidates were unable to complete this part by giving a correct explanation",
+   "fig_desc": "Horizontal box-and-whisker diagram with axis labelled \"Time (s)\". Left whisker end = a, lower quartile = 12.1, median = 13.2, upper quartile = b, right whisker end = 18.1."
   },
   {
    "subject": "數學",
@@ -577,7 +585,8 @@ window.QB = {
    "text": "圖 1 中，$AB$、$BC$、$CD$ 及 $AD$ 均為圓的弦。$AC$ 與 $BD$ 相交於 $E$。已知 $BE=8\\text{ cm}$、$CE=20\\text{ cm}$ 及 $DE=15\\text{ cm}$。\n\n![Figure Q8 as printed](2012P1_zh_figs/Q08.png)\n\n\n\n(a) 寫出在圖 1 中的一對相似三角形，並求 $AE$。\n\n(b) 假定 $AB=10\\text{ cm}$。$AC$ 與 $BD$ 是否互相垂直？試解釋你的答案。",
    "html": "<p>圖 1 中，$AB$、$BC$、$CD$ 及 $AD$ 均為圓的弦。$AC$ 與 $BD$ 相交於 $E$。已知 $BE=8\\text{ cm}$、$CE=20\\text{ cm}$ 及 $DE=15\\text{ cm}$。</p>\n<p><img alt=\"Figure Q8 as printed\" src=\"2012P1_zh_figs/Q08.png\" /></p>\n<p>(a) 寫出在圖 1 中的一對相似三角形，並求 $AE$。</p>\n<p>(b) 假定 $AB=10\\text{ cm}$。$AC$ 與 $BD$ 是否互相垂直？試解釋你的答案。</p>",
    "file": "2012_P1_題目中文卷.md",
-   "report": "（a）甚佳。少數考生誤以爲 $\\Delta ABC$ 與 $\\Delta ABD$ 相似。\n\n（b）良好。很多考生能解釋爲何 AC 與 BD 互相垂直。"
+   "report": "（a）甚佳。少數考生誤以爲 $\\Delta ABC$ 與 $\\Delta ABD$ 相似。\n\n（b）良好。很多考生能解釋爲何 AC 與 BD 互相垂直。",
+   "fig_desc": "圓周上有 A（左上）、B（頂）、C（右）、D（底）四點。繪有弦 AB、BC、CD、DA 及對角線 AC、BD，AC 與 BD 在圓內相交於點 E。"
   },
   {
    "subject": "數學",
@@ -594,7 +603,8 @@ window.QB = {
    "text": "In Figure 1, $AB$, $BC$, $CD$ and $AD$ are chords of the circle. $AC$ and $BD$ intersect at $E$. It is given that $BE = 8 \\text{ cm}$, $CE = 20 \\text{ cm}$ and $DE = 15 \\text{ cm}$.\n\n\n\n![Figure Q8](2012P1_figs/Q08.png)\n\n\n(a) Write down a pair of similar triangles in Figure 1. Also find $AE$.\n\n(b) Suppose that $AB = 10 \\text{ cm}$. Are $AC$ and $BD$ perpendicular to each other? Explain your answer.\n\n(5 marks)",
    "html": "<p>In Figure 1, $AB$, $BC$, $CD$ and $AD$ are chords of the circle. $AC$ and $BD$ intersect at $E$. It is given that $BE = 8 \\text{ cm}$, $CE = 20 \\text{ cm}$ and $DE = 15 \\text{ cm}$.</p>\n<p><img alt=\"Figure Q8\" src=\"2012P1_figs/Q08.png\" /></p>\n<p>(a) Write down a pair of similar triangles in Figure 1. Also find $AE$.</p>\n<p>(b) Suppose that $AB = 10 \\text{ cm}$. Are $AC$ and $BD$ perpendicular to each other? Explain your answer.</p>\n<p>(5 marks)</p>",
    "file": "2012_P1_題目英文卷.md",
-   "report": "（a）Very good. A few candidates mistakenly thought that ΔABC and ΔABD were similar.\n\n（b）Good. Many candidates were able to explain why AC and BD are perpendicular to each other"
+   "report": "（a）Very good. A few candidates mistakenly thought that ΔABC and ΔABD were similar.\n\n（b）Good. Many candidates were able to explain why AC and BD are perpendicular to each other",
+   "fig_desc": "Circle with four points A, B, C, D on the circumference (A upper-left, B top, C right, D bottom). Chords AB, BC, CD, DA and diagonals AC, BD are drawn; AC and BD intersect inside the circle at point E."
   },
   {
    "subject": "數學",
@@ -611,7 +621,8 @@ window.QB = {
    "text": "圖 2 中，實心直立角柱體 $ABCDEFGH$ 的體積為 $1020\\, \\text{cm}^3$。該角柱體的底 $ABCD$ 爲一梯形，其中 $AD$ 平行於 $BC$。已知 $\\angle BAD = 90^\\circ$、$AB = 12\\, \\text{cm}$、$BC = 6\\, \\text{cm}$ 及 $DE = 10\\, \\text{cm}$。\n\n\n\n![Figure Q9](2012P1_zh_figs/Q09.png)\n\n\n求\n\n(a) $AD$ 的長度，\n\n(b) 角柱體 $ABCDEFGH$ 的總表面面積。",
    "html": "<p>圖 2 中，實心直立角柱體 $ABCDEFGH$ 的體積為 $1020\\, \\text{cm}^3$。該角柱體的底 $ABCD$ 爲一梯形，其中 $AD$ 平行於 $BC$。已知 $\\angle BAD = 90^\\circ$、$AB = 12\\, \\text{cm}$、$BC = 6\\, \\text{cm}$ 及 $DE = 10\\, \\text{cm}$。</p>\n<p><img alt=\"Figure Q9\" src=\"2012P1_zh_figs/Q09.png\" /></p>\n<p>求</p>\n<p>(a) $AD$ 的長度，</p>\n<p>(b) 角柱體 $ABCDEFGH$ 的總表面面積。</p>",
    "file": "2012_P1_題目中文卷.md",
-   "report": "（a）甚佳。少數考生誤以爲 $AC=AD$ 。\n\n（b）良好。部分考生在求角柱體 ABCDEFGH 的總表面面積時,未有把平面 CDEH 計算在內。"
+   "report": "（a）甚佳。少數考生誤以爲 $AC=AD$ 。\n\n（b）良好。部分考生在求角柱體 ABCDEFGH 的總表面面積時,未有把平面 CDEH 計算在內。",
+   "fig_desc": "直立四角柱體 ABCDEFGH，垂直棱 BG、CH、DE 及 AF（AF 為點線）連接底面四邊形 ABCD（AB、AD 為點線，BC、CD 為實線）與頂面四邊形 EFGH（四邊皆為實線）。位置：B 在左下、C 在中下、D 在右、A 在後方中央；G 在 B 上、H 在 C 上、E 在 D 上、F 在 A 上。"
   },
   {
    "subject": "數學",
@@ -628,7 +639,8 @@ window.QB = {
    "text": "In Figure 2, the volume of the solid right prism \\( ABCDEFGH \\) is \\( 1020 \\, \\text{cm}^3 \\). The base \\( ABCD \\) of the prism is a trapezium, where \\( AD \\) is parallel to \\( BC \\). It is given that \\( \\angle BAD = 90^\\circ \\), \\( AB = 12 \\, \\text{cm} \\), \\( BC = 6 \\, \\text{cm} \\) and \\( DE = 10 \\, \\text{cm} \\).\n\n![Figure Q9 as printed](2012P1_figs/Q09.png)\n\nFind\n\n(a) the length of \\( AD \\),\n\n(b) the total surface area of the prism \\( ABCDEFGH \\).\n\n(5 marks)",
    "html": "<p>In Figure 2, the volume of the solid right prism ( ABCDEFGH ) is ( 1020 \\, \\text{cm}^3 ). The base ( ABCD ) of the prism is a trapezium, where ( AD ) is parallel to ( BC ). It is given that ( \\angle BAD = 90^\\circ ), ( AB = 12 \\, \\text{cm} ), ( BC = 6 \\, \\text{cm} ) and ( DE = 10 \\, \\text{cm} ).</p>\n<p><img alt=\"Figure Q9 as printed\" src=\"2012P1_figs/Q09.png\" /></p>\n<p>Find</p>\n<p>(a) the length of ( AD ),</p>\n<p>(b) the total surface area of the prism ( ABCDEFGH ).</p>\n<p>(5 marks)</p>",
    "file": "2012_P1_題目英文卷.md",
-   "report": "（a）Very good. A few candidates wrongly thought that AC = AD .\n\n（b）Good. Some candidates did not include the plane CDEH when finding the total surface area of the prism ABCDEFGH"
+   "report": "（a）Very good. A few candidates wrongly thought that AC = AD .\n\n（b）Good. Some candidates did not include the plane CDEH when finding the total surface area of the prism ABCDEFGH",
+   "fig_desc": "Right prism ABCDEFGH with vertical edges BG, CH, DE, and AF (AF dotted) connecting bottom face ABCD (edges AB, AD dotted; BC, CD solid) to top face EFGH (edges GF, FE, EH, HG all solid). Orientation: B bottom-left, C bottom-centre, D right, A rear-centre; G above B, H above C, E above D, F above A."
   },
   {
    "subject": "數學",
@@ -3855,7 +3867,8 @@ window.QB = {
    "text": "(a) 設 $f(x) = 36x - x^2$。利用配方法，求 $y = f(x)$ 的圖像的頂點的坐標。 (2 分)\n\n(b) 一條繩子的長度為 $108 \\text{ m}$。某保安員將該繩子分割為兩條。一條用作圍成一面積為 $A \\text{ m}^2$ 的長方形禁區；另一條長度為 $x \\text{ m}$，且用作將這禁區分成兩長方形區域，如圖 2 所示。\n\n![Figure Q17](2013P1_zh_figs/Q17.png)\n\n(i) 以 $x$ 表 $A$。\n\n(ii) 該保安員宣稱這禁區的面積可大於 $500 \\text{ m}^2$。你是否同意？試解釋你的答案。 (4 分)",
    "html": "<p>(a) 設 $f(x) = 36x - x^2$。利用配方法，求 $y = f(x)$ 的圖像的頂點的坐標。 (2 分)</p>\n<p>(b) 一條繩子的長度為 $108 \\text{ m}$。某保安員將該繩子分割為兩條。一條用作圍成一面積為 $A \\text{ m}^2$ 的長方形禁區；另一條長度為 $x \\text{ m}$，且用作將這禁區分成兩長方形區域，如圖 2 所示。</p>\n<p><img alt=\"Figure Q17\" src=\"2013P1_zh_figs/Q17.png\" /></p>\n<p>(i) 以 $x$ 表 $A$。</p>\n<p>(ii) 該保安員宣稱這禁區的面積可大於 $500 \\text{ m}^2$。你是否同意？試解釋你的答案。 (4 分)</p>",
    "file": "2013_P1_題目中文卷.md",
-   "report": "平平。很多考生未有利用配方法求圖像的頂點的坐標。平平。很多考生誤以$x\\left(\\frac{108 - 2x}{2}\\right)$或$x(108 - 3x)$作為答案。甚差。大部分考生誤以為該禁區的面積等於$500\\text{ m}^{2}$。"
+   "report": "平平。很多考生未有利用配方法求圖像的頂點的坐標。平平。很多考生誤以$x\\left(\\frac{108 - 2x}{2}\\right)$或$x(108 - 3x)$作為答案。甚差。大部分考生誤以為該禁區的面積等於$500\\text{ m}^{2}$。",
+   "fig_desc": "一個大矩形被一條垂直內部線段分成左右兩個小矩形；該垂直線段以雙向箭頭標示長度為 x m。"
   },
   {
    "subject": "數學",
@@ -3871,7 +3884,8 @@ window.QB = {
    "text": "(a) Let $f(x) = 36x - x^2$. Using the method of completing the square, find the coordinates of the vertex of the graph of $y = f(x)$. (2 marks)\n\n(b) The length of a piece of string is $108 \\text{ m}$. A guard cuts the string into two pieces. One piece is used to enclose a rectangular restricted zone of area $A \\text{ m}^2$. The other piece of length $x \\text{ m}$ is used to divide this restricted zone into two rectangular regions as shown in Figure 2.\n\n\n\n![Figure Q17](2013P1_zh_figs/Q17.png)\n\n\n(i) Express $A$ in terms of $x$.\n\n(ii) The guard claims that the area of this restricted zone can be greater than $500 \\text{ m}^2$. Do you agree? Explain your answer. (4 marks)",
    "html": "<p>(a) Let $f(x) = 36x - x^2$. Using the method of completing the square, find the coordinates of the vertex of the graph of $y = f(x)$. (2 marks)</p>\n<p>(b) The length of a piece of string is $108 \\text{ m}$. A guard cuts the string into two pieces. One piece is used to enclose a rectangular restricted zone of area $A \\text{ m}^2$. The other piece of length $x \\text{ m}$ is used to divide this restricted zone into two rectangular regions as shown in Figure 2.</p>\n<p><img alt=\"Figure Q17\" src=\"2013P1_zh_figs/Q17.png\" /></p>\n<p>(i) Express $A$ in terms of $x$.</p>\n<p>(ii) The guard claims that the area of this restricted zone can be greater than $500 \\text{ m}^2$. Do you agree? Explain your answer. (4 marks)</p>",
    "file": "2013_P1_題目英文卷.md",
-   "report": "Fair. Many candidates did not use the method of completing the square to find the coordinates of the vertex of the graph.Fair. Many candidates wrongly gave $x \\left( \\frac{108 - 2x}{2} \\right)$ or $x(108 - 3x)$ as the answer.Poor. Most candidates mistakenly thought that the area of the restricted zone was $500 \\, \\text{m}^2$"
+   "report": "Fair. Many candidates did not use the method of completing the square to find the coordinates of the vertex of the graph.Fair. Many candidates wrongly gave $x \\left( \\frac{108 - 2x}{2} \\right)$ or $x(108 - 3x)$ as the answer.Poor. Most candidates mistakenly thought that the area of the restricted zone was $500 \\, \\text{m}^2$",
+   "fig_desc": "Rectangle divided into two side-by-side smaller rectangles by a vertical interior segment whose length is labelled \"x m\" with a double-headed vertical arrow."
   },
   {
    "subject": "數學",
@@ -3888,7 +3902,8 @@ window.QB = {
    "text": "(a) 圖 3(a) 顯示一張三角形紙卡 \\(ABC\\)，其中 \\(AB = 28 \\, \\text{cm}\\) 、\\(BC = 21 \\, \\text{cm}\\) 及 \\(AC = 35 \\, \\text{cm}\\) 。設 \\(M\\) 爲 \\(AC\\) 上的一點使得 \\(\\angle BMC = 75^\\circ\\) 。\n\n\n\n![Figure Q18](2013P1_zh_figs/Q18.png)\n\n\n求\n\n(i) \\(\\angle BCM\\) ，\n\n(ii) \\(CM\\) 。\n\n(b) 文俊將 (a) 所描述的三角形紙卡沿 \\(BM\\) 摺起，使得 \\(AB\\) 及 \\(BC\\) 均位於水平地面上，如圖 3(b) 所示。已知 \\(\\angle AMC = 107^\\circ\\) 。\n\n\n\n(i) 求在水平地面上 \\(A\\) 與 \\(C\\) 間的距離。\n\n(ii) 設 \\(N\\) 爲 \\(BC\\) 上的一點使得 \\(MN\\) 垂直於 \\(BC\\) 。文俊宣稱面 \\(BCM\\) 與水平地面間的交角為 \\(\\angle ANM\\) 。你是否同意？試解釋你的答案。",
    "html": "<p>(a) 圖 3(a) 顯示一張三角形紙卡 (ABC)，其中 (AB = 28 \\, \\text{cm}) 、(BC = 21 \\, \\text{cm}) 及 (AC = 35 \\, \\text{cm}) 。設 (M) 爲 (AC) 上的一點使得 (\\angle BMC = 75^\\circ) 。</p>\n<p><img alt=\"Figure Q18\" src=\"2013P1_zh_figs/Q18.png\" /></p>\n<p>求</p>\n<p>(i) (\\angle BCM) ，</p>\n<p>(ii) (CM) 。</p>\n<p>(b) 文俊將 (a) 所描述的三角形紙卡沿 (BM) 摺起，使得 (AB) 及 (BC) 均位於水平地面上，如圖 3(b) 所示。已知 (\\angle AMC = 107^\\circ) 。</p>\n<p>(i) 求在水平地面上 (A) 與 (C) 間的距離。</p>\n<p>(ii) 設 (N) 爲 (BC) 上的一點使得 (MN) 垂直於 (BC) 。文俊宣稱面 (BCM) 與水平地面間的交角為 (\\angle ANM) 。你是否同意？試解釋你的答案。</p>",
    "file": "2013_P1_題目中文卷.md",
-   "report": "良好。部分考生忽略了∠ABC=90°,因而利用餘弦公式求∠BCM。良好。很多考生能利用正弦公式求CM。平平。部分考生能利用餘弦公式求水平地面上A與C間的距離,惟很多考生誤以為AC=35cm。甚差。大部分考生誤以為AN垂直於BC。"
+   "report": "良好。部分考生忽略了∠ABC=90°,因而利用餘弦公式求∠BCM。良好。很多考生能利用正弦公式求CM。平平。部分考生能利用餘弦公式求水平地面上A與C間的距離,惟很多考生誤以為AC=35cm。甚差。大部分考生誤以為AN垂直於BC。",
+   "fig_desc": "四面體 MABC，三角形底面 ABC 置於以點劃線繪出的水平面上，頂點 M 位於平面上方。實線邊為 MA、MB、MC、BC 及 AB，後方底邊 AC 為點線。"
   },
   {
    "subject": "數學",
@@ -3905,7 +3920,8 @@ window.QB = {
    "text": "(a) Figure 3(a) shows a piece of triangular paper card \\(ABC\\) with \\(AB = 28 \\, \\text{cm}\\), \\(BC = 21 \\, \\text{cm}\\) and \\(AC = 35 \\, \\text{cm}\\). Let \\(M\\) be a point lying on \\(AC\\) such that \\(\\angle BMC = 75^\\circ\\).\n\n    \n\n![Figure Q18](2013P1_zh_figs/Q18.png)\n\n\n    Find\n\n    (i) \\(\\angle BCM\\),\n\n    (ii) \\(CM\\).\n\n    (3 marks)\n\n(b) Peter folds the triangular paper card described in (a) along \\(BM\\) such that \\(AB\\) and \\(BC\\) lie on the horizontal ground as shown in Figure 3(b). It is given that \\(\\angle AMC = 107^\\circ\\).\n\n    \n\n    (i) Find the distance between \\(A\\) and \\(C\\) on the horizontal ground.\n\n    (ii) Let \\(N\\) be a point lying on \\(BC\\) such that \\(MN\\) is perpendicular to \\(BC\\). Peter claims that the angle between the face \\(BCM\\) and the horizontal ground is \\(\\angle ANM\\). Do you agree? Explain your answer.\n\n    (5 marks)",
    "html": "<p>(a) Figure 3(a) shows a piece of triangular paper card (ABC) with (AB = 28 \\, \\text{cm}), (BC = 21 \\, \\text{cm}) and (AC = 35 \\, \\text{cm}). Let (M) be a point lying on (AC) such that (\\angle BMC = 75^\\circ).</p>\n<p><img alt=\"Figure Q18\" src=\"2013P1_zh_figs/Q18.png\" /></p>\n<pre><code>Find\n\n(i) \\(\\angle BCM\\),\n\n(ii) \\(CM\\).\n\n(3 marks)\n</code></pre>\n<p>(b) Peter folds the triangular paper card described in (a) along (BM) such that (AB) and (BC) lie on the horizontal ground as shown in Figure 3(b). It is given that (\\angle AMC = 107^\\circ).</p>\n<pre><code>(i) Find the distance between \\(A\\) and \\(C\\) on the horizontal ground.\n\n(ii) Let \\(N\\) be a point lying on \\(BC\\) such that \\(MN\\) is perpendicular to \\(BC\\). Peter claims that the angle between the face \\(BCM\\) and the horizontal ground is \\(\\angle ANM\\). Do you agree? Explain your answer.\n\n(5 marks)\n</code></pre>",
    "file": "2013_P1_題目英文卷.md",
-   "report": "Good. Some candidates overlooked that $\\angle ABC = 90^\\circ$ and hence used the cosine formula to find $\\angle BCM$ .Good. Many candidates were able to use the sine formula to find CM.Fair. Some candidates were able to use the cosine formula to find the distance between A and C on the horizontal ground while many candidates mistakenly thought that AC = 35 cm.Poor. Most candidates mistakenly thought that AN was perpendicular to BC"
+   "report": "Good. Some candidates overlooked that $\\angle ABC = 90^\\circ$ and hence used the cosine formula to find $\\angle BCM$ .Good. Many candidates were able to use the sine formula to find CM.Fair. Some candidates were able to use the cosine formula to find the distance between A and C on the horizontal ground while many candidates mistakenly thought that AC = 35 cm.Poor. Most candidates mistakenly thought that AN was perpendicular to BC",
+   "fig_desc": "Tetrahedron MABC resting with triangular base ABC on a horizontal plane outlined by dash-dot lines; apex M is above the plane. Solid edges are MA, MB, MC, BC, AB; rear edge AC is dotted."
   },
   {
    "subject": "數學",
@@ -4114,7 +4130,8 @@ window.QB = {
    "text": "圖 1 中，ABCD 爲四邊形。對角線 AC 與對角線 BD 相交於 E。已知 BE = CE 及 ∠BAC = ∠BDC。\n\n\n\n![Figure Q7](2013P1_zh_figs/Q07.png)\n\n\n(a) 證明 △ABC ≅ △DCB。\n\n(b) 考慮在圖 1 中的三角形。\n\n(i) 有多少對全等三角形？\n\n(ii) 有多少對相似三角形？",
    "html": "<p>圖 1 中，ABCD 爲四邊形。對角線 AC 與對角線 BD 相交於 E。已知 BE = CE 及 ∠BAC = ∠BDC。</p>\n<p><img alt=\"Figure Q7\" src=\"2013P1_zh_figs/Q07.png\" /></p>\n<p>(a) 證明 △ABC ≅ △DCB。</p>\n<p>(b) 考慮在圖 1 中的三角形。</p>\n<p>(i) 有多少對全等三角形？</p>\n<p>(ii) 有多少對相似三角形？</p>",
    "file": "2013_P1_題目中文卷.md",
-   "report": "平平。很多考生忽略了 BC 為 ΔABC 及 ΔDCB 的公共邊。 平平。很多考生忽略了 ΔABE 與 ΔDCE 全等。 平平。很多考生忽略了全等三角形都是相似三角形。"
+   "report": "平平。很多考生忽略了 BC 為 ΔABC 及 ΔDCB 的公共邊。 平平。很多考生忽略了 ΔABE 與 ΔDCE 全等。 平平。很多考生忽略了全等三角形都是相似三角形。",
+   "fig_desc": "四邊形 ABCD（圖 1），頂邊 AD 水平且較底邊 BC 為長。繪有兩條對角線 AC 及 BD，於內部相交於點 E。"
   },
   {
    "subject": "數學",
@@ -4131,7 +4148,8 @@ window.QB = {
    "text": "In Figure 1, \\(ABCD\\) is a quadrilateral. The diagonals \\(AC\\) and \\(BD\\) intersect at \\(E\\). It is given that \\(BE = CE\\) and \\(\\angle BAC = \\angle BDC\\).\n\n\n\n![Figure Q7](2013P1_zh_figs/Q07.png)\n\n\n(a) Prove that \\(\\triangle ABC \\cong \\triangle DCB\\).\n\n(b) Consider the triangles in Figure 1.\n\n(i) How many pairs of congruent triangles are there?\n\n(ii) How many pairs of similar triangles are there? (4 marks)",
    "html": "<p>In Figure 1, (ABCD) is a quadrilateral. The diagonals (AC) and (BD) intersect at (E). It is given that (BE = CE) and (\\angle BAC = \\angle BDC).</p>\n<p><img alt=\"Figure Q7\" src=\"2013P1_zh_figs/Q07.png\" /></p>\n<p>(a) Prove that (\\triangle ABC \\cong \\triangle DCB).</p>\n<p>(b) Consider the triangles in Figure 1.</p>\n<p>(i) How many pairs of congruent triangles are there?</p>\n<p>(ii) How many pairs of similar triangles are there? (4 marks)</p>",
    "file": "2013_P1_題目英文卷.md",
-   "report": "Fair. Many candidates overlooked that BC is a common side of ΔABC and ΔDCB.Fair. Many candidates overlooked that ΔABE and ΔDCE are congruent.Fair. Many candidates overlooked that congruent triangles are also similar triangles"
+   "report": "Fair. Many candidates overlooked that BC is a common side of ΔABC and ΔDCB.Fair. Many candidates overlooked that ΔABE and ΔDCE are congruent.Fair. Many candidates overlooked that congruent triangles are also similar triangles",
+   "fig_desc": "Quadrilateral ABCD (Figure 1, labelled 圖 1) with top horizontal side AD longer than bottom side BC. Both diagonals AC and BD are drawn, intersecting at interior point E."
   },
   {
    "subject": "數學",
@@ -6511,7 +6529,8 @@ window.QB = {
    "text": "$X$ 城與 $Y$ 城相距 $80 \\text{ km}$。圖 2 顯示在某上午 7:30 至 9:30 期間，在 $X$ 城與 $Y$ 城之間的同一直路上汽車 $A$ 及汽車 $B$ 行駛的圖像。汽車 $A$ 在該期間以恆速率行駛。汽車 $B$ 於該上午 8:15 停下。\n\n\n\n![Figure Q10](2014P1_zh_figs/Q10.png)\n\n\n(a) 求於該上午 8:15 汽車 $A$ 與 $X$ 城間之距離。 (2 分)\n\n(b) 在該上午 7:30 之後，汽車 $A$ 與汽車 $B$ 於甚麼時間首次相遇？ (2 分)\n\n(c) 汽車 $B$ 的司機宣稱在該上午 8:15 至 9:30 期間，汽車 $B$ 的平均速率較汽車 $A$ 高。你是否同意？試解釋你的答案。 (2 分)",
    "html": "<p>$X$ 城與 $Y$ 城相距 $80 \\text{ km}$。圖 2 顯示在某上午 7:30 至 9:30 期間，在 $X$ 城與 $Y$ 城之間的同一直路上汽車 $A$ 及汽車 $B$ 行駛的圖像。汽車 $A$ 在該期間以恆速率行駛。汽車 $B$ 於該上午 8:15 停下。</p>\n<p><img alt=\"Figure Q10\" src=\"2014P1_zh_figs/Q10.png\" /></p>\n<p>(a) 求於該上午 8:15 汽車 $A$ 與 $X$ 城間之距離。 (2 分)</p>\n<p>(b) 在該上午 7:30 之後，汽車 $A$ 與汽車 $B$ 於甚麼時間首次相遇？ (2 分)</p>\n<p>(c) 汽車 $B$ 的司機宣稱在該上午 8:15 至 9:30 期間，汽車 $B$ 的平均速率較汽車 $A$ 高。你是否同意？試解釋你的答案。 (2 分)</p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "（a）甚佳。大部分考生能得出於該上午8:15汽車A與X城間之距離,而少數考生混淆了X城與Y城,因而誤以50km作為答案。\n\n（b）良好。部分考生雖然能得出汽車A與汽車B於該上午7:30之後66分鐘首次相遇,但未能給出正確答案。\n\n（c）良好。很多考生能得出汽車A及汽車B的平均速率,並得出正確的結論,而部分考生誤以為在該上午8:15至9:30期間,汽車A與汽車B的平均速率相同。"
+   "report": "（a）甚佳。大部分考生能得出於該上午8:15汽車A與X城間之距離,而少數考生混淆了X城與Y城,因而誤以50km作為答案。\n\n（b）良好。部分考生雖然能得出汽車A與汽車B於該上午7:30之後66分鐘首次相遇,但未能給出正確答案。\n\n（c）良好。很多考生能得出汽車A及汽車B的平均速率,並得出正確的結論,而部分考生誤以為在該上午8:15至9:30期間,汽車A與汽車B的平均速率相同。",
+   "fig_desc": "距離—時間關係線圖（圖 2）。橫軸為時間（標示 7:30、8:15、9:30）；縱軸為距離 X 鎮的距離（km），標示 0（X）、44 及 80（Y），並附虛線。A 車由 (7:30, 0) 等速直線駛至 (9:30, 80)。B 車由 (7:30, 0) 直線駛至 (8:15, 44)，在 8:15 後水平停留一段時間，再直線加速駛至 (9:30, 80) 與 A 車會合。"
   },
   {
    "subject": "數學",
@@ -6527,7 +6546,8 @@ window.QB = {
    "text": "Town \\( X \\) and town \\( Y \\) are 80 km apart. Figure 2 shows the graphs for car \\( A \\) and car \\( B \\) travelling on the same straight road between town \\( X \\) and town \\( Y \\) during the period 7:30 to 9:30 in a morning. Car \\( A \\) travels at a constant speed during the period. Car \\( B \\) comes to rest at 8:15 in the morning.\n\n\n\n![Figure Q10](2014P1_figs/Q10.png)\n\n\n(a) Find the distance of car \\( A \\) from town \\( X \\) at 8:15 in the morning. (2 marks)\n\n(b) At what time after 7:30 in the morning do car \\( A \\) and car \\( B \\) first meet? (2 marks)\n\n(c) The driver of car \\( B \\) claims that the average speed of car \\( B \\) is higher than that of car \\( A \\) during the period 8:15 to 9:30 in the morning. Do you agree? Explain your answer. (2 marks)",
    "html": "<p>Town ( X ) and town ( Y ) are 80 km apart. Figure 2 shows the graphs for car ( A ) and car ( B ) travelling on the same straight road between town ( X ) and town ( Y ) during the period 7:30 to 9:30 in a morning. Car ( A ) travels at a constant speed during the period. Car ( B ) comes to rest at 8:15 in the morning.</p>\n<p><img alt=\"Figure Q10\" src=\"2014P1_figs/Q10.png\" /></p>\n<p>(a) Find the distance of car ( A ) from town ( X ) at 8:15 in the morning. (2 marks)</p>\n<p>(b) At what time after 7:30 in the morning do car ( A ) and car ( B ) first meet? (2 marks)</p>\n<p>(c) The driver of car ( B ) claims that the average speed of car ( B ) is higher than that of car ( A ) during the period 8:15 to 9:30 in the morning. Do you agree? Explain your answer. (2 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "（a）Very good. Most candidates were able to find the distance of car A from town X at 8:15 in the morning while a few candidates confused town X with town Y, and hence wrongly gave 50 km as the answer. [(b)] Good. Many candidates were able to obtain the volume of water in the vessel but some candidates found difficulty in changing units. [(c)] Good. Many candidates were able to find the average speeds of car A and car B and gave the correct conclusion while some candidates wrongly thought that the average speeds of car A and car B were the same during the period 8:15 to 9:30 in the morning"
+   "report": "（a）Very good. Most candidates were able to find the distance of car A from town X at 8:15 in the morning while a few candidates confused town X with town Y, and hence wrongly gave 50 km as the answer. [(b)] Good. Many candidates were able to obtain the volume of water in the vessel but some candidates found difficulty in changing units. [(c)] Good. Many candidates were able to find the average speeds of car A and car B and gave the correct conclusion while some candidates wrongly thought that the average speeds of car A and car B were the same during the period 8:15 to 9:30 in the morning",
+   "fig_desc": "Distance-time graph (Figure 2). Horizontal axis: Time from 7:30 to 9:30 (tick at 8:15). Vertical axis: Distance from town X (km) from 0 (X) to 80 (Y), with dashed horizontal line at 44. Car A is a single straight segment from (7:30, 0) to (9:30, 80). Car B travels linearly from (7:30, 0) to (8:15, 44), stays horizontal (stopped) after 8:15, then resumes linearly to meet Car A at (9:30, 80)."
   },
   {
    "subject": "數學",
@@ -6544,7 +6564,8 @@ window.QB = {
    "text": "某畫廊內有 33 幅油畫。下面的框線圖顯示該畫廊內的油畫的價錢（以千元為單位）的分佈。已知這分佈的平均值為 53 千元。\n   \n\n![Figure Q11](2014P1_zh_figs/Q11.png)\n\n\n   (a) 求上述分佈的分佈域及四分位數間距。\n   (b) 現將價錢（以千元為單位）分別為 32、34、58 及 59 的四幅油畫捐贈給一博物館。求該畫廊內餘下的油畫的價錢的平均值及中位數。",
    "html": "<p>某畫廊內有 33 幅油畫。下面的框線圖顯示該畫廊內的油畫的價錢（以千元為單位）的分佈。已知這分佈的平均值為 53 千元。</p>\n<p><img alt=\"Figure Q11\" src=\"2014P1_zh_figs/Q11.png\" /></p>\n<p>(a) 求上述分佈的分佈域及四分位數間距。\n   (b) 現將價錢（以千元為單位）分別為 32、34、58 及 59 的四幅油畫捐贈給一博物館。求該畫廊內餘下的油畫的價錢的平均值及中位數。</p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "（a）甚佳。大部分考生能得出該分佈的分佈域及四分位數間距,但少數考生混淆了分佈域與四分位數間距,且少數考生誤以為千元等於100元。\n\n（b）良好。很多考生能得出該畫廊內餘下的油畫的價錢的平均值及中位數,部分考生混淆了平均值與中位數。"
+   "report": "（a）甚佳。大部分考生能得出該分佈的分佈域及四分位數間距,但少數考生混淆了分佈域與四分位數間距,且少數考生誤以為千元等於100元。\n\n（b）良好。很多考生能得出該畫廊內餘下的油畫的價錢的平均值及中位數,部分考生混淆了平均值與中位數。",
+   "fig_desc": "水平箱形圖，橫軸標示價格（千元）。左端點（最小值）= 18，下四分位數 = 42，中位數 = 55，上四分位數 = 63，右端點（最大值）= 91。"
   },
   {
    "subject": "數學",
@@ -6561,7 +6582,8 @@ window.QB = {
    "text": "There are 33 paintings in an art gallery. The box-and-whisker diagram below shows the distribution of the prices (in thousand dollars) of the paintings in the art gallery. It is given that the mean of this distribution is 53 thousand dollars.\n\n\n\n![Figure Q11](2014P1_figs/Q11.png)\n\n\n(a) Find the range and the inter-quartile range of the above distribution. (3 marks)\n\n(b) Four paintings of respective prices (in thousand dollars) 32, 34, 58 and 59 are now donated to a museum. Find the mean and the median of the prices of the remaining paintings in the art gallery. (3 marks)",
    "html": "<p>There are 33 paintings in an art gallery. The box-and-whisker diagram below shows the distribution of the prices (in thousand dollars) of the paintings in the art gallery. It is given that the mean of this distribution is 53 thousand dollars.</p>\n<p><img alt=\"Figure Q11\" src=\"2014P1_figs/Q11.png\" /></p>\n<p>(a) Find the range and the inter-quartile range of the above distribution. (3 marks)</p>\n<p>(b) Four paintings of respective prices (in thousand dollars) 32, 34, 58 and 59 are now donated to a museum. Find the mean and the median of the prices of the remaining paintings in the art gallery. (3 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "（a）Very good. Most candidates were able to find the range and the inter-quartile range of the distribution but a few candidates confused the range with the inter-quartile range and a few candidates wrongly thought that thousand dollars was equal to 100 dollars"
+   "report": "（a）Very good. Most candidates were able to find the range and the inter-quartile range of the distribution but a few candidates confused the range with the inter-quartile range and a few candidates wrongly thought that thousand dollars was equal to 100 dollars",
+   "fig_desc": "Horizontal box-and-whisker diagram with axis labelled \"Price (thousand dollars)\". Left whisker end = 18, lower quartile = 42, median = 55, upper quartile = 63, right whisker end = 91."
   },
   {
    "subject": "數學",
@@ -6642,7 +6664,8 @@ window.QB = {
    "text": "圖 3 顯示一容器，其形狀為一平截頭體。該平截頭體是從一底半徑為 $72\\text{ cm}$ 及高為 $96\\text{ cm}$ 的倒置直立圓錐體切去其下部分造成。該容器的高度為 $60\\text{ cm}$。將該容器放在一水平桌上。現將一些水注入該容器內。偉明得知該容器內的水深為 $28\\text{ cm}$。\n\n![Figure Q14](2014P1_zh_figs/Q14.png)\n\n(a) 求該容器被浸濕的曲面面積，答案以 $\\pi$ 表示。 (4 分)\n\n(b) 偉明宣稱該容器內的水的體積大於 $0.1\\text{ m}^3$。你是否同意？試解釋你的答案。 (4 分)",
    "html": "<p>圖 3 顯示一容器，其形狀為一平截頭體。該平截頭體是從一底半徑為 $72\\text{ cm}$ 及高為 $96\\text{ cm}$ 的倒置直立圓錐體切去其下部分造成。該容器的高度為 $60\\text{ cm}$。將該容器放在一水平桌上。現將一些水注入該容器內。偉明得知該容器內的水深為 $28\\text{ cm}$。</p>\n<p><img alt=\"Figure Q14\" src=\"2014P1_zh_figs/Q14.png\" /></p>\n<p>(a) 求該容器被浸濕的曲面面積，答案以 $\\pi$ 表示。 (4 分)</p>\n<p>(b) 偉明宣稱該容器內的水的體積大於 $0.1\\text{ m}^3$。你是否同意？試解釋你的答案。 (4 分)</p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "（a）良好。很多考生能得出該容器被浸濕的曲面面積,但部分考生的答案遺漏了π。\n\n（b）良好。很多考生能得出該容器內的水的體積,但部分考生在進行單位轉換時出現困難。"
+   "report": "（a）良好。很多考生能得出該容器被浸濕的曲面面積,但部分考生的答案遺漏了π。\n\n（b）良好。很多考生能得出該容器內的水的體積,但部分考生在進行單位轉換時出現困難。",
+   "fig_desc": "倒置直立圓錐體（尖頂朝下）。頂部圓口半徑為 72 cm，總高度為 96 cm（軸線上標示直角符號）。圓錐內有兩個水平圓截面：下截面距頂口 60 cm，上截面在下截面之上 28 cm（皆於垂直軸處標有直角記號）。"
   },
   {
    "subject": "數學",
@@ -6659,7 +6682,8 @@ window.QB = {
    "text": "Figure 3 shows a vessel in the form of a frustum which is made by cutting off the lower part of an inverted right circular cone of base radius $72\\text{ cm}$ and height $96\\text{ cm}$. The height of the vessel is $60\\text{ cm}$. The vessel is placed on a horizontal table. Some water is now poured into the vessel. John finds that the depth of water in the vessel is $28\\text{ cm}$.\n\n\n\n![Figure Q14](2014P1_figs/Q14.png)\n\n\n(a) Find the area of the wet curved surface of the vessel in terms of $\\pi$. (4 marks)\n\n(b) John claims that the volume of water in the vessel is greater than $0.1\\text{ m}^3$. Do you agree? Explain your answer. (4 marks)",
    "html": "<p>Figure 3 shows a vessel in the form of a frustum which is made by cutting off the lower part of an inverted right circular cone of base radius $72\\text{ cm}$ and height $96\\text{ cm}$. The height of the vessel is $60\\text{ cm}$. The vessel is placed on a horizontal table. Some water is now poured into the vessel. John finds that the depth of water in the vessel is $28\\text{ cm}$.</p>\n<p><img alt=\"Figure Q14\" src=\"2014P1_figs/Q14.png\" /></p>\n<p>(a) Find the area of the wet curved surface of the vessel in terms of $\\pi$. (4 marks)</p>\n<p>(b) John claims that the volume of water in the vessel is greater than $0.1\\text{ m}^3$. Do you agree? Explain your answer. (4 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "（a）Good. Many candidates were able to obtain the area of the wet curved surface of the vessel but some candidates omitted π in the answer"
+   "report": "（a）Good. Many candidates were able to obtain the area of the wet curved surface of the vessel but some candidates omitted π in the answer",
+   "fig_desc": "Inverted right circular cone pointing downward. Top circular rim has radius 72 cm (with right-angle mark along the vertical axis). Total vertical height is 96 cm. Two horizontal circular cross-sections lie inside the cone: the lower one is 60 cm below the top rim, and the upper one is 28 cm above the lower one (all marked with right-angle symbols on the vertical axis)."
   },
   {
    "subject": "數學",
@@ -6676,7 +6700,8 @@ window.QB = {
    "text": "圖 4 中的圖像顯示 $\\log_{4}x$ 與 $\\log_{8}y$ 之間的線性關係。該圖像的斜率及在水平軸上的截距分別為 $\\frac{-1}{3}$ 及 3。將 $x$ 與 $y$ 之間的關係表為 $y = Ax^{k}$ 的形式，其中 $A$ 及 $k$ 均為常數。（3 分）\n\n\n\n![Figure Q15](2014P1_zh_figs/Q15.png)",
    "html": "<p>圖 4 中的圖像顯示 $\\log_{4}x$ 與 $\\log_{8}y$ 之間的線性關係。該圖像的斜率及在水平軸上的截距分別為 $\\frac{-1}{3}$ 及 3。將 $x$ 與 $y$ 之間的關係表為 $y = Ax^{k}$ 的形式，其中 $A$ 及 $k$ 均為常數。（3 分）</p>\n<p><img alt=\"Figure Q15\" src=\"2014P1_zh_figs/Q15.png\" /></p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "甚差。大部分考生誤以為該圖像在垂直軸上的截距為3,並於轉換對數的底時出現困難。"
+   "report": "甚差。大部分考生誤以為該圖像在垂直軸上的截距為3,並於轉換對數的底時出現困難。",
+   "fig_desc": "凹五邊形 ABCDE：底邊 CD 水平，左邊 BC 及右邊 DE 垂直，頂端向內凹陷成 V 形，由線段 BA 及 AE 相交於內部點 A。"
   },
   {
    "subject": "數學",
@@ -6693,7 +6718,8 @@ window.QB = {
    "text": "The graph in Figure 4 shows the linear relation between $\\log_{4}x$ and $\\log_{8}y$. The slope and the intercept on the horizontal axis of the graph are $\\frac{-1}{3}$ and 3 respectively. Express the relation between $x$ and $y$ in the form $y = Ax^{k}$, where $A$ and $k$ are constants. (3 marks)\n\n\n\n![Figure Q15](2014P1_figs/Q15.png)",
    "html": "<p>The graph in Figure 4 shows the linear relation between $\\log_{4}x$ and $\\log_{8}y$. The slope and the intercept on the horizontal axis of the graph are $\\frac{-1}{3}$ and 3 respectively. Express the relation between $x$ and $y$ in the form $y = Ax^{k}$, where $A$ and $k$ are constants. (3 marks)</p>\n<p><img alt=\"Figure Q15\" src=\"2014P1_figs/Q15.png\" /></p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "Poor. Most candidates wrongly thought that the intercept on the vertical axis of the graph was 3 and found difficulty in changing bases of logarithms"
+   "report": "Poor. Most candidates wrongly thought that the intercept on the vertical axis of the graph was 3 and found difficulty in changing bases of logarithms",
+   "fig_desc": "Concave pentagon ABCDE: horizontal bottom edge CD, vertical left edge BC, vertical right edge DE, and upper V-shaped indentation BA and AE meeting at interior point A."
   },
   {
    "subject": "數學",
@@ -6709,7 +6735,8 @@ window.QB = {
    "text": "圖 5 中，第 1 個圖案包含 3 粒點子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 2 粒點子所組成。求 $m$ 的最小值使得首 $m$ 個圖案的點子總數超過 6888。 (4 分)\n\n\n\n![Figure Q16](2014P1_zh_figs/Q16.png)",
    "html": "<p>圖 5 中，第 1 個圖案包含 3 粒點子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 2 粒點子所組成。求 $m$ 的最小值使得首 $m$ 個圖案的點子總數超過 6888。 (4 分)</p>\n<p><img alt=\"Figure Q16\" src=\"2014P1_zh_figs/Q16.png\" /></p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "平平。部分考生能得出m的最小值,很多考生於處理二次不等式時出現困難。"
+   "report": "平平。部分考生能得出m的最小值,很多考生於處理二次不等式時出現困難。",
+   "fig_desc": "四邊形 ABCD（矩形/正方形），E 為邊 AB 上一點，F 為邊 BC 上一點，將 BC 由 C 延長至點 G。繪有線段 DE、EF、DF 及 DG，∠EFD 處畫有角弧。"
   },
   {
    "subject": "數學",
@@ -6725,7 +6752,8 @@ window.QB = {
    "text": "In Figure 5, the 1st pattern consists of 3 dots. For any positive integer \\( n \\), the \\((n+1)\\)th pattern is formed by adding 2 dots to the \\( n \\)th pattern. Find the least value of \\( m \\) such that the total number of dots in the first \\( m \\) patterns exceeds 6888. (4 marks)\n\n\n\n![Figure Q16](2014P1_figs/Q16.png)",
    "html": "<p>In Figure 5, the 1st pattern consists of 3 dots. For any positive integer ( n ), the ((n+1))th pattern is formed by adding 2 dots to the ( n )th pattern. Find the least value of ( m ) such that the total number of dots in the first ( m ) patterns exceeds 6888. (4 marks)</p>\n<p><img alt=\"Figure Q16\" src=\"2014P1_figs/Q16.png\" /></p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "Fair. Some candidates were able to obtain the least value of m. Many candidates found difficulty in handling the quadratic inequality"
+   "report": "Fair. Some candidates were able to obtain the least value of m. Many candidates found difficulty in handling the quadratic inequality",
+   "fig_desc": "Square/rectangle ABCD with point E on side AB and point F on side BC; BC is extended past C to point G. Segments DE, EF, DF, and DG are drawn; ∠EFD is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -6742,7 +6770,8 @@ window.QB = {
    "text": "圖 6(a) 顯示以長方形為底的實心角錐體 VABCD ，其中 AB=18 cm 、 BC=10 cm 、 VB=VC=30 cm 及 ∠VAB=∠VDC=110° 。\n!\n\n![Figure Q17](2014P1_zh_figs/Q17.png)\n(image_path)\n\n(a) 求 ∠VBA 。\n(b) P 、 Q 、 M 及 N 分別為 AB 、 CD 、 VB 及 VC 的中點。從 VABCD 切去 PBCQNM 造成一幾何模型，如圖 6(b) 所示。某工匠宣稱梯形 PQNM 的面積小於 70 cm² 。你是否同意？試解釋你的答案。",
    "html": "<p>圖 6(a) 顯示以長方形為底的實心角錐體 VABCD ，其中 AB=18 cm 、 BC=10 cm 、 VB=VC=30 cm 及 ∠VAB=∠VDC=110° 。\n!</p>\n<p><img alt=\"Figure Q17\" src=\"2014P1_zh_figs/Q17.png\" />\n(image_path)</p>\n<p>(a) 求 ∠VBA 。\n(b) P 、 Q 、 M 及 N 分別為 AB 、 CD 、 VB 及 VC 的中點。從 VABCD 切去 PBCQNM 造成一幾何模型，如圖 6(b) 所示。某工匠宣稱梯形 PQNM 的面積小於 70 cm² 。你是否同意？試解釋你的答案。</p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "（a）良好。很多考生能得出∠VBA。部分考生誤以為∠VAB=90°,而其他部分考生混淆了∠VBA與∠AVB。\n\n（b）平平。部分考生能得出梯形PQNM的正確面積。很多考生忽略了MP平行於VA及∠MPB=∠VAB=110°,並誤以為MP垂直於AB。"
+   "report": "（a）良好。很多考生能得出∠VBA。部分考生誤以為∠VAB=90°,而其他部分考生混淆了∠VBA與∠AVB。\n\n（b）平平。部分考生能得出梯形PQNM的正確面積。很多考生忽略了MP平行於VA及∠MPB=∠VAB=110°,並誤以為MP垂直於AB。",
+   "fig_desc": "三角形 ACE，底邊 AC 水平，頂點為 E。點 B 位於 AC 上（介乎 A 與 C 之間），點 D 位於三角形內部，連接 ED、BD 及 CD。"
   },
   {
    "subject": "數學",
@@ -6759,7 +6788,8 @@ window.QB = {
    "text": "Figure 6(a) shows a solid pyramid \\( VABCD \\) with a rectangular base, where \\( AB = 18 \\, \\text{cm} \\), \\( BC = 10 \\, \\text{cm} \\), \\( VB = VC = 30 \\, \\text{cm} \\) and \\( \\angle VAB = \\angle VDC = 110^\\circ \\).\n\n\n\n![Figure Q17](2014P1_figs/Q17.png)\n\n\n(a) Find \\( \\angle VBA \\).\n\n(b) \\( P \\), \\( Q \\), \\( M \\) and \\( N \\) are the mid-points of \\( AB \\), \\( CD \\), \\( VB \\) and \\( VC \\) respectively. A geometric model is made by cutting off \\( PBCQNM \\) from \\( VABCD \\) as shown in Figure 6(b). A craftsman claims that the area of the trapezium \\( PQNM \\) is less than \\( 70 \\, \\text{cm}^2 \\). Do you agree? Explain your answer. (5 marks)",
    "html": "<p>Figure 6(a) shows a solid pyramid ( VABCD ) with a rectangular base, where ( AB = 18 \\, \\text{cm} ), ( BC = 10 \\, \\text{cm} ), ( VB = VC = 30 \\, \\text{cm} ) and ( \\angle VAB = \\angle VDC = 110^\\circ ).</p>\n<p><img alt=\"Figure Q17\" src=\"2014P1_figs/Q17.png\" /></p>\n<p>(a) Find ( \\angle VBA ).</p>\n<p>(b) ( P ), ( Q ), ( M ) and ( N ) are the mid-points of ( AB ), ( CD ), ( VB ) and ( VC ) respectively. A geometric model is made by cutting off ( PBCQNM ) from ( VABCD ) as shown in Figure 6(b). A craftsman claims that the area of the trapezium ( PQNM ) is less than ( 70 \\, \\text{cm}^2 ). Do you agree? Explain your answer. (5 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "Good. Many candidates were able to obtain ∠VB"
+   "report": "Good. Many candidates were able to obtain ∠VB",
+   "fig_desc": "Triangle ACE with horizontal base AC and apex E. Point B lies on AC between A and C, and point D lies inside triangle ACE on the segment connecting B and E (forming a bent line BDE). Segment CD is also drawn."
   },
   {
    "subject": "數學",
@@ -6775,7 +6805,8 @@ window.QB = {
    "text": "(a) 圖 7 中，直線 $L_1$ 的方程為 $6x + 7y = 900$ 及直線 $L_2$ 的 $x$ 截距為 180。$L_1$ 與 $L_2$ 相交於點 (45, 90)。陰影區域（包括邊界在內）表示某不等式組的解。求該不等式組。（4 分）\n\n\n\n![Figure Q18](2014P1_zh_figs/Q18.png)\n\n\n(b) 某工廠生產 $X$ 及 $Y$ 兩款衣櫃。每個 $X$ 衣櫃需 6 工時裝嵌及 2 工時包裝，而每個 $Y$ 衣櫃需 7 工時裝嵌及 3 工時包裝。在某月，該工廠有 900 工時可作裝嵌及 360 工時可作包裝。生產一個 $X$ 衣櫃及一個 $Y$ 衣櫃的利潤分別為 $440$ 及 $665$。某工人宣稱該月的總利潤可超過 $80000$。你是否同意？試解釋你的答案。（4 分）",
    "html": "<p>(a) 圖 7 中，直線 $L_1$ 的方程為 $6x + 7y = 900$ 及直線 $L_2$ 的 $x$ 截距為 180。$L_1$ 與 $L_2$ 相交於點 (45, 90)。陰影區域（包括邊界在內）表示某不等式組的解。求該不等式組。（4 分）</p>\n<p><img alt=\"Figure Q18\" src=\"2014P1_zh_figs/Q18.png\" /></p>\n<p>(b) 某工廠生產 $X$ 及 $Y$ 兩款衣櫃。每個 $X$ 衣櫃需 6 工時裝嵌及 2 工時包裝，而每個 $Y$ 衣櫃需 7 工時裝嵌及 3 工時包裝。在某月，該工廠有 900 工時可作裝嵌及 360 工時可作包裝。生產一個 $X$ 衣櫃及一個 $Y$ 衣櫃的利潤分別為 $440$ 及 $665$。某工人宣稱該月的總利潤可超過 $80000$。你是否同意？試解釋你的答案。（4 分）</p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "（a）平平。部分考生能得出正確的不等式組,但很多考生誤以為直線$L_2$的y截距為180。\n\n（b）平平。很多考生誤以為當生產45個X衣櫃及90個Y衣櫃時,該月的總利潤將是最大。"
+   "report": "（a）平平。部分考生能得出正確的不等式組,但很多考生誤以為直線$L_2$的y截距為180。\n\n（b）平平。很多考生誤以為當生產45個X衣櫃及90個Y衣櫃時,該月的總利潤將是最大。",
+   "fig_desc": "四邊形 ABCD，對角線 BD 水平繪出。頂點 A 位於右上方（AB 垂直），頂點 C 位於左下方。標示 ∠BAD = θ。"
   },
   {
    "subject": "數學",
@@ -6791,7 +6822,8 @@ window.QB = {
    "text": "(a) In Figure 7, the equation of the straight line \\( L_1 \\) is \\( 6x + 7y = 900 \\) and the \\( x \\)-intercept of the straight line \\( L_2 \\) is 180. \\( L_1 \\) and \\( L_2 \\) intersect at the point (45, 90). The shaded region (including the boundary) represents the solution of a system of inequalities. Find the system of inequalities. (4 marks)\n\n\n\n![Figure Q18](2014P1_figs/Q18.png)\n\n\n(b) A factory produces two types of wardrobes, \\( X \\) and \\( Y \\). Each wardrobe \\( X \\) requires 6 man-hours for assembly and 2 man-hours for packing while each wardrobe \\( Y \\) requires 7 man-hours for assembly and 3 man-hours for packing. In a certain month, the factory has 900 man-hours available for assembly and 360 man-hours available for packing. The profits for producing a wardrobe \\( X \\) and a wardrobe \\( Y \\) are \\$440 and \\$665 respectively. A worker claims that the total profit can exceed \\$80 000 that month. Do you agree? Explain your answer. (4 marks)",
    "html": "<p>(a) In Figure 7, the equation of the straight line ( L_1 ) is ( 6x + 7y = 900 ) and the ( x )-intercept of the straight line ( L_2 ) is 180. ( L_1 ) and ( L_2 ) intersect at the point (45, 90). The shaded region (including the boundary) represents the solution of a system of inequalities. Find the system of inequalities. (4 marks)</p>\n<p><img alt=\"Figure Q18\" src=\"2014P1_figs/Q18.png\" /></p>\n<p>(b) A factory produces two types of wardrobes, ( X ) and ( Y ). Each wardrobe ( X ) requires 6 man-hours for assembly and 2 man-hours for packing while each wardrobe ( Y ) requires 7 man-hours for assembly and 3 man-hours for packing. In a certain month, the factory has 900 man-hours available for assembly and 360 man-hours available for packing. The profits for producing a wardrobe ( X ) and a wardrobe ( Y ) are \\$440 and \\$665 respectively. A worker claims that the total profit can exceed \\$80 000 that month. Do you agree? Explain your answer. (4 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "（a）Fair. Some candidates were able to obtain the correct system of inequalities but many candidates wrongly thought that the y-intercept of the straight line $L_{2}$ was 180.\n\n（b）Fair. Many candidates wrongly thought that the profit would be the greatest when 45 wardrobes X and 90 wardrobes Y were produced"
+   "report": "（a）Fair. Some candidates were able to obtain the correct system of inequalities but many candidates wrongly thought that the y-intercept of the straight line $L_{2}$ was 180.\n\n（b）Fair. Many candidates wrongly thought that the profit would be the greatest when 45 wardrobes X and 90 wardrobes Y were produced",
+   "fig_desc": "Quadrilateral ABCD with diagonal BD drawn horizontally. Vertex A is above-right (AB vertical) and vertex C is below-left. Angle ∠BAD is marked θ."
   },
   {
    "subject": "數學",
@@ -6807,7 +6839,8 @@ window.QB = {
    "text": "佩玲及志偉參與一含兩回合的遊戲。在第一回合，佩玲及志偉輪流投擲一枚勻稱骰子。首位擲得點數「3」的參與者勝出第一回合。佩玲及志偉參與第一回合，直至其中一人勝出為止。佩玲首先投擲骰子。\n\n(a) 求佩玲勝出該遊戲第一回合的概率。 (3 分)\n\n(b) 在該遊戲的第二回合，球被逐一投入某部由八個管子並列所組成的裝置內（見圖 8）。當球被投入該裝置時，它會隨機跌進其中一管子內。每個管子最多可容納三個球。\n\n![Figure Q19](2014P1_zh_figs/Q19.png)\n\n這回合的參與者採納下列兩個選項中的一個。\n\n選項 1：將兩個球逐一投入該裝置內。若該兩個球跌進同一管子內，則該參與者獲 10 個代幣；若該兩個球跌進兩個相鄰的管子內，則該參與者獲 5 個代幣；否則，該參與者不獲代幣。\n\n選項 2：將三個球逐一投入該裝置內。若該三個球跌進同一管子內，則該參與者獲 50 個代幣；若該三個球跌進三個相鄰的管子內，則該參與者獲 10 個代幣；若該三個球跌進兩個相鄰的管子內，則該參與者獲 5 個代幣；否則，該參與者不獲代幣。\n\n(i) 若第二回合的參與者採納選項 1，求所獲代幣的數目的期望值。\n\n(ii) 第二回合的參與者應採納哪一選項才使所獲代幣的數目的期望值達至最大？試解釋你的答案。\n\n(iii) 只有第一回合的勝方參與第二回合。已知第二回合的參與者採納能使所獲代幣的數目的期望值達至最大的選項。志偉宣稱佩玲在該遊戲中不獲代幣的概率超過 0.9。該宣稱是否正確？試解釋你的答案。 (10 分)",
    "html": "<p>佩玲及志偉參與一含兩回合的遊戲。在第一回合，佩玲及志偉輪流投擲一枚勻稱骰子。首位擲得點數「3」的參與者勝出第一回合。佩玲及志偉參與第一回合，直至其中一人勝出為止。佩玲首先投擲骰子。</p>\n<p>(a) 求佩玲勝出該遊戲第一回合的概率。 (3 分)</p>\n<p>(b) 在該遊戲的第二回合，球被逐一投入某部由八個管子並列所組成的裝置內（見圖 8）。當球被投入該裝置時，它會隨機跌進其中一管子內。每個管子最多可容納三個球。</p>\n<p><img alt=\"Figure Q19\" src=\"2014P1_zh_figs/Q19.png\" /></p>\n<p>這回合的參與者採納下列兩個選項中的一個。</p>\n<p>選項 1：將兩個球逐一投入該裝置內。若該兩個球跌進同一管子內，則該參與者獲 10 個代幣；若該兩個球跌進兩個相鄰的管子內，則該參與者獲 5 個代幣；否則，該參與者不獲代幣。</p>\n<p>選項 2：將三個球逐一投入該裝置內。若該三個球跌進同一管子內，則該參與者獲 50 個代幣；若該三個球跌進三個相鄰的管子內，則該參與者獲 10 個代幣；若該三個球跌進兩個相鄰的管子內，則該參與者獲 5 個代幣；否則，該參與者不獲代幣。</p>\n<p>(i) 若第二回合的參與者採納選項 1，求所獲代幣的數目的期望值。</p>\n<p>(ii) 第二回合的參與者應採納哪一選項才使所獲代幣的數目的期望值達至最大？試解釋你的答案。</p>\n<p>(iii) 只有第一回合的勝方參與第二回合。已知第二回合的參與者採納能使所獲代幣的數目的期望值達至最大的選項。志偉宣稱佩玲在該遊戲中不獲代幣的概率超過 0.9。該宣稱是否正確？試解釋你的答案。 (10 分)</p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "甚差。大部分考生誤以$\\frac{1}{6}$或$\\frac{5}{36}$作為答案。甚差。大部分考生未能得出於第二回合參與者採納選項1時獲5個代幣的概率。甚差。大部分考生未能得出於第二回合參與者採納選項2時獲5個代幣的概率。甚差。大部分考生未能得出佩玲在該遊戲中不獲代幣的概率。"
+   "report": "甚差。大部分考生誤以$\\frac{1}{6}$或$\\frac{5}{36}$作為答案。甚差。大部分考生未能得出於第二回合參與者採納選項1時獲5個代幣的概率。甚差。大部分考生未能得出於第二回合參與者採納選項2時獲5個代幣的概率。甚差。大部分考生未能得出佩玲在該遊戲中不獲代幣的概率。",
+   "fig_desc": "由八個相同的頂部開口管子並列排成一行的裝置（水平底線上共有九條等距垂直隔板，構成八個空格）。"
   },
   {
    "subject": "數學",
@@ -6823,7 +6856,8 @@ window.QB = {
    "text": "Ada and Billy play a game consisting of two rounds. In the first round, Ada and Billy take turns to throw a fair die. The player who first gets a number '3' wins the first round. Ada and Billy play the first round until one of them wins. Ada throws the die first.\n\n(a) Find the probability that Ada wins the first round of the game. (3 marks)\n\n(b) In the second round of the game, balls are dropped one by one into a device containing eight tubes arranged side by side (see Figure 8). When a ball is dropped into the device, it falls randomly into one of the tubes. Each tube can hold at most three balls.\n\n![Figure Q19](2014P1_figs/Q19.png)\n\nThe player of this round adopts one of the following two options.\n\nOption 1: Two balls are dropped one by one into the device. If the two balls fall into the same tube, then the player gets 10 tokens. If the two balls fall into two adjacent tubes, then the player gets 5 tokens. Otherwise, the player gets no tokens.\n\nOption 2: Three balls are dropped one by one into the device. If the three balls fall into the same tube, then the player gets 50 tokens. If the three balls fall into three adjacent tubes, then the player gets 10 tokens. If the three balls fall into two adjacent tubes, then the player gets 5 tokens. Otherwise, the player gets no tokens.\n\n(i) If the player of the second round adopts Option 1, find the expected number of tokens got.\n\n(ii) Which option should the player of the second round adopt in order to maximise the expected number of tokens got? Explain your answer.\n\n(iii) Only the winner of the first round plays the second round. It is given that the player of the second round adopts the option which can maximise the expected number of tokens got. Billy claims that the probability of Ada getting no tokens in the game exceeds 0.9. Is the claim correct? Explain your answer. (10 marks)",
    "html": "<p>Ada and Billy play a game consisting of two rounds. In the first round, Ada and Billy take turns to throw a fair die. The player who first gets a number '3' wins the first round. Ada and Billy play the first round until one of them wins. Ada throws the die first.</p>\n<p>(a) Find the probability that Ada wins the first round of the game. (3 marks)</p>\n<p>(b) In the second round of the game, balls are dropped one by one into a device containing eight tubes arranged side by side (see Figure 8). When a ball is dropped into the device, it falls randomly into one of the tubes. Each tube can hold at most three balls.</p>\n<p><img alt=\"Figure Q19\" src=\"2014P1_figs/Q19.png\" /></p>\n<p>The player of this round adopts one of the following two options.</p>\n<p>Option 1: Two balls are dropped one by one into the device. If the two balls fall into the same tube, then the player gets 10 tokens. If the two balls fall into two adjacent tubes, then the player gets 5 tokens. Otherwise, the player gets no tokens.</p>\n<p>Option 2: Three balls are dropped one by one into the device. If the three balls fall into the same tube, then the player gets 50 tokens. If the three balls fall into three adjacent tubes, then the player gets 10 tokens. If the three balls fall into two adjacent tubes, then the player gets 5 tokens. Otherwise, the player gets no tokens.</p>\n<p>(i) If the player of the second round adopts Option 1, find the expected number of tokens got.</p>\n<p>(ii) Which option should the player of the second round adopt in order to maximise the expected number of tokens got? Explain your answer.</p>\n<p>(iii) Only the winner of the first round plays the second round. It is given that the player of the second round adopts the option which can maximise the expected number of tokens got. Billy claims that the probability of Ada getting no tokens in the game exceeds 0.9. Is the claim correct? Explain your answer. (10 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "Poor. Most candidates wrongly gave 1/6 or 5/36 as the answer.Poor. Most candidates were unable to find the probability of getting 5 tokens if the player of the second round adopts Option 1.Poor. Most candidates were unable to find the probability of getting 5 tokens if the player of the second round adopts Option 2.Poor. Most candidates were unable to find the probability of Ada getting no tokens in the game"
+   "report": "Poor. Most candidates wrongly gave 1/6 or 5/36 as the answer.Poor. Most candidates were unable to find the probability of getting 5 tokens if the player of the second round adopts Option 1.Poor. Most candidates were unable to find the probability of getting 5 tokens if the player of the second round adopts Option 2.Poor. Most candidates were unable to find the probability of Ada getting no tokens in the game",
+   "fig_desc": "Device consisting of 8 identical open-topped vertical tubes arranged side by side along a common horizontal base (9 vertical walls separating 8 compartments)."
   },
   {
    "subject": "數學",
@@ -7065,7 +7099,8 @@ window.QB = {
    "text": "圖 1 中，$D$ 為 $AC$ 上的一點使得 $\\angle BAC = \\angle CBD$。\n   \n\n![Figure Q9](2014P1_zh_figs/Q09.png)\n\n\n   (a) 證明 $\\triangle ABC \\sim \\triangle BDC$。\n\n   (b) 假定 $AC = 25\\, \\text{cm}$、$BC = 20\\, \\text{cm}$ 及 $BD = 12\\, \\text{cm}$。$\\triangle BCD$ 是否一直角三角形？試解釋你的答案。（5 分）",
    "html": "<p>圖 1 中，$D$ 為 $AC$ 上的一點使得 $\\angle BAC = \\angle CBD$。</p>\n<p><img alt=\"Figure Q9\" src=\"2014P1_zh_figs/Q09.png\" /></p>\n<p>(a) 證明 $\\triangle ABC \\sim \\triangle BDC$。</p>\n<p>(b) 假定 $AC = 25\\, \\text{cm}$、$BC = 20\\, \\text{cm}$ 及 $BD = 12\\, \\text{cm}$。$\\triangle BCD$ 是否一直角三角形？試解釋你的答案。（5 分）</p>",
    "file": "2014_P1_題目中文卷.md",
-   "report": "（a）良好。部分考生混淆了相似三角形與全等三角形。\n\n（b）良好。部分考生誤以為 $CD=25cm$ 。"
+   "report": "（a）良好。部分考生混淆了相似三角形與全等三角形。\n\n（b）良好。部分考生誤以為 $CD=25cm$ 。",
+   "fig_desc": "三角形 ABC（圖 1），底邊 AC 水平，頂點 B 位於偏左上方。由 B 繪有線段 BD 至 AC 上的點 D，將 AC 分成較短的 AD 及較長的 DC。"
   },
   {
    "subject": "數學",
@@ -7081,7 +7116,8 @@ window.QB = {
    "text": "In Figure 1, \\( D \\) is a point lying on \\( AC \\) such that \\( \\angle BAC = \\angle CBD \\).\n\n![Figure Q9 as printed](2014P1_figs/Q09.png)\n\n(a) Prove that \\( \\Delta ABC \\sim \\Delta BDC \\).\n\n(b) Suppose that \\( AC = 25 \\, \\text{cm} \\), \\( BC = 20 \\, \\text{cm} \\) and \\( BD = 12 \\, \\text{cm} \\). Is \\( \\Delta BCD \\) a right-angled triangle? Explain your answer. (5 marks)",
    "html": "<p>In Figure 1, ( D ) is a point lying on ( AC ) such that ( \\angle BAC = \\angle CBD ).</p>\n<p><img alt=\"Figure Q9 as printed\" src=\"2014P1_figs/Q09.png\" /></p>\n<p>(a) Prove that ( \\Delta ABC \\sim \\Delta BDC ).</p>\n<p>(b) Suppose that ( AC = 25 \\, \\text{cm} ), ( BC = 20 \\, \\text{cm} ) and ( BD = 12 \\, \\text{cm} ). Is ( \\Delta BCD ) a right-angled triangle? Explain your answer. (5 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
-   "report": "（a）Good. Some candidates confused similar triangles with congruent triangles.\n\n（b）Good. Some candidates wrongly thought that CD=25 cm"
+   "report": "（a）Good. Some candidates confused similar triangles with congruent triangles.\n\n（b）Good. Some candidates wrongly thought that CD=25 cm",
+   "fig_desc": "Triangle ABC (Figure 1) with horizontal base AC and apex B (above left of centre). Segment BD is drawn from B to point D on AC, dividing AC into shorter AD and longer DC."
   },
   {
    "subject": "數學",
@@ -9381,7 +9417,8 @@ window.QB = {
    "text": "圖 2 中，$ABCD$ 為一正方形。$E$ 及 $F$ 分別為 $BC$ 及 $CD$ 上的點使得 $AE=BF$。$AE$ 與 $BF$ 相交於 $G$。\n\n![Figure Q13](2015P1_zh_figs/Q13.png)\n\n(a) 證明 $\\triangle ABE \\cong \\triangle BCF$。 (2 分)\n\n(b) $\\triangle BGE$ 是否一直角三角形？試解釋你的答案。 (3 分)\n\n(c) 若 $CF=15\\text{ cm}$ 及 $EG=9\\text{ cm}$，求 $BG$。 (2 分)",
    "html": "<p>圖 2 中，$ABCD$ 為一正方形。$E$ 及 $F$ 分別為 $BC$ 及 $CD$ 上的點使得 $AE=BF$。$AE$ 與 $BF$ 相交於 $G$。</p>\n<p><img alt=\"Figure Q13\" src=\"2015P1_zh_figs/Q13.png\" /></p>\n<p>(a) 證明 $\\triangle ABE \\cong \\triangle BCF$。 (2 分)</p>\n<p>(b) $\\triangle BGE$ 是否一直角三角形？試解釋你的答案。 (3 分)</p>\n<p>(c) 若 $CF=15\\text{ cm}$ 及 $EG=9\\text{ cm}$，求 $BG$。 (2 分)</p>",
    "file": "2015_P1_題目中文卷.md",
-   "report": "（a）平平。很多考生混淆了 SAS 與 RHS。\n\n（b）平平。部分考生能得出正確的結論,並能解釋 ΔBGE 為何是一直角三角形。\n\n（c）良好。很多考生能求得 BG。"
+   "report": "（a）平平。很多考生混淆了 SAS 與 RHS。\n\n（b）平平。部分考生能得出正確的結論,並能解釋 ΔBGE 為何是一直角三角形。\n\n（c）良好。很多考生能求得 BG。",
+   "fig_desc": "正方形 ABCD（A 左上、B 左下、C 右下、D 右上）。點 E 位於 BC 上，點 F 位於 CD 上。線段 AE 與 BF 在正方形內相交於點 G。"
   },
   {
    "subject": "數學",
@@ -9397,7 +9434,8 @@ window.QB = {
    "text": "In Figure 2, \\(ABCD\\) is a square. \\(E\\) and \\(F\\) are points lying on \\(BC\\) and \\(CD\\) respectively such that \\(AE = BF\\). \\(AE\\) and \\(BF\\) intersect at \\(G\\).\n\n\n\n![Figure Q13](2015P1_figs/Q13.png)\n\n\n(a) Prove that \\(\\triangle ABE \\cong \\triangle BCF\\). (2 marks)\n\n(b) Is \\(\\triangle BGE\\) a right-angled triangle? Explain your answer. (3 marks)\n\n(c) If \\(CF = 15 \\text{ cm}\\) and \\(EG = 9 \\text{ cm}\\), find \\(BG\\). (2 marks)",
    "html": "<p>In Figure 2, (ABCD) is a square. (E) and (F) are points lying on (BC) and (CD) respectively such that (AE = BF). (AE) and (BF) intersect at (G).</p>\n<p><img alt=\"Figure Q13\" src=\"2015P1_figs/Q13.png\" /></p>\n<p>(a) Prove that (\\triangle ABE \\cong \\triangle BCF). (2 marks)</p>\n<p>(b) Is (\\triangle BGE) a right-angled triangle? Explain your answer. (3 marks)</p>\n<p>(c) If (CF = 15 \\text{ cm}) and (EG = 9 \\text{ cm}), find (BG). (2 marks)</p>",
    "file": "2015_P1_題目英文卷.md",
-   "report": "（a）Fair. Many candidates confused SAS with RHS .\n\n（b）Fair. Some candidates were able to give a correct conclusion and explain why $\\Delta BGE$ is a right-angled triangle.\n\n（c）Good. Many candidates were able to find $BG$"
+   "report": "（a）Fair. Many candidates confused SAS with RHS .\n\n（b）Fair. Some candidates were able to give a correct conclusion and explain why $\\Delta BGE$ is a right-angled triangle.\n\n（c）Good. Many candidates were able to find $BG$",
+   "fig_desc": "Square ABCD (A top-left, B bottom-left, C bottom-right, D top-right). Point E lies on BC and point F lies on CD. Segments AE and BF intersect inside the square at point G."
   },
   {
    "subject": "數學",
@@ -9582,7 +9620,8 @@ window.QB = {
    "text": "圖 3(a) 中，$ABCD B'$ 為五邊形紙卡。已知 $AB = AB' = 40 \\text{ cm}$、$BC = B'D = 24 \\text{ cm}$ 及 $\\angle ABC = \\angle AB'D = 80^\\circ$。\n\n![Figure Q19](2015P1_zh_figs/Q19.png)\n\n(a) 假定 $105^\\circ \\leq \\angle BCD \\leq 145^\\circ$。\n\n(i) 求 $A$ 與 $C$ 間的距離。\n\n(ii) 求 $\\angle ACB$。\n\n(iii) 描述當 $\\angle BCD$ 由 $105^\\circ$ 增加至 $145^\\circ$ 期間該紙卡的面積如何變化。試解釋你的答案。 (7 分)\n\n(b) 假定 $\\angle BCD = 132^\\circ$。將圖 3(a) 中的紙卡沿 $AC$ 及 $AD$ 摺起，使得 $AB$ 與 $AB'$ 連接成角錐體 $ABCD$，如圖 3(b) 所示。求角錐體 $ABCD$ 的體積。 (6 分)",
    "html": "<p>圖 3(a) 中，$ABCD B'$ 為五邊形紙卡。已知 $AB = AB' = 40 \\text{ cm}$、$BC = B'D = 24 \\text{ cm}$ 及 $\\angle ABC = \\angle AB'D = 80^\\circ$。</p>\n<p><img alt=\"Figure Q19\" src=\"2015P1_zh_figs/Q19.png\" /></p>\n<p>(a) 假定 $105^\\circ \\leq \\angle BCD \\leq 145^\\circ$。</p>\n<p>(i) 求 $A$ 與 $C$ 間的距離。</p>\n<p>(ii) 求 $\\angle ACB$。</p>\n<p>(iii) 描述當 $\\angle BCD$ 由 $105^\\circ$ 增加至 $145^\\circ$ 期間該紙卡的面積如何變化。試解釋你的答案。 (7 分)</p>\n<p>(b) 假定 $\\angle BCD = 132^\\circ$。將圖 3(a) 中的紙卡沿 $AC$ 及 $AD$ 摺起，使得 $AB$ 與 $AB'$ 連接成角錐體 $ABCD$，如圖 3(b) 所示。求角錐體 $ABCD$ 的體積。 (6 分)</p>",
    "file": "2015_P1_題目中文卷.md",
-   "report": "良好。很多考生能得出A與C間的距離。良好。很多考生能得出∠ACB。甚差。大部分考生未能描述當∠BCD由105°增加至145°期間該紙卡的面積如何變化。甚差。大部分考生在求角錐體ABCD的高時出現困難,因此未能得出角錐體ABCD的體積。"
+   "report": "良好。很多考生能得出A與C間的距離。良好。很多考生能得出∠ACB。甚差。大部分考生未能描述當∠BCD由105°增加至145°期間該紙卡的面積如何變化。甚差。大部分考生在求角錐體ABCD的高時出現困難,因此未能得出角錐體ABCD的體積。",
+   "fig_desc": "四面體 ABCD（圖 3(b)），底面為 ACD，頂點 B 位於右上方。實線邊為 BA、BC、BD、AC 及 CD；後方底邊 AD 為虛線（靠近 D 的小段在 BC 後側顯示為實線）。"
   },
   {
    "subject": "數學",
@@ -9599,7 +9638,8 @@ window.QB = {
    "text": "In Figure 3(a), $ABCDB'$ is a pentagonal paper card. It is given that $AB = AB' = 40 \\text{ cm}$, $BC = B'D = 24 \\text{ cm}$ and $\\angle ABC = \\angle AB'D = 80^\\circ$.\n\n![Figure Q19](2015P1_figs/Q19.png)\n\nFigure 3(a)\n\nFigure 3(b)\n\n(a) Suppose that $105^\\circ \\leq \\angle BCD \\leq 145^\\circ$.\n\n(i) Find the distance between $A$ and $C$.\n\n(ii) Find $\\angle ACB$.\n\n(iii) Describe how the area of the paper card varies when $\\angle BCD$ increases from $105^\\circ$ to $145^\\circ$. Explain your answer.\n\n(7 marks)\n\n(b) Suppose that $\\angle BCD = 132^\\circ$. The paper card in Figure 3(a) is folded along $AC$ and $AD$ such that $AB$ and $AB'$ join together to form a pyramid $ABCD$ as shown in Figure 3(b). Find the volume of the pyramid $ABCD$.\n\n(6 marks)",
    "html": "<p>In Figure 3(a), $ABCDB'$ is a pentagonal paper card. It is given that $AB = AB' = 40 \\text{ cm}$, $BC = B'D = 24 \\text{ cm}$ and $\\angle ABC = \\angle AB'D = 80^\\circ$.</p>\n<p><img alt=\"Figure Q19\" src=\"2015P1_figs/Q19.png\" /></p>\n<p>Figure 3(a)</p>\n<p>Figure 3(b)</p>\n<p>(a) Suppose that $105^\\circ \\leq \\angle BCD \\leq 145^\\circ$.</p>\n<p>(i) Find the distance between $A$ and $C$.</p>\n<p>(ii) Find $\\angle ACB$.</p>\n<p>(iii) Describe how the area of the paper card varies when $\\angle BCD$ increases from $105^\\circ$ to $145^\\circ$. Explain your answer.</p>\n<p>(7 marks)</p>\n<p>(b) Suppose that $\\angle BCD = 132^\\circ$. The paper card in Figure 3(a) is folded along $AC$ and $AD$ such that $AB$ and $AB'$ join together to form a pyramid $ABCD$ as shown in Figure 3(b). Find the volume of the pyramid $ABCD$.</p>\n<p>(6 marks)</p>",
    "file": "2015_P1_題目英文卷.md",
-   "report": "Good. Many candidates were able to find the distance between $A$ and $C$.Good. Many candidates were able to find $\\angle ACB$.Poor. Most candidates were unable to describe how the area of the paper card varies when $\\angle BCD$ increases from $105^\\circ$ to $145^\\circ$.Poor. Most candidates found difficulty in finding the height of the pyramid $ABCD$, and hence they were unable to find the volume of the pyramid $ABCD$"
+   "report": "Good. Many candidates were able to find the distance between $A$ and $C$.Good. Many candidates were able to find $\\angle ACB$.Poor. Most candidates were unable to describe how the area of the paper card varies when $\\angle BCD$ increases from $105^\\circ$ to $145^\\circ$.Poor. Most candidates found difficulty in finding the height of the pyramid $ABCD$, and hence they were unable to find the volume of the pyramid $ABCD$",
+   "fig_desc": "Tetrahedron ABCD (Figure 3(b)) with base ACD and apex B above right. Solid edges are BA, BC, BD, AC, CD; rear base edge AD is dashed (with its right segment passing behind BC appearing solid near D)."
   },
   {
    "subject": "數學",
@@ -9807,7 +9847,8 @@ window.QB = {
    "text": "圖 1 中，$ABCD$ 為一圓。$E$ 為 $AC$ 上的一點使得 $BC=CE$。已知 $AB=AD$、$\\angle ADB=58^\\circ$ 及 $\\angle CBD=25^\\circ$。\n\n\n\n![Figure Q8](2015P1_zh_figs/Q08.png)\n\n\n求 $\\angle BDC$ 及 $\\angle ABE$。 (5 分)",
    "html": "<p>圖 1 中，$ABCD$ 為一圓。$E$ 為 $AC$ 上的一點使得 $BC=CE$。已知 $AB=AD$、$\\angle ADB=58^\\circ$ 及 $\\angle CBD=25^\\circ$。</p>\n<p><img alt=\"Figure Q8\" src=\"2015P1_zh_figs/Q08.png\" /></p>\n<p>求 $\\angle BDC$ 及 $\\angle ABE$。 (5 分)</p>",
    "file": "2015_P1_題目中文卷.md",
-   "report": "良好。部分考生誤以為 BC=BE 而非 BC=CE,因而誤以∠ABE=19°作為答案。"
+   "report": "良好。部分考生誤以為 BC=BE 而非 BC=CE,因而誤以∠ABE=19°作為答案。",
+   "fig_desc": "圓周上有 A（頂）、B（左下）、C（右下）、D（右）四點。繪有弦 AB、BC、CD、DA 及對角線 AC、BD。點 E 位於弦 AC 上方，連接 BE。標示 ∠CBD = 25° 及 ∠ADB = 58°。"
   },
   {
    "subject": "數學",
@@ -9823,7 +9864,8 @@ window.QB = {
    "text": "In Figure 1, \\(ABCD\\) is a circle. \\(E\\) is a point lying on \\(AC\\) such that \\(BC = CE\\). It is given that \\(AB = AD\\), \\(\\angle ADB = 58^\\circ\\) and \\(\\angle CBD = 25^\\circ\\).\n\n\n\n![Figure Q8](2015P1_figs/Q08.png)\n\n\nFind \\(\\angle BDC\\) and \\(\\angle ABE\\).\n\n(5 marks)",
    "html": "<p>In Figure 1, (ABCD) is a circle. (E) is a point lying on (AC) such that (BC = CE). It is given that (AB = AD), (\\angle ADB = 58^\\circ) and (\\angle CBD = 25^\\circ).</p>\n<p><img alt=\"Figure Q8\" src=\"2015P1_figs/Q08.png\" /></p>\n<p>Find (\\angle BDC) and (\\angle ABE).</p>\n<p>(5 marks)</p>",
    "file": "2015_P1_題目英文卷.md",
-   "report": "Good. Some candidates wrongly thought that $BC = BE$ instead of $BC = CE$, and hence mistakenly gave $\\angle ABE = 19^\\circ$ as the answer"
+   "report": "Good. Some candidates wrongly thought that $BC = BE$ instead of $BC = CE$, and hence mistakenly gave $\\angle ABE = 19^\\circ$ as the answer",
+   "fig_desc": "Circle with points A (top), B (lower-left), C (bottom-right), and D (lower-right) on the circumference. Chords AB, BC, CD, DA and diagonals AC, BD are drawn. Point E lies on chord AC (upper half), connected to B by segment BE. Angles marked: ∠CBD = 25° and ∠ADB = 58°."
   },
   {
    "subject": "數學",
@@ -12460,7 +12502,8 @@ window.QB = {
    "text": "下面的棒型圖顯示一群小童的年歲的分佈，其中 $a>11$ 及 $4<b<10$ 。該群小童的年歲的中位數為 7.5 。\n\n\n\n![Figure Q12](2016P1_zh_figs/Q12.png)\n\n\n(a) 求 $a$ 及 $b$ 。\n\n(b) 現再有四名小童加入該群。得知該四名小童的年歲全不相同且該群小童的年歲的分佈域維持不變。求\n\n(i) 該群小童的年歲的最大可取中位數，\n\n(ii) 該群小童的年歲的最小可取平均值。",
    "html": "<p>下面的棒型圖顯示一群小童的年歲的分佈，其中 $a&gt;11$ 及 $4&lt;b&lt;10$ 。該群小童的年歲的中位數為 7.5 。</p>\n<p><img alt=\"Figure Q12\" src=\"2016P1_zh_figs/Q12.png\" /></p>\n<p>(a) 求 $a$ 及 $b$ 。</p>\n<p>(b) 現再有四名小童加入該群。得知該四名小童的年歲全不相同且該群小童的年歲的分佈域維持不變。求</p>\n<p>(i) 該群小童的年歲的最大可取中位數，</p>\n<p>(ii) 該群小童的年歲的最小可取平均值。</p>",
    "file": "2016_P1_題目中文卷.md",
-   "report": "平平。很多考生未能得出 $a$ 及 $b$ 的兩組數值。平平。只有部分考生能得出該群小童的年歲的最大可取中位數,而很多考生忽略了該四名小童的年歲全不相同。甚差。大部分考生知道當這四名小童的年歲為 6、7、8 及 9 時,平均值最小,但他們未能就 $a$ 及 $b$ 的兩組數值比較該群小童的年歲的平均值,從而求得該群小童的年歲的最小可取平均值。"
+   "report": "平平。很多考生未能得出 $a$ 及 $b$ 的兩組數值。平平。只有部分考生能得出該群小童的年歲的最大可取中位數,而很多考生忽略了該四名小童的年歲全不相同。甚差。大部分考生知道當這四名小童的年歲為 6、7、8 及 9 時,平均值最小,但他們未能就 $a$ 及 $b$ 的兩組數值比較該群小童的年歲的平均值,從而求得該群小童的年歲的最小可取平均值。",
+   "fig_desc": "棒形圖，橫軸為「年齡」（6、7、8、9、10），縱軸為「兒童人數」。五條斜線填充直棒頂部數值分別為：6 歲 = 11、7 歲 = a、8 歲 = 11、9 歲 = b、10 歲 = 4（圖示高度：a > 11 > b > 4）。"
   },
   {
    "subject": "數學",
@@ -12477,7 +12520,8 @@ window.QB = {
    "text": "The bar chart below shows the distribution of the ages of the children in a group, where $a > 11$ and $4 < b < 10$. The median of the ages of the children in the group is 7.5.\n\n\n\n![Figure Q12](2016P1_figs/Q12.png)\n\n\n(a) Find $a$ and $b$. (3 marks)\n\n(b) Four more children now join the group. It is found that the ages of these four children are all different and the range of the ages of the children in the group remains unchanged. Find\n\n(i) the greatest possible median of the ages of the children in the group,\n\n(ii) the least possible mean of the ages of the children in the group. (4 marks)",
    "html": "<p>The bar chart below shows the distribution of the ages of the children in a group, where $a &gt; 11$ and $4 &lt; b &lt; 10$. The median of the ages of the children in the group is 7.5.</p>\n<p><img alt=\"Figure Q12\" src=\"2016P1_figs/Q12.png\" /></p>\n<p>(a) Find $a$ and $b$. (3 marks)</p>\n<p>(b) Four more children now join the group. It is found that the ages of these four children are all different and the range of the ages of the children in the group remains unchanged. Find</p>\n<p>(i) the greatest possible median of the ages of the children in the group,</p>\n<p>(ii) the least possible mean of the ages of the children in the group. (4 marks)</p>",
    "file": "2016_P1_題目英文卷.md",
-   "report": "Fair. Many candidates were unable to find the two sets of values of a and b.Fair. Only some candidates were able to find the greatest possible median of the ages of the children in the group while many candidates overlooked that the ages of these four children are all different.Poor. Most candidates knew that the mean is the least when the ages of these four children are 6, 7, 8 and 9 but they were unable to find the least possible mean of the ages of the children in the group by comparing the means of the ages of the children in the group for the two sets of values of a and b"
+   "report": "Fair. Many candidates were unable to find the two sets of values of a and b.Fair. Only some candidates were able to find the greatest possible median of the ages of the children in the group while many candidates overlooked that the ages of these four children are all different.Poor. Most candidates knew that the mean is the least when the ages of these four children are 6, 7, 8 and 9 but they were unable to find the least possible mean of the ages of the children in the group by comparing the means of the ages of the children in the group for the two sets of values of a and b",
+   "fig_desc": "Bar chart with horizontal axis \"Age\" (6, 7, 8, 9, 10) and vertical axis \"Number of children\". Five hatched vertical bars labelled above: Age 6 = 11, Age 7 = a, Age 8 = 11, Age 9 = b, Age 10 = 4 (visual heights: a > 11 > b > 4)."
   },
   {
    "subject": "數學",
@@ -12493,7 +12537,8 @@ window.QB = {
    "text": "圖 1 中，$ABC$ 為三角形。$D$、$E$ 及 $M$ 均為 $BC$ 上的點使得 $BD=CE$、$\\angle ADC=\\angle AEB$ 及 $DM=EM$。\n\n\n\n![Figure Q13](2016P1_zh_figs/Q13.png)\n\n\n(a) 證明 $\\triangle ACD \\cong \\triangle ABE$。\n\n(b) 假定 $AD=15\\text{ cm}$、$BD=7\\text{ cm}$ 及 $DE=18\\text{ cm}$。\n\n(i) 求 $AM$。\n\n(ii) $\\triangle ABE$ 是否一直角三角形？試解釋你的答案。",
    "html": "<p>圖 1 中，$ABC$ 為三角形。$D$、$E$ 及 $M$ 均為 $BC$ 上的點使得 $BD=CE$、$\\angle ADC=\\angle AEB$ 及 $DM=EM$。</p>\n<p><img alt=\"Figure Q13\" src=\"2016P1_zh_figs/Q13.png\" /></p>\n<p>(a) 證明 $\\triangle ACD \\cong \\triangle ABE$。</p>\n<p>(b) 假定 $AD=15\\text{ cm}$、$BD=7\\text{ cm}$ 及 $DE=18\\text{ cm}$。</p>\n<p>(i) 求 $AM$。</p>\n<p>(ii) $\\triangle ABE$ 是否一直角三角形？試解釋你的答案。</p>",
    "file": "2016_P1_題目中文卷.md",
-   "report": "平平。很多考生忽略了 $AD = AE$,因此未能給出完整的證明。甚佳。超過 80% 考生能藉畢氏定理得出 $AM$ 的長度。平平。只有部分考生能得出正確的結論,並解釋 $\\Delta ABE$ 為何是一直角三角形。"
+   "report": "平平。很多考生忽略了 $AD = AE$,因此未能給出完整的證明。甚佳。超過 80% 考生能藉畢氏定理得出 $AM$ 的長度。平平。只有部分考生能得出正確的結論,並解釋 $\\Delta ABE$ 為何是一直角三角形。",
+   "fig_desc": "三角形 ABC（圖 1），底邊 BC 水平，頂點 A 位於中央上方。點 D、M、E 由左至右依次位於 BC 上（B–D–M–E–C）。由頂點 A 繪有線段 AD、AM（垂直）及 AE。"
   },
   {
    "subject": "數學",
@@ -12509,7 +12554,8 @@ window.QB = {
    "text": "In Figure 1, \\(ABC\\) is a triangle. \\(D\\), \\(E\\) and \\(M\\) are points lying on \\(BC\\) such that \\(BD = CE\\), \\(\\angle ADC = \\angle AEB\\) and \\(DM = EM\\).\n\n![Figure Q13](2016P1_figs/Q13.png)\n\n(a) Prove that \\(\\triangle ACD \\cong \\triangle ABE\\). (2 marks)\n\n(b) Suppose that \\(AD = 15 \\text{ cm}\\), \\(BD = 7 \\text{ cm}\\) and \\(DE = 18 \\text{ cm}\\).\n\n(i) Find \\(AM\\). (5 marks)\n\n(ii) Is \\(\\triangle ABE\\) a right-angled triangle? Explain your answer. (5 marks)",
    "html": "<p>In Figure 1, (ABC) is a triangle. (D), (E) and (M) are points lying on (BC) such that (BD = CE), (\\angle ADC = \\angle AEB) and (DM = EM).</p>\n<p><img alt=\"Figure Q13\" src=\"2016P1_figs/Q13.png\" /></p>\n<p>(a) Prove that (\\triangle ACD \\cong \\triangle ABE). (2 marks)</p>\n<p>(b) Suppose that (AD = 15 \\text{ cm}), (BD = 7 \\text{ cm}) and (DE = 18 \\text{ cm}).</p>\n<p>(i) Find (AM). (5 marks)</p>\n<p>(ii) Is (\\triangle ABE) a right-angled triangle? Explain your answer. (5 marks)</p>",
    "file": "2016_P1_題目英文卷.md",
-   "report": "Fair. Many candidates overlooked that AD = AE, and hence they were unable to give a complete proof.Very good. Over 80% of the candidates were able to find the length of AM by Pythagoras theorem.Fair. Only some candidates were able to give a correct conclusion and explain why ΔABE is a right-angled triangle"
+   "report": "Fair. Many candidates overlooked that AD = AE, and hence they were unable to give a complete proof.Very good. Over 80% of the candidates were able to find the length of AM by Pythagoras theorem.Fair. Only some candidates were able to give a correct conclusion and explain why ΔABE is a right-angled triangle",
+   "fig_desc": "Triangle ABC (Figure 1) with horizontal base BC and apex A above the centre. Points D, M, E lie on BC in order from left to right (B–D–M–E–C). Segments AD, AM (vertical), and AE are drawn from apex A to D, M, E."
   },
   {
    "subject": "數學",
@@ -12690,7 +12736,8 @@ window.QB = {
    "text": "圖 2 顯示一幾何模型 \\(ABCD\\)，其形狀為四面體。已知 \\(\\angle BAD = 86^\\circ\\)、\\(\\angle CBD = 43^\\circ\\)、\\(AB = 10 \\, \\text{cm}\\)、\\(AC = 6 \\, \\text{cm}\\)、\\(BC = 8 \\, \\text{cm}\\) 及 \\(BD = 15 \\, \\text{cm}\\)。\n\n![Figure Q19](2016P1_zh_figs/Q19.png)\n\n(a) 求 \\(\\angle ABD\\) 及 \\(CD\\)。\n\n(b) 某工匠宣稱 \\(AB\\) 與面 \\(BCD\\) 間的交角為 \\(\\angle ABC\\)。你是否同意？試解釋你的答案。",
    "html": "<p>圖 2 顯示一幾何模型 (ABCD)，其形狀為四面體。已知 (\\angle BAD = 86^\\circ)、(\\angle CBD = 43^\\circ)、(AB = 10 \\, \\text{cm})、(AC = 6 \\, \\text{cm})、(BC = 8 \\, \\text{cm}) 及 (BD = 15 \\, \\text{cm})。</p>\n<p><img alt=\"Figure Q19\" src=\"2016P1_zh_figs/Q19.png\" /></p>\n<p>(a) 求 (\\angle ABD) 及 (CD)。</p>\n<p>(b) 某工匠宣稱 (AB) 與面 (BCD) 間的交角為 (\\angle ABC)。你是否同意？試解釋你的答案。</p>",
    "file": "2016_P1_題目中文卷.md",
-   "report": "（a）良好。很多考生能求得 $\\angle ABD$ 及 $CD$,但部分考生誤以為 $\\angle BCD=90^\\circ$,因而錯誤地藉畢氏定理計算 $CD$。\n\n（b）甚差。大部分考生誤以為由於 $\\angle ACB=90^\\circ$,AB與面BCD間的交角因而是 $\\angle ABC$。"
+   "report": "（a）良好。很多考生能求得 $\\angle ABD$ 及 $CD$,但部分考生誤以為 $\\angle BCD=90^\\circ$,因而錯誤地藉畢氏定理計算 $CD$。\n\n（b）甚差。大部分考生誤以為由於 $\\angle ACB=90^\\circ$,AB與面BCD間的交角因而是 $\\angle ABC$。",
+   "fig_desc": "四面體 ABCD，頂點 A 位於三角形底面 BCD 上方（B 在左下、D 在右下、C 在後方內部）。外邊 AB、AD、BD 為實線；後方棱 AC、BC、CD 為虛線。"
   },
   {
    "subject": "數學",
@@ -12707,7 +12754,8 @@ window.QB = {
    "text": "Figure 2 shows a geometric model \\(ABCD\\) in the form of tetrahedron. It is given that \\(\\angle BAD = 86^\\circ\\), \\(\\angle CBD = 43^\\circ\\), \\(AB = 10 \\, \\text{cm}\\), \\(AC = 6 \\, \\text{cm}\\), \\(BC = 8 \\, \\text{cm}\\) and \\(BD = 15 \\, \\text{cm}\\).\n\n![Figure Q19](2016P1_figs/Q19.png)\n\n(a) Find \\(\\angle ABD\\) and \\(CD\\). (4 marks)\n\n(b) A craftsman claims that the angle between \\(AB\\) and the face \\(BCD\\) is \\(\\angle ABC\\). Do you agree? Explain your answer. (2 marks)",
    "html": "<p>Figure 2 shows a geometric model (ABCD) in the form of tetrahedron. It is given that (\\angle BAD = 86^\\circ), (\\angle CBD = 43^\\circ), (AB = 10 \\, \\text{cm}), (AC = 6 \\, \\text{cm}), (BC = 8 \\, \\text{cm}) and (BD = 15 \\, \\text{cm}).</p>\n<p><img alt=\"Figure Q19\" src=\"2016P1_figs/Q19.png\" /></p>\n<p>(a) Find (\\angle ABD) and (CD). (4 marks)</p>\n<p>(b) A craftsman claims that the angle between (AB) and the face (BCD) is (\\angle ABC). Do you agree? Explain your answer. (2 marks)</p>",
    "file": "2016_P1_題目英文卷.md",
-   "report": "（a）Good. Many candidates were able to find ∠ABD and CD but some candidates wrongly thought that ∠BCD=90°, and hence they mistakenly calculated CD by Pythagoras theorem.\n\n（b）Poor. Most candidates wrongly thought that the angle between AB and the face BCD was ∠ABC since ∠ACB=90°"
+   "report": "（a）Good. Many candidates were able to find ∠ABD and CD but some candidates wrongly thought that ∠BCD=90°, and hence they mistakenly calculated CD by Pythagoras theorem.\n\n（b）Poor. Most candidates wrongly thought that the angle between AB and the face BCD was ∠ABC since ∠ACB=90°",
+   "fig_desc": "Tetrahedron ABCD with apex A above triangular base BCD (B lower-left, D lower-right, C behind inside). Outer edges AB, AD, BD are solid; interior/rear edges AC, BC, CD are dashed."
   },
   {
    "subject": "數學",
@@ -15214,7 +15262,8 @@ window.QB = {
    "text": "圖 1 中，$OPQR$ 為四邊形使得 $OP=OQ=OR$。$OQ$ 與 $PR$ 相交於點 $S$。$S$ 為 $PR$ 的中點。\n    \n\n![Figure Q10](2017P1_zh_figs/Q10.png)\n\n\n    (a) 證明 $\\triangle OPS \\cong \\triangle ORS$。 (2 分)\n\n    (b) 已知 $O$ 為通過 $P$、$Q$ 及 $R$ 的圓的圓心。若 $OQ=6\\, \\text{cm}$ 及 $\\angle PRQ=10^\\circ$，求扇形 $OPQR$ 的面積，答案以 $\\pi$ 表示。 (4 分)",
    "html": "<p>圖 1 中，$OPQR$ 為四邊形使得 $OP=OQ=OR$。$OQ$ 與 $PR$ 相交於點 $S$。$S$ 為 $PR$ 的中點。</p>\n<p><img alt=\"Figure Q10\" src=\"2017P1_zh_figs/Q10.png\" /></p>\n<pre><code>(a) 證明 $\\triangle OPS \\cong \\triangle ORS$。 (2 分)\n\n(b) 已知 $O$ 為通過 $P$、$Q$ 及 $R$ 的圓的圓心。若 $OQ=6\\, \\text{cm}$ 及 $\\angle PRQ=10^\\circ$，求扇形 $OPQR$ 的面積，答案以 $\\pi$ 表示。 (4 分)\n</code></pre>",
    "file": "2017_P1_題目中文卷.md",
-   "report": "（a）良好。很多考生能給出完整的證明。\n\n（b）良好。部分考生誤以為OPQR是一圓內接四邊形。"
+   "report": "（a）良好。很多考生能給出完整的證明。\n\n（b）良好。部分考生誤以為OPQR是一圓內接四邊形。",
+   "fig_desc": "四邊形 OPQR（圖 1），底邊 OR 水平，頂點 P 在右上方，頂點 Q 在右中位置。對角線 OQ 與 PR 在四邊形內相交於點 S。"
   },
   {
    "subject": "數學",
@@ -15230,7 +15279,8 @@ window.QB = {
    "text": "In Figure 1, \\( OPQR \\) is a quadrilateral such that \\( OP = OQ = OR \\). \\( OQ \\) and \\( PR \\) intersect at the point \\( S \\). \\( S \\) is the mid-point of \\( PR \\).\n\n\n\n![Figure Q10](2017P1_figs/Q10.png)\n\n\n(a) Prove that \\( \\Delta OPS \\cong \\Delta ORS \\). (2 marks)\n\n(b) It is given that \\( O \\) is the centre of the circle which passes through \\( P \\), \\( Q \\) and \\( R \\). If \\( OQ = 6 \\) cm and \\( \\angle PRQ = 10^\\circ \\), find the area of the sector \\( OPQR \\) in terms of \\( \\pi \\). (4 marks)",
    "html": "<p>In Figure 1, ( OPQR ) is a quadrilateral such that ( OP = OQ = OR ). ( OQ ) and ( PR ) intersect at the point ( S ). ( S ) is the mid-point of ( PR ).</p>\n<p><img alt=\"Figure Q10\" src=\"2017P1_figs/Q10.png\" /></p>\n<p>(a) Prove that ( \\Delta OPS \\cong \\Delta ORS ). (2 marks)</p>\n<p>(b) It is given that ( O ) is the centre of the circle which passes through ( P ), ( Q ) and ( R ). If ( OQ = 6 ) cm and ( \\angle PRQ = 10^\\circ ), find the area of the sector ( OPQR ) in terms of ( \\pi ). (4 marks)</p>",
    "file": "2017_P1_題目英文卷.md",
-   "report": "（a）Good. Many candidates were able to give a complete proof.\n\n（b）Good. Some candidates wrongly thought that OPQR was a cyclic quadrilateral"
+   "report": "（a）Good. Many candidates were able to give a complete proof.\n\n（b）Good. Some candidates wrongly thought that OPQR was a cyclic quadrilateral",
+   "fig_desc": "Quadrilateral OPQR (Figure 1) with horizontal base OR, vertex P at upper-right, and vertex Q at middle-right. Diagonals OQ and PR intersect inside the quadrilateral at point S."
   },
   {
    "subject": "數學",
@@ -15511,7 +15561,8 @@ window.QB = {
    "text": "$ABC$ 為三角形金屬薄片，其中 $BC=24\\,\\text{cm}$ 、 $\\angle BAC=30^\\circ$ 及 $\\angle ACB=42^\\circ$ 。\n\n(a) 求 $AC$ 的長度。 (2 分)\n\n(b) 圖 2 中，把金屬薄片 $ABC$ 懸掛使得只有頂點 $B$ 位於水平地面上。$D$ 及 $E$ 均為水平地面上的點，且分別鉛垂於頂點 $A$ 及頂點 $C$ 之下。$AC$ 的延線與水平地面相交於點 $F$。某工匠得知 $AD=10\\,\\text{cm}$ 及 $CE=2\\,\\text{cm}$ 。\n\n![Figure Q19](2017P1_zh_figs/Q19.png)\n\n(i) 求 $C$ 與 $F$ 間的距離。\n\n(ii) 求 $\\triangle ABF$ 的面積。\n\n(iii) 求金屬薄片 $ABC$ 與水平地面間的傾角。\n\n(iv) 該工匠宣稱 $\\triangle BDF$ 的面積大於 $460\\,\\text{cm}^2$。你是否同意？試解釋你的答案。 (11 分)",
    "html": "<p>$ABC$ 為三角形金屬薄片，其中 $BC=24\\,\\text{cm}$ 、 $\\angle BAC=30^\\circ$ 及 $\\angle ACB=42^\\circ$ 。</p>\n<p>(a) 求 $AC$ 的長度。 (2 分)</p>\n<p>(b) 圖 2 中，把金屬薄片 $ABC$ 懸掛使得只有頂點 $B$ 位於水平地面上。$D$ 及 $E$ 均為水平地面上的點，且分別鉛垂於頂點 $A$ 及頂點 $C$ 之下。$AC$ 的延線與水平地面相交於點 $F$。某工匠得知 $AD=10\\,\\text{cm}$ 及 $CE=2\\,\\text{cm}$ 。</p>\n<p><img alt=\"Figure Q19\" src=\"2017P1_zh_figs/Q19.png\" /></p>\n<p>(i) 求 $C$ 與 $F$ 間的距離。</p>\n<p>(ii) 求 $\\triangle ABF$ 的面積。</p>\n<p>(iii) 求金屬薄片 $ABC$ 與水平地面間的傾角。</p>\n<p>(iv) 該工匠宣稱 $\\triangle BDF$ 的面積大於 $460\\,\\text{cm}^2$。你是否同意？試解釋你的答案。 (11 分)</p>",
    "file": "2017_P1_題目中文卷.md",
-   "report": "甚佳·大約67%考生能求得AC的長度。平平·部分考生能提及ΔADF~ΔCEF,因此他們能求得C與F間的距離。平平·只有部分考生能求得ΔABF的面積,甚差·大部分考生於求金屬薄片ABC與水平地面間的傾角時出現困難。甚差·大部分考生於得出ΔBDF的面積不大於$460\\text{ cm}^{2}$之結論時出現困難。"
+   "report": "甚佳·大約67%考生能求得AC的長度。平平·部分考生能提及ΔADF~ΔCEF,因此他們能求得C與F間的距離。平平·只有部分考生能求得ΔABF的面積,甚差·大部分考生於求金屬薄片ABC與水平地面間的傾角時出現困難。甚差·大部分考生於得出ΔBDF的面積不大於$460\\text{ cm}^{2}$之結論時出現困難。",
+   "fig_desc": "三角形 ABC 位於以點劃線繪出的水平面上方，頂點 B 位於平面上，頂點 A 及 C 位於平面上方。由 A 及 C 分別作點線垂線至平面上的點 D 及點 E；將 AC 過 C 以虛線延長至平面上的點 F。"
   },
   {
    "subject": "數學",
@@ -15528,7 +15579,8 @@ window.QB = {
    "text": "\\(ABC\\) is a thin triangular metal sheet, where \\(BC = 24 \\text{ cm}\\), \\(\\angle BAC = 30^\\circ\\) and \\(\\angle ACB = 42^\\circ\\).\n\n(a) Find the length of \\(AC\\). (2 marks)\n\n(b) In Figure 2, the thin metal sheet \\(ABC\\) is held such that only the vertex \\(B\\) lies on the horizontal ground. \\(D\\) and \\(E\\) are points lying on the horizontal ground vertically below the vertices \\(A\\) and \\(C\\) respectively. \\(AC\\) produced meets the horizontal ground at the point \\(F\\). A craftsman finds that \\(AD = 10 \\text{ cm}\\) and \\(CE = 2 \\text{ cm}\\).\n\n![Figure Q19](2017P1_figs/Q19.png)\n\n(i) Find the distance between \\(C\\) and \\(F\\).\n\n(ii) Find the area of \\(\\triangle ABF\\).\n\n(iii) Find the inclination of the thin metal sheet \\(ABC\\) to the horizontal ground.\n\n(iv) The craftsman claims that the area of \\(\\triangle BDF\\) is greater than \\(460 \\text{ cm}^2\\). Do you agree? Explain your answer. (11 marks)",
    "html": "<p>(ABC) is a thin triangular metal sheet, where (BC = 24 \\text{ cm}), (\\angle BAC = 30^\\circ) and (\\angle ACB = 42^\\circ).</p>\n<p>(a) Find the length of (AC). (2 marks)</p>\n<p>(b) In Figure 2, the thin metal sheet (ABC) is held such that only the vertex (B) lies on the horizontal ground. (D) and (E) are points lying on the horizontal ground vertically below the vertices (A) and (C) respectively. (AC) produced meets the horizontal ground at the point (F). A craftsman finds that (AD = 10 \\text{ cm}) and (CE = 2 \\text{ cm}).</p>\n<p><img alt=\"Figure Q19\" src=\"2017P1_figs/Q19.png\" /></p>\n<p>(i) Find the distance between (C) and (F).</p>\n<p>(ii) Find the area of (\\triangle ABF).</p>\n<p>(iii) Find the inclination of the thin metal sheet (ABC) to the horizontal ground.</p>\n<p>(iv) The craftsman claims that the area of (\\triangle BDF) is greater than (460 \\text{ cm}^2). Do you agree? Explain your answer. (11 marks)</p>",
    "file": "2017_P1_題目英文卷.md",
-   "report": "Very good. About 67% of the candidates were able to find the length of AC.Fair. Some candidates were able to mention $\\Delta ADF \\sim \\Delta CEF$, and hence they were able to find the distance between C and F.Fair. Only some candidates were able to find the area of $\\Delta ABF$.Poor. Most candidates found difficulty in finding the inclination of the thin metal sheet ABC to the horizontal ground.Poor. Most candidates found difficulty in concluding that the area of $\\Delta BDF$ is not greater than $460 ext{ cm}^{2}$"
+   "report": "Very good. About 67% of the candidates were able to find the length of AC.Fair. Some candidates were able to mention $\\Delta ADF \\sim \\Delta CEF$, and hence they were able to find the distance between C and F.Fair. Only some candidates were able to find the area of $\\Delta ABF$.Poor. Most candidates found difficulty in finding the inclination of the thin metal sheet ABC to the horizontal ground.Poor. Most candidates found difficulty in concluding that the area of $\\Delta BDF$ is not greater than $460 ext{ cm}^{2}$",
+   "fig_desc": "Triangle ABC above a horizontal plane outlined by dash-dot lines, with vertex B touching the plane and vertices A and C above it. Dotted vertical segments drop from A to D and from C to E on the plane. Side AC is extended past C as a dashed line to point F on the plane."
   },
   {
    "subject": "數學",
@@ -15707,7 +15759,8 @@ window.QB = {
    "text": "下面的圓形圖顯示某校學生出生季節的分佈。\n\n\n\n![Figure Q7](2017P1_zh_figs/Q07.png)\n\n\n若從該校中隨機選出一名學生，則所選出的學生在春季出生的概率為 $\\frac{1}{9}$。\n\n(a) 求 $x$。\n\n(b) 該校有 180 名學生在冬季出生。求該校學生的人數。 (4 分)",
    "html": "<p>下面的圓形圖顯示某校學生出生季節的分佈。</p>\n<p><img alt=\"Figure Q7\" src=\"2017P1_zh_figs/Q07.png\" /></p>\n<p>若從該校中隨機選出一名學生，則所選出的學生在春季出生的概率為 $\\frac{1}{9}$。</p>\n<p>(a) 求 $x$。</p>\n<p>(b) 該校有 180 名學生在冬季出生。求該校學生的人數。 (4 分)</p>",
    "file": "2017_P1_題目中文卷.md",
-   "report": "（a）甚佳:少數考生誤以為所選出的學生在冬季出生的概率為$\\frac{1}{9}$。\n\n（b）甚佳:少數考生誤以為該校有180名學生在春季出生。"
+   "report": "（a）甚佳:少數考生誤以為所選出的學生在冬季出生的概率為$\\frac{1}{9}$。\n\n（b）甚佳:少數考生誤以為該校有180名學生在春季出生。",
+   "fig_desc": "圓形圖分成四個扇形：秋季（左上，直角記號 = 90°）、夏季（右，158°）、春季（右下，x）及冬季（左下，未標度數）。"
   },
   {
    "subject": "數學",
@@ -15724,7 +15777,8 @@ window.QB = {
    "text": "The pie chart below shows the distribution of the seasons of birth of the students in a school.\n\n\n\n![Figure Q7](2017P1_figs/Q07.png)\n\n\nDistribution of the seasons of birth of the students in the school\n\nIf a student is randomly selected from the school, then the probability that the selected student was born in spring is $\\frac{1}{9}$.\n\n(a) Find $x$.\n\n(b) In the school, there are 180 students born in winter. Find the number of students in the school. (4 marks)",
    "html": "<p>The pie chart below shows the distribution of the seasons of birth of the students in a school.</p>\n<p><img alt=\"Figure Q7\" src=\"2017P1_figs/Q07.png\" /></p>\n<p>Distribution of the seasons of birth of the students in the school</p>\n<p>If a student is randomly selected from the school, then the probability that the selected student was born in spring is $\\frac{1}{9}$.</p>\n<p>(a) Find $x$.</p>\n<p>(b) In the school, there are 180 students born in winter. Find the number of students in the school. (4 marks)</p>",
    "file": "2017_P1_題目英文卷.md",
-   "report": "（a）Very good. A few candidates wrongly thought that the probability that the selected student was born in winter was 1/9.\n\n（b）Very good. A few candidates wrongly thought that in the school, there were 180 students born in spring"
+   "report": "（a）Very good. A few candidates wrongly thought that the probability that the selected student was born in winter was 1/9.\n\n（b）Very good. A few candidates wrongly thought that in the school, there were 180 students born in spring",
+   "fig_desc": "Pie chart divided into four sectors: Autumn (upper-left, right-angle mark = 90°), Summer (right, 158°), Spring (lower-right, x), and Winter (lower-left, unlabelled angle)."
   },
   {
    "subject": "數學",
@@ -17949,7 +18003,8 @@ window.QB = {
    "text": "10. The box-and-whisker diagram below shows the distribution of the ages of the clerks in team $X$ of a company. It is given that the range and the inter-quartile range of this distribution are $43$ and $21$ respectively.\n\n![](2018P1_figs_svg/Fig2.png)\n\n   (a) Find $a$ and $b$ .\n   (3 marks)\n\n   (b) There are five clerks in team $Y$ of the company and three of them are of age $38$ . It is given that the range of the ages of the clerks in team $Y$ is $20$ . Team $X$ and team $Y$ are now combined to form a section. The manager of the company claims that the range of the ages of the clerks in the section and the range of the ages of the clerks in team $X$ must be the same. Do you agree? Explain your answer.\n   (2 marks)\n",
    "html": "<ol>\n<li>The box-and-whisker diagram below shows the distribution of the ages of the clerks in team $X$ of a company. It is given that the range and the inter-quartile range of this distribution are $43$ and $21$ respectively.</li>\n</ol>\n<p><img alt=\"\" src=\"2018P1_figs_svg/Fig2.png\" /></p>\n<p>(a) Find $a$ and $b$ .\n   (3 marks)</p>\n<p>(b) There are five clerks in team $Y$ of the company and three of them are of age $38$ . It is given that the range of the ages of the clerks in team $Y$ is $20$ . Team $X$ and team $Y$ are now combined to form a section. The manager of the company claims that the range of the ages of the clerks in the section and the range of the ages of the clerks in team $X$ must be the same. Do you agree? Explain your answer.\n   (2 marks)</p>",
    "file": "2018_P1_題目英文卷.md",
-   "report": "（a）Very good. Over 80% of the candidates were able to find the values of a and b .\n\n（b）Fair. Many candidates found difficulty in explaining why the range of the ages of the clerks in the section and the range of the ages of the clerks in team X may not be the same"
+   "report": "（a）Very good. Over 80% of the candidates were able to find the values of a and b .\n\n（b）Fair. Many candidates found difficulty in explaining why the range of the ages of the clerks in the section and the range of the ages of the clerks in team X may not be the same",
+   "fig_desc": "Horizontal box-and-whisker diagram with axis labelled \"Age\". Left whisker end = 19, lower quartile = 27, median = 38, upper quartile = a, right whisker end = b."
   },
   {
    "subject": "數學",
@@ -17966,7 +18021,8 @@ window.QB = {
    "text": "下面的框線圖顯示某公司 $X$ 組文員的年歲的分佈。已知這分佈的分佈域及四分位數間距分別為 43 及 21 。\n\n\n\n![Figure Q10](2018P1_zh_figs/Q10.png)\n\n\n(a) 求 $a$ 及 $b$ 。\n\n(b) 該公司 $Y$ 組有五名文員且其中三名的年歲均為 38 。已知 $Y$ 組文員的年歲的分佈域為 20 。$X$ 組與 $Y$ 組現合併為一部門。公司經理宣稱該部門文員的年歲的分佈域與 $X$ 組文員的年歲的分佈域必為相同。你是否同意？試解釋你的答案。",
    "html": "<p>下面的框線圖顯示某公司 $X$ 組文員的年歲的分佈。已知這分佈的分佈域及四分位數間距分別為 43 及 21 。</p>\n<p><img alt=\"Figure Q10\" src=\"2018P1_zh_figs/Q10.png\" /></p>\n<p>(a) 求 $a$ 及 $b$ 。</p>\n<p>(b) 該公司 $Y$ 組有五名文員且其中三名的年歲均為 38 。已知 $Y$ 組文員的年歲的分佈域為 20 。$X$ 組與 $Y$ 組現合併為一部門。公司經理宣稱該部門文員的年歲的分佈域與 $X$ 組文員的年歲的分佈域必為相同。你是否同意？試解釋你的答案。</p>",
    "file": "2018_P1_題目中文卷.md",
-   "report": "（a）甚佳。超過80%考生能求得a及b的值。\n\n（b）平平。很多考生於解釋為什麼該部門文員的年歲的分佈域與X組文員的年歲的分佈域未必相同時出現困難。"
+   "report": "（a）甚佳。超過80%考生能求得a及b的值。\n\n（b）平平。很多考生於解釋為什麼該部門文員的年歲的分佈域與X組文員的年歲的分佈域未必相同時出現困難。",
+   "fig_desc": "水平箱形圖，橫軸標示「年齡」。左端點（最小值）= 19，下四分位數 = 27，中位數 = 38，上四分位數 = a，右端點（最大值）= b。"
   },
   {
    "subject": "數學",
@@ -18052,7 +18108,8 @@ window.QB = {
    "text": "13. In Figure 2, $ABCD$ is a trapezium with $\\angle ABC=90^{\\circ}$ and $AB \\parallel DC$ . $E$ is a point lying on $BC$ such that $\\angle AED=90^{\\circ}$ .\n\n![Figure 2](2018P1_figs_svg/Fig3.png)\n\n   (a) Prove that $\\triangle ABE \\sim \\triangle ECD$ .\n   (2 marks)\n\n   (b) It is given that $AB=15\\text{ cm}$ , $AE=25\\text{ cm}$ and $CE=36\\text{ cm}$ .\n       (i) Find the length of $CD$ .\n       (ii) Find the area of $\\triangle ADE$ .\n       (iii) Is there a point $F$ lying on $AD$ such that the distance between $E$ and $F$ is less than $23\\text{ cm}$ ? Explain your answer.\n       (6 marks)\n",
    "html": "<ol>\n<li>In Figure 2, $ABCD$ is a trapezium with $\\angle ABC=90^{\\circ}$ and $AB \\parallel DC$ . $E$ is a point lying on $BC$ such that $\\angle AED=90^{\\circ}$ .</li>\n</ol>\n<p><img alt=\"Figure 2\" src=\"2018P1_figs_svg/Fig3.png\" /></p>\n<p>(a) Prove that $\\triangle ABE \\sim \\triangle ECD$ .\n   (2 marks)</p>\n<p>(b) It is given that $AB=15\\text{ cm}$ , $AE=25\\text{ cm}$ and $CE=36\\text{ cm}$ .\n       (i) Find the length of $CD$ .\n       (ii) Find the area of $\\triangle ADE$ .\n       (iii) Is there a point $F$ lying on $AD$ such that the distance between $E$ and $F$ is less than $23\\text{ cm}$ ? Explain your answer.\n       (6 marks)</p>",
    "file": "2018_P1_題目英文卷.md",
-   "report": "Poor. Most candidates were unable to give a complete proof.Good. About 65% of the candidates were able to find the length of CD .Very good. Most candidates were able to find the area of ΔADE . A small number of candidates wrongly thought that the length of DE was 45 cm .Fair. Over half of the candidates were unable to give a complete explanation that there is no point F lying on AD such that the distance between E and F is less than 23 cm"
+   "report": "Poor. Most candidates were unable to give a complete proof.Good. About 65% of the candidates were able to find the length of CD .Very good. Most candidates were able to find the area of ΔADE . A small number of candidates wrongly thought that the length of DE was 45 cm .Fair. Over half of the candidates were unable to give a complete explanation that there is no point F lying on AD such that the distance between E and F is less than 23 cm",
+   "fig_desc": "Quadrilateral ABCD (Figure 2) with horizontal base BC, short vertical left side AB, and taller vertical right side CD (right-angle marks at B and C). Point E lies on BC between B and C; segments AE and DE meet at E with a right-angle mark (∠AED = 90°)."
   },
   {
    "subject": "數學",
@@ -18069,7 +18126,8 @@ window.QB = {
    "text": "圖 2 中，$ABCD$ 為一梯形，且 $\\angle ABC = 90^\\circ$ 及 $AB \\parallel DC$。$E$ 為 $BC$ 上的一點使得 $\\angle AED = 90^\\circ$。\n\n\n\n![Figure Q13](2018P1_zh_figs/Q13.png)\n\n\n(a) 證明 $\\triangle ABE \\sim \\triangle ECD$。\n\n(b) 已知 $AB = 15 \\text{ cm}$、$AE = 25 \\text{ cm}$ 及 $CE = 36 \\text{ cm}$。\n\n(i) 求 $CD$ 的長度。\n\n(ii) 求 $\\triangle ADE$ 的面積。\n\n(iii) $AD$ 上是否有一點 $F$ 使得 $E$ 與 $F$ 間的距離少於 $23 \\text{ cm}$？試解釋你的答案。",
    "html": "<p>圖 2 中，$ABCD$ 為一梯形，且 $\\angle ABC = 90^\\circ$ 及 $AB \\parallel DC$。$E$ 為 $BC$ 上的一點使得 $\\angle AED = 90^\\circ$。</p>\n<p><img alt=\"Figure Q13\" src=\"2018P1_zh_figs/Q13.png\" /></p>\n<p>(a) 證明 $\\triangle ABE \\sim \\triangle ECD$。</p>\n<p>(b) 已知 $AB = 15 \\text{ cm}$、$AE = 25 \\text{ cm}$ 及 $CE = 36 \\text{ cm}$。</p>\n<p>(i) 求 $CD$ 的長度。</p>\n<p>(ii) 求 $\\triangle ADE$ 的面積。</p>\n<p>(iii) $AD$ 上是否有一點 $F$ 使得 $E$ 與 $F$ 間的距離少於 $23 \\text{ cm}$？試解釋你的答案。</p>",
    "file": "2018_P1_題目中文卷.md",
-   "report": "甚差。大部分考生未能給出完整的證明。良好。大約65%考生能求得CD的長度。甚佳。大部分考生能求得$\\Delta ADE$的面積。少數考生誤以為DE的長度為45cm。平平。超過半數考生於解釋AD上沒有一點F使得E與F間的距離少於23cm時未能給出完整的解釋。"
+   "report": "甚差。大部分考生未能給出完整的證明。良好。大約65%考生能求得CD的長度。甚佳。大部分考生能求得$\\Delta ADE$的面積。少數考生誤以為DE的長度為45cm。平平。超過半數考生於解釋AD上沒有一點F使得E與F間的距離少於23cm時未能給出完整的解釋。",
+   "fig_desc": "四邊形 ABCD（圖 2），底邊 BC 水平，左邊 AB 垂直且較短，右邊 CD 垂直且較長（B 及 C 處標有直角符號）。點 E 位於 BC 上（介乎 B 與 C 之間），連接 AE 及 DE，且 ∠AED 標有直角符號（90°）。"
   },
   {
    "subject": "數學",
@@ -18187,7 +18245,8 @@ window.QB = {
    "text": "17. (a) In Figure 3(a), $ABCD$ is a paper card in the shape of a parallelogram. It is given that $AB=60\\text{ cm}$ , $\\angle ABD=20^{\\circ}$ and $\\angle BAD=120^{\\circ}$ .\n\n![Figure 3(a)](2018P1_figs_svg/Fig4.png)\n\nFind the length of $AD$ .\n(2 marks)\n\n   (b) The paper card in Figure 3(a) is folded along $BD$ such that the distance between $A$ and $C$ is $40\\text{ cm}$ (see Figure 3(b)).\n\n![Figure 3(b)](2018P1_figs_svg/Fig5.png)\n\n       (i) Find $\\angle ABC$ .\n       (ii) Find the angle between the plane $ABD$ and the plane $BCD$ .\n       (5 marks)\n",
    "html": "<ol>\n<li>(a) In Figure 3(a), $ABCD$ is a paper card in the shape of a parallelogram. It is given that $AB=60\\text{ cm}$ , $\\angle ABD=20^{\\circ}$ and $\\angle BAD=120^{\\circ}$ .</li>\n</ol>\n<p><img alt=\"Figure 3(a)\" src=\"2018P1_figs_svg/Fig4.png\" /></p>\n<p>Find the length of $AD$ .\n(2 marks)</p>\n<p>(b) The paper card in Figure 3(a) is folded along $BD$ such that the distance between $A$ and $C$ is $40\\text{ cm}$ (see Figure 3(b)).</p>\n<p><img alt=\"Figure 3(b)\" src=\"2018P1_figs_svg/Fig5.png\" /></p>\n<pre><code>   (i) Find $\\angle ABC$ .\n   (ii) Find the angle between the plane $ABD$ and the plane $BCD$ .\n   (5 marks)\n</code></pre>",
    "file": "2018_P1_題目英文卷.md",
-   "report": "Very good. Most candidates were able to find the length of AD.Good. Many candidates were able to find ∠ABC . Some candidates overlooked that AD=BC.Poor. Most candidates found difficulty in finding the angle between the plane ABD and the plane BCD . Many candidates wrongly thought that the line segment joining A and C was perpendicular to BD"
+   "report": "Very good. Most candidates were able to find the length of AD.Good. Many candidates were able to find ∠ABC . Some candidates overlooked that AD=BC.Poor. Most candidates found difficulty in finding the angle between the plane ABD and the plane BCD . Many candidates wrongly thought that the line segment joining A and C was perpendicular to BD",
+   "fig_desc": "Two figures. Figure 3(a): flat quadrilateral ABCD (D upper-left, C upper-right, A lower-left, B lower-right) with diagonal BD drawn. Figure 3(b): the same sheet folded along BD so vertex A lifts above the plane of △BCD; edges AB, AD, BD, BC are solid and rear edge DC is dashed."
   },
   {
    "subject": "數學",
@@ -18204,7 +18263,8 @@ window.QB = {
    "text": "(a) 圖 3(a) 中，$ABCD$ 為一紙卡，其形狀為平行四邊形。已知 $AB=60\\text{ cm}$ 、$\\angle ABD=20^\\circ$ 及 $\\angle BAD=120^\\circ$。\n\n\n\n![Figure Q17](2018P1_zh_figs/Q17.png)\n\n\n求 $AD$ 的長度。\n\n(b) 將圖 3(a) 中的紙卡沿 $BD$ 摺起，使得 $A$ 與 $C$ 間的距離為 $40\\text{ cm}$（見圖 3(b))。\n\n\n\n(i) 求 $\\angle ABC$ 。\n\n(ii) 求平面 $ABD$ 與平面 $BCD$ 間的交角。",
    "html": "<p>(a) 圖 3(a) 中，$ABCD$ 為一紙卡，其形狀為平行四邊形。已知 $AB=60\\text{ cm}$ 、$\\angle ABD=20^\\circ$ 及 $\\angle BAD=120^\\circ$。</p>\n<p><img alt=\"Figure Q17\" src=\"2018P1_zh_figs/Q17.png\" /></p>\n<p>求 $AD$ 的長度。</p>\n<p>(b) 將圖 3(a) 中的紙卡沿 $BD$ 摺起，使得 $A$ 與 $C$ 間的距離為 $40\\text{ cm}$（見圖 3(b))。</p>\n<p>(i) 求 $\\angle ABC$ 。</p>\n<p>(ii) 求平面 $ABD$ 與平面 $BCD$ 間的交角。</p>",
    "file": "2018_P1_題目中文卷.md",
-   "report": "（a）甚佳。大部分考生能求得AD的長度。\n\n（b）良好。很多考生能求得∠ABC。部分考生忽略了AD=BC,甚差。大部分考生於求平面ABD與平面BCD間的交角時出現困難。很多考生誤以為連接A與C的線段是垂直於BD。"
+   "report": "（a）甚佳。大部分考生能求得AD的長度。\n\n（b）良好。很多考生能求得∠ABC。部分考生忽略了AD=BC,甚差。大部分考生於求平面ABD與平面BCD間的交角時出現困難。很多考生誤以為連接A與C的線段是垂直於BD。",
+   "fig_desc": "兩幅圖。圖 3(a)：平面四邊形 ABCD（D 左上、C 右上、A 左下、B 右下），繪有對角線 BD。圖 3(b)：沿 BD 摺疊後，頂點 A 抬升至 △BCD 所在平面上方；實線邊為 AB、AD、BD、BC，後方底邊 DC 為虛線。"
   },
   {
    "subject": "數學",
@@ -18487,7 +18547,8 @@ window.QB = {
    "text": "8. In Figure 1, $ABCD$ is a circle. It is given that $AB \\parallel ED$ . $AD$ and $BE$ intersect at the point $F$ .\n\n![Figure 1](2018P1_figs_svg/Fig1.png)\n\nExpress $x$ and $y$ in terms of $\\theta$ .  (5 marks)\n",
    "html": "<ol>\n<li>In Figure 1, $ABCD$ is a circle. It is given that $AB \\parallel ED$ . $AD$ and $BE$ intersect at the point $F$ .</li>\n</ol>\n<p><img alt=\"Figure 1\" src=\"2018P1_figs_svg/Fig1.png\" /></p>\n<p>Express $x$ and $y$ in terms of $\\theta$ .  (5 marks)</p>",
    "file": "2018_P1_題目英文卷.md",
-   "report": "Good. Many candidates were able to express x and y in terms of θ. Some candidates wrongly thought that F was the centre of the circle ABCDE"
+   "report": "Good. Many candidates were able to express x and y in terms of θ. Some candidates wrongly thought that F was the centre of the circle ABCDE",
+   "fig_desc": "Circle (Figure 1) with five points A (upper-left), B (upper-right), C (lower-right), D (bottom-right), and E (bottom-left) on the circumference. Chords AB, ED (horizontal), BC, CD, AD, and BE are drawn; chords AD and BE intersect inside at point F. Marked angles: ∠BAD = x, ∠EFD = y, ∠BCD = θ."
   },
   {
    "subject": "數學",
@@ -18504,7 +18565,8 @@ window.QB = {
    "text": "圖 1 中，$ABCDE$ 為一圓。已知 $AB \\parallel ED$。$AD$ 與 $BE$ 相交於點 $F$。\n\n\n![Figure Q8](2018P1_zh_figs/Q08.png)\n\n\n以 $\\theta$ 表 $x$ 及 $y$。\n（5 分）",
    "html": "<p>圖 1 中，$ABCDE$ 為一圓。已知 $AB \\parallel ED$。$AD$ 與 $BE$ 相交於點 $F$。</p>\n<p><img alt=\"Figure Q8\" src=\"2018P1_zh_figs/Q08.png\" /></p>\n<p>以 $\\theta$ 表 $x$ 及 $y$。\n（5 分）</p>",
    "file": "2018_P1_題目中文卷.md",
-   "report": "良好。很多考生能以θ表x及y,部分考生誤以為F是圓ABCDE的圓心。"
+   "report": "良好。很多考生能以θ表x及y,部分考生誤以為F是圓ABCDE的圓心。",
+   "fig_desc": "圓（圖 1）的圓周上依序有 A（左上）、B（右上）、C（右中）、D（右下）及 E（左下）五點。繪有弦 AB、ED（水平）、BC、CD、AD 及 BE，其中 AD 與 BE 相交於圓內點 F。標示角：∠BAD = x、∠EFD = y、∠BCD = θ。"
   },
   {
    "subject": "數學",
@@ -21214,7 +21276,8 @@ window.QB = {
    "text": "圖 1 中，$O$ 為圓 $ABCDE$ 的圓心。$AC$ 為該圓的一直徑。$BD$ 與 $OC$ 相交於點 $F$。已知 $\\angle AED = 115^\\circ$。\n\n\n\n![Figure Q13](2019P1_zh_figs/Q13.png)\n\n\n(a) 求 $\\angle CBF$。\n\n(b) 假定 $BC \\parallel OD$ 及 $OB = 18\\, \\text{cm}$。扇形 $OBC$ 的周界是否少於 $60\\, \\text{cm}$？試解釋你的答案。",
    "html": "<p>圖 1 中，$O$ 為圓 $ABCDE$ 的圓心。$AC$ 為該圓的一直徑。$BD$ 與 $OC$ 相交於點 $F$。已知 $\\angle AED = 115^\\circ$。</p>\n<p><img alt=\"Figure Q13\" src=\"2019P1_zh_figs/Q13.png\" /></p>\n<p>(a) 求 $\\angle CBF$。</p>\n<p>(b) 假定 $BC \\parallel OD$ 及 $OB = 18\\, \\text{cm}$。扇形 $OBC$ 的周界是否少於 $60\\, \\text{cm}$？試解釋你的答案。</p>",
    "file": "2019_P1_題目中文卷.md",
-   "report": "（a）良好。大約60%考生能求得∠CBF。\n\n（b）平平。很多考生混淆了扇形OBC的周界與面積。"
+   "report": "（a）良好。大約60%考生能求得∠CBF。\n\n（b）平平。很多考生混淆了扇形OBC的周界與面積。",
+   "fig_desc": "圓心為 O、水平直徑為 COA（C 在左、A 在右）的圓。圓周上有 D（左上）、E（右上）及 B（左下）三點。繪有線段 DE、EA、OD、OB、BC 及 DB，其中 DB 與直徑 COA 相交於點 F。"
   },
   {
    "subject": "數學",
@@ -21231,7 +21294,8 @@ window.QB = {
    "text": "In Figure 1, \\( O \\) is the centre of circle \\( ABCDE \\). \\( AC \\) is a diameter of the circle. \\( BD \\) and \\( OC \\) intersect at the point \\( F \\). It is given that \\( \\angle AED = 115^\\circ \\).\n\n(a) Find \\( \\angle CBF \\). (3 marks)\n\n(b) Suppose that \\( BC \\parallel OD \\) and \\( OB = 18 \\text{ cm} \\). Is the perimeter of the sector \\( OBC \\) less than \\( 60 \\text{ cm} \\)? Explain your answer. (5 marks)\n\n![Figure Q13](2019P1_figs/Q13.png)",
    "html": "<p>In Figure 1, ( O ) is the centre of circle ( ABCDE ). ( AC ) is a diameter of the circle. ( BD ) and ( OC ) intersect at the point ( F ). It is given that ( \\angle AED = 115^\\circ ).</p>\n<p>(a) Find ( \\angle CBF ). (3 marks)</p>\n<p>(b) Suppose that ( BC \\parallel OD ) and ( OB = 18 \\text{ cm} ). Is the perimeter of the sector ( OBC ) less than ( 60 \\text{ cm} )? Explain your answer. (5 marks)</p>\n<p><img alt=\"Figure Q13\" src=\"2019P1_figs/Q13.png\" /></p>",
    "file": "2019_P1_題目英文卷.md",
-   "report": "（a）Good. About 60% of the candidates were able to find ∠CBF.\n\n（b）Fair. Many candidates confused the perimeter with the area of the sector OBC"
+   "report": "（a）Good. About 60% of the candidates were able to find ∠CBF.\n\n（b）Fair. Many candidates confused the perimeter with the area of the sector OBC",
+   "fig_desc": "Circle with centre O and horizontal diameter COA (C left, A right). Points D (upper-left), E (top-right), and B (bottom-left) lie on the circumference. Segments DE, EA, OD, OB, BC, and DB are drawn; DB intersects diameter COA at point F."
   },
   {
    "subject": "數學",
@@ -21247,7 +21311,8 @@ window.QB = {
    "text": "圖 2 中，$ABCD$ 為一正方形。已知 $E$ 為 $AD$ 上的一點。$BD$ 與 $CE$ 相交於點 $F$。設 $G$ 為一點使得 $BG//EC$ 及 $CG//DB$。\n\n![Figure Q14](2019P1_zh_figs/Q14.png)\n\n(a) 證明\n\n(i) $\\Delta BCG \\cong \\Delta CBF$，\n\n(ii) $\\Delta BCF \\sim \\Delta DEF$。\n\n(b) 假定 $\\angle BCF = \\angle BGC$。\n\n(i) 設 $BC = \\ell$。以 $\\ell$ 表 $DF$。\n\n(ii) 某人宣稱 $AE > DF$。你是否同意？試解釋你的答案。",
    "html": "<p>圖 2 中，$ABCD$ 為一正方形。已知 $E$ 為 $AD$ 上的一點。$BD$ 與 $CE$ 相交於點 $F$。設 $G$ 為一點使得 $BG//EC$ 及 $CG//DB$。</p>\n<p><img alt=\"Figure Q14\" src=\"2019P1_zh_figs/Q14.png\" /></p>\n<p>(a) 證明</p>\n<p>(i) $\\Delta BCG \\cong \\Delta CBF$，</p>\n<p>(ii) $\\Delta BCF \\sim \\Delta DEF$。</p>\n<p>(b) 假定 $\\angle BCF = \\angle BGC$。</p>\n<p>(i) 設 $BC = \\ell$。以 $\\ell$ 表 $DF$。</p>\n<p>(ii) 某人宣稱 $AE &gt; DF$。你是否同意？試解釋你的答案。</p>",
    "file": "2019_P1_題目中文卷.md",
-   "report": "良好。很多考生能給出完整的證明。良好。很多考生能給出完整的證明。平平。部分考生能利用畢氏定理以l表DF。甚差。大約80%考生未能以l表AE,且他們未能解釋為什麼AE>DF。"
+   "report": "良好。很多考生能給出完整的證明。良好。很多考生能給出完整的證明。平平。部分考生能利用畢氏定理以l表DF。甚差。大約80%考生未能以l表AE,且他們未能解釋為什麼AE>DF。",
+   "fig_desc": "正方形 ABCD（A 左上、B 右上、C 右下、D 左下），繪有對角線 BD。點 E 位於邊 AD 上，線段 CE 與對角線 BD 相交於點 F。正方形右側邊 BC 外接一個三角形 BCG（頂點 G 在右側）。"
   },
   {
    "subject": "數學",
@@ -21263,7 +21328,8 @@ window.QB = {
    "text": "In Figure 2, \\(ABCD\\) is a square. It is given that \\(E\\) is a point lying on \\(AD\\). \\(BD\\) and \\(CE\\) intersect at the point \\(F\\). Let \\(G\\) be a point such that \\(BG \\parallel EC\\) and \\(CG \\parallel DB\\).\n\n\n\n![Figure Q14](2019P1_figs/Q14.png)\n\n\n(a) Prove that\n\n(i) \\(\\triangle BCG \\cong \\triangle CBF\\),\n\n(ii) \\(\\triangle BCF \\sim \\triangle DEF\\).\n\n(4 marks)\n\n(b) Suppose that \\(\\angle BCF = \\angle BGC\\).\n\n(i) Let \\(BC = l\\). Express \\(DF\\) in terms of \\(l\\).\n\n(ii) Someone claims that \\(AE > DF\\). Do you agree? Explain your answer.\n\n(4 marks)",
    "html": "<p>In Figure 2, (ABCD) is a square. It is given that (E) is a point lying on (AD). (BD) and (CE) intersect at the point (F). Let (G) be a point such that (BG \\parallel EC) and (CG \\parallel DB).</p>\n<p><img alt=\"Figure Q14\" src=\"2019P1_figs/Q14.png\" /></p>\n<p>(a) Prove that</p>\n<p>(i) (\\triangle BCG \\cong \\triangle CBF),</p>\n<p>(ii) (\\triangle BCF \\sim \\triangle DEF).</p>\n<p>(4 marks)</p>\n<p>(b) Suppose that (\\angle BCF = \\angle BGC).</p>\n<p>(i) Let (BC = l). Express (DF) in terms of (l).</p>\n<p>(ii) Someone claims that (AE &gt; DF). Do you agree? Explain your answer.</p>\n<p>(4 marks)</p>",
    "file": "2019_P1_題目英文卷.md",
-   "report": "Good. Many candidates were able to give a complete proof.Good. Many candidates were able to give a complete proof.Fair. Some candidates were able to use Pythagoras theorem to express DF in terms of l.Poor. About 80% of the candidates were unable to express AE in terms of i and they were unable to explain why AE >DF"
+   "report": "Good. Many candidates were able to give a complete proof.Good. Many candidates were able to give a complete proof.Fair. Some candidates were able to use Pythagoras theorem to express DF in terms of l.Poor. About 80% of the candidates were unable to express AE in terms of i and they were unable to explain why AE >DF",
+   "fig_desc": "Square ABCD (A top-left, B top-right, C bottom-right, D bottom-left) with diagonal BD drawn. Point E lies on side AD, and segment CE intersects diagonal BD at point F. An external triangle BCG is attached to the right side BC (vertex G to the right)."
   },
   {
    "subject": "數學",
@@ -21380,7 +21446,8 @@ window.QB = {
    "text": "圖 3 顯示四面體 \\(ABCD\\)。設 \\(P\\) 為 \\(AD\\) 上的一點使得 \\(BP\\) 垂直於 \\(AD\\)。某工匠得知 \\(AC = AD = CD = 13 \\, \\text{cm}\\) 、\\(BC = 8 \\, \\text{cm}\\) 、\\(BD = 12 \\, \\text{cm}\\) 及 \\(\\angle ABD = 72^\\circ\\)。\n\n\n\n![Figure Q18](2019P1_zh_figs/Q18.png)\n\n\n(a) 求\n\n(i) \\(\\angle BAD\\)，\n\n(ii) \\(CP\\)。\n\n(b) 該工匠宣稱 \\(\\angle BPC\\) 為面 \\(ABD\\) 與面 \\(ACD\\) 間的交角。該宣稱是否正確？試解釋你的答案。",
    "html": "<p>圖 3 顯示四面體 (ABCD)。設 (P) 為 (AD) 上的一點使得 (BP) 垂直於 (AD)。某工匠得知 (AC = AD = CD = 13 \\, \\text{cm}) 、(BC = 8 \\, \\text{cm}) 、(BD = 12 \\, \\text{cm}) 及 (\\angle ABD = 72^\\circ)。</p>\n<p><img alt=\"Figure Q18\" src=\"2019P1_zh_figs/Q18.png\" /></p>\n<p>(a) 求</p>\n<p>(i) (\\angle BAD)，</p>\n<p>(ii) (CP)。</p>\n<p>(b) 該工匠宣稱 (\\angle BPC) 為面 (ABD) 與面 (ACD) 間的交角。該宣稱是否正確？試解釋你的答案。</p>",
    "file": "2019_P1_題目中文卷.md",
-   "report": "良好。很多考生能求得∠BAD。部分考生誤以為$\\frac{\\angle BAD}{12}=\\frac{72^{\\circ}}{13}$。平平。很多考生未能求得CP,很多考生誤以為∠APC=90°。甚差。大部分考生沒有檢驗CP是否垂直於AD,因而於解釋為什麼∠BPC不是面ABD與面ACD間的交角時出現困難。"
+   "report": "良好。很多考生能求得∠BAD。部分考生誤以為$\\frac{\\angle BAD}{12}=\\frac{72^{\\circ}}{13}$。平平。很多考生未能求得CP,很多考生誤以為∠APC=90°。甚差。大部分考生沒有檢驗CP是否垂直於AD,因而於解釋為什麼∠BPC不是面ABD與面ACD間的交角時出現困難。",
+   "fig_desc": "四面體 ABCD（頂點 D 位於底面 ABC 上方；A 在右、B 在底、C 在左）。外邊 DC、DB、DA、CB、BA 為實線，後方底邊 CA 為虛線。點 P 位於棱 DA 上，並以點線連接 PC 及 PB。"
   },
   {
    "subject": "數學",
@@ -21397,7 +21464,8 @@ window.QB = {
    "text": "Figure 3 shows a tetrahedron \\(ABCD\\). Let \\(P\\) be a point lying on \\(AD\\) such that \\(BP\\) is perpendicular to \\(AD\\). A craftsman finds that \\(AC = AD = CD = 13 \\, \\text{cm}\\), \\(BC = 8 \\, \\text{cm}\\), \\(BD = 12 \\, \\text{cm}\\) and \\(\\angle ABD = 72^\\circ\\).\n\n![Figure Q18 as printed](2019P1_figs/Q18.png)\n\n(a) Find\n\n(i) \\(\\angle BAD\\),\n\n(ii) \\(CP\\).\n\n(5 marks)\n\n(b) The craftsman claims that \\(\\angle BPC\\) is the angle between the face \\(ABD\\) and the face \\(ACD\\). Is the claim correct? Explain your answer.\n\n(2 marks)",
    "html": "<p>Figure 3 shows a tetrahedron (ABCD). Let (P) be a point lying on (AD) such that (BP) is perpendicular to (AD). A craftsman finds that (AC = AD = CD = 13 \\, \\text{cm}), (BC = 8 \\, \\text{cm}), (BD = 12 \\, \\text{cm}) and (\\angle ABD = 72^\\circ).</p>\n<p><img alt=\"Figure Q18 as printed\" src=\"2019P1_figs/Q18.png\" /></p>\n<p>(a) Find</p>\n<p>(i) (\\angle BAD),</p>\n<p>(ii) (CP).</p>\n<p>(5 marks)</p>\n<p>(b) The craftsman claims that (\\angle BPC) is the angle between the face (ABD) and the face (ACD). Is the claim correct? Explain your answer.</p>\n<p>(2 marks)</p>",
    "file": "2019_P1_題目英文卷.md",
-   "report": "Good. Many candidates were able to find ∠BAD . Some candidates wrongly thought that $\\frac{\\angle BAD}{12} = \\frac{72^\\circ}{13}$.Fair. Many candidates were unable to find CP . Many candidates wrongly thought that ∠APC = 90° .Poor. Most candidates did not check whether CP was perpendicular to AD , and hence found difficulty when explaining why ∠BPC is not the angle between the face ABD and the face ACD"
+   "report": "Good. Many candidates were able to find ∠BAD . Some candidates wrongly thought that $\\frac{\\angle BAD}{12} = \\frac{72^\\circ}{13}$.Fair. Many candidates were unable to find CP . Many candidates wrongly thought that ∠APC = 90° .Poor. Most candidates did not check whether CP was perpendicular to AD , and hence found difficulty when explaining why ∠BPC is not the angle between the face ABD and the face ACD",
+   "fig_desc": "Tetrahedron ABCD (apex D above base ABC; A right, B bottom, C left). Solid outer edges are DC, DB, DA, CB, BA; rear edge CA is dashed. Point P lies on edge DA; dotted interior segments PC and PB are drawn."
   },
   {
    "subject": "數學",
@@ -21637,7 +21705,8 @@ window.QB = {
    "text": "下面的圓形圖顯示一群女生擁有指環的數目的分佈。\n\n\n![Figure Q8](2019P1_zh_figs/Q08.png)\n\n\n(a) 寫出該分佈的眾數。\n\n(b) 求該分佈的平均值。\n\n(c) 若從該群中隨機選出一名女生，求所選出的女生擁有多於 3 枚指環的概率。 (5 分)",
    "html": "<p>下面的圓形圖顯示一群女生擁有指環的數目的分佈。</p>\n<p><img alt=\"Figure Q8\" src=\"2019P1_zh_figs/Q08.png\" /></p>\n<p>(a) 寫出該分佈的眾數。</p>\n<p>(b) 求該分佈的平均值。</p>\n<p>(c) 若從該群中隨機選出一名女生，求所選出的女生擁有多於 3 枚指環的概率。 (5 分)</p>",
    "file": "2019_P1_題目中文卷.md",
-   "report": "（a）甚佳。大約90%考生能寫出該分佈的眾數。\n\n（b）良好。部分考生未能求得該分佈的平均值。\n\n（c）良好。大約60%考生能求得所選出的女生擁有多於3枚指環的概率。"
+   "report": "（a）甚佳。大約90%考生能寫出該分佈的眾數。\n\n（b）良好。部分考生未能求得該分佈的平均值。\n\n（c）良好。大約60%考生能求得所選出的女生擁有多於3枚指環的概率。",
+   "fig_desc": "圓形圖分成四個扇形：數字「7」（右上，直角記號 = 90°）、數字「5」（右下，未標度數）、數字「3」（下方，54°）及數字「2」（左側，144°）。"
   },
   {
    "subject": "數學",
@@ -25280,7 +25349,8 @@ window.QB = {
    "text": "圖 2 中，$U$、$V$ 及 $W$ 均為某圓上的點。將該圓記為 $C$。$TU$ 為 $C$ 在 $U$ 的切線使得 $TVW$ 為一直線。\n\n\n![Figure Q18](2020P1_zh_figs/Q18.png)\n\n\n(a) 證明 $\\triangle UTV \\sim \\triangle WTU$。\n(2 分)\n\n(b) 已知 $VW$ 為 $C$ 的一直徑。假定 $TU = 780 \\text{ cm}$ 及 $TV = 325 \\text{ cm}$。\n\n(i) 以 $\\pi$ 表 $C$ 的圓周。\n(ii) 某人宣稱 $\\triangle UVW$ 的周界超過 $35 \\text{ m}$。你是否同意？試解釋你的答案。\n(5 分)",
    "html": "<p>圖 2 中，$U$、$V$ 及 $W$ 均為某圓上的點。將該圓記為 $C$。$TU$ 為 $C$ 在 $U$ 的切線使得 $TVW$ 為一直線。</p>\n<p><img alt=\"Figure Q18\" src=\"2020P1_zh_figs/Q18.png\" /></p>\n<p>(a) 證明 $\\triangle UTV \\sim \\triangle WTU$。\n(2 分)</p>\n<p>(b) 已知 $VW$ 為 $C$ 的一直徑。假定 $TU = 780 \\text{ cm}$ 及 $TV = 325 \\text{ cm}$。</p>\n<p>(i) 以 $\\pi$ 表 $C$ 的圓周。\n(ii) 某人宣稱 $\\triangle UVW$ 的周界超過 $35 \\text{ m}$。你是否同意？試解釋你的答案。\n(5 分)</p>",
    "file": "2020_P1_題目中文卷.md",
-   "report": "平平。很多考生未能利用有關交錯弓形的圓周角之性質完成$\\Delta UTV \\sim \\Delta WTU$的證明。良好。很多考生能利用(a)以π表C的圓周。平平。大約75%考生未能利用VW為C的一直徑這事實證明$\\Delta UVW$的周界超過35m。"
+   "report": "平平。很多考生未能利用有關交錯弓形的圓周角之性質完成$\\Delta UTV \\sim \\Delta WTU$的證明。良好。很多考生能利用(a)以π表C的圓周。平平。大約75%考生未能利用VW為C的一直徑這事實證明$\\Delta UVW$的周界超過35m。",
+   "fig_desc": "通過 U（底）、V（右下）、W（左上）三點的圓，構成 △UVW。將弦 WV 過 V 延長至圓外一點 T，水平線段 UT 在點 U 與圓相切。"
   },
   {
    "subject": "數學",
@@ -25296,7 +25366,8 @@ window.QB = {
    "text": "In Figure 2, \\( U \\), \\( V \\), and \\( W \\) are points lying on a circle. Denote the circle by \\( C \\). \\( TU \\) is the tangent to \\( C \\) at \\( U \\) such that \\( TVW \\) is a straight line.\n\n\n\n![Figure Q18](2020P1_figs/Q18.png)\n\n\n(a) Prove that \\( \\Delta UTV \\sim \\Delta WTU \\). (2 marks)\n\n(b) It is given that \\( VW \\) is a diameter of \\( C \\). Suppose that \\( TU = 780 \\, \\text{cm} \\) and \\( TV = 325 \\, \\text{cm} \\).\n\n(i) Express the circumference of \\( C \\) in terms of \\( \\pi \\).\n\n(ii) Someone claims that the perimeter of \\( \\Delta UVW \\) exceeds \\( 35 \\, \\text{m} \\). Do you agree? Explain your answer. (5 marks)",
    "html": "<p>In Figure 2, ( U ), ( V ), and ( W ) are points lying on a circle. Denote the circle by ( C ). ( TU ) is the tangent to ( C ) at ( U ) such that ( TVW ) is a straight line.</p>\n<p><img alt=\"Figure Q18\" src=\"2020P1_figs/Q18.png\" /></p>\n<p>(a) Prove that ( \\Delta UTV \\sim \\Delta WTU ). (2 marks)</p>\n<p>(b) It is given that ( VW ) is a diameter of ( C ). Suppose that ( TU = 780 \\, \\text{cm} ) and ( TV = 325 \\, \\text{cm} ).</p>\n<p>(i) Express the circumference of ( C ) in terms of ( \\pi ).</p>\n<p>(ii) Someone claims that the perimeter of ( \\Delta UVW ) exceeds ( 35 \\, \\text{m} ). Do you agree? Explain your answer. (5 marks)</p>",
    "file": "2020_P1_題目英文卷.md",
-   "report": "Fair. Many candidates were unable to use the property about angle in alternate segment to complete the proof of $\\Delta UTV \\sim \\Delta WTU$.Good. Many candidates were able to use (a) to express the circumference of C in terms of π.Fair. About 75% of the candidates were unable to use the fact that VW is a diameter of C to prove the perimeter of $\\Delta UVW$ exceeds 35 m"
+   "report": "Fair. Many candidates were unable to use the property about angle in alternate segment to complete the proof of $\\Delta UTV \\sim \\Delta WTU$.Good. Many candidates were able to use (a) to express the circumference of C in terms of π.Fair. About 75% of the candidates were unable to use the fact that VW is a diameter of C to prove the perimeter of $\\Delta UVW$ exceeds 35 m",
+   "fig_desc": "Circle passing through points U (bottom), V (lower-right), and W (upper-left) forming △UVW. Chord WV is extended past V to an external point T. Line segment UT touches the circle tangentially at U (horizontal base UT)."
   },
   {
    "subject": "數學",
@@ -25313,7 +25384,8 @@ window.QB = {
    "text": "$PQRS$ 為四邊形紙卡，其中 $PQ = 60\\, \\text{cm}$ 、 $PS = 40\\, \\text{cm}$ 、 $\\angle PQR = 30^\\circ$ 、 $\\angle PRQ = 55^\\circ$ 及 $\\angle QPS = 120^\\circ$ 。把該紙卡懸掛且 $QR$ 位於水平地面上，如圖 3 所示。\n\n![Figure Q19](2020P1_zh_figs/Q19.png)\n\n(a) 求 $RS$ 的長度。 (3 分)\n\n(b) 求該紙卡的面積。 (2 分)\n\n(c) 已知該紙卡與水平地面間的交角為 $32^\\circ$ 。\n\n(i) 求由 $P$ 至水平地面的最短距離。 (7 分)\n\n(ii) 某學生宣稱 $RS$ 與水平地面間的交角至多為 $20^\\circ$ 。該宣稱是否正確？試解釋你的答案。",
    "html": "<p>$PQRS$ 為四邊形紙卡，其中 $PQ = 60\\, \\text{cm}$ 、 $PS = 40\\, \\text{cm}$ 、 $\\angle PQR = 30^\\circ$ 、 $\\angle PRQ = 55^\\circ$ 及 $\\angle QPS = 120^\\circ$ 。把該紙卡懸掛且 $QR$ 位於水平地面上，如圖 3 所示。</p>\n<p><img alt=\"Figure Q19\" src=\"2020P1_zh_figs/Q19.png\" /></p>\n<p>(a) 求 $RS$ 的長度。 (3 分)</p>\n<p>(b) 求該紙卡的面積。 (2 分)</p>\n<p>(c) 已知該紙卡與水平地面間的交角為 $32^\\circ$ 。</p>\n<p>(i) 求由 $P$ 至水平地面的最短距離。 (7 分)</p>\n<p>(ii) 某學生宣稱 $RS$ 與水平地面間的交角至多為 $20^\\circ$ 。該宣稱是否正確？試解釋你的答案。</p>",
    "file": "2020_P1_題目中文卷.md",
-   "report": "良好。很多考生能利用餘弦公式求得RS的長度。平平。很多考生未能把四邊形分成兩個三角形來求該紙卡的面積。平平。很多考生誤以PR與水平地面間的交角為32°,因此他們誤以為由P至水平地面的最短距離是$PR\\sin 32^\\circ$。甚差。超過90%考生未能求得RS與水平地面間的交角,因此他們於解釋為什麼RS與水平地面間的交角至多為20°時出現困難。"
+   "report": "良好。很多考生能利用餘弦公式求得RS的長度。平平。很多考生未能把四邊形分成兩個三角形來求該紙卡的面積。平平。很多考生誤以PR與水平地面間的交角為32°,因此他們誤以為由P至水平地面的最短距離是$PR\\sin 32^\\circ$。甚差。超過90%考生未能求得RS與水平地面間的交角,因此他們於解釋為什麼RS與水平地面間的交角至多為20°時出現困難。",
+   "fig_desc": "四邊形 PQRS（圖 3）傾斜置於以點劃線繪出的水平面上方。頂點 Q 及 R 位於水平面上（底邊 QR 位於平面內）；頂點 P（頂部）及 S（右側）位於平面上方。"
   },
   {
    "subject": "數學",
@@ -25330,7 +25402,8 @@ window.QB = {
    "text": "PQRS is a quadrilateral paper card, where PQ = 60 cm, PS = 40 cm, ∠PQR = 30°, ∠PRQ = 55° and ∠QPS = 120°. The paper card is held with QR lying on the horizontal ground as shown in Figure 3.\n\n![Figure Q19](2020P1_figs/Q19.png)\n\n(a) Find the length of RS. (3 marks)\n\n(b) Find the area of the paper card. (2 marks)\n\n(c) It is given that the angle between the paper card and the horizontal ground is 32°.\n\n(i) Find the shortest distance from P to the horizontal ground. (3 marks)\n\n(ii) A student claims that the angle between RS and the horizontal ground is at most 20°. Is the claim correct? Explain your answer. (7 marks)",
    "html": "<p>PQRS is a quadrilateral paper card, where PQ = 60 cm, PS = 40 cm, ∠PQR = 30°, ∠PRQ = 55° and ∠QPS = 120°. The paper card is held with QR lying on the horizontal ground as shown in Figure 3.</p>\n<p><img alt=\"Figure Q19\" src=\"2020P1_figs/Q19.png\" /></p>\n<p>(a) Find the length of RS. (3 marks)</p>\n<p>(b) Find the area of the paper card. (2 marks)</p>\n<p>(c) It is given that the angle between the paper card and the horizontal ground is 32°.</p>\n<p>(i) Find the shortest distance from P to the horizontal ground. (3 marks)</p>\n<p>(ii) A student claims that the angle between RS and the horizontal ground is at most 20°. Is the claim correct? Explain your answer. (7 marks)</p>",
    "file": "2020_P1_題目英文卷.md",
-   "report": "Good. Many candidates were able to use the cosine formula to find the length of RS.Fair. Many candidates were unable to divide the quadrilateral into two triangles to find the area of the paper card.Fair. Many candidates wrongly thought that the angle between PR and the horizontal ground was 32°, hence they wrongly thought that the shortest distance from P to the horizontal ground was $PR \\sin 32^\\circ$.Poor. Over 90% of the candidates were unable to find the angle between RS and the horizontal ground, hence they found difficulty when explaining why the angle between RS and the horizontal ground is at most 20°"
+   "report": "Good. Many candidates were able to use the cosine formula to find the length of RS.Fair. Many candidates were unable to divide the quadrilateral into two triangles to find the area of the paper card.Fair. Many candidates wrongly thought that the angle between PR and the horizontal ground was 32°, hence they wrongly thought that the shortest distance from P to the horizontal ground was $PR \\sin 32^\\circ$.Poor. Over 90% of the candidates were unable to find the angle between RS and the horizontal ground, hence they found difficulty when explaining why the angle between RS and the horizontal ground is at most 20°",
+   "fig_desc": "Quadrilateral PQRS (Figure 3) tilted above a horizontal plane outlined by dash-dot lines. Vertices Q and R lie on the horizontal plane (edge QR solid on plane); vertices P (top) and S (right) are raised above the plane."
   },
   {
    "subject": "數學",
@@ -25538,7 +25611,8 @@ window.QB = {
    "text": "圖 1 中，$B$ 及 $D$ 分別為 $AC$ 及 $AE$ 上的點。$BE$ 與 $CD$ 相交於點 $F$。已知 $AB=BE$、$BD//CE$、$\\angle CAE=30^\\circ$ 及 $\\angle ADB=42^\\circ$。\n\n\n\n![Figure Q8](2020P1_zh_figs/Q08.png)\n\n\n(a) 求 $\\angle BEC$。\n\n(b) 設 $\\angle BDC=\\theta$。以 $\\theta$ 表 $\\angle CFE$。",
    "html": "<p>圖 1 中，$B$ 及 $D$ 分別為 $AC$ 及 $AE$ 上的點。$BE$ 與 $CD$ 相交於點 $F$。已知 $AB=BE$、$BD//CE$、$\\angle CAE=30^\\circ$ 及 $\\angle ADB=42^\\circ$。</p>\n<p><img alt=\"Figure Q8\" src=\"2020P1_zh_figs/Q08.png\" /></p>\n<p>(a) 求 $\\angle BEC$。</p>\n<p>(b) 設 $\\angle BDC=\\theta$。以 $\\theta$ 表 $\\angle CFE$。</p>",
    "file": "2020_P1_題目中文卷.md",
-   "report": "（a）甚佳。超過75%考生能求得∠BEC。少數考生誤以為AC//AE及∠ADB=∠DBE。少數考生未能指出∠AEB=∠CAE。\n\n（b）甚佳。大部分考生能以θ表∠CFE。少數考生未能指出∠BFD=∠CFE。"
+   "report": "（a）甚佳。超過75%考生能求得∠BEC。少數考生誤以為AC//AE及∠ADB=∠DBE。少數考生未能指出∠AEB=∠CAE。\n\n（b）甚佳。大部分考生能以θ表∠CFE。少數考生未能指出∠BFD=∠CFE。",
+   "fig_desc": "三角形 ACE（圖 1），底邊 AE 水平（E 在左、A 在右），頂點 C 位於偏左上方。點 D 位於 AE 上，點 B 位於 AC 上。繪有線段 CD、DB 及 EB，其中 CD 與 EB 在 △ACE 內相交於點 F。"
   },
   {
    "subject": "數學",
@@ -25554,7 +25628,8 @@ window.QB = {
    "text": "In Figure 1, \\( B \\) and \\( D \\) are points lying on \\( AC \\) and \\( AE \\) respectively. \\( BE \\) and \\( CD \\) intersect at the point \\( F \\). It is given that \\( AB = BE \\), \\( BD \\parallel CE \\), \\( \\angle CAE = 30^\\circ \\) and \\( \\angle ADB = 42^\\circ \\).\n\n\n\n![Figure Q8](2020P1_figs/Q08.png)\n\n\n(a) Find \\( \\angle BEC \\).\n\n(b) Let \\( \\angle BDC = \\theta \\). Express \\( \\angle CFE \\) in terms of \\( \\theta \\).\n\n(5 marks)",
    "html": "<p>In Figure 1, ( B ) and ( D ) are points lying on ( AC ) and ( AE ) respectively. ( BE ) and ( CD ) intersect at the point ( F ). It is given that ( AB = BE ), ( BD \\parallel CE ), ( \\angle CAE = 30^\\circ ) and ( \\angle ADB = 42^\\circ ).</p>\n<p><img alt=\"Figure Q8\" src=\"2020P1_figs/Q08.png\" /></p>\n<p>(a) Find ( \\angle BEC ).</p>\n<p>(b) Let ( \\angle BDC = \\theta ). Express ( \\angle CFE ) in terms of ( \\theta ).</p>\n<p>(5 marks)</p>",
    "file": "2020_P1_題目英文卷.md",
-   "report": "（a）Very good. Over 75% of the candidates were able to find ∠BEC . A small number of candidates wrongly thought that AC/AE and ∠ADB = ∠DBE . A small number of candidates were unable to mention that ∠AEB = ∠CAE .\n\n（b）Very good. Most candidates were able to express ∠CFE in terms of θ . A small number of candidates were unable to mention that ∠BFD = ∠CFE"
+   "report": "（a）Very good. Over 75% of the candidates were able to find ∠BEC . A small number of candidates wrongly thought that AC/AE and ∠ADB = ∠DBE . A small number of candidates were unable to mention that ∠AEB = ∠CAE .\n\n（b）Very good. Most candidates were able to express ∠CFE in terms of θ . A small number of candidates were unable to mention that ∠BFD = ∠CFE",
+   "fig_desc": "Triangle ACE (Figure 1) with horizontal base AE (E left, A right) and apex C above left of centre. Point D lies on AE between E and A; point B lies on AC between C and A. Segments CD, DB, and EB are drawn; CD and EB intersect inside △ACE at point F."
   },
   {
    "subject": "數學",
@@ -28539,7 +28614,8 @@ window.QB = {
    "text": "(a) 金屬薄片 $ABCD$ 的形狀為一梯形，其中 $AD//BC$ 。已知 $AB=45\\text{ cm}$ 、 $\\angle ADC=70^\\circ$ 及 $\\angle BAD=50^\\circ$ 。求 $CD$ 。 (2 分)\n\n(b) 現給定 (a) 中所描述的金屬片 $ABCD$ 。設 $E$ 為 $AD$ 上的一點使得 $BE$ 垂直於 $AD$ 。將該金屬片沿 $BE$ 摺起使得 $AE$ 垂直於平面 $BCDE$ 。將三塊三角形金屬薄片放置在這已摺起的金屬片成一角錐體（見圖 2）。得知 $BC=40\\text{ cm}$ 。\n\n\n\n![Figure Q18](2021P1_zh_figs/Q18.png)\n\n\n(i) 求 $\\angle CAD$ 。\n\n(ii) 平面 $ACD$ 與平面 $BCDE$ 間的交角是否超過 $30^\\circ$ ？試解釋你的答案。 (5 分)",
    "html": "<p>(a) 金屬薄片 $ABCD$ 的形狀為一梯形，其中 $AD//BC$ 。已知 $AB=45\\text{ cm}$ 、 $\\angle ADC=70^\\circ$ 及 $\\angle BAD=50^\\circ$ 。求 $CD$ 。 (2 分)</p>\n<p>(b) 現給定 (a) 中所描述的金屬片 $ABCD$ 。設 $E$ 為 $AD$ 上的一點使得 $BE$ 垂直於 $AD$ 。將該金屬片沿 $BE$ 摺起使得 $AE$ 垂直於平面 $BCDE$ 。將三塊三角形金屬薄片放置在這已摺起的金屬片成一角錐體（見圖 2）。得知 $BC=40\\text{ cm}$ 。</p>\n<p><img alt=\"Figure Q18\" src=\"2021P1_zh_figs/Q18.png\" /></p>\n<p>(i) 求 $\\angle CAD$ 。</p>\n<p>(ii) 平面 $ACD$ 與平面 $BCDE$ 間的交角是否超過 $30^\\circ$ ？試解釋你的答案。 (5 分)</p>",
    "file": "2021_P1_題目中文卷.md",
-   "report": "平平。很多考生未能利用正弦公式求得CD的長度。甚差。大部分考生忽略了E為AD上的一點使得BE垂直於AD,因此他們未能求得∠CAD。甚差。超過90%考生未能正確地解釋為什麼平面ACD與平面BCDE間的交角超過30°。"
+   "report": "平平。很多考生未能利用正弦公式求得CD的長度。甚差。大部分考生忽略了E為AD上的一點使得BE垂直於AD,因此他們未能求得∠CAD。甚差。超過90%考生未能正確地解釋為什麼平面ACD與平面BCDE間的交角超過30°。",
+   "fig_desc": "棱錐體 ABCDE，頂點 A 位於四邊形底面 BCDE 上方（B 左下、C 右下、D 右、E 後左）。實線邊為 AB、AC、AD、BC、CD；後方隱藏棱 AE、BE、ED 為虛線。"
   },
   {
    "subject": "數學",
@@ -28556,7 +28632,8 @@ window.QB = {
    "text": "(a) A thin metal sheet \\(ABCD\\) is in the shape of a trapezium, where \\(AD \\parallel BC\\). It is given that \\(AB = 45 \\text{ cm}\\), \\(\\angle ADC = 70^\\circ\\) and \\(\\angle BAD = 50^\\circ\\). Find \\(CD\\). (2 marks)\n\n(b) The metal sheet \\(ABCD\\) described in (a) is now given. Let \\(E\\) be a point lying on \\(AD\\) such that \\(BE\\) is perpendicular to \\(AD\\). The metal sheet is folded along \\(BE\\) such that \\(AE\\) is perpendicular to the plane \\(BCDE\\). Three thin triangular metal sheets are placed to this folded metal sheet to form a pyramid (see Figure 2). It is found that \\(BC = 40 \\text{ cm}\\).\n\n![Figure Q18 as printed](2021P1_figs/Q18.png)\n\n\n\n(i) Find \\(\\angle CAD\\).\n\n(ii) Does the angle between the plane \\(ACD\\) and the plane \\(BCDE\\) exceed \\(30^\\circ\\)? Explain your answer. (5 marks)",
    "html": "<p>(a) A thin metal sheet (ABCD) is in the shape of a trapezium, where (AD \\parallel BC). It is given that (AB = 45 \\text{ cm}), (\\angle ADC = 70^\\circ) and (\\angle BAD = 50^\\circ). Find (CD). (2 marks)</p>\n<p>(b) The metal sheet (ABCD) described in (a) is now given. Let (E) be a point lying on (AD) such that (BE) is perpendicular to (AD). The metal sheet is folded along (BE) such that (AE) is perpendicular to the plane (BCDE). Three thin triangular metal sheets are placed to this folded metal sheet to form a pyramid (see Figure 2). It is found that (BC = 40 \\text{ cm}).</p>\n<p><img alt=\"Figure Q18 as printed\" src=\"2021P1_figs/Q18.png\" /></p>\n<p>(i) Find (\\angle CAD).</p>\n<p>(ii) Does the angle between the plane (ACD) and the plane (BCDE) exceed (30^\\circ)? Explain your answer. (5 marks)</p>",
    "file": "2021_P1_題目英文卷.md",
-   "report": "Fair. Many candidates were unable to use the sine formula to find the length of CD .Poor. Most candidates overlooked that E is a point lying on AD such that BE is perpendicular to AD and hence they were unable to find $\\angle CAD$ .Poor. Over 90% of the candidates were unable to explain correctly why the angle between the plane ACD and the plane BCDE exceeds 30°"
+   "report": "Fair. Many candidates were unable to use the sine formula to find the length of CD .Poor. Most candidates overlooked that E is a point lying on AD such that BE is perpendicular to AD and hence they were unable to find $\\angle CAD$ .Poor. Over 90% of the candidates were unable to explain correctly why the angle between the plane ACD and the plane BCDE exceeds 30°",
+   "fig_desc": "Pyramid ABCDE with apex A above quadrilateral base BCDE (B lower-left, C lower-right, D right, E rear-left). Solid edges are AB, AC, AD, BC, CD; hidden vertical/rear edges AE, BE, ED are dashed."
   },
   {
    "subject": "數學",
@@ -28796,7 +28873,8 @@ window.QB = {
    "text": "圖 1 中，$AB$ 的延線與 $CD$ 的延線相交於點 $E$。已知 $\\angle CAE = \\angle BDE$。\n\n\n\n![Figure Q8](2021P1_zh_figs/Q08.png)\n\n\n(a) 證明 $\\triangle ACE \\sim \\triangle DBE$。\n\n(b) 已知 $AC = 25\\, \\text{cm}$、$AE = 60\\, \\text{cm}$、$CE = 65\\, \\text{cm}$ 及 $BD = 15\\, \\text{cm}$。\n\n(i) $\\triangle ACE$ 是否一直角三角形？試解釋你的答案。\n\n(ii) 求 $\\triangle BDE$ 的面積。",
    "html": "<p>圖 1 中，$AB$ 的延線與 $CD$ 的延線相交於點 $E$。已知 $\\angle CAE = \\angle BDE$。</p>\n<p><img alt=\"Figure Q8\" src=\"2021P1_zh_figs/Q08.png\" /></p>\n<p>(a) 證明 $\\triangle ACE \\sim \\triangle DBE$。</p>\n<p>(b) 已知 $AC = 25\\, \\text{cm}$、$AE = 60\\, \\text{cm}$、$CE = 65\\, \\text{cm}$ 及 $BD = 15\\, \\text{cm}$。</p>\n<p>(i) $\\triangle ACE$ 是否一直角三角形？試解釋你的答案。</p>\n<p>(ii) 求 $\\triangle BDE$ 的面積。</p>",
    "file": "2021_P1_題目中文卷.md",
-   "report": "良好。超過60%考生能給出完整的證明。甚佳。超過75%考生能指出△ACE是一直角三角形,並提供合理的解釋。甚佳。大約70%考生能求得△BDE的面積。"
+   "report": "良好。超過60%考生能給出完整的證明。甚佳。超過75%考生能指出△ACE是一直角三角形,並提供合理的解釋。甚佳。大約70%考生能求得△BDE的面積。",
+   "fig_desc": "三角形 ACE（圖 1），底邊 CE 水平，頂點 A 位於左上方。點 B 位於邊 AE 上，點 D 位於邊 CE 上，連接垂直線段 BD。"
   },
   {
    "subject": "數學",
@@ -28812,7 +28890,8 @@ window.QB = {
    "text": "In Figure 1, \\( AB \\) produced and \\( CD \\) produced meet at the point \\( E \\). It is given that \\( \\angle CAE = \\angle BDE \\).\n\n\n\n![Figure Q8](2021P1_figs/Q08.png)\n\n\n(a) Prove that \\( \\triangle ACE \\sim \\triangle DBE \\).\n\n(b) It is given that \\( AC = 25 \\, \\text{cm} \\), \\( AE = 60 \\, \\text{cm} \\), \\( CE = 65 \\, \\text{cm} \\) and \\( BD = 15 \\, \\text{cm} \\).\n\n(i) Is \\( \\triangle ACE \\) a right-angled triangle? Explain your answer.\n\n(ii) Find the area of \\( \\triangle BDE \\).\n\n(5 marks)",
    "html": "<p>In Figure 1, ( AB ) produced and ( CD ) produced meet at the point ( E ). It is given that ( \\angle CAE = \\angle BDE ).</p>\n<p><img alt=\"Figure Q8\" src=\"2021P1_figs/Q08.png\" /></p>\n<p>(a) Prove that ( \\triangle ACE \\sim \\triangle DBE ).</p>\n<p>(b) It is given that ( AC = 25 \\, \\text{cm} ), ( AE = 60 \\, \\text{cm} ), ( CE = 65 \\, \\text{cm} ) and ( BD = 15 \\, \\text{cm} ).</p>\n<p>(i) Is ( \\triangle ACE ) a right-angled triangle? Explain your answer.</p>\n<p>(ii) Find the area of ( \\triangle BDE ).</p>\n<p>(5 marks)</p>",
    "file": "2021_P1_題目英文卷.md",
-   "report": "Good. Over 60% of the candidates were able to give a complete proof.Very good. Over 75% of the candidates were able to mention that ΔACE is a right-angled triangle with reasonable explanation.Very good. About 70% of the candidates were able to find the area of ΔBDE"
+   "report": "Good. Over 60% of the candidates were able to give a complete proof.Very good. Over 75% of the candidates were able to mention that ΔACE is a right-angled triangle with reasonable explanation.Very good. About 70% of the candidates were able to find the area of ΔBDE",
+   "fig_desc": "Triangle ACE (Figure 1) with horizontal base CE and apex A at upper-left. Point B lies on side AE and point D lies on side CE, connected by vertical segment BD."
   },
   {
    "subject": "數學",
@@ -31653,7 +31732,8 @@ window.QB = {
    "text": "圖 2 中，把三角形紙卡 $PQR$ 懸掛使得 $PQ$ 位於水平地面上。已知 $PQ=30\\text{ cm}$、$PR=25\\text{ cm}$ 及 $\\angle QPR=95^\\circ$。\n\n\n\n![Figure Q18](2022P1_zh_figs/Q18.png)\n\n\n(a) 求\n\n(i) $QR$ 的長度，\n\n(ii) $\\angle PQR$。\n\n(b) 設 $M$ 為 $QR$ 的中點。某工匠得知 $PR$ 與水平地面間的交角為 $70^\\circ$。該工匠宣稱 $PM$ 與水平地面間的交角超過 $40^\\circ$。該宣稱是否正確？試解釋你的答案。",
    "html": "<p>圖 2 中，把三角形紙卡 $PQR$ 懸掛使得 $PQ$ 位於水平地面上。已知 $PQ=30\\text{ cm}$、$PR=25\\text{ cm}$ 及 $\\angle QPR=95^\\circ$。</p>\n<p><img alt=\"Figure Q18\" src=\"2022P1_zh_figs/Q18.png\" /></p>\n<p>(a) 求</p>\n<p>(i) $QR$ 的長度，</p>\n<p>(ii) $\\angle PQR$。</p>\n<p>(b) 設 $M$ 為 $QR$ 的中點。某工匠得知 $PR$ 與水平地面間的交角為 $70^\\circ$。該工匠宣稱 $PM$ 與水平地面間的交角超過 $40^\\circ$。該宣稱是否正確？試解釋你的答案。</p>",
    "file": "2022_P1_題目中文卷.md",
-   "report": "良好。很多考生能利用餘弦公式求得QR的長度。良好。很多考生能利用正弦公式求得∠PQR。甚差。超過75%考生未能正確地解釋為什麼PM與水平地面間的交角不超過40°。大部分考生誤以為PM垂直於QR。"
+   "report": "良好。很多考生能利用餘弦公式求得QR的長度。良好。很多考生能利用正弦公式求得∠PQR。甚差。超過75%考生未能正確地解釋為什麼PM與水平地面間的交角不超過40°。大部分考生誤以為PM垂直於QR。",
+   "fig_desc": "三角形 PQR（圖 2）置於以點劃線繪出的水平面上。頂點 P 及 Q 位於水平面上（底邊 PQ 在平面內）；頂點 R 位於平面上方。"
   },
   {
    "subject": "數學",
@@ -31670,7 +31750,8 @@ window.QB = {
    "text": "In Figure 2, the triangular paper card \\(PQR\\) is held such that \\(PQ\\) lies on the horizontal ground. It is given that \\(PQ = 30 \\text{ cm}\\), \\(PR = 25 \\text{ cm}\\) and \\(\\angle QPR = 95^\\circ\\).\n\n\n\n![Figure Q18](2022P1_figs/Q18.png)\n\n\n(a) Find\n\n(i) the length of \\(QR\\),\n\n(ii) \\(\\angle PQR\\).\n\n(4 marks)\n\n(b) Let \\(M\\) be the mid-point of \\(QR\\). A craftsman finds that the angle between \\(PR\\) and the horizontal ground is \\(70^\\circ\\). The craftsman claims that the angle between \\(PM\\) and the horizontal ground exceeds \\(40^\\circ\\). Is the claim correct? Explain your answer.\n\n(3 marks)",
    "html": "<p>In Figure 2, the triangular paper card (PQR) is held such that (PQ) lies on the horizontal ground. It is given that (PQ = 30 \\text{ cm}), (PR = 25 \\text{ cm}) and (\\angle QPR = 95^\\circ).</p>\n<p><img alt=\"Figure Q18\" src=\"2022P1_figs/Q18.png\" /></p>\n<p>(a) Find</p>\n<p>(i) the length of (QR),</p>\n<p>(ii) (\\angle PQR).</p>\n<p>(4 marks)</p>\n<p>(b) Let (M) be the mid-point of (QR). A craftsman finds that the angle between (PR) and the horizontal ground is (70^\\circ). The craftsman claims that the angle between (PM) and the horizontal ground exceeds (40^\\circ). Is the claim correct? Explain your answer.</p>\n<p>(3 marks)</p>",
    "file": "2022_P1_題目英文卷.md",
-   "report": "Good. Many candidates were able to use the cosine formula to find the length of QR.Good. Many candidates were able to use the sine formula to find $\\angle PQR$.Poor. Over 75% of the candidates were unable to explain correctly why the angle between PM and the horizontal ground does not exceed 40° . Most candidates wrongly thought that that PM was perpendicular to QR"
+   "report": "Good. Many candidates were able to use the cosine formula to find the length of QR.Good. Many candidates were able to use the sine formula to find $\\angle PQR$.Poor. Over 75% of the candidates were unable to explain correctly why the angle between PM and the horizontal ground does not exceed 40° . Most candidates wrongly thought that that PM was perpendicular to QR",
+   "fig_desc": "Triangle PQR (Figure 2) intersecting/standing on a horizontal plane outlined by dash-dot lines. Vertices P and Q lie on the horizontal plane (edge PQ solid on plane); vertex R is raised above the plane."
   },
   {
    "subject": "數學",
@@ -31910,7 +31991,8 @@ window.QB = {
    "text": "圖 1 中，A 是位於四邊形 BCDE 以內的一點使得 AC//ED 及 AD//BC。已知 ∠ABC = ∠AED 及 AB = AE。\n\n\n\n![Figure Q8](2022P1_zh_figs/Q08.png)\n\n\n(a) 證明 ΔABC ≅ ΔAED。\n\n(b) 若 ∠ABC = 39° 及 ∠DAE = 87°，求 ∠ACD。",
    "html": "<p>圖 1 中，A 是位於四邊形 BCDE 以內的一點使得 AC//ED 及 AD//BC。已知 ∠ABC = ∠AED 及 AB = AE。</p>\n<p><img alt=\"Figure Q8\" src=\"2022P1_zh_figs/Q08.png\" /></p>\n<p>(a) 證明 ΔABC ≅ ΔAED。</p>\n<p>(b) 若 ∠ABC = 39° 及 ∠DAE = 87°，求 ∠ACD。</p>",
    "file": "2022_P1_題目中文卷.md",
-   "report": "（a）平平。很多考生未能給出完整的證明。很多考生誤以為∠BAC與∠DAE為對頂角。\n\n（b）良好。很多考生能求得∠ACD。"
+   "report": "（a）平平。很多考生未能給出完整的證明。很多考生誤以為∠BAC與∠DAE為對頂角。\n\n（b）良好。很多考生能求得∠ACD。",
+   "fig_desc": "梯形 BCDE（圖 1），水平底邊 EB 較水平頂邊 DC 為長（D 左上、C 右上、E 左下、B 右下）。內部點 A 分別連接四個頂點：AD、AC、AE 及 AB。"
   },
   {
    "subject": "數學",
@@ -31926,7 +32008,8 @@ window.QB = {
    "text": "In Figure 1, \\( A \\) is a point lying inside the quadrilateral \\( BCDE \\) such that \\( AC \\parallel ED \\) and \\( AD \\parallel BC \\). It is given that \\( \\angle ABC = \\angle AED \\) and \\( AB = AE \\).\n\n![Figure Q8 as printed](2022P1_figs/Q08.png)\n\n\n\n(a) Prove that \\( \\triangle ABC \\cong \\triangle AED \\).\n\n(b) If \\( \\angle ABC = 39^\\circ \\) and \\( \\angle DAE = 87^\\circ \\), find \\( \\angle ACD \\).\n\n(5 marks)",
    "html": "<p>In Figure 1, ( A ) is a point lying inside the quadrilateral ( BCDE ) such that ( AC \\parallel ED ) and ( AD \\parallel BC ). It is given that ( \\angle ABC = \\angle AED ) and ( AB = AE ).</p>\n<p><img alt=\"Figure Q8 as printed\" src=\"2022P1_figs/Q08.png\" /></p>\n<p>(a) Prove that ( \\triangle ABC \\cong \\triangle AED ).</p>\n<p>(b) If ( \\angle ABC = 39^\\circ ) and ( \\angle DAE = 87^\\circ ), find ( \\angle ACD ).</p>\n<p>(5 marks)</p>",
    "file": "2022_P1_題目英文卷.md",
-   "report": "（a）Fair. Many candidates were unable to give a complete proof. Many candidates wrongly thought that ∠BAC and ∠DAE were vertically opposite angles.\n\n（b）Good. Many candidates were able to find ∠ACD"
+   "report": "（a）Fair. Many candidates were unable to give a complete proof. Many candidates wrongly thought that ∠BAC and ∠DAE were vertically opposite angles.\n\n（b）Good. Many candidates were able to find ∠ACD",
+   "fig_desc": "Trapezium BCDE (Figure 1, labelled 圖 1) with horizontal bottom side EB longer than horizontal top side DC (D upper-left, C upper-right, E lower-left, B lower-right). Interior point A is connected to all four vertices by segments AD, AC, AE, and AB."
   },
   {
    "subject": "數學",
@@ -33958,7 +34041,8 @@ window.QB = {
    "text": "(a) 已知 $WXY$ 為三角形，其中 $WX = 6 \\text{ cm}$ 、$XY = 5 \\text{ cm}$ 及 $\\angle WYX = 70^\\circ$ 。求 $\\angle XWY$ 。(2 分)\n\n(b) 圖 3 顯示角錐體 $WXYZ$ ，其中 $WZ = XZ = YZ$ 。這角錐體的底為 (a) 所描述的三角形 $WXY$ 。\n\n\n\n![Figure Q17](2023P1_zh_figs/Q17.png)\n\n\n已知 $WZ$ 與三角形 $WXY$ 間的交角為 $30^\\circ$ 。三角形 $WXY$ 與三角形 $XYZ$ 間的交角是否超過 $45^\\circ$ ？試解釋你的答案。(4 分)",
    "html": "<p>(a) 已知 $WXY$ 為三角形，其中 $WX = 6 \\text{ cm}$ 、$XY = 5 \\text{ cm}$ 及 $\\angle WYX = 70^\\circ$ 。求 $\\angle XWY$ 。(2 分)</p>\n<p>(b) 圖 3 顯示角錐體 $WXYZ$ ，其中 $WZ = XZ = YZ$ 。這角錐體的底為 (a) 所描述的三角形 $WXY$ 。</p>\n<p><img alt=\"Figure Q17\" src=\"2023P1_zh_figs/Q17.png\" /></p>\n<p>已知 $WZ$ 與三角形 $WXY$ 間的交角為 $30^\\circ$ 。三角形 $WXY$ 與三角形 $XYZ$ 間的交角是否超過 $45^\\circ$ ？試解釋你的答案。(4 分)</p>",
    "file": "2023_P1_題目中文卷.md",
-   "report": "（a）良好。超過65%考生能利用正弦公式求得∠XWY。\n\n（b）甚差。大部分考生未能認出三角形WXY與三角形XYZ間的交角。"
+   "report": "（a）良好。超過65%考生能利用正弦公式求得∠XWY。\n\n（b）甚差。大部分考生未能認出三角形WXY與三角形XYZ間的交角。",
+   "fig_desc": "四面體 WXYZ，頂點 Z 位於三角形底面 WXY 上方（Y 左、W 右下、X 右中）。實線邊為 ZY、ZW、ZX、YW、WX，後方底邊 YX 為虛線。"
   },
   {
    "subject": "數學",
@@ -33974,7 +34058,8 @@ window.QB = {
    "text": "(a) It is given that $WXY$ is a triangle, where $WX = 6 \\text{ cm}$, $XY = 5 \\text{ cm}$ and $\\angle WYX = 70^\\circ$. Find $\\angle XWY$. (2 marks)\n\n(b) Figure 3 shows the pyramid $WXYZ$, where $WZ = XZ = YZ$. The base of this pyramid is the triangle $WXY$ described in (a).\n\n\n\n![Figure Q17](2023P1_figs/Q17.png)\n\n\nIt is given that the angle between $WZ$ and the triangle $WXY$ is $30^\\circ$. Does the angle between the triangles $WXY$ and $XYZ$ exceed $45^\\circ$? Explain your answer. (4 marks)",
    "html": "<p>(a) It is given that $WXY$ is a triangle, where $WX = 6 \\text{ cm}$, $XY = 5 \\text{ cm}$ and $\\angle WYX = 70^\\circ$. Find $\\angle XWY$. (2 marks)</p>\n<p>(b) Figure 3 shows the pyramid $WXYZ$, where $WZ = XZ = YZ$. The base of this pyramid is the triangle $WXY$ described in (a).</p>\n<p><img alt=\"Figure Q17\" src=\"2023P1_figs/Q17.png\" /></p>\n<p>It is given that the angle between $WZ$ and the triangle $WXY$ is $30^\\circ$. Does the angle between the triangles $WXY$ and $XYZ$ exceed $45^\\circ$? Explain your answer. (4 marks)</p>",
    "file": "2023_P1_題目英文卷.md",
-   "report": "（a）Good. Over 65% of the candidates were able to use the sine formula to find $\\angle XWY$.\n\n（b）Poor. Most candidates were unable to identify the angle between the triangles WXY and XYZ"
+   "report": "（a）Good. Over 65% of the candidates were able to use the sine formula to find $\\angle XWY$.\n\n（b）Poor. Most candidates were unable to identify the angle between the triangles WXY and XYZ",
+   "fig_desc": "Tetrahedron WXYZ with apex Z above triangular base WXY (Y left, W bottom-right, X middle-right). Solid edges are ZY, ZW, ZX, YW, WX; rear base edge YX is dashed."
   },
   {
    "subject": "數學",
@@ -34216,7 +34301,8 @@ window.QB = {
    "text": "圖 1 中，$PR$ 為圓 $PQRS$ 的一直徑。將 $PR$ 與 $QS$ 的交點記為 $T$。\n\n\n\n![Figure Q7](2023P1_zh_figs/Q07.png)\n\n\n若 $\\angle PSQ = 41^\\circ$ 及 $\\angle PTQ = 68^\\circ$，求 $\\angle RQS$ 及 $\\angle PQS$。（4 分）",
    "html": "<p>圖 1 中，$PR$ 為圓 $PQRS$ 的一直徑。將 $PR$ 與 $QS$ 的交點記為 $T$。</p>\n<p><img alt=\"Figure Q7\" src=\"2023P1_zh_figs/Q07.png\" /></p>\n<p>若 $\\angle PSQ = 41^\\circ$ 及 $\\angle PTQ = 68^\\circ$，求 $\\angle RQS$ 及 $\\angle PQS$。（4 分）</p>",
    "file": "2023_P1_題目中文卷.md",
-   "report": "甚佳。大約70%考生能利用圓的性質求得∠RQS及∠PQS。"
+   "report": "甚佳。大約70%考生能利用圓的性質求得∠RQS及∠PQS。",
+   "fig_desc": "圓（圖 1）的圓周上有 P（左下）、Q（左上）、R（右上）及 S（右中）四點。繪有弦 PQ、QR、PS 及對角線 PR、QS，PR 與 QS 在圓內相交於點 T。"
   },
   {
    "subject": "數學",
@@ -34232,7 +34318,8 @@ window.QB = {
    "text": "In Figure 1, $PR$ is a diameter of the circle $PQRS$. Denote the point of intersection of $PR$ and $QS$ by $T$.\n\n\n\n![Figure Q7](2023P1_figs/Q07.png)\n\n\nIf $\\angle PSQ = 41^\\circ$ and $\\angle PTQ = 68^\\circ$, find $\\angle RQS$ and $\\angle PQS$. (4 marks)",
    "html": "<p>In Figure 1, $PR$ is a diameter of the circle $PQRS$. Denote the point of intersection of $PR$ and $QS$ by $T$.</p>\n<p><img alt=\"Figure Q7\" src=\"2023P1_figs/Q07.png\" /></p>\n<p>If $\\angle PSQ = 41^\\circ$ and $\\angle PTQ = 68^\\circ$, find $\\angle RQS$ and $\\angle PQS$. (4 marks)</p>",
    "file": "2023_P1_題目英文卷.md",
-   "report": "Very good. About 70% of the candidates were able to use the properties of circles to find ∠RQS and ∠PQS"
+   "report": "Very good. About 70% of the candidates were able to use the properties of circles to find ∠RQS and ∠PQS",
+   "fig_desc": "Circle (Figure 1) with four points P (bottom-left), Q (upper-left), R (upper-right), and S (middle-right) on the circumference. Chords PQ, QR, PS and diagonals PR, QS are drawn; PR and QS intersect inside the circle at point T."
   },
   {
    "subject": "數學",
@@ -34249,7 +34336,8 @@ window.QB = {
    "text": "圖 2 中，$AB$ 與 $CD$ 相交於點 $E$。已知 $AC//DB$。\n\n\n\n![Figure Q8](2023P1_zh_figs/Q08.png)\n\n\n(a) 證明 $\\triangle ACE \\sim \\triangle BDE$。\n\n(b) 假定 $AB = 20\\, \\text{cm}$、$AC = 10\\, \\text{cm}$、$BD = 15\\, \\text{cm}$ 及 $CE = 7\\, \\text{cm}$。$\\triangle BDE$ 是否一直角三角形？試解釋你的答案。 (5 分)",
    "html": "<p>圖 2 中，$AB$ 與 $CD$ 相交於點 $E$。已知 $AC//DB$。</p>\n<p><img alt=\"Figure Q8\" src=\"2023P1_zh_figs/Q08.png\" /></p>\n<p>(a) 證明 $\\triangle ACE \\sim \\triangle BDE$。</p>\n<p>(b) 假定 $AB = 20\\, \\text{cm}$、$AC = 10\\, \\text{cm}$、$BD = 15\\, \\text{cm}$ 及 $CE = 7\\, \\text{cm}$。$\\triangle BDE$ 是否一直角三角形？試解釋你的答案。 (5 分)</p>",
    "file": "2023_P1_題目中文卷.md",
-   "report": "（a）甚佳。大部分考生能給出完整的證明。\n\n（b）良好。很多考生能得出ΔBDE不是一直角三角形的結論,並附以正確的解釋。部分考生未有察覺直角三角形的斜邊是最長的邊。"
+   "report": "（a）甚佳。大部分考生能給出完整的證明。\n\n（b）良好。很多考生能得出ΔBDE不是一直角三角形的結論,並附以正確的解釋。部分考生未有察覺直角三角形的斜邊是最長的邊。",
+   "fig_desc": "兩個共頂點 E 的三角形：上方 △ACE（頂邊 AC 水平）與下方 △BDE（底邊 DB 水平）。直線段 AB 與 CD 相交於點 E。"
   },
   {
    "subject": "數學",
@@ -34266,7 +34354,8 @@ window.QB = {
    "text": "In Figure 2, \\( AB \\) and \\( CD \\) intersect at the point \\( E \\). It is given that \\( AC \\parallel DB \\).\n\n\n\n![Figure Q8](2023P1_figs/Q08.png)\n\n\n(a) Prove that \\( \\triangle ACE \\sim \\triangle BDE \\).\n\n(b) Suppose that \\( AB = 20 \\, \\text{cm} \\), \\( AC = 10 \\, \\text{cm} \\), \\( BD = 15 \\, \\text{cm} \\) and \\( CE = 7 \\, \\text{cm} \\). Is \\( \\triangle BDE \\) a right-angled triangle? Explain your answer.\n\n(5 marks)",
    "html": "<p>In Figure 2, ( AB ) and ( CD ) intersect at the point ( E ). It is given that ( AC \\parallel DB ).</p>\n<p><img alt=\"Figure Q8\" src=\"2023P1_figs/Q08.png\" /></p>\n<p>(a) Prove that ( \\triangle ACE \\sim \\triangle BDE ).</p>\n<p>(b) Suppose that ( AB = 20 \\, \\text{cm} ), ( AC = 10 \\, \\text{cm} ), ( BD = 15 \\, \\text{cm} ) and ( CE = 7 \\, \\text{cm} ). Is ( \\triangle BDE ) a right-angled triangle? Explain your answer.</p>\n<p>(5 marks)</p>",
    "file": "2023_P1_題目英文卷.md",
-   "report": "（a）Very good. Most candidates were able to give a complete proof.\n\n（b）Good. Many candidates were able to conclude that ΔBDE is not a right-angled triangle with correct explanation. Some candidates were not aware that the hypotenuse of a right-angled triangle is the longest side"
+   "report": "（a）Very good. Most candidates were able to give a complete proof.\n\n（b）Good. Many candidates were able to conclude that ΔBDE is not a right-angled triangle with correct explanation. Some candidates were not aware that the hypotenuse of a right-angled triangle is the longest side",
+   "fig_desc": "Two triangles sharing vertex E: △ACE (top, with horizontal top edge AC) and △BDE (bottom, with horizontal bottom edge DB). Straight segments AB and CD intersect at point E."
   },
   {
    "subject": "數學",
@@ -37150,7 +37239,8 @@ window.QB = {
    ],
    "text": "(a) $PQRS$ 為四邊形金屬薄片，其中 $PQ=12\\text{ cm}$、$PS=10\\text{ cm}$、$QR=13\\text{ cm}$、$\\angle QPS=82^\\circ$ 及 $\\angle QRS=65^\\circ$。求\n\n(i) $QS$ 的長度。\n\n(ii) $\\angle RQS$。\n\n(4 分)\n\n(b) 現將 (a) 中所描述的金屬片 $PQRS$ 沿 $QS$ 搭起（見圖 2）。已知平面 $PQS$ 與平面 $QRS$ 間的交角為 $80^\\circ$。\n\n![Figure Q18 as printed](2024P1_zh_figs/Q18.png)\n\n\n\n(i) 求由 $R$ 至平面 $PQS$ 的最短距離。\n\n(ii) 設 $X$ 為平面 $QRS$ 上的任意點。某人宣稱 $P$ 與 $X$ 間的距離超過 $8\\text{ cm}$。該宣稱是否正確？試解釋你的答案。\n\n(4 分)",
    "html": "<p>(a) $PQRS$ 為四邊形金屬薄片，其中 $PQ=12\\text{ cm}$、$PS=10\\text{ cm}$、$QR=13\\text{ cm}$、$\\angle QPS=82^\\circ$ 及 $\\angle QRS=65^\\circ$。求</p>\n<p>(i) $QS$ 的長度。</p>\n<p>(ii) $\\angle RQS$。</p>\n<p>(4 分)</p>\n<p>(b) 現將 (a) 中所描述的金屬片 $PQRS$ 沿 $QS$ 搭起（見圖 2）。已知平面 $PQS$ 與平面 $QRS$ 間的交角為 $80^\\circ$。</p>\n<p><img alt=\"Figure Q18 as printed\" src=\"2024P1_zh_figs/Q18.png\" /></p>\n<p>(i) 求由 $R$ 至平面 $PQS$ 的最短距離。</p>\n<p>(ii) 設 $X$ 為平面 $QRS$ 上的任意點。某人宣稱 $P$ 與 $X$ 間的距離超過 $8\\text{ cm}$。該宣稱是否正確？試解釋你的答案。</p>\n<p>(4 分)</p>",
-   "file": "2024_P1_題目中文卷.md"
+   "file": "2024_P1_題目中文卷.md",
+   "fig_desc": "四面體 PQRS（圖 2）：P 在最左、Q 在左下、R 在中上、S 在最右。實線邊為 PQ、QR、RS、QS 及位於 QR 左側的 PS；在 QR 後方的 PS 部分為虛線。"
   },
   {
    "subject": "數學",
@@ -37167,7 +37257,8 @@ window.QB = {
    "text": "(a) PQRS is a thin quadrilateral metal sheet, where PQ = 12 cm, PS = 10 cm, QR = 13 cm, ∠QPS = 82° and ∠QRS = 65°. Find\n(i) the length of QS,\n(ii) ∠RQS.\n\n(4 marks)\n\n(b) The metal sheet PQRS described in (a) is now folded along QS (see Figure 2). It is given that the angle between the plane PQS and the plane QRS is 80°.\n\n\n\n![Figure Q18](2024P1_figs/Q18.png)\n\n\n(i) Find the shortest distance from R to the plane PQS.\n\n(ii) Let X be any point lying on the plane QRS. Someone claims that the distance between P and X exceeds 8 cm. Is the claim correct? Explain your answer.\n\n(4 marks)",
    "html": "<p>(a) PQRS is a thin quadrilateral metal sheet, where PQ = 12 cm, PS = 10 cm, QR = 13 cm, ∠QPS = 82° and ∠QRS = 65°. Find\n(i) the length of QS,\n(ii) ∠RQS.</p>\n<p>(4 marks)</p>\n<p>(b) The metal sheet PQRS described in (a) is now folded along QS (see Figure 2). It is given that the angle between the plane PQS and the plane QRS is 80°.</p>\n<p><img alt=\"Figure Q18\" src=\"2024P1_figs/Q18.png\" /></p>\n<p>(i) Find the shortest distance from R to the plane PQS.</p>\n<p>(ii) Let X be any point lying on the plane QRS. Someone claims that the distance between P and X exceeds 8 cm. Is the claim correct? Explain your answer.</p>\n<p>(4 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
-   "report": "Good. Over half of the candidates were able to find the length of QS.Good. Many candidates were able to find ∠RQS . Some candidates confused ∠RQS with ∠QSR .Fair. Many candidates wrongly thought that PR was perpendicular to the plane PQS , and hence they were unable to find the shortest distance from R to the plane PQS.Poor. Most candidates were not aware that the distance between P and X is at least the shortest distance from P to the plane QRS , and hence they were unable to conclude that the distance between P and X exceeds 8 cm"
+   "report": "Good. Over half of the candidates were able to find the length of QS.Good. Many candidates were able to find ∠RQS . Some candidates confused ∠RQS with ∠QSR .Fair. Many candidates wrongly thought that PR was perpendicular to the plane PQS , and hence they were unable to find the shortest distance from R to the plane PQS.Poor. Most candidates were not aware that the distance between P and X is at least the shortest distance from P to the plane QRS , and hence they were unable to conclude that the distance between P and X exceeds 8 cm",
+   "fig_desc": "Tetrahedron PQRS (Figure 2): vertex P far left, Q bottom-left, R top-middle, S far right. Solid outer edges are PQ, QR, RS, and QS; the segment of PS to the left of QR is solid, while the segment behind QR is dashed."
   },
   {
    "subject": "數學",
@@ -37399,7 +37490,8 @@ window.QB = {
    ],
    "text": "圖 1 中，$E$ 為 $AC$ 與 $BD$ 的交點。已知 $\\angle ACB = \\angle ADB = 90^\\circ$ 及 $AD = BC$。\n   \n\n![Figure Q8](2024P1_zh_figs/Q08.png)\n\n\n   (a) 證明 $\\triangle ABC \\cong \\triangle BAD$。\n\n   (b) 若 $AD = 12\\, \\text{cm}$ 及 $DE = 9\\, \\text{cm}$，求五邊形 $ABCDE$ 的面積。（5 分）",
    "html": "<p>圖 1 中，$E$ 為 $AC$ 與 $BD$ 的交點。已知 $\\angle ACB = \\angle ADB = 90^\\circ$ 及 $AD = BC$。</p>\n<p><img alt=\"Figure Q8\" src=\"2024P1_zh_figs/Q08.png\" /></p>\n<p>(a) 證明 $\\triangle ABC \\cong \\triangle BAD$。</p>\n<p>(b) 若 $AD = 12\\, \\text{cm}$ 及 $DE = 9\\, \\text{cm}$，求五邊形 $ABCDE$ 的面積。（5 分）</p>",
-   "file": "2024_P1_題目中文卷.md"
+   "file": "2024_P1_題目中文卷.md",
+   "fig_desc": "兩個共用水平底邊 AB（A 左下、B 右下）的重疊三角形 △ABD 及 △ABC，頂點 D 在左上、C 在右上。線段 AC 與 BD 相交於點 E。"
   },
   {
    "subject": "數學",
@@ -37415,7 +37507,8 @@ window.QB = {
    "text": "In Figure 1, \\( E \\) is the point of intersection of \\( AC \\) and \\( BD \\). It is given that \\( \\angle ACB = \\angle ADB = 90^\\circ \\) and \\( AD = BC \\).\n\n\n\n![Figure Q8](2024P1_figs/Q08.png)\n\n\n(a) Prove that \\( \\triangle ABC \\cong \\triangle BAD \\).\n\n(b) If \\( AD = 12 \\, \\text{cm} \\) and \\( DE = 9 \\, \\text{cm} \\), find the area of the pentagon \\( ABCED \\). (5 marks)",
    "html": "<p>In Figure 1, ( E ) is the point of intersection of ( AC ) and ( BD ). It is given that ( \\angle ACB = \\angle ADB = 90^\\circ ) and ( AD = BC ).</p>\n<p><img alt=\"Figure Q8\" src=\"2024P1_figs/Q08.png\" /></p>\n<p>(a) Prove that ( \\triangle ABC \\cong \\triangle BAD ).</p>\n<p>(b) If ( AD = 12 \\, \\text{cm} ) and ( DE = 9 \\, \\text{cm} ), find the area of the pentagon ( ABCED ). (5 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
-   "report": "（a）Good. Many candidates were able to give a complete proof. Some candidates were not aware that AB is the common side of $\\Delta ABC$ and $\\Delta BAD$.\n\n（b）Very good. Most candidates were able to find the area of the pentagon $ABCED$"
+   "report": "（a）Good. Many candidates were able to give a complete proof. Some candidates were not aware that AB is the common side of $\\Delta ABC$ and $\\Delta BAD$.\n\n（b）Very good. Most candidates were able to find the area of the pentagon $ABCED$",
+   "fig_desc": "Two overlapping triangles △ABD and △ABC sharing horizontal base AB (A bottom-left, B bottom-right), with vertices D (top-left) and C (top-right). Diagonals AC and BD intersect at point E."
   },
   {
    "subject": "數學",
@@ -40057,7 +40150,8 @@ window.QB = {
    "text": "The stem-and-leaf diagram below shows the distribution of the weights (in kg) of some athletes before training.\n\u0001IMG0\u0001\nThe difference of the range and the inter-quartile range of the above distribution is $25\\ \\text{kg}$.\n(a) Write down the range of the above distribution. Hence, find $w$. (3 marks)\n(b) The box-and-whisker diagram below shows the distribution of the weights (in kg) of the athletes after the training.\n\u0001IMG1\u0001\n(i) Find the change in the upper quartile of the distribution due to the training.\n(ii) Is the distribution of the weights of the athletes after the training less dispersed than that before the training? Explain your answer. (4 marks)",
    "html": "<p>12.&nbsp;&nbsp;&nbsp;The stem-and-leaf diagram below shows the distribution of the weights (in kg) of some athletes before training.</p>\n<p><img alt=\"Figure Q12 stem-and-leaf\" src=\"2025_P1_figs_svg/Q12a.svg\" /></p>\n<p>The difference of the range and the inter-quartile range of the above distribution is $25\\ \\text{kg}$.</p>\n<p>(a) Write down the range of the above distribution. Hence, find $w$. (3 marks)</p>\n<p>(b) The box-and-whisker diagram below shows the distribution of the weights (in kg) of the athletes after the training.</p>\n<p><img alt=\"Figure Q12 box-and-whisker\" src=\"2025_P1_figs_svg/Q12b.svg\" /></p>\n<p>(i) Find the change in the upper quartile of the distribution due to the training.</p>\n<p>(ii) Is the distribution of the weights of the athletes after the training less dispersed than that before the training? Explain your answer. (4 marks)</p>",
    "file": "2025_P1_題目英文卷.md",
-   "report": "Very good. Over 75% of the candidates were able to write down the range of the distribution and find the value of w. A small number of the candidates wrongly thought that the inter-quartile range of the distribution was 25 kg .Good. Over half of the candidates were able to find the change in the upper quartile of the distribution due to the training. Some candidates wrongly gave the change in the inter-quartile range of the distribution as the answer.Good. Over half of the candidates were able to get the correct conclusion with reasonable explanation"
+   "report": "Very good. Over 75% of the candidates were able to write down the range of the distribution and find the value of w. A small number of the candidates wrongly thought that the inter-quartile range of the distribution was 25 kg .Good. Over half of the candidates were able to find the change in the upper quartile of the distribution due to the training. Some candidates wrongly gave the change in the inter-quartile range of the distribution as the answer.Good. Over half of the candidates were able to get the correct conclusion with reasonable explanation",
+   "fig_desc": "Two SVG statistical diagrams. (a) Stem-and-leaf diagram (Stem: tens; Leaf: units): 4 | 5 6 8; 5 | w w 6 7; 6 | 3 4 5 6 9 9; 7 | 0 2; 8 | 7. (b) Horizontal box-and-whisker diagram with axis \"Weight (kg)\": left whisker end = 46, lower quartile = 54, median = 61, upper quartile = 64, right whisker end = 67."
   },
   {
    "subject": "數學",
@@ -40301,7 +40395,8 @@ window.QB = {
    "text": "In the figure, $ST$ and $UV$ intersect at the point $W$. It is given that $SU \\parallel VT$ and $W$ is the mid-point of $ST$.\n\u0001IMG0\u0001\n(a) Prove that $\\triangle SUW \\equiv \\triangle TVW$.\n(b) Let $X$ be a point lying on $TW$ such that $\\triangle SUW \\sim \\triangle VXW$. If $SU=57\\ \\text{cm}$, $SW=63\\ \\text{cm}$ and $WX=7\\ \\text{cm}$, find the perimeter of $\\triangle TVX$. (5 marks)",
    "html": "<p>8.&nbsp;&nbsp;&nbsp;In the figure, $ST$ and $UV$ intersect at the point $W$. It is given that $SU \\parallel VT$ and $W$ is the mid-point of $ST$.</p>\n<p><img alt=\"Figure Q8\" src=\"2025_P1_figs_svg/Q8.svg\" /></p>\n<p>(a) Prove that $\\triangle SUW \\equiv \\triangle TVW$.</p>\n<p>(b) Let $X$ be a point lying on $TW$ such that $\\triangle SUW \\sim \\triangle VXW$. If $SU=57\\ \\text{cm}$, $SW=63\\ \\text{cm}$ and $WX=7\\ \\text{cm}$, find the perimeter of $\\triangle TVX$. (5 marks)</p>",
    "file": "2025_P1_題目英文卷.md",
-   "report": "（a）Good. Many candidates were able to give a complete proof. Some candidates wrongly thought that W was the mid-point of UV.\n\n（b）Good. Many candidates were able to find the perimeter of ΔTVX. Some candidates wrongly gave the perimeter of ΔVWX as the answer"
+   "report": "（a）Good. Many candidates were able to give a complete proof. Some candidates wrongly thought that W was the mid-point of UV.\n\n（b）Good. Many candidates were able to find the perimeter of ΔTVX. Some candidates wrongly gave the perimeter of ΔVWX as the answer",
+   "fig_desc": "Two triangles △SUW and △TVW meeting at point W (vector SVG): segments ST (running from bottom-left T to top-right S) and UV (running from upper-left V to lower-right U) intersect at W. Parallel opposite sides SU and VT are drawn."
   },
   {
    "subject": "數學",
@@ -43963,7 +44058,8 @@ window.QB = {
    ],
    "text": "圖2顯示 Ada 和 Billy 在同一條直路上從鎮 $P$ 到鎮 $Q$ 的跑步圖像，時間範圍為下午1:00至3:00。Ada 以恆定速度跑步，已知鎮 $P$ 與鎮 $Q$ 相距16公里。\n\n(a) Billy 在該期間內休息了多久？（2 分）\n\n(b) 在該期間內，Ada 和 Billy 相遇時距離鎮 $P$ 有多遠？（3 分）\n\n(c) 使用該期間的平均速度來判斷誰跑得更快，並解釋你的答案。（2 分）\n\n![Figure 2](PPP1_zh_figs/Fig2.png)",
    "html": "<p>圖2顯示 Ada 和 Billy 在同一條直路上從鎮 $P$ 到鎮 $Q$ 的跑步圖像，時間範圍為下午1:00至3:00。Ada 以恆定速度跑步，已知鎮 $P$ 與鎮 $Q$ 相距16公里。</p>\n<p>(a) Billy 在該期間內休息了多久？（2 分）</p>\n<p>(b) 在該期間內，Ada 和 Billy 相遇時距離鎮 $P$ 有多遠？（3 分）</p>\n<p>(c) 使用該期間的平均速度來判斷誰跑得更快，並解釋你的答案。（2 分）</p>\n<p><img alt=\"Figure 2\" src=\"PPP1_zh_figs/Fig2.png\" /></p>",
-   "file": "PP_P1_題目中文卷.md"
+   "file": "PP_P1_題目中文卷.md",
+   "fig_desc": "距離—時間關係線圖（圖 2）。橫軸為時間（標示 1:00、1:32、2:03、2:18、3:00）；縱軸為距離 P 鎮的距離（km），由 0（P）至 16（Q），於 2、12 及 Billy 停留處高度（未標數值，介乎 2 與 12 之間）畫有虛線。Ada 的線段由 (1:00, 0) 直達 (3:00, 12)。Billy 由 (1:00, 16) 直線下降至 1:32，於 1:32 至 2:03 保持水平，再直線下降，於 2:18 與 Ada 相交，最後到達 (3:00, 2)。"
   },
   {
    "subject": "數學",
@@ -43980,7 +44076,8 @@ window.QB = {
    ],
    "text": "Figure 2 shows the graphs for Ada and Billy running on the same straight road between town $P$ and town $Q$ during the period 1:00 to 3:00 in an afternoon. Ada runs at a constant speed. It is given that town $P$ and town $Q$ are 16 km apart.\n\n(a) How long does Billy rest during the period? (2 marks)\n\n(b) How far from town $P$ do Ada and Billy meet during the period? (3 marks)\n\n(c) Use average speed during the period to determine who runs faster. Explain your answer. (2 marks)\n\n![Figure 2](PPP1_figs/Fig2.png)",
    "html": "<p>Figure 2 shows the graphs for Ada and Billy running on the same straight road between town $P$ and town $Q$ during the period 1:00 to 3:00 in an afternoon. Ada runs at a constant speed. It is given that town $P$ and town $Q$ are 16 km apart.</p>\n<p>(a) How long does Billy rest during the period? (2 marks)</p>\n<p>(b) How far from town $P$ do Ada and Billy meet during the period? (3 marks)</p>\n<p>(c) Use average speed during the period to determine who runs faster. Explain your answer. (2 marks)</p>\n<p><img alt=\"Figure 2\" src=\"PPP1_figs/Fig2.png\" /></p>",
-   "file": "PP_P1_題目英文卷.md"
+   "file": "PP_P1_題目英文卷.md",
+   "fig_desc": "Distance-time graph (Figure 2). Horizontal axis: Time from 1:00 to 3:00 (marked ticks at 1:00, 1:32, 2:03, 2:18, 3:00). Vertical axis: Distance from town P (km) from 0 (P) to 16 (Q), with dashed horizontal lines at 2, 12, and Billy's stop height (unlabelled, between 2 and 12). Ada's graph is a single straight segment from (1:00, 0) to (3:00, 12). Billy's graph starts at (1:00, 16), decreases linearly until 1:32, stays horizontal from 1:32 to 2:03, then decreases linearly passing through Ada's graph at 2:18 and ending at (3:00, 2)."
   },
   {
    "subject": "數學",
@@ -43996,7 +44093,8 @@ window.QB = {
    ],
    "text": "以下條形圖顯示某組學生最喜愛水果的分佈情況。已知每名學生只有一項最喜愛的水果。若隨機選取一名學生，其最喜愛的水果為蘋果的概率為 $\\dfrac{3}{20}$。\n\n(a) 求 $k$。（3 分）\n\n(b) 假設上述分佈以圓餅圖表示。\n    (i) 求代表最喜愛水果為橙的扇形的圓心角。\n    (ii) 若現有若干新學生加入該組，且這些新學生的最喜愛水果皆為橙。該代表最喜愛水果為橙的扇形的圓心角會加倍嗎？請解釋你的答案。（4 分）\n\n![棒形圖](PPP1_zh_figs/Fig3_en.png)",
    "html": "<p>以下條形圖顯示某組學生最喜愛水果的分佈情況。已知每名學生只有一項最喜愛的水果。若隨機選取一名學生，其最喜愛的水果為蘋果的概率為 $\\dfrac{3}{20}$。</p>\n<p>(a) 求 $k$。（3 分）</p>\n<p>(b) 假設上述分佈以圓餅圖表示。\n    (i) 求代表最喜愛水果為橙的扇形的圓心角。\n    (ii) 若現有若干新學生加入該組，且這些新學生的最喜愛水果皆為橙。該代表最喜愛水果為橙的扇形的圓心角會加倍嗎？請解釋你的答案。（4 分）</p>\n<p><img alt=\"棒形圖\" src=\"PPP1_zh_figs/Fig3_en.png\" /></p>",
-   "file": "PP_P1_題目中文卷.md"
+   "file": "PP_P1_題目中文卷.md",
+   "fig_desc": "棒形圖（標題「Distribution of the most favourite fruits of the students in the group」；縱軸為學生人數，橫軸為水果）。五條斜線填充直棒的頂部數值分別為：Apple = 6、Banana = 11、Orange = 5、Papaya = k、Pear = 10。"
   },
   {
    "subject": "數學",
@@ -44013,7 +44111,8 @@ window.QB = {
    ],
    "text": "The bar chart below shows the distribution of the most favourite fruits of the students in a group. It is given that each student has only one most favourite fruit.\n\nIf a student is randomly selected from the group, then the probability that the most favourite fruit is apple is $\\dfrac{3}{20}$.\n\n(a) Find $k$. (3 marks)\n\n(b) Suppose that the above distribution is represented by a pie chart.\n\n    (i) Find the angle of the sector representing that the most favourite fruit is orange.\n\n    (ii) Some new students now join the group and the most favourite fruit of each of these students is orange. Will the angle of the sector representing that the most favourite fruit is orange be doubled? Explain your answer. (4 marks)\n\n![Bar chart](PPP1_figs/Fig3_en.png)",
    "html": "<p>The bar chart below shows the distribution of the most favourite fruits of the students in a group. It is given that each student has only one most favourite fruit.</p>\n<p>If a student is randomly selected from the group, then the probability that the most favourite fruit is apple is $\\dfrac{3}{20}$.</p>\n<p>(a) Find $k$. (3 marks)</p>\n<p>(b) Suppose that the above distribution is represented by a pie chart.</p>\n<pre><code>(i) Find the angle of the sector representing that the most favourite fruit is orange.\n\n(ii) Some new students now join the group and the most favourite fruit of each of these students is orange. Will the angle of the sector representing that the most favourite fruit is orange be doubled? Explain your answer. (4 marks)\n</code></pre>\n<p><img alt=\"Bar chart\" src=\"PPP1_figs/Fig3_en.png\" /></p>",
-   "file": "PP_P1_題目英文卷.md"
+   "file": "PP_P1_題目英文卷.md",
+   "fig_desc": "Bar chart titled \"Distribution of the most favourite fruits of the students in the group\" (y-axis: Number of students; x-axis: Fruit). Five hatched vertical bars with heights labelled above: Apple = 6, Banana = 11, Orange = 5, Papaya = k, Pear = 10."
   },
   {
    "subject": "數學",
@@ -44029,7 +44128,8 @@ window.QB = {
    ],
    "text": "在圖3中，$OABC$ 為一圓。已知 $AB$ 延長線與 $OC$ 延長線相交於 $D$。\n\n(a) 在圖3中寫出一對相似三角形。（2 分）\n\n(b) 假設 $\\angle AOD = 90^\\circ$。在圖3中引入直角坐標系統，以 $O$ 為原點，點 $A$ 與點 $D$ 的坐標分別為 $(6, 0)$ 與 $(0, 12)$。若 $\\triangle BCD$ 與 $\\triangle OAD$ 的面積之比為 $16 : 45$，求\n    (i) 點 $C$ 的坐標，\n    (ii) 圓 $OABC$ 的方程。（7 分）\n\n![Figure 3](PPP1_zh_figs/Fig4.png)",
    "html": "<p>在圖3中，$OABC$ 為一圓。已知 $AB$ 延長線與 $OC$ 延長線相交於 $D$。</p>\n<p>(a) 在圖3中寫出一對相似三角形。（2 分）</p>\n<p>(b) 假設 $\\angle AOD = 90^\\circ$。在圖3中引入直角坐標系統，以 $O$ 為原點，點 $A$ 與點 $D$ 的坐標分別為 $(6, 0)$ 與 $(0, 12)$。若 $\\triangle BCD$ 與 $\\triangle OAD$ 的面積之比為 $16 : 45$，求\n    (i) 點 $C$ 的坐標，\n    (ii) 圓 $OABC$ 的方程。（7 分）</p>\n<p><img alt=\"Figure 3\" src=\"PPP1_zh_figs/Fig4.png\" /></p>",
-   "file": "PP_P1_題目中文卷.md"
+   "file": "PP_P1_題目中文卷.md",
+   "fig_desc": "圓（圖 3）的圓周上有 O（左下）、A（右下）、B（頂部）及 C（左中）四點。繪有弦 OA、AC 及 CB。將 OC 及 AB 分別由 C 及 B 延長，相交於圓外上方一點 D。"
   },
   {
    "subject": "數學",
@@ -44046,7 +44146,8 @@ window.QB = {
    ],
    "text": "In Figure 3, $OABC$ is a circle. It is given that $AB$ produced and $OC$ produced meet at $D$.\n\n(a) Write down a pair of similar triangles in Figure 3. (2 marks)\n\n(b) Suppose that $\\angle AOD = 90^\\circ$. A rectangular coordinate system, with $O$ as the origin, is introduced in Figure 3 so that the coordinates of $A$ and $D$ are $(6, 0)$ and $(0, 12)$ respectively. If the ratio of the area of $\\triangle BCD$ to the area of $\\triangle OAD$ is $16 : 45$, find\n\n    (i) the coordinates of $C$,\n\n    (ii) the equation of the circle $OABC$. (7 marks)\n\n![Figure 3](PPP1_figs/Fig4.png)",
    "html": "<p>In Figure 3, $OABC$ is a circle. It is given that $AB$ produced and $OC$ produced meet at $D$.</p>\n<p>(a) Write down a pair of similar triangles in Figure 3. (2 marks)</p>\n<p>(b) Suppose that $\\angle AOD = 90^\\circ$. A rectangular coordinate system, with $O$ as the origin, is introduced in Figure 3 so that the coordinates of $A$ and $D$ are $(6, 0)$ and $(0, 12)$ respectively. If the ratio of the area of $\\triangle BCD$ to the area of $\\triangle OAD$ is $16 : 45$, find</p>\n<pre><code>(i) the coordinates of $C$,\n\n(ii) the equation of the circle $OABC$. (7 marks)\n</code></pre>\n<p><img alt=\"Figure 3\" src=\"PPP1_figs/Fig4.png\" /></p>",
-   "file": "PP_P1_題目英文卷.md"
+   "file": "PP_P1_題目英文卷.md",
+   "fig_desc": "Circle (Figure 3) with points O (lower-left), A (lower-right), B (top), and C (middle-left) on the circumference. Chords OA, AC, and CB are drawn. Segments OC and AB are extended beyond C and B respectively to meet at an external point D above the circle."
   },
   {
    "subject": "數學",
@@ -44162,7 +44263,8 @@ window.QB = {
    ],
    "text": "圖4顯示一個形如四面體的幾何模型 $ABCD$。已知 $\\angle ACB = 60^\\circ$，$AC = AD = 20\\text{ cm}$，$BC = BD = 12\\text{ cm}$ 且 $CD = 14\\text{ cm}$。\n\n(a) 求 $AB$ 的長度。（2 分）\n\n(b) 求平面 $ABC$ 與平面 $ABD$ 之間的夾角。（4 分）\n\n(c) 設 $P$ 為在 $AB$ 上可移動的點。當 $P$ 從 $A$ 移動至 $B$ 時，$\\angle CPD$ 如何變化？解釋你的答案。（2 分）\n\n![Figure 4](PPP1_zh_figs/Fig5.png)",
    "html": "<p>圖4顯示一個形如四面體的幾何模型 $ABCD$。已知 $\\angle ACB = 60^\\circ$，$AC = AD = 20\\text{ cm}$，$BC = BD = 12\\text{ cm}$ 且 $CD = 14\\text{ cm}$。</p>\n<p>(a) 求 $AB$ 的長度。（2 分）</p>\n<p>(b) 求平面 $ABC$ 與平面 $ABD$ 之間的夾角。（4 分）</p>\n<p>(c) 設 $P$ 為在 $AB$ 上可移動的點。當 $P$ 從 $A$ 移動至 $B$ 時，$\\angle CPD$ 如何變化？解釋你的答案。（2 分）</p>\n<p><img alt=\"Figure 4\" src=\"PPP1_zh_figs/Fig5.png\" /></p>",
-   "file": "PP_P1_題目中文卷.md"
+   "file": "PP_P1_題目中文卷.md",
+   "fig_desc": "四面體 ABCD（圖 4），頂點 B 位於三角形底面 ACD 上方。實線邊為 BA、BD、BC、AD 及 DC，後方底邊 AC 為虛線。"
   },
   {
    "subject": "數學",
@@ -44179,7 +44281,8 @@ window.QB = {
    ],
    "text": "Figure 4 shows a geometric model $ABCD$ in the form of tetrahedron. It is found that $\\angle ACB = 60^\\circ$, $AC = AD = 20\\text{ cm}$, $BC = BD = 12\\text{ cm}$ and $CD = 14\\text{ cm}$.\n\n(a) Find the length of $AB$. (2 marks)\n\n(b) Find the angle between the plane $ABC$ and the plane $ABD$. (4 marks)\n\n(c) Let $P$ be a movable point on the slant edge $AB$. Describe how $\\angle CPD$ varies as $P$ moves from $A$ to $B$. Explain your answer. (2 marks)\n\n![Figure 4](PPP1_figs/Fig5.png)",
    "html": "<p>Figure 4 shows a geometric model $ABCD$ in the form of tetrahedron. It is found that $\\angle ACB = 60^\\circ$, $AC = AD = 20\\text{ cm}$, $BC = BD = 12\\text{ cm}$ and $CD = 14\\text{ cm}$.</p>\n<p>(a) Find the length of $AB$. (2 marks)</p>\n<p>(b) Find the angle between the plane $ABC$ and the plane $ABD$. (4 marks)</p>\n<p>(c) Let $P$ be a movable point on the slant edge $AB$. Describe how $\\angle CPD$ varies as $P$ moves from $A$ to $B$. Explain your answer. (2 marks)</p>\n<p><img alt=\"Figure 4\" src=\"PPP1_figs/Fig5.png\" /></p>",
-   "file": "PP_P1_題目英文卷.md"
+   "file": "PP_P1_題目英文卷.md",
+   "fig_desc": "Tetrahedron ABCD (Figure 4) with apex B above triangular base ACD. Solid edges are BA, BD, BC, AD, and DC; rear base edge AC is dashed."
   },
   {
    "subject": "數學",
@@ -44389,7 +44492,8 @@ window.QB = {
    ],
    "text": "在圖1中，$BD$ 是圓 $ABCD$ 的直徑。若 $AB = AC$ 且 $\\angle BDC = 36^\\circ$，求 $\\angle ABD$。（4 分）\n\n![Figure 1](PPP1_zh_figs/Fig1.png)",
    "html": "<p>在圖1中，$BD$ 是圓 $ABCD$ 的直徑。若 $AB = AC$ 且 $\\angle BDC = 36^\\circ$，求 $\\angle ABD$。（4 分）</p>\n<p><img alt=\"Figure 1\" src=\"PPP1_zh_figs/Fig1.png\" /></p>",
-   "file": "PP_P1_題目中文卷.md"
+   "file": "PP_P1_題目中文卷.md",
+   "fig_desc": "圓（圖 1）上有 A、B、C、D 四點（A 在頂端、D 在左上、C 在左下、B 在右下）。繪有弦 AC、AB、DC 及 DB，其中 AC 與 DB 在圓內相交。標示 ∠CDB = 36°，∠ABD 處畫有未標度數的角弧。"
   },
   {
    "subject": "數學",
@@ -44406,7 +44510,8 @@ window.QB = {
    ],
    "text": "In Figure 1, $BD$ is a diameter of the circle $ABCD$. If $AB=AC$ and $\\angle BDC=36^\\circ$, find $\\angle ABD$. (4 marks)\n\n![Figure 1](PPP1_figs/Fig1.png)",
    "html": "<p>In Figure 1, $BD$ is a diameter of the circle $ABCD$. If $AB=AC$ and $\\angle BDC=36^\\circ$, find $\\angle ABD$. (4 marks)</p>\n<p><img alt=\"Figure 1\" src=\"PPP1_figs/Fig1.png\" /></p>",
-   "file": "PP_P1_題目英文卷.md"
+   "file": "PP_P1_題目英文卷.md",
+   "fig_desc": "Circle (Figure 1) with four points A, B, C, D on the circumference (A at top, D upper-left, C lower-left, B lower-right). Chords AC, AB, DC, and DB are drawn; AC and DB intersect inside the circle. ∠CDB is marked 36° and ∠ABD has an unmarked angle arc."
   },
   {
    "subject": "數學",
@@ -44950,7 +45055,8 @@ window.QB = {
    ],
    "text": "圖 6 中，直線 $L_1: 4x - 3y + 12 = 0$ 與直線 $L_2$ 互相垂直且相交於 $A$。已知 $L_1$ 與 $y$ 軸相交於 $B$ 且 $L_2$ 經過點 $(4, 9)$。\n\n\n\n![Figure Q13](SPP1_zh_figs/Q13.png)\n\n\n(a) 求 $L_2$ 的方程。\n\n(b) $Q$ 爲坐標平面上的一動點使得 $AQ = BQ$。將 $Q$ 的軌跡記為 $\\Gamma$。\n\n(i) 描述 $\\Gamma$ 與 $L_2$ 之間的幾何關係。試解釋你的答案。\n\n(ii) 求 $\\Gamma$ 的方程。",
    "html": "<p>圖 6 中，直線 $L_1: 4x - 3y + 12 = 0$ 與直線 $L_2$ 互相垂直且相交於 $A$。已知 $L_1$ 與 $y$ 軸相交於 $B$ 且 $L_2$ 經過點 $(4, 9)$。</p>\n<p><img alt=\"Figure Q13\" src=\"SPP1_zh_figs/Q13.png\" /></p>\n<p>(a) 求 $L_2$ 的方程。</p>\n<p>(b) $Q$ 爲坐標平面上的一動點使得 $AQ = BQ$。將 $Q$ 的軌跡記為 $\\Gamma$。</p>\n<p>(i) 描述 $\\Gamma$ 與 $L_2$ 之間的幾何關係。試解釋你的答案。</p>\n<p>(ii) 求 $\\Gamma$ 的方程。</p>",
-   "file": "SP_P1_題目中文卷.md"
+   "file": "SP_P1_題目中文卷.md",
+   "fig_desc": "直角坐標系（圖 6），兩條直線 L₁（斜率為正）與 L₂（斜率為負）互相垂直，交點標示為 A 並附直角符號。L₁ 與 y 軸的正半軸交於點 B，L₂ 的 y 截距高於 B；兩線分別與 x 軸交於負半軸及正半軸。"
   },
   {
    "subject": "數學",
@@ -44980,7 +45086,8 @@ window.QB = {
    ],
    "text": "某劇院的座位由第一行至最後一行及由左至右按數目次序編號，如圖 7 所示。第一行有 12 個座位。接着的每一行較前一行多 3 個座位。若該劇院不能容納多於 930 個座位，該劇院最多有多少行座位？\n\n\n\n![Figure Q15](SPP1_zh_figs/Q15.png)",
    "html": "<p>某劇院的座位由第一行至最後一行及由左至右按數目次序編號，如圖 7 所示。第一行有 12 個座位。接着的每一行較前一行多 3 個座位。若該劇院不能容納多於 930 個座位，該劇院最多有多少行座位？</p>\n<p><img alt=\"Figure Q15\" src=\"SPP1_zh_figs/Q15.png\" /></p>",
-   "file": "SP_P1_題目中文卷.md"
+   "file": "SP_P1_題目中文卷.md",
+   "fig_desc": "劇場拱形座位平面圖（圖 7），顯示由內向外排列的弧形行。第一行左端由 1、2 開始，右端以 11、12 結束；第二行左端由 13、14 開始，右端以 26、27 結束；第三行左端由 28、29 開始，右端以 44、45 結束。上方以垂直省略號表示仍有更多行。"
   },
   {
    "subject": "數學",
@@ -45027,7 +45134,8 @@ window.QB = {
    ],
    "text": "圖 8(a) 中，$ABC$ 爲三角形紙卡。$D$ 爲 $AB$ 上的一點使得 $CD$ 垂直於 $AB$。已知 $AC=20\\text{ cm}$，$\\angle CAD=45^\\circ$ 且 $\\angle CBD=30^\\circ$。\n\n\n\n![Figure Q18](SPP1_zh_figs/Q18.png)\n\n\n(a) 求 $BC$ 及 $BD$，答案以根式表示。（3 分）\n\n(b) 圖 8(a) 中的三角形紙卡沿 $CD$ 摺起，使得 $\\triangle ACD$ 在水平面上，如圖 8(b) 所示。\n\n\n\n(i) 若 $A$ 與 $B$ 間之距離為 $18\\text{ cm}$，求平面 $BCD$ 與水平面間之交角。\n\n(ii) 描述當 $\\angle ADB$ 由 $40^\\circ$ 增加至 $140^\\circ$ 期間四面體 $ABCD$ 的體積如何變化。試解釋你的答案。（5 分）",
    "html": "<p>圖 8(a) 中，$ABC$ 爲三角形紙卡。$D$ 爲 $AB$ 上的一點使得 $CD$ 垂直於 $AB$。已知 $AC=20\\text{ cm}$，$\\angle CAD=45^\\circ$ 且 $\\angle CBD=30^\\circ$。</p>\n<p><img alt=\"Figure Q18\" src=\"SPP1_zh_figs/Q18.png\" /></p>\n<p>(a) 求 $BC$ 及 $BD$，答案以根式表示。（3 分）</p>\n<p>(b) 圖 8(a) 中的三角形紙卡沿 $CD$ 摺起，使得 $\\triangle ACD$ 在水平面上，如圖 8(b) 所示。</p>\n<p>(i) 若 $A$ 與 $B$ 間之距離為 $18\\text{ cm}$，求平面 $BCD$ 與水平面間之交角。</p>\n<p>(ii) 描述當 $\\angle ADB$ 由 $40^\\circ$ 增加至 $140^\\circ$ 期間四面體 $ABCD$ 的體積如何變化。試解釋你的答案。（5 分）</p>",
-   "file": "SP_P1_題目中文卷.md"
+   "file": "SP_P1_題目中文卷.md",
+   "fig_desc": "四面體 ABCD 置於以點劃線繪出的水平面上，三角形底面 ACD 位於平面上，頂點 B 位於平面上方。實線為 BD、BC、AD、CD 及 AC（部分 AC 為虛線），BA 為點線表示在後方。"
   },
   {
    "subject": "數學",
@@ -45043,7 +45151,8 @@ window.QB = {
    ],
    "text": "圖 9 中，該圓通過 A、B、C 及 D 四點。PQ 爲圓在 C 的切線且平行於 BD。AC 與 BD 相交於 E。已知 AB = AD。\n\n![Figure Q19](SPP1_zh_figs/Q19.png)\n\n(a) (i) 證明 ΔABE ≅ ΔADE。\n\n(ii) ΔABD 的內心、垂心、形心與外心是否共線？試解釋你的答案。\n\n(b) 在圖 9 中引入直角坐標系使得 A、B 及 D 的坐標分別為 (14, 4)、(8, 12) 及 (4, 4)。求切線 PQ 的方程。",
    "html": "<p>圖 9 中，該圓通過 A、B、C 及 D 四點。PQ 爲圓在 C 的切線且平行於 BD。AC 與 BD 相交於 E。已知 AB = AD。</p>\n<p><img alt=\"Figure Q19\" src=\"SPP1_zh_figs/Q19.png\" /></p>\n<p>(a) (i) 證明 ΔABE ≅ ΔADE。</p>\n<p>(ii) ΔABD 的內心、垂心、形心與外心是否共線？試解釋你的答案。</p>\n<p>(b) 在圖 9 中引入直角坐標系使得 A、B 及 D 的坐標分別為 (14, 4)、(8, 12) 及 (4, 4)。求切線 PQ 的方程。</p>",
-   "file": "SP_P1_題目中文卷.md"
+   "file": "SP_P1_題目中文卷.md",
+   "fig_desc": "圓上依序有 B、A、D、C 四點（按順時針方向）。直線 PQ 在點 C 與圓相切，弦 AC 與弦 BD 相交於圓內點 E，並連接 AB 及 AD。"
   },
   {
    "subject": "數學",
@@ -45134,7 +45243,8 @@ window.QB = {
    ],
    "text": "圖 2 中，$O$ 為半圓 $ABCD$ 的圓心。若 $AB//OC$ 且 $\\angle BAD=38^\\circ$，求 $\\angle BDC$。（4 分）\n\n\n\n![Figure Q7](SPP1_zh_figs/Q07.png)",
    "html": "<p>圖 2 中，$O$ 為半圓 $ABCD$ 的圓心。若 $AB//OC$ 且 $\\angle BAD=38^\\circ$，求 $\\angle BDC$。（4 分）</p>\n<p><img alt=\"Figure Q7\" src=\"SPP1_zh_figs/Q07.png\" /></p>",
-   "file": "SP_P1_題目中文卷.md"
+   "file": "SP_P1_題目中文卷.md",
+   "fig_desc": "半圓以 AD 為直徑、O 為圓心，圓周上依序有 A、B、C、D 四點。連接 AB、BD、OC 及 CD（BD 與 OC 相交於圓內）。標示 ∠BAD = 38°，並於 ∠BDC 處畫出角弧（未標度數）。"
   },
   {
    "subject": "數學",
@@ -45150,7 +45260,8 @@ window.QB = {
    ],
    "text": "圖 3 中，點 $A$ 的坐標為 $(-2,5)$。$A$ 繞原點 $O$ 順時針方向旋轉 $90^\\circ$ 至 $A'$。$A''$ 為 $A$ 對 $y$ 軸的反射影像。\n\n(a) 寫出 $A'$ 及 $A''$ 的坐標。\n\n(b) $OA''$ 是否垂直於 $AA'$？試解釋你的答案。（5 分）\n\n\n\n![Figure Q8](SPP1_zh_figs/Q08.png)",
    "html": "<p>圖 3 中，點 $A$ 的坐標為 $(-2,5)$。$A$ 繞原點 $O$ 順時針方向旋轉 $90^\\circ$ 至 $A'$。$A''$ 為 $A$ 對 $y$ 軸的反射影像。</p>\n<p>(a) 寫出 $A'$ 及 $A''$ 的坐標。</p>\n<p>(b) $OA''$ 是否垂直於 $AA'$？試解釋你的答案。（5 分）</p>\n<p><img alt=\"Figure Q8\" src=\"SPP1_zh_figs/Q08.png\" /></p>",
-   "file": "SP_P1_題目中文卷.md"
+   "file": "SP_P1_題目中文卷.md",
+   "fig_desc": "直角坐標系（圖 3），橫軸為 x 軸、縱軸為 y 軸，原點標示為 O。第二象限內標有一交叉點 A(-2, 5)。"
   },
   {
    "subject": "數學",
@@ -45166,7 +45277,8 @@ window.QB = {
    ],
    "text": "圖 4 中，圓形圖顯示一城市在某年所發生交通意外的數目的分佈。在該年，A 區所發生交通意外的數目較 B 區的大 20%。\n\n\n\n![Figure Q9](SPP1_zh_figs/Q09.png)\n\n\n(a) 求 \\( x \\)。\n\n(b) A 區所發生交通意外的數目是否較 C 區的大？試解釋你的答案。",
    "html": "<p>圖 4 中，圓形圖顯示一城市在某年所發生交通意外的數目的分佈。在該年，A 區所發生交通意外的數目較 B 區的大 20%。</p>\n<p><img alt=\"Figure Q9\" src=\"SPP1_zh_figs/Q09.png\" /></p>\n<p>(a) 求 ( x )。</p>\n<p>(b) A 區所發生交通意外的數目是否較 C 區的大？試解釋你的答案。</p>",
-   "file": "SP_P1_題目中文卷.md"
+   "file": "SP_P1_題目中文卷.md",
+   "fig_desc": "圓形圖分成五個扇形：A 區（72°）、B 區（x°）、C 區（未標度數）、D 區（30°）及 E 區（120°）。A 區與 E 區之間為水平半徑，其餘分界線由圓心輻射向外。"
   },
   {
    "subject": "經濟",

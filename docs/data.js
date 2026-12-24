@@ -14728,8 +14728,8 @@ window.QB = {
     "複數",
     "代數化簡"
    ],
-   "text": "設 $u=\\frac{7}{a+i}$ 及 $v=\\frac{7}{a-i}$ ，其中 $a$ 為一實數。下列何者必為正確？\nI. $uv$ 為一有理數。\nII. $u$ 的實部等於 $v$ 的實部。\nIII. $\\frac{1}{u}$ 的虛部等於 $\\frac{1}{v}$ 的虛部。\n\n\n![Figure Q34 (as printed)](2016P2_zh_figs/Q34.png)\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
-   "html": "<p>設 $u=\\frac{7}{a+i}$ 及 $v=\\frac{7}{a-i}$ ，其中 $a$ 為一實數。下列何者必為正確？\nI. $uv$ 為一有理數。\nII. $u$ 的實部等於 $v$ 的實部。\nIII. $\\frac{1}{u}$ 的虛部等於 $\\frac{1}{v}$ 的虛部。</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2016P2_zh_figs/Q34.png\" /></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
+   "text": "設 $u=\\frac{7}{a+i}$ 及 $v=\\frac{7}{a-i}$ ，其中 $a$ 為一實數。下列何者必為正確？\nI. $uv$ 為一有理數。\nII. $u$ 的實部等於 $v$ 的實部。\nIII. $\\frac{1}{u}$ 的虛部等於 $\\frac{1}{v}$ 的虛部。\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
+   "html": "<p>設 $u=\\frac{7}{a+i}$ 及 $v=\\frac{7}{a-i}$ ，其中 $a$ 為一實數。下列何者必為正確？\nI. $uv$ 為一有理數。\nII. $u$ 的實部等於 $v$ 的實部。\nIII. $\\frac{1}{u}$ 的虛部等於 $\\frac{1}{v}$ 的虛部。</p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "B",
    "report": "在第34題中，很多考生誤以為 $u\\nu$ 必為一有理數，因此錯誤地選A為答案。",
@@ -14766,8 +14766,8 @@ window.QB = {
     "函數",
     "直線方程"
    ],
-   "text": "圖中，$PQ$ 及 $SR$ 均平行於 $x$ 軸。若 $(x,y)$ 為陰影區域 $PQRS$ （包括邊界在內）中的一點，則 $7y-5x+3$ 於哪一點達至其最大值？\n\n- A. $P$\n- B. $Q$\n- C. $R$\n- D. $S$",
-   "html": "<p>圖中，$PQ$ 及 $SR$ 均平行於 $x$ 軸。若 $(x,y)$ 為陰影區域 $PQRS$ （包括邊界在內）中的一點，則 $7y-5x+3$ 於哪一點達至其最大值？</p>\n<ul>\n<li>A. $P$</li>\n<li>B. $Q$</li>\n<li>C. $R$</li>\n<li>D. $S$</li>\n</ul>",
+   "text": "圖中，$PQ$ 及 $SR$ 均平行於 $x$ 軸。若 $(x,y)$ 為陰影區域 $PQRS$ （包括邊界在內）中的一點，則 $7y-5x+3$ 於哪一點達至其最大值？\n\n![Figure Q35 (as printed)](2016P2_zh_figs/Q34.png)\n\n- A. $P$\n- B. $Q$\n- C. $R$\n- D. $S$",
+   "html": "<p>圖中，$PQ$ 及 $SR$ 均平行於 $x$ 軸。若 $(x,y)$ 為陰影區域 $PQRS$ （包括邊界在內）中的一點，則 $7y-5x+3$ 於哪一點達至其最大值？</p>\n<p><img alt=\"Figure Q35 (as printed)\" src=\"2016P2_zh_figs/Q34.png\" /></p>\n<ul>\n<li>A. $P$</li>\n<li>B. $Q$</li>\n<li>C. $R$</li>\n<li>D. $S$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "D",
    "answer_pct": 47,
@@ -20249,8 +20249,8 @@ window.QB = {
     "二次函數",
     "函數"
    ],
-   "text": "Let $f(x)$ be a quadratic function. The figure below may represent the graph of $y=f(x)$ and\n\n[FIGURE Q31: 同一坐標系畫出兩條拋物線——一條開口向下（x 軸截距 2 與 6，頂點在 x=4 上方）；另一條開口向上（x 軸截距約 5 與 9，最低點在 7 附近）；標 x、y、O]\n\n\n![Figure Q31 (as printed)](2018P2_figs/Q31.png)\n\n- A. the graph of $y=-3f(x)$.\n- B. the graph of $y=f(-3x)$.\n- C. the graph of $y=-f(x+4)$.\n- D. the graph of $y=f(-x+11)$.",
-   "html": "<p>Let $f(x)$ be a quadratic function. The figure below may represent the graph of $y=f(x)$ and</p>\n<p>[FIGURE Q31: 同一坐標系畫出兩條拋物線——一條開口向下（x 軸截距 2 與 6，頂點在 x=4 上方）；另一條開口向上（x 軸截距約 5 與 9，最低點在 7 附近）；標 x、y、O]</p>\n<p><img alt=\"Figure Q31 (as printed)\" src=\"2018P2_figs/Q31.png\" /></p>\n<ul>\n<li>A. the graph of $y=-3f(x)$.</li>\n<li>B. the graph of $y=f(-3x)$.</li>\n<li>C. the graph of $y=-f(x+4)$.</li>\n<li>D. the graph of $y=f(-x+11)$.</li>\n</ul>",
+   "text": "Let $f(x)$ be a quadratic function. The figure below may represent the graph of $y=f(x)$ and\n\n[FIGURE Q31: 同一坐標系畫出兩條拋物線——一條開口向下（x 軸截距 2 與 5，頂點在 x=3.5 上方）；另一條開口向上（x 軸截距 6 與 9，最低點在 x=7.5 下方）；標 x、y、O]\n\n\n![Figure Q31 (as printed)](2018P2_figs/Q31.png)\n\n- A. the graph of $y=-3f(x)$.\n- B. the graph of $y=f(-3x)$.\n- C. the graph of $y=-f(x+4)$.\n- D. the graph of $y=f(-x+11)$.",
+   "html": "<p>Let $f(x)$ be a quadratic function. The figure below may represent the graph of $y=f(x)$ and</p>\n<p>[FIGURE Q31: 同一坐標系畫出兩條拋物線——一條開口向下（x 軸截距 2 與 5，頂點在 x=3.5 上方）；另一條開口向上（x 軸截距 6 與 9，最低點在 x=7.5 下方）；標 x、y、O]</p>\n<p><img alt=\"Figure Q31 (as printed)\" src=\"2018P2_figs/Q31.png\" /></p>\n<ul>\n<li>A. the graph of $y=-3f(x)$.</li>\n<li>B. the graph of $y=f(-3x)$.</li>\n<li>C. the graph of $y=-f(x+4)$.</li>\n<li>D. the graph of $y=f(-x+11)$.</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 66,
@@ -22261,8 +22261,8 @@ window.QB = {
     "正態分佈",
     "置信區間"
    ],
-   "text": "10. In city $H$, the water consumption (in $\\mathrm{m}^3$) of each family in a certain month follows a normal distribution with a mean of $\\mu\\,\\mathrm{m}^3$ and a standard deviation of $4\\,\\mathrm{m}^3$.\n(a) A survey is conducted to estimate $\\mu$.\n(i) A random sample of 16 families is selected and their water consumptions (in $\\mathrm{m}^3$) in that month are recorded as follows:\n$$17 \\quad 17 \\quad 18 \\quad 19 \\quad 19 \\quad 20 \\quad 20 \\quad 21 \\quad 21 \\quad 21 \\quad 22 \\quad 23 \\quad 23 \\quad 23 \\quad 24 \\quad 24$$\nFind a 95% confidence interval for $\\mu$.\n(ii) Find the least sample size to be taken such that the width of a 99.5% confidence interval for $\\mu$ is less than 3.\n(b) Suppose that $\\mu = 20$. If the water consumption of a family in that month lies between $18\\,\\mathrm{m}^3$ and $23\\,\\mathrm{m}^3$, the family is regarded as ordinary.\n(i) Find the percentage of ordinary families in city $H$.\n(ii) The families in city $H$ are randomly selected one by one and their water consumptions in that month are recorded. The recording stops when 3 ordinary families are found. Given that more than 6 families are selected in this recording process, find the probability that the water consumptions of exactly 9 families are recorded. (7 marks)",
-   "html": "<p>10. In city $H$, the water consumption (in $\\mathrm{m}^3$) of each family in a certain month follows a normal distribution with a mean of $\\mu\\,\\mathrm{m}^3$ and a standard deviation of $4\\,\\mathrm{m}^3$.</p>\n<p>(a) A survey is conducted to estimate $\\mu$.</p>\n<p>(i) A random sample of 16 families is selected and their water consumptions (in $\\mathrm{m}^3$) in that month are recorded as follows:</p>\n<p>$$17 \\quad 17 \\quad 18 \\quad 19 \\quad 19 \\quad 20 \\quad 20 \\quad 21 \\quad 21 \\quad 21 \\quad 22 \\quad 23 \\quad 23 \\quad 23 \\quad 24 \\quad 24$$</p>\n<p>Find a 95% confidence interval for $\\mu$.</p>\n<p>(ii) Find the least sample size to be taken such that the width of a 99.5% confidence interval for $\\mu$ is less than 3.</p>\n<p>(b) Suppose that $\\mu = 20$. If the water consumption of a family in that month lies between $18\\,\\mathrm{m}^3$ and $23\\,\\mathrm{m}^3$, the family is regarded as ordinary.</p>\n<p>(i) Find the percentage of ordinary families in city $H$.</p>\n<p>(ii) The families in city $H$ are randomly selected one by one and their water consumptions in that month are recorded. The recording stops when 3 ordinary families are found. Given that more than 6 families are selected in this recording process, find the probability that the water consumptions of exactly 9 families are recorded. (7 marks)</p>",
+   "text": "10. In city $H$, the water consumption (in $\\mathrm{m}^3$) of each family in a certain month follows a normal distribution with a mean of $\\mu\\,\\mathrm{m}^3$ and a standard deviation of $4\\,\\mathrm{m}^3$.\n(a) A survey is conducted to estimate $\\mu$.\n(i) A random sample of 16 families is selected and their water consumptions (in $\\mathrm{m}^3$) in that month are recorded as follows:\n$$17 \\quad 17 \\quad 18 \\quad 19 \\quad 19 \\quad 20 \\quad 20 \\quad 21 \\quad 21 \\quad 21 \\quad 22 \\quad 23 \\quad 23 \\quad 23 \\quad 24 \\quad 24$$\nFind a 95% confidence interval for $\\mu$.\n(ii) Find the least sample size to be taken such that the width of a 99.5% confidence interval for $\\mu$ is less than 3. (7 marks)\n(b) Suppose that $\\mu = 20$. If the water consumption of a family in that month lies between $18\\,\\mathrm{m}^3$ and $23\\,\\mathrm{m}^3$, the family is regarded as ordinary.\n(i) Find the percentage of ordinary families in city $H$.\n(ii) The families in city $H$ are randomly selected one by one and their water consumptions in that month are recorded. The recording stops when 3 ordinary families are found. Given that more than 6 families are selected in this recording process, find the probability that the water consumptions of exactly 9 families are recorded. (6 marks)",
+   "html": "<p>10. In city $H$, the water consumption (in $\\mathrm{m}^3$) of each family in a certain month follows a normal distribution with a mean of $\\mu\\,\\mathrm{m}^3$ and a standard deviation of $4\\,\\mathrm{m}^3$.</p>\n<p>(a) A survey is conducted to estimate $\\mu$.</p>\n<p>(i) A random sample of 16 families is selected and their water consumptions (in $\\mathrm{m}^3$) in that month are recorded as follows:</p>\n<p>$$17 \\quad 17 \\quad 18 \\quad 19 \\quad 19 \\quad 20 \\quad 20 \\quad 21 \\quad 21 \\quad 21 \\quad 22 \\quad 23 \\quad 23 \\quad 23 \\quad 24 \\quad 24$$</p>\n<p>Find a 95% confidence interval for $\\mu$.</p>\n<p>(ii) Find the least sample size to be taken such that the width of a 99.5% confidence interval for $\\mu$ is less than 3. (7 marks)</p>\n<p>(b) Suppose that $\\mu = 20$. If the water consumption of a family in that month lies between $18\\,\\mathrm{m}^3$ and $23\\,\\mathrm{m}^3$, the family is regarded as ordinary.</p>\n<p>(i) Find the percentage of ordinary families in city $H$.</p>\n<p>(ii) The families in city $H$ are randomly selected one by one and their water consumptions in that month are recorded. The recording stops when 3 ordinary families are found. Given that more than 6 families are selected in this recording process, find the probability that the water consumptions of exactly 9 families are recorded. (6 marks)</p>",
    "file": "M1_2019_P1_EN.md"
   },
   {
@@ -22277,8 +22277,8 @@ window.QB = {
     "梯形法",
     "定積分"
    ],
-   "text": "11. A steel factory has two machines, $P$ and $Q$, for producing steel. The two machines start production at the same time. The manager of the factory models the rates of change of the amount of steel produced (in thousand tonnes per month) by $P$ and $Q$ respectively by $$p(t) = 2t\\ln(t^2+4) \\quad \\text{and} \\quad q(t) = \\frac{4\\ln(2e^t+1)}{e^{-t}+2} \\quad (0 \\le t \\le 4),$$ where $t$ is the number of months elapsed since the steel production begins. Denote the total amount of steel produced by $P$ in the first 4 months by $\\alpha$ thousand tonnes. Let $\\alpha_1$ be the estimate of $\\alpha$ by using the trapezoidal rule with 4 sub-intervals. (a) (i) Find $\\alpha_1$. (ii) Is $\\alpha_1$ an over-estimate or an under-estimate? Explain your answer. (b) Let $\\beta$ thousand tonnes be the total amount of steel produced by $Q$ in the first 4 months. (i) Using the substitution $u = \\ln(2e^t+1)$, find $\\beta$. (ii) The manager claims that the total amount of steel produced by $Q$ in the first 4 months exceeds 30% of the sum of the total amount of steel produced by $P$ and $Q$ in the first 4 months. Do you agree? Explain your answer. (6 marks)",
-   "html": "<p>11. A steel factory has two machines, $P$ and $Q$, for producing steel. The two machines start production at the same time. The manager of the factory models the rates of change of the amount of steel produced (in thousand tonnes per month) by $P$ and $Q$ respectively by</p>\n<p>$$p(t) = 2t\\ln(t^2+4) \\quad \\text{and} \\quad q(t) = \\frac{4\\ln(2e^t+1)}{e^{-t}+2} \\quad (0 \\le t \\le 4),$$</p>\n<p>where $t$ is the number of months elapsed since the steel production begins. Denote the total amount of steel produced by $P$ in the first 4 months by $\\alpha$ thousand tonnes. Let $\\alpha_1$ be the estimate of $\\alpha$ by using the trapezoidal rule with 4 sub-intervals.</p>\n<p>(a) (i) Find $\\alpha_1$.</p>\n<p>(ii) Is $\\alpha_1$ an over-estimate or an under-estimate? Explain your answer.</p>\n<p>(b) Let $\\beta$ thousand tonnes be the total amount of steel produced by $Q$ in the first 4 months.</p>\n<p>(i) Using the substitution $u = \\ln(2e^t+1)$, find $\\beta$.</p>\n<p>(ii) The manager claims that the total amount of steel produced by $Q$ in the first 4 months exceeds 30% of the sum of the total amount of steel produced by $P$ and $Q$ in the first 4 months. Do you agree? Explain your answer. (6 marks)</p>",
+   "text": "11. A steel factory has two machines, $P$ and $Q$, for producing steel. The two machines start production at the same time. The manager of the factory models the rates of change of the amount of steel produced (in thousand tonnes per month) by $P$ and $Q$ respectively by $$p(t) = 2t\\ln(t^2+4) \\quad \\text{and} \\quad q(t) = \\frac{4\\ln(2e^t+1)}{e^{-t}+2} \\quad (0 \\le t \\le 4),$$ where $t$ is the number of months elapsed since the steel production begins. Denote the total amount of steel produced by $P$ in the first 4 months by $\\alpha$ thousand tonnes. Let $\\alpha_1$ be the estimate of $\\alpha$ by using the trapezoidal rule with 4 sub-intervals. (a) (i) Find $\\alpha_1$. (ii) Is $\\alpha_1$ an over-estimate or an under-estimate? Explain your answer. (6 marks) (b) Let $\\beta$ thousand tonnes be the total amount of steel produced by $Q$ in the first 4 months. (i) Using the substitution $u = \\ln(2e^t+1)$, find $\\beta$. (ii) The manager claims that the total amount of steel produced by $Q$ in the first 4 months exceeds 30% of the sum of the total amount of steel produced by $P$ and $Q$ in the first 4 months. Do you agree? Explain your answer. (6 marks)",
+   "html": "<p>11. A steel factory has two machines, $P$ and $Q$, for producing steel. The two machines start production at the same time. The manager of the factory models the rates of change of the amount of steel produced (in thousand tonnes per month) by $P$ and $Q$ respectively by</p>\n<p>$$p(t) = 2t\\ln(t^2+4) \\quad \\text{and} \\quad q(t) = \\frac{4\\ln(2e^t+1)}{e^{-t}+2} \\quad (0 \\le t \\le 4),$$</p>\n<p>where $t$ is the number of months elapsed since the steel production begins. Denote the total amount of steel produced by $P$ in the first 4 months by $\\alpha$ thousand tonnes. Let $\\alpha_1$ be the estimate of $\\alpha$ by using the trapezoidal rule with 4 sub-intervals.</p>\n<p>(a) (i) Find $\\alpha_1$.</p>\n<p>(ii) Is $\\alpha_1$ an over-estimate or an under-estimate? Explain your answer. (6 marks)</p>\n<p>(b) Let $\\beta$ thousand tonnes be the total amount of steel produced by $Q$ in the first 4 months.</p>\n<p>(i) Using the substitution $u = \\ln(2e^t+1)$, find $\\beta$.</p>\n<p>(ii) The manager claims that the total amount of steel produced by $Q$ in the first 4 months exceeds 30% of the sum of the total amount of steel produced by $P$ and $Q$ in the first 4 months. Do you agree? Explain your answer. (6 marks)</p>",
    "file": "M1_2019_P1_EN.md"
   },
   {
@@ -22293,8 +22293,8 @@ window.QB = {
     "微分方程",
     "積分法"
    ],
-   "text": "12. A tank contains some water. Water is now leaking from the tank. Let $V$ in $\\mathrm{m}^3$ be the volume of water in the tank. It is given that $$V = \\frac{64}{he^{kt}+4}$$ where $t \\ge 0$ is the number of hours elapsed since the leaking begins and $h$ and $k$ are constants. (a) Express $\\ln\\left(\\dfrac{64}{V}-4\\right)$ as a linear function of $t$. (b) It is given that the graph of the linear function obtained in (a) passes through the origin and the point $(2,1)$. Find (i) $h$ and $k$, (ii) $\\dfrac{dV}{dt}$, (iii) the value of $V$ when $\\dfrac{dV}{dt}$ attains its least value. (c) The owner of the tank finds that $S = V^{\\frac{2}{3}}$, where $S$ in $\\mathrm{m}^2$ is the wet total surface area of the tank. (i) Find the value of $\\dfrac{dS}{dt}$ when $\\dfrac{dV}{dt}$ attains its least value. (ii) The owner claims that $\\dfrac{dS}{dt}$ attains its least value when $\\dfrac{dV}{dt}$ attains its least value. Is the claim correct? Explain your answer. (8 marks)",
-   "html": "<p>12. A tank contains some water. Water is now leaking from the tank. Let $V$ in $\\mathrm{m}^3$ be the volume of water in the tank. It is given that</p>\n<p>$$V = \\frac{64}{he^{kt}+4}$$</p>\n<p>where $t \\ge 0$ is the number of hours elapsed since the leaking begins and $h$ and $k$ are constants.</p>\n<p>(a) Express $\\ln\\left(\\dfrac{64}{V}-4\\right)$ as a linear function of $t$.</p>\n<p>(b) It is given that the graph of the linear function obtained in (a) passes through the origin and the point $(2,1)$. Find</p>\n<p>(i) $h$ and $k$,</p>\n<p>(ii) $\\dfrac{dV}{dt}$,</p>\n<p>(iii) the value of $V$ when $\\dfrac{dV}{dt}$ attains its least value.</p>\n<p>(c) The owner of the tank finds that $S = V^{\\frac{2}{3}}$, where $S$ in $\\mathrm{m}^2$ is the wet total surface area of the tank.</p>\n<p>(i) Find the value of $\\dfrac{dS}{dt}$ when $\\dfrac{dV}{dt}$ attains its least value.</p>\n<p>(ii) The owner claims that $\\dfrac{dS}{dt}$ attains its least value when $\\dfrac{dV}{dt}$ attains its least value. Is the claim correct? Explain your answer. (8 marks)</p>",
+   "text": "12. A tank contains some water. Water is now leaking from the tank. Let $V$ in $\\mathrm{m}^3$ be the volume of water in the tank. It is given that $$V = \\frac{64}{he^{kt}+4}$$ where $t \\ge 0$ is the number of hours elapsed since the leaking begins and $h$ and $k$ are constants. (a) Express $\\ln\\left(\\dfrac{64}{V}-4\\right)$ as a linear function of $t$. (1 mark) (b) It is given that the graph of the linear function obtained in (a) passes through the origin and the point $(2,1)$. Find (i) $h$ and $k$, (ii) $\\dfrac{dV}{dt}$, (iii) the value of $V$ when $\\dfrac{dV}{dt}$ attains its least value. (8 marks) (c) The owner of the tank finds that $S = V^{\\frac{2}{3}}$, where $S$ in $\\mathrm{m}^2$ is the wet total surface area of the tank. (i) Find the value of $\\dfrac{dS}{dt}$ when $\\dfrac{dV}{dt}$ attains its least value. (ii) The owner claims that $\\dfrac{dS}{dt}$ attains its least value when $\\dfrac{dV}{dt}$ attains its least value. Is the claim correct? Explain your answer. (4 marks)",
+   "html": "<p>12. A tank contains some water. Water is now leaking from the tank. Let $V$ in $\\mathrm{m}^3$ be the volume of water in the tank. It is given that</p>\n<p>$$V = \\frac{64}{he^{kt}+4}$$</p>\n<p>where $t \\ge 0$ is the number of hours elapsed since the leaking begins and $h$ and $k$ are constants.</p>\n<p>(a) Express $\\ln\\left(\\dfrac{64}{V}-4\\right)$ as a linear function of $t$. (1 mark)</p>\n<p>(b) It is given that the graph of the linear function obtained in (a) passes through the origin and the point $(2,1)$. Find</p>\n<p>(i) $h$ and $k$,</p>\n<p>(ii) $\\dfrac{dV}{dt}$,</p>\n<p>(iii) the value of $V$ when $\\dfrac{dV}{dt}$ attains its least value. (8 marks)</p>\n<p>(c) The owner of the tank finds that $S = V^{\\frac{2}{3}}$, where $S$ in $\\mathrm{m}^2$ is the wet total surface area of the tank.</p>\n<p>(i) Find the value of $\\dfrac{dS}{dt}$ when $\\dfrac{dV}{dt}$ attains its least value.</p>\n<p>(ii) The owner claims that $\\dfrac{dS}{dt}$ attains its least value when $\\dfrac{dV}{dt}$ attains its least value. Is the claim correct? Explain your answer. (4 marks)</p>",
    "file": "M1_2019_P1_EN.md"
   },
   {
@@ -26250,8 +26250,8 @@ window.QB = {
     "概率",
     "泊松分佈"
    ],
-   "text": "10. A shopping mall launches a campaign to celebrate its fifth anniversary of the opening. A customer can throw a fair die 4 times to receive cash coupons. For each throw, a cash coupon is awarded according to the following table:\n\nResult | 1, 2 or 3 | 4 or 6 | 5\nValue of cash coupon | \\$10 | \\$25 | \\$50\n\n(a) Find the probability that a customer receives cash coupons of a total value \\$200.\n(b) Find the probability that a customer receives cash coupons of a total value not less than \\$150.\n(c) A customer who receives cash coupons of a total value not less than \\$150 can join a game. In the game, the customer presses a button 3 times. A number of cakes will show up on a screen for each press of the button, and the number of cakes shown follows a Poisson distribution with a mean of 5. The result of each press of button is classified as follows:\n\nNumber of cakes | 1 to 4 | 5 | otherwise\nResult | Good | Excellent | Fair\n\nThe customer receives a prize according to the following results:\n\nResult | 1 Excellent and 2 Good | 2 Excellent and 1 Good | 3 Excellent\nPrize | a cup | a backpack | an oven\n\n(i) Find the probability that a customer joining the game receives a backpack.\n(ii) Given that a customer joining the game receives a prize, find the probability that the customer receives an oven.\n(iii) A customer who cannot join the game can still receive a cup by joining a lucky draw. In the lucky draw, the probability of receiving a cup is 0.01. Given that a customer receives a cup, find the probability that the customer cannot join the game. (9 marks)",
-   "html": "<p>10. A shopping mall launches a campaign to celebrate its fifth anniversary of the opening. A customer can throw a fair die 4 times to receive cash coupons. For each throw, a cash coupon is awarded according to the following table:</p>\n<table class=\"m1-table\"><thead><tr><th>Result</th><th>1, 2 or 3</th><th>4 or 6</th><th>5</th></tr></thead><tbody><tr><td>Value of cash coupon</td><td>\\$10</td><td>\\$25</td><td>\\$50</td></tr></tbody></table>\n<p>(a) Find the probability that a customer receives cash coupons of a total value \\$200.</p>\n<p>(b) Find the probability that a customer receives cash coupons of a total value not less than \\$150.</p>\n<p>(c) A customer who receives cash coupons of a total value not less than \\$150 can join a game. In the game, the customer presses a button 3 times. A number of cakes will show up on a screen for each press of the button, and the number of cakes shown follows a Poisson distribution with a mean of 5. The result of each press of button is classified as follows:</p>\n<table class=\"m1-table\"><thead><tr><th>Number of cakes</th><th>1 to 4</th><th>5</th><th>otherwise</th></tr></thead><tbody><tr><td>Result</td><td>Good</td><td>Excellent</td><td>Fair</td></tr></tbody></table>\n<p>The customer receives a prize according to the following results:</p>\n<table class=\"m1-table\"><thead><tr><th>Result</th><th>1 Excellent and 2 Good</th><th>2 Excellent and 1 Good</th><th>3 Excellent</th></tr></thead><tbody><tr><td>Prize</td><td>a cup</td><td>a backpack</td><td>an oven</td></tr></tbody></table>\n<p>(i) Find the probability that a customer joining the game receives a backpack.</p>\n<p>(ii) Given that a customer joining the game receives a prize, find the probability that the customer receives an oven.</p>\n<p>(iii) A customer who cannot join the game can still receive a cup by joining a lucky draw. In the lucky draw, the probability of receiving a cup is 0.01. Given that a customer receives a cup, find the probability that the customer cannot join the game. (9 marks)</p>",
+   "text": "10. A shopping mall launches a campaign to celebrate its fifth anniversary of the opening. A customer can throw a fair die 4 times to receive cash coupons. For each throw, a cash coupon is awarded according to the following table:\n\nResult | 1, 2 or 3 | 4 or 6 | 5\nValue of cash coupon | \\$10 | \\$25 | \\$50\n\n(a) Find the probability that a customer receives cash coupons of a total value \\$200. (1 mark)\n(b) Find the probability that a customer receives cash coupons of a total value not less than \\$150. (2 marks)\n(c) A customer who receives cash coupons of a total value not less than \\$150 can join a game. In the game, the customer presses a button 3 times. A number of cakes will show up on a screen for each press of the button, and the number of cakes shown follows a Poisson distribution with a mean of 5. The result of each press of button is classified as follows:\n\nNumber of cakes | 1 to 4 | 5 | otherwise\nResult | Good | Excellent | Fair\n\nThe customer receives a prize according to the following results:\n\nResult | 1 Excellent and 2 Good | 2 Excellent and 1 Good | 3 Excellent\nPrize | a cup | a backpack | an oven\n\n(i) Find the probability that a customer joining the game receives a backpack.\n(ii) Given that a customer joining the game receives a prize, find the probability that the customer receives an oven.\n(iii) A customer who cannot join the game can still receive a cup by joining a lucky draw. In the lucky draw, the probability of receiving a cup is 0.01. Given that a customer receives a cup, find the probability that the customer cannot join the game. (9 marks)",
+   "html": "<p>10. A shopping mall launches a campaign to celebrate its fifth anniversary of the opening. A customer can throw a fair die 4 times to receive cash coupons. For each throw, a cash coupon is awarded according to the following table:</p>\n<table class=\"m1-table\"><thead><tr><th>Result</th><th>1, 2 or 3</th><th>4 or 6</th><th>5</th></tr></thead><tbody><tr><td>Value of cash coupon</td><td>\\$10</td><td>\\$25</td><td>\\$50</td></tr></tbody></table>\n<p>(a) Find the probability that a customer receives cash coupons of a total value \\$200. (1 mark)</p>\n<p>(b) Find the probability that a customer receives cash coupons of a total value not less than \\$150. (2 marks)</p>\n<p>(c) A customer who receives cash coupons of a total value not less than \\$150 can join a game. In the game, the customer presses a button 3 times. A number of cakes will show up on a screen for each press of the button, and the number of cakes shown follows a Poisson distribution with a mean of 5. The result of each press of button is classified as follows:</p>\n<table class=\"m1-table\"><thead><tr><th>Number of cakes</th><th>1 to 4</th><th>5</th><th>otherwise</th></tr></thead><tbody><tr><td>Result</td><td>Good</td><td>Excellent</td><td>Fair</td></tr></tbody></table>\n<p>The customer receives a prize according to the following results:</p>\n<table class=\"m1-table\"><thead><tr><th>Result</th><th>1 Excellent and 2 Good</th><th>2 Excellent and 1 Good</th><th>3 Excellent</th></tr></thead><tbody><tr><td>Prize</td><td>a cup</td><td>a backpack</td><td>an oven</td></tr></tbody></table>\n<p>(i) Find the probability that a customer joining the game receives a backpack.</p>\n<p>(ii) Given that a customer joining the game receives a prize, find the probability that the customer receives an oven.</p>\n<p>(iii) A customer who cannot join the game can still receive a cup by joining a lucky draw. In the lucky draw, the probability of receiving a cup is 0.01. Given that a customer receives a cup, find the probability that the customer cannot join the game. (9 marks)</p>",
    "file": "M1_2020_P1_EN.md"
   },
   {
@@ -26282,8 +26282,8 @@ window.QB = {
     "對數",
     "微分法"
    ],
-   "text": "12. John studies the number of ducks $P$ (in thousand) in a farm by $$P = \\frac{32}{a^{5+bt}+8}$$ where $a$ and $b$ are constants and $t$ ($t \\ge 0$) is the number of months elapsed since the start of the study. (a) Express $\\ln\\left(\\dfrac{32}{P}-8\\right)$ as a linear function of $t$. (b) John finds that the graph of the linear function obtained in (a) passes through the point $(1, \\ln 2)$ and the intercept on the vertical axis of the graph is $\\ln 32$. (i) Find $a$ and $b$. (ii) Find $\\dfrac{dP}{dt}$ and $\\dfrac{d^2P}{dt^2}$. (iii) Estimate the number of ducks in the farm after a very long time. Hence, or otherwise, prove that the number of ducks in the farm does not exceed 4 thousand since the start of the study. (iv) Find the number of ducks in the farm when $\\dfrac{dP}{dt}$ attains its greatest value. (11 marks)",
-   "html": "<p>12. John studies the number of ducks $P$ (in thousand) in a farm by</p>\n<p>$$P = \\frac{32}{a^{5+bt}+8}$$</p>\n<p>where $a$ and $b$ are constants and $t$ ($t \\ge 0$) is the number of months elapsed since the start of the study.</p>\n<p>(a) Express $\\ln\\left(\\dfrac{32}{P}-8\\right)$ as a linear function of $t$.</p>\n<p>(b) John finds that the graph of the linear function obtained in (a) passes through the point $(1, \\ln 2)$ and the intercept on the vertical axis of the graph is $\\ln 32$.</p>\n<p>(i) Find $a$ and $b$.</p>\n<p>(ii) Find $\\dfrac{dP}{dt}$ and $\\dfrac{d^2P}{dt^2}$.</p>\n<p>(iii) Estimate the number of ducks in the farm after a very long time. Hence, or otherwise, prove that the number of ducks in the farm does not exceed 4 thousand since the start of the study.</p>\n<p>(iv) Find the number of ducks in the farm when $\\dfrac{dP}{dt}$ attains its greatest value. (11 marks)</p>",
+   "text": "12. John studies the number of ducks $P$ (in thousand) in a farm by $$P = \\frac{32}{a^{5+bt}+8}$$ where $a$ and $b$ are constants and $t$ ($t \\ge 0$) is the number of months elapsed since the start of the study. (a) Express $\\ln\\left(\\dfrac{32}{P}-8\\right)$ as a linear function of $t$. (2 marks) (b) John finds that the graph of the linear function obtained in (a) passes through the point $(1, \\ln 2)$ and the intercept on the vertical axis of the graph is $\\ln 32$. (i) Find $a$ and $b$. (ii) Find $\\dfrac{dP}{dt}$ and $\\dfrac{d^2P}{dt^2}$. (iii) Estimate the number of ducks in the farm after a very long time. Hence, or otherwise, prove that the number of ducks in the farm does not exceed 4 thousand since the start of the study. (iv) Find the number of ducks in the farm when $\\dfrac{dP}{dt}$ attains its greatest value. (11 marks)",
+   "html": "<p>12. John studies the number of ducks $P$ (in thousand) in a farm by</p>\n<p>$$P = \\frac{32}{a^{5+bt}+8}$$</p>\n<p>where $a$ and $b$ are constants and $t$ ($t \\ge 0$) is the number of months elapsed since the start of the study.</p>\n<p>(a) Express $\\ln\\left(\\dfrac{32}{P}-8\\right)$ as a linear function of $t$. (2 marks)</p>\n<p>(b) John finds that the graph of the linear function obtained in (a) passes through the point $(1, \\ln 2)$ and the intercept on the vertical axis of the graph is $\\ln 32$.</p>\n<p>(i) Find $a$ and $b$.</p>\n<p>(ii) Find $\\dfrac{dP}{dt}$ and $\\dfrac{d^2P}{dt^2}$.</p>\n<p>(iii) Estimate the number of ducks in the farm after a very long time. Hence, or otherwise, prove that the number of ducks in the farm does not exceed 4 thousand since the start of the study.</p>\n<p>(iv) Find the number of ducks in the farm when $\\dfrac{dP}{dt}$ attains its greatest value. (11 marks)</p>",
    "file": "M1_2020_P1_EN.md"
   },
   {
@@ -26708,7 +26708,8 @@ window.QB = {
    "html": "<p>圖中, 第 1 個圖案包含 3 粒點子。對任意正整數 $ n $, 第 $ (n+1) $ 個圖案是由第 $ n $ 個圖案加上 $ (2n+1) $ 粒點子所組成。求第 7 個圖案的點子數目。</p>\n<p><img alt=\"Figure Q12 (as printed)\" src=\"2020P2_zh_figs/Q12.png\" /></p>\n<ul>\n<li>A. 15</li>\n<li>B. 27</li>\n<li>C. 38</li>\n<li>D. 51</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 83
+   "answer_pct": 83,
+   "fig_desc": "五邊形 PQRST：水平頂邊 PT = 5 cm（P 左上、T 中上），鉛垂左邊 PQ = 6 cm（Q 左下），水平底邊 QR = 10 cm（R 右下），鉛垂右邊 RS = 3 cm（S 右下），並以斜邊 TS 封閉。P、Q 及 R 三角標有虛線直角符號。"
   },
   {
    "subject": "數學",
@@ -26725,7 +26726,8 @@ window.QB = {
    "html": "<p>In the figure, the 1st pattern consists of 3 dots. For any positive integer $ n $, the $(n+1)$th pattern is formed by adding $(2n+1)$ dots to the $n$th pattern. Find the number of dots in the 7th pattern.</p>\n<p><img alt=\"Figure Q12 (as printed)\" src=\"2020P2_figs/Q12.png\" /></p>\n<ul>\n<li>A. $ 15 $</li>\n<li>B. $ 27 $</li>\n<li>C. $ 38 $</li>\n<li>D. $ 51 $</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 83
+   "answer_pct": 83,
+   "fig_desc": "A pentagon PQRST with horizontal top segment PT = 5 cm (P top-left, T upper-middle), vertical left side PQ = 6 cm (Q bottom-left), horizontal bottom base QR = 10 cm (R bottom-right), and vertical right side RS = 3 cm (S lower-right), with slanted edge TS closing the polygon. Dotted right-angle marks are shown at P, Q, and R."
   },
   {
    "subject": "數學",
@@ -26777,7 +26779,8 @@ window.QB = {
    "html": "<p>圖中, $ PQRST $ 為五邊形, 其中所有的量度均準確至最接近的 cm。設 $ A \\, \\text{cm}^2 $ 為該五邊形的實際面積。求 $ A $ 值的範圍。</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2020P2_zh_figs/Q14.png\" /></p>\n<ul>\n<li>A. $ 27.83 \\leq A &lt; 31.83 $</li>\n<li>B. $ 44.75 \\leq A &lt; 60.75 $</li>\n<li>C. $ 46.75 \\leq A &lt; 63.25 $</li>\n<li>D. $ 48.25 \\leq A &lt; 64.75 $</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 41
+   "answer_pct": 41,
+   "fig_desc": "【註：原圖檔 2020P2_zh_figs/Q14.png 誤裁為「Go on to the next page」箭頭，並非本題實際附圖。】"
   },
   {
    "subject": "數學",
@@ -26795,7 +26798,8 @@ window.QB = {
    "html": "<p>In the figure, $PQRST$ is a pentagon, where all the measurements are correct to the nearest cm. Let $A \\, \\text{cm}^2$ be the actual area of the pentagon. Find the range of values of $A$.</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2020P2_figs/Q14.png\" /></p>\n<ul>\n<li>A. $ 27.83 \\leq A &lt; 31.83 $</li>\n<li>B. $ 44.75 \\leq A &lt; 60.75 $</li>\n<li>C. $ 46.75 \\leq A &lt; 63.25 $</li>\n<li>D. $ 48.25 \\leq A &lt; 64.75 $</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 41
+   "answer_pct": 41,
+   "fig_desc": "[FLAG: WRONG IMAGE ON DISK — 2020P2_figs/Q14.png shows a 'Go on to the next page' arrow instead of the actual question figure.]"
   },
   {
    "subject": "數學",
@@ -26883,7 +26887,8 @@ window.QB = {
    "html": "<p>圖中，$P$ 及 $Q$ 均為 $OR$ 上的點而 $U$ 及 $T$ 均為 $OS$ 上的點使得 $OP=PQ=QR$ 且 $PU\\parallel QT\\parallel RS$ 。梯形 $PQTU$ 的面積與梯形 $QRST$ 的面積之比為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2020P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $1:2$</li>\n<li>B. $2:3$</li>\n<li>C. $3:5$</li>\n<li>D. $4:9$</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 48
+   "answer_pct": 48,
+   "fig_desc": "三角形 ORS（頂點 O 在上，水平底邊 RS 在下；左為 R、右為 S）。兩條平行於 RS 的水平線段 PU 及 QT（P、Q 在邊 OR 上；U、T 在邊 OS 上，PU 較近 O，QT 居於 PU 與 RS 之間）將三角形分成 ΔOPU 及梯形 PQTU、RSTQ。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -26901,7 +26906,8 @@ window.QB = {
    "html": "<p>In the figure, $P$ and $Q$ are points lying on $OR$ while $U$ and $T$ are points lying on $OS$ such that $OP=PQ=QR$ and $PU\\parallel QT\\parallel RS$. The ratio of the area of the trapezium $PQTU$ to the area of the trapezium $QRST$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2020P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $1:2$</li>\n<li>B. $2:3$</li>\n<li>C. $3:5$</li>\n<li>D. $4:9$</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 48
+   "answer_pct": 48,
+   "fig_desc": "A triangle ORS with apex O at top and horizontal base RS (R bottom-left, S bottom-right). Two horizontal segments PU and QT are parallel to RS (P, Q lie on side OR; U, T lie on side OS, with PU closer to O and QT between PU and RS), dividing triangle ORS into triangle OPU and trapeziums PQTU and RSTQ. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -26919,7 +26925,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一平行四邊形。設 $E$ 為 $AD$ 上的一點使得 $AE:ED=2:5$ 。延長 $CB$ 至點 $F$ 使得 $BF=DE$ 。將 $AB$ 與 $EF$ 的交點記為 $G$ 。已知 $BD$ 與 $CG$ 相交於點 $H$ 。若 $\\triangle AEG$ 的面積為 $48$ cm$^2$ ，則 $\\triangle CDH$ 的面積為</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2020P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $98$ cm$^2$</li>\n<li>B. $343$ cm$^2$</li>\n<li>C. $420$ cm$^2$</li>\n<li>D. $588$ cm$^2$</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 43
+   "answer_pct": 43,
+   "fig_desc": "平行四邊形 ABCD（頂邊 DA：左上 D、右上 A；底邊 CB：左下 C、右下 B）。底邊 CB 向右延長至 F，點 E 在 DA 上較近 A 處。線段 EF 穿過邊 AB 並交於 G，另有對角線 DB 及線段 CG（交 DB 於 H）。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -26937,7 +26944,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a parallelogram. Let $E$ be a point lying on $AD$ such that $AE:ED=2:5$. $CB$ is produced to the point $F$ such that $BF=DE$. Denote the point of intersection of $AB$ and $EF$ by $G$. It is given that $BD$ and $CG$ intersect at the point $H$. If the area of $\\triangle AEG$ is $48\\,\\text{cm}^2$, then the area of $\\triangle CDH$ is</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2020P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $98\\,\\text{cm}^2$</li>\n<li>B. $343\\,\\text{cm}^2$</li>\n<li>C. $420\\,\\text{cm}^2$</li>\n<li>D. $588\\,\\text{cm}^2$</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 43
+   "answer_pct": 43,
+   "fig_desc": "A parallelogram ABCD with horizontal top side DA (D top-left, A top-right) and bottom side CB (C bottom-left, B bottom-right). Base CB is extended rightward to F, and point E lies on DA closer to A than to D. Segment EF crosses side AB at G, and diagonal DB is drawn. Segment CG crosses diagonal DB at H and meets G. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -26954,7 +26962,8 @@ window.QB = {
    "html": "<p>根據圖中所示，下列何者必為正確？\nI. $ u - v + w = 0^\\circ $\nII. $ u + v - w = 180^\\circ $\nIII. $ u + v + w = 450^\\circ $</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2020P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "兩條平行射線（均標有向右上方單箭頭，分別在左上與左下）之間以兩段折線相連。標示角：u 為左上折角內側銳角，v 為中間折點右側優角，w 為左下折角內側鈍角。"
   },
   {
    "subject": "數學",
@@ -26971,7 +26980,8 @@ window.QB = {
    "html": "<p>According to the figure, which of the following must be true?\nI. $u - v + w = 0^\\circ$\nII. $u + v - w = 180^\\circ$\nIII. $u + v + w = 450^\\circ$</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2020P2_figs/Q19.png\" /></p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "Two parallel rays marked with single arrow heads pointing rightward/slightly upward (one at top-left, one at bottom-left) connected by a two-segment zigzag path. Marked angles: acute angle u between the top ray and upper segment (opening right), reflex angle v on the right side of the middle vertex, and obtuse angle w on the left/upper side of the lower bend."
   },
   {
    "subject": "數學",
@@ -27022,7 +27032,8 @@ window.QB = {
    "html": "<p>圖中，$ ABC $ 為一等邊三角形及 $ CDE $ 為一等腰三角形且 $ CD = CE $ 。若 $ \\angle DCE = 78^\\circ $ 及 $ \\angle ADC = \\angle CAD = 40^\\circ $，則 $ \\angle CBE = $</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2020P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $ 14^\\circ $</li>\n<li>B. $ 19^\\circ $</li>\n<li>C. $ 24^\\circ $</li>\n<li>D. $ 29^\\circ $</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 70
+   "answer_pct": 70,
+   "fig_desc": "五邊形（外框似梯形）頂邊 AD 水平（左上 A、右上 D），較長底邊 BE 水平（左下 B、右下 E），內部一點 C 分別連至 A、B、D 及 E 四個頂點。∠CBE 以未標值弧線標示。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -27039,7 +27050,8 @@ window.QB = {
    "html": "<p>In the figure, $ABC$ is an equilateral triangle and $CDE$ is an isosceles triangle with $CD = CE$. If $\\angle DCE = 78^\\circ$ and $\\angle ADC = \\angle CAD = 40^\\circ$, then $\\angle CBE =$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2020P2_figs/Q20.png\" /></p>\n<ul>\n<li>A. $14^\\circ$</li>\n<li>B. $19^\\circ$</li>\n<li>C. $24^\\circ$</li>\n<li>D. $29^\\circ$</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 70
+   "answer_pct": 70,
+   "fig_desc": "A quadrilateral/trapezium-shaped pentagon ABCDE with horizontal top side AD (A top-left, D top-right) and longer horizontal bottom side BE (B bottom-left, E bottom-right), plus interior point C connected to all four outer vertices A, B, D, and E. Angle CBE is marked with an unlabeled arc. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -27057,7 +27069,8 @@ window.QB = {
    "html": "<p>圖中，$ ABCD $ 為一長方形。設 $ E $ 為 $ AD $ 上的一點使得 $ BE = 8 \\text{ cm} $ 及 $ CE = 15 \\text{ cm} $ 。若 $ BC = 17 \\text{ cm} $，求長方形 $ ABCD $ 的面積。</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2020P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $ 60 \\text{ cm}^2 $</li>\n<li>B. $ 68 \\text{ cm}^2 $</li>\n<li>C. $ 120 \\text{ cm}^2 $</li>\n<li>D. $ 136 \\text{ cm}^2 $</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 62
+   "answer_pct": 62,
+   "fig_desc": "長方形 ABCD（左上 A、右上 D、右下 C、左下 B），點 E 位於頂邊 AD 上較近 A 處，內部繪有線段 BE 及 CE。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -27075,7 +27088,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a rectangle. Let $E$ be a point lying on $AD$ such that $BE = 8\\, \\text{cm}$ and $CE = 15\\, \\text{cm}$. If $BC = 17\\, \\text{cm}$, find the area of the rectangle $ABCD$.</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2020P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. $60\\, \\text{cm}^2$</li>\n<li>B. $68\\, \\text{cm}^2$</li>\n<li>C. $120\\, \\text{cm}^2$</li>\n<li>D. $136\\, \\text{cm}^2$</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 62
+   "answer_pct": 62,
+   "fig_desc": "A rectangle ABCD (A top-left, D top-right, C bottom-right, B bottom-left) with point E lying on top side AD closer to A than to D. Segments BE and CE are drawn inside the rectangle. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -27093,7 +27107,8 @@ window.QB = {
    "html": "<p>圖中, $ABCDE$ 為一圓。若 $AB=10\\, \\text{cm}$ 、$BC=5\\, \\text{cm}$ 、$\\angle ABC=90^\\circ$ 及 $\\angle CED=40^\\circ$ ，求 $CD$ 準確至最接近的 $\\text{cm}$ 。</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2020P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $5\\, \\text{cm}$</li>\n<li>B. $6\\, \\text{cm}$</li>\n<li>C. $7\\, \\text{cm}$</li>\n<li>D. $8\\, \\text{cm}$</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 37
+   "answer_pct": 37,
+   "fig_desc": "圓周上有五點 A（左）、B（右上）、C（右）、D（右下）及 E（左下）。圖中繪有弦 AB、BC、CD、DE 及對角線 CE。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -27111,7 +27126,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCDE$ is a circle. If $AB=10\\text{ cm}$, $BC=5\\text{ cm}$, $\\angle ABC=90^\\circ$ and $\\angle CED=40^\\circ$, find $CD$ correct to the nearest cm.</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2020P2_figs/Q22.png\" /></p>\n<ul>\n<li>A. $5\\text{ cm}$</li>\n<li>B. $6\\text{ cm}$</li>\n<li>C. $7\\text{ cm}$</li>\n<li>D. $8\\text{ cm}$</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 37
+   "answer_pct": 37,
+   "fig_desc": "A circle with five points A (left), B (top-right), C (right), D (bottom-right), and E (bottom-left) on the circumference. Chords AB, BC, CD, DE, and diagonal CE are drawn (forming quadrilateral BCDE and open arc AE). No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -27335,7 +27351,8 @@ window.QB = {
    "html": "<p>下面的棒形圖顯示某些學生擁有原子筆的數目的分佈。求該分佈的四分位數間距。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2020P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 1</li>\n<li>B. 2</li>\n<li>C. 4</li>\n<li>D. 6</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 69
+   "answer_pct": 69,
+   "fig_desc": "斜線陰影垂直棒形圖，橫軸組別為 4、5、6、7、8，縱軸點線水平格線為 0、2、4、6、8。各柱高度：4 對應 6，5 對應 8，6 對應 8，7 對應 4，8 對應 2。"
   },
   {
    "subject": "數學",
@@ -27353,7 +27370,8 @@ window.QB = {
    "html": "<p>The bar chart below shows the distribution of the numbers of pens owned by some students. Find the inter-quartile range of the distribution.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2020P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. $1$</li>\n<li>B. $2$</li>\n<li>C. $4$</li>\n<li>D. $6$</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 69
+   "answer_pct": 69,
+   "fig_desc": "A diagonally hatched vertical bar chart with categories 4, 5, 6, 7, 8 on the horizontal axis and dotted horizontal gridlines at 2, 4, 6, 8 on the vertical axis (0 at baseline). Bar heights: 4 -> 6, 5 -> 8, 6 -> 8, 7 -> 4, 8 -> 2."
   },
   {
    "subject": "數學",
@@ -27510,7 +27528,8 @@ window.QB = {
    "html": "<p>圖中所示為在同一直角坐標系上 y=a^{x} 的圖像及 y=b^{x} 的圖像 ，其中 a 及 b 均為正常數。若 y=a^{x} 的圖像為 y=b^{x} 的圖像對 y 軸的反射影像 ，則下列何者正確？ -\nI. a&lt;1 -\nII. b&gt;1 -\nIII. ab=1</p>\n<p><img alt=\"Figure Q33 (as printed)\" src=\"2020P2_zh_figs/Q33.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、 II 及 III</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "直角坐標平面（原點 O）上有兩條指數曲線於正 y 軸 (0, 1) 處相交：y = a^x 從左上方遞減並漸近正 x 軸；y = b^x 從左側漸近負 x 軸並向右上方遞增。"
   },
   {
    "subject": "數學",
@@ -27527,7 +27546,8 @@ window.QB = {
    "html": "<p>The figure shows the graph of $y = a^x$ and the graph of $y = b^x$ on the same rectangular coordinate system, where $a$ and $b$ are positive constants. If the graph of $y = a^x$ is the reflection image of the graph of $y = b^x$ with respect to the $y$-axis, which of the following are true?\nI. $a &lt; 1$\nII. $b &gt; 1$\nIII. $ab = 1$</p>\n<p><img alt=\"Figure Q33 (as printed)\" src=\"2020P2_figs/Q33.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "A Cartesian graph with origin O showing two exponential curves intersecting at (0, 1) on the positive y-axis: y = a^x decreases from the upper-left toward the positive x-axis, while y = b^x increases from the negative x-axis side toward the upper-right."
   },
   {
    "subject": "數學",
@@ -27545,7 +27565,8 @@ window.QB = {
    "html": "<p>圖中的圖像顯示 $ x^3 $ 與 $ \\sqrt{y} $ 之間的線性關係。若 $ x=2 $，則 $ y=$</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2020P2_zh_figs/Q34.png\" /></p>\n<ul>\n<li>A. 3。</li>\n<li>B. 8。</li>\n<li>C. 9。</li>\n<li>D. 33。</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 48
+   "answer_pct": 48,
+   "fig_desc": "坐標平面橫軸為 x³、縱軸為 √y，交於原點 O。一條正斜率直線交負橫軸於 -4，並交正縱軸於 1。"
   },
   {
    "subject": "數學",
@@ -27563,7 +27584,8 @@ window.QB = {
    "html": "<p>The graph in the figure shows the linear relation between $ x^3 $ and $ \\sqrt{y} $. If $ x = 2 $, then $ y = $</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2020P2_figs/Q34.png\" /></p>\n<ul>\n<li>A. 3</li>\n<li>B. 8</li>\n<li>C. 9</li>\n<li>D. 33</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 48
+   "answer_pct": 48,
+   "fig_desc": "A Cartesian graph with horizontal axis x^3 and vertical axis sqrt(y) meeting at origin O. A positively sloped straight line crosses the negative x^3-axis at (-4, 0) and the positive sqrt(y)-axis at (0, 1)."
   },
   {
    "subject": "數學",
@@ -27690,7 +27712,8 @@ window.QB = {
    "file": "2020_P2_題目中文卷.md",
    "answer": "A",
    "report": "在第 38 題中，很多考生於利用希羅公式求該三角形的面積時出現困難，因此選了錯誤的答案。",
-   "answer_pct": 29
+   "answer_pct": 29,
+   "fig_desc": "三維三角柱體 ABCDEF：底面三角形 ABC（左 A、前中 B、右 C；後方底邊 AC 為虛線），頂面三角形 DEF（E 在 A 上、F 在 B 上、D 在 C 上），並有鉛垂邊 AE、BF、CD。點 P 位於鉛垂邊 AE 中點附近，點線連接 P、B、D 構成內部三角形 PBD。"
   },
   {
    "subject": "數學",
@@ -27709,7 +27732,8 @@ window.QB = {
    "file": "2020_P2_題目英文卷.md",
    "answer": "A",
    "report": "In Item 38, many candidates found difficulty in applying Heron's formula to find the area of the triangle, and hence gave wrong answers",
-   "answer_pct": 29
+   "answer_pct": 29,
+   "fig_desc": "A 3D triangular prism ABCDEF: bottom triangular face ABC (A left, B front-center, C right; back edge AC dashed), top triangular face DEF (E above A, F above B, D above C), and vertical edges AE, BF, CD. Point P lies on vertical edge AE near its midpoint. Dotted lines connect P, B, and D to form interior triangle PBD."
   },
   {
    "subject": "數學",
@@ -27728,7 +27752,8 @@ window.QB = {
    "file": "2020_P2_題目中文卷.md",
    "answer": "A",
    "report": "在第 39 题中，很多考生誤以為 $\\angle ADE = \\angle ABC + \\angle BCQ$，因此錯誤地選 B 為答案。",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "兩個圓於底部 C 點內切，水平公切線 PCQ（左 P、右 Q）於 C 點同時與兩圓相切。大圓通過 A（左上）、B（右）及 C；弦 AB 於 E 點與小圓相切，弦 AC 與小圓交於 D。圖中繪有弦 DE 及弦 BC，∠ABC 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -27747,7 +27772,8 @@ window.QB = {
    "file": "2020_P2_題目英文卷.md",
    "answer": "A",
    "report": "In Item 39, many candidates wrongly thought that $\\angle ADE = \\angle ABC + \\angle BCQ$, and hence wrongly gave Option B as the answer",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "Two circles internally tangent to each other at bottom point C, where a horizontal common tangent line PCQ touches both circles (P left, Q right). Larger circle passes through A (upper-left), B (right), and C; chord AB is tangent to the smaller circle at E, and chord AC intersects the smaller circle at D. Chord DE and chord BC are drawn, and ∠ABC is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -28119,7 +28145,8 @@ window.QB = {
    "html": "<p>圖中, 直線 $ L_1 $ 及直線 $ L_2 $ 的方程分別為 $ x + ay + b = 0 $ 及 $ bx + y + c = 0 $ 。下列何者正確?\nI. $ c &lt; 0 $\nII. $ ab &lt; 1 $\nIII. $ ac &lt; b $</p>\n<p><img alt=\"Figure Q8 (as printed)\" src=\"2020P2_zh_figs/Q08.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、II 及 III</li>\n</ul>",
    "file": "2020_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 33
+   "answer_pct": 33,
+   "fig_desc": "直角坐標平面（原點 O）上有兩條直線 L1 及 L2，相交於第一象限。L1 具正斜率、負 x 截距及正 y 截距；L2 具負斜率、正 x 截距，且其正 y 截距高於 L1 的 y 截距。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -28137,7 +28164,8 @@ window.QB = {
    "html": "<p>In the figure, the equations of the straight lines $L_1$ and $L_2$ are $x + ay + b = 0$ and $bx + y + c = 0$ respectively. Which of the following are true?</p>\n<ol>\n<li>\n<p>$c &lt; 0$</p>\n</li>\n<li>\n<p>$ab &lt; 1$</p>\n</li>\n<li>\n<p>$ac &lt; b$</p>\n</li>\n</ol>\n<p><img alt=\"Figure Q8 (as printed)\" src=\"2020P2_figs/Q08.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2020_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 33
+   "answer_pct": 33,
+   "fig_desc": "A Cartesian plane with origin O showing two straight lines L1 and L2 intersecting in the first quadrant. L1 has positive slope, negative x-intercept, and positive y-intercept; L2 has negative slope, positive x-intercept, and a higher positive y-intercept than L1. No numerical values are printed."
   },
   {
    "subject": "數學",
@@ -29937,7 +29965,8 @@ window.QB = {
    "text": "圖中，第 1 個圖案包含 3 粒點子。對任意正整數 $ n $，第 $ (n+1) $ 個圖案是由第 $ n $ 個圖案加上 $ (2n+3) $ 粒點子所組成。求第 8 個圖案的點子數目。\n\n\n![Figure Q13 (as printed)](2021P2_zh_figs/Q13.png)\n\n- A. 63\n- B. 75\n- C. 80\n- D. 99",
    "html": "<p>圖中，第 1 個圖案包含 3 粒點子。對任意正整數 $ n $，第 $ (n+1) $ 個圖案是由第 $ n $ 個圖案加上 $ (2n+3) $ 粒點子所組成。求第 8 個圖案的點子數目。</p>\n<p><img alt=\"Figure Q13 (as printed)\" src=\"2021P2_zh_figs/Q13.png\" /></p>\n<ul>\n<li>A. 63</li>\n<li>B. 75</li>\n<li>C. 80</li>\n<li>D. 99</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "由左至右以空心箭頭連接的對稱圓點圖案（末尾為「…」）：第 1 個有 3 粒（底 2 頂 1）；第 2 個有 8 粒（底行中空共 4 粒、第二行 3 粒、頂 1 粒）；第 3 個有 15 粒（底行中空共 6 粒、往上各行分別為 5、3、1 粒）。"
   },
   {
    "subject": "數學",
@@ -29953,7 +29982,8 @@ window.QB = {
    "text": "In the figure, the 1st pattern consists of 3 dots. For any positive integer $ n $, the $(n+1)$th pattern is formed by adding $(2n+3)$ dots to the $n$th pattern. Find the number of dots in the 8th pattern.\n\n\n![Figure Q13 (as printed)](2021P2_figs/Q13.png)\n\n- A. 63\n- B. 75\n- C. 80\n- D. 99",
    "html": "<p>In the figure, the 1st pattern consists of 3 dots. For any positive integer $ n $, the $(n+1)$th pattern is formed by adding $(2n+3)$ dots to the $n$th pattern. Find the number of dots in the 8th pattern.</p>\n<p><img alt=\"Figure Q13 (as printed)\" src=\"2021P2_figs/Q13.png\" /></p>\n<ul>\n<li>A. 63</li>\n<li>B. 75</li>\n<li>C. 80</li>\n<li>D. 99</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "A sequence of symmetric dot patterns connected left-to-right by hollow arrows ending with ellipsis (...): Pattern 1 has 3 dots (triangle: 2 bottom, 1 top); Pattern 2 has 8 dots (hollow bottom center, outer base 4 + middle 3 + top 1); Pattern 3 has 15 dots (hollow bottom center, outer base 6 + row 5 + row 3 + top 1). (Note: EN scan also shows options A. 63, B. 75, C. 80, D. 99 below.)"
   },
   {
    "subject": "數學",
@@ -30101,7 +30131,8 @@ window.QB = {
    "text": "圖中，$AB=BC$ 及 $AB//CD$ 。設 $E$ 為 $AD$ 與 $BC$ 的交點。若 $\\angle ADC=28^\\circ$ 及 $\\angle AEB=94^\\circ$ ，則 $\\angle CAD=$\n\n\n![Figure Q18 (as printed)](2021P2_zh_figs/Q18.png)\n\n- A. $30^\\circ$ 。\n- B. $33^\\circ$ 。\n- C. $36^\\circ$ 。\n- D. $39^\\circ$ 。",
    "html": "<p>圖中，$AB=BC$ 及 $AB//CD$ 。設 $E$ 為 $AD$ 與 $BC$ 的交點。若 $\\angle ADC=28^\\circ$ 及 $\\angle AEB=94^\\circ$ ，則 $\\angle CAD=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2021P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $30^\\circ$ 。</li>\n<li>B. $33^\\circ$ 。</li>\n<li>C. $36^\\circ$ 。</li>\n<li>D. $39^\\circ$ 。</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "圖中水平底邊為 AC（左 A、右 C），上方有頂點 B 及右上方頂點 D（AB 與 CD 似平行）。線段 AD 與 BC 相交於點 E，∠CAD 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -30117,7 +30148,8 @@ window.QB = {
    "text": "In the figure, $ AB = BC $ and $ AB \\parallel CD $. Let $ E $ be the point of intersection of $ AD $ and $ BC $. If $ \\angle ADC = 28^\\circ $ and $ \\angle AEB = 94^\\circ $, then $ \\angle CAD = $\n\n\n![Figure Q18 (as printed)](2021P2_figs/Q18.png)\n\n- A. $ 30^\\circ $\n- B. $ 33^\\circ $\n- C. $ 36^\\circ $\n- D. $ 39^\\circ $",
    "html": "<p>In the figure, $ AB = BC $ and $ AB \\parallel CD $. Let $ E $ be the point of intersection of $ AD $ and $ BC $. If $ \\angle ADC = 28^\\circ $ and $ \\angle AEB = 94^\\circ $, then $ \\angle CAD = $</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2021P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $ 30^\\circ $</li>\n<li>B. $ 33^\\circ $</li>\n<li>C. $ 36^\\circ $</li>\n<li>D. $ 39^\\circ $</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "A figure with two triangles sharing/crossing at interior point E: triangle ABC has horizontal base AC (A bottom-left, C bottom-right) and apex B above; segment AD extends from A across BC (at E) to vertex D at the upper-right, with CD drawn to form triangle ECD (AB appears parallel to CD). Angle CAD is marked with an unlabeled arc. (Note: EN scan shows partial stem/option text cropped on the left.)"
   },
   {
    "subject": "數學",
@@ -30134,7 +30166,8 @@ window.QB = {
    "text": "圖中，$ABCD$ 為一長方形。設 $E$ 為 $AC$ 上的一點使得 $BE$ 垂直於 $AC$ 。延長 $BE$ 至點 $F$ 使得 $CF=AD$ 。將 $BF$ 與 $CD$ 的交點記為 $G$ 。下列何者正確？\nI. $\\angle DAE=\\angle DGF$\nII. $\\triangle BCE \\sim \\triangle CGE$\nIII. $\\triangle BCE \\cong \\triangle FCE$\n\n\n![Figure Q19 (as printed)](2021P2_zh_figs/Q19.png)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I 、 II 及 III",
    "html": "<p>圖中，$ABCD$ 為一長方形。設 $E$ 為 $AC$ 上的一點使得 $BE$ 垂直於 $AC$ 。延長 $BE$ 至點 $F$ 使得 $CF=AD$ 。將 $BF$ 與 $CD$ 的交點記為 $G$ 。下列何者正確？\nI. $\\angle DAE=\\angle DGF$\nII. $\\triangle BCE \\sim \\triangle CGE$\nIII. $\\triangle BCE \\cong \\triangle FCE$</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2021P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、 II 及 III</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "水平長方形 ABCD（左下 A、右下 B、右上 C、左上 D），繪有對角線 AC。頂邊 DC 上方另有一點 F，線段 FB 依序穿過對角線 AC（交點 E）及頂邊 DC（交點 G），並繪有線段 FC。"
   },
   {
    "subject": "數學",
@@ -30151,7 +30184,8 @@ window.QB = {
    "text": "In the figure, $ ABCD $ is a rectangle. Let $ E $ be a point lying on $ AC $ such that $ BE $ is perpendicular to $ AC $. $ BE $ is produced to the point $ F $ such that $ CF = AD $. Denote the point of intersection of $ BF $ and $ CD $ by $ G $. Which of the following are true?\nI. $ \\angle DAE = \\angle DGF $\nII. $ \\triangle BCE \\sim \\triangle CGE $\nIII. $ \\triangle BCE \\cong \\triangle FCE $\n\n\n![Figure Q19 (as printed)](2021P2_figs/Q19.png)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
    "html": "<p>In the figure, $ ABCD $ is a rectangle. Let $ E $ be a point lying on $ AC $ such that $ BE $ is perpendicular to $ AC $. $ BE $ is produced to the point $ F $ such that $ CF = AD $. Denote the point of intersection of $ BF $ and $ CD $ by $ G $. Which of the following are true?\nI. $ \\angle DAE = \\angle DGF $\nII. $ \\triangle BCE \\sim \\triangle CGE $\nIII. $ \\triangle BCE \\cong \\triangle FCE $</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2021P2_figs/Q19.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "A horizontal rectangle ABCD (A bottom-left, B bottom-right, C top-right, D top-left) with diagonal AC drawn. A triangle FBC shares bottom-right side BC/diagonal perspective above top side DC: point F lies above DC, segment FB crosses diagonal AC at E and top side DC at G, and segment FC is drawn."
   },
   {
    "subject": "數學",
@@ -30202,7 +30236,8 @@ window.QB = {
    "text": "圖中，$ABCD$ 為一正方形。設 $E$ 及 $F$ 分別為 $AB$ 及 $BC$ 上的點使得 $AE=3BE$ 且 $\\angle DEF=90^\\circ$ 。若 $\\triangle DEF$ 的面積為 $25\\, \\text{cm}^2$ ，則 $\\triangle CDF$ 的面積為\n\n\n![Figure Q20 (as printed)](2021P2_zh_figs/Q20.png)\n\n- A. $48\\, \\text{cm}^2$ 。\n- B. $50\\, \\text{cm}^2$ 。\n- C. $52\\, \\text{cm}^2$ 。\n- D. $75\\, \\text{cm}^2$ 。",
    "html": "<p>圖中，$ABCD$ 為一正方形。設 $E$ 及 $F$ 分別為 $AB$ 及 $BC$ 上的點使得 $AE=3BE$ 且 $\\angle DEF=90^\\circ$ 。若 $\\triangle DEF$ 的面積為 $25\\, \\text{cm}^2$ ，則 $\\triangle CDF$ 的面積為</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2021P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $48\\, \\text{cm}^2$ 。</li>\n<li>B. $50\\, \\text{cm}^2$ 。</li>\n<li>C. $52\\, \\text{cm}^2$ 。</li>\n<li>D. $75\\, \\text{cm}^2$ 。</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "正方形 ABCD（左下 A、右下 B、右上 C、左上 D）。點 E 位於底邊 AB 上較近 B 處，點 F 位於右邊 BC 上較近 B 處，內部繪有線段 DE、EF 及 DF 構成三角形 DEF。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -30219,7 +30254,8 @@ window.QB = {
    "text": "In the figure, $ ABCD $ is a square. Let $ E $ and $ F $ be points lying on $ AB $ and $ BC $ respectively such that $ AE = 3BE $ and $ \\angle DEF = 90^\\circ $. If the area of $ \\triangle DEF $ is $ 25 \\text{ cm}^2 $, then the area of $ \\triangle CDF $ is\n\n\n![Figure Q20 (as printed)](2021P2_figs/Q20.png)\n\n- A. $ 48 \\text{ cm}^2 $\n- B. $ 50 \\text{ cm}^2 $\n- C. $ 52 \\text{ cm}^2 $\n- D. $ 75 \\text{ cm}^2 $",
    "html": "<p>In the figure, $ ABCD $ is a square. Let $ E $ and $ F $ be points lying on $ AB $ and $ BC $ respectively such that $ AE = 3BE $ and $ \\angle DEF = 90^\\circ $. If the area of $ \\triangle DEF $ is $ 25 \\text{ cm}^2 $, then the area of $ \\triangle CDF $ is</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2021P2_figs/Q20.png\" /></p>\n<ul>\n<li>A. $ 48 \\text{ cm}^2 $</li>\n<li>B. $ 50 \\text{ cm}^2 $</li>\n<li>C. $ 52 \\text{ cm}^2 $</li>\n<li>D. $ 75 \\text{ cm}^2 $</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "A square ABCD (A bottom-left, B bottom-right, C top-right, D top-left). Point E lies on bottom side AB closer to B than to A, and point F lies on right side BC closer to B than to C. Segments DE, EF, and DF are drawn forming triangle DEF inside the square. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -30268,7 +30304,8 @@ window.QB = {
    "text": "圖中，$ABCDE$ 為一圓。若 $AC = BD$ 、$\\angle AED = 96^\\circ$ 及 $\\angle BDC = 14^\\circ$，則 $\\angle CAD =$\n\n\n![Figure Q22 (as printed)](2021P2_zh_figs/Q22.png)\n\n- A. $41^\\circ$\n- B. $44^\\circ$\n- C. $49^\\circ$\n- D. $55^\\circ$",
    "html": "<p>圖中，$ABCDE$ 為一圓。若 $AC = BD$ 、$\\angle AED = 96^\\circ$ 及 $\\angle BDC = 14^\\circ$，則 $\\angle CAD =$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2021P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $41^\\circ$</li>\n<li>B. $44^\\circ$</li>\n<li>C. $49^\\circ$</li>\n<li>D. $55^\\circ$</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "一圓具有水平直徑 DA（左為 D、右為 A）。圓周上另有 C（上方偏左）、B（C 右側）及 E（右下）。繪有弦 DC、DB、CA（與 DB 相交）、DE 及 EA，∠CAD 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -30285,7 +30322,8 @@ window.QB = {
    "text": "In the figure, $ABCDE$ is a circle. If $AC = BD$, $\\angle AED = 96^\\circ$ and $\\angle BDC = 14^\\circ$, then $\\angle CAD =$\n\n\n![Figure Q22 (as printed)](2021P2_figs/Q22.png)\n\n- A. $41^\\circ$\n- B. $44^\\circ$\n- C. $49^\\circ$\n- D. $55^\\circ$",
    "html": "<p>In the figure, $ABCDE$ is a circle. If $AC = BD$, $\\angle AED = 96^\\circ$ and $\\angle BDC = 14^\\circ$, then $\\angle CAD =$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2021P2_figs/Q22.png\" /></p>\n<ul>\n<li>A. $41^\\circ$</li>\n<li>B. $44^\\circ$</li>\n<li>C. $49^\\circ$</li>\n<li>D. $55^\\circ$</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "A circle with horizontal diameter DA (D left, A right). Points C (top-left of center), B (top slightly right of C), and E (lower-right) lie on the circumference. Chords DC, DB, CA (crossing DB), DE, and EA are drawn. Angle CAD is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -30333,7 +30371,8 @@ window.QB = {
    "text": "圖中，$\\frac{AB}{CD}=$\n\n\n![Figure Q24 (as printed)](2021P2_zh_figs/Q24.png)\n\n- A. $\\cos\\theta\\sin\\phi$\n- B. $\\sin\\theta\\cos\\phi$\n- C. $\\tan\\theta\\cos\\phi$\n- D. $\\tan\\theta\\sin\\phi$",
    "html": "<p>圖中，$\\frac{AB}{CD}=$</p>\n<p><img alt=\"Figure Q24 (as printed)\" src=\"2021P2_zh_figs/Q24.png\" /></p>\n<ul>\n<li>A. $\\cos\\theta\\sin\\phi$</li>\n<li>B. $\\sin\\theta\\cos\\phi$</li>\n<li>C. $\\tan\\theta\\cos\\phi$</li>\n<li>D. $\\tan\\theta\\sin\\phi$</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "四邊形 ABCD 由對角線 AC 分成兩個直角三角形：ΔABC 底邊 CB 水平、右邊 AB 鉛垂（∠ABC 標有直角符號），∠ACB 標示為 φ；ΔACD 位於 AC 左上方，∠ACD 標有直角符號，∠ADC 標示為 θ。"
   },
   {
    "subject": "數學",
@@ -30349,7 +30388,8 @@ window.QB = {
    "text": "In the figure, $\\dfrac{AB}{CD}=$\n\n\n![Figure Q24 (as printed)](2021P2_figs/Q24.png)\n\n- A. $\\cos \\theta \\sin \\phi$\n- B. $\\sin \\theta \\cos \\phi$\n- C. $\\tan \\theta \\cos \\phi$\n- D. $\\tan \\theta \\sin \\phi$",
    "html": "<p>In the figure, $\\dfrac{AB}{CD}=$</p>\n<p><img alt=\"Figure Q24 (as printed)\" src=\"2021P2_figs/Q24.png\" /></p>\n<ul>\n<li>A. $\\cos \\theta \\sin \\phi$</li>\n<li>B. $\\sin \\theta \\cos \\phi$</li>\n<li>C. $\\tan \\theta \\cos \\phi$</li>\n<li>D. $\\tan \\theta \\sin \\phi$</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "A quadrilateral ABCD split by diagonal AC into two right-angled triangles: triangle ABC has horizontal base CB and vertical side AB (right-angle mark at B), with angle ACB labeled phi; triangle ACD sits above-left of AC with right-angle mark at ∠ACD (between CD and AC) and angle ADC labeled theta."
   },
   {
    "subject": "數學",
@@ -30504,7 +30544,8 @@ window.QB = {
    "text": "下面的框線圖顯示一群研究員的年齡的分佈。求該分佈的四分位數間距。\n\n\n![Figure Q29 (as printed)](2021P2_zh_figs/Q29.png)\n\n- A. 5\n- B. 10\n- C. 20\n- D. 34",
    "html": "<p>下面的框線圖顯示一群研究員的年齡的分佈。求該分佈的四分位數間距。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2021P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 5</li>\n<li>B. 10</li>\n<li>C. 20</li>\n<li>D. 34</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "幹葉圖「幹（十位）｜葉（個位）」：幹 5 對應 3、6、7；幹 6 對應 1、2、2、2、6、8；幹 7 對應 2、3、4、5、7、7、9、9；幹 8 對應 3、4、5、6、6、7、8（共 24 個數據）。"
   },
   {
    "subject": "數學",
@@ -30521,7 +30562,8 @@ window.QB = {
    "text": "The box-and-whisker diagram below shows the distribution of the ages of a group of researchers. Find the inter-quartile range of the distribution.\n\n\n![Figure Q29 (as printed)](2021P2_figs/Q29.png)\n\n- A. 5\n- B. 10\n- C. 20\n- D. 34",
    "html": "<p>The box-and-whisker diagram below shows the distribution of the ages of a group of researchers. Find the inter-quartile range of the distribution.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2021P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. 5</li>\n<li>B. 10</li>\n<li>C. 20</li>\n<li>D. 34</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "A stem-and-leaf diagram titled 'Stem (tens) | Leaf (units)': stem 5 has leaves 3 6 7; stem 6 has leaves 1 2 2 2 6 8; stem 7 has leaves 2 3 4 5 7 7 9 9; stem 8 has leaves 3 4 5 6 6 7 8 (24 data values total)."
   },
   {
    "subject": "數學",
@@ -30704,7 +30746,8 @@ window.QB = {
    "text": "圖中的圖像顯示 $\\log_{5}x$ 與 $\\log_{5}y$ 之間的線性關係。下列何者必為正確？\n\n\n![Figure Q34 (as printed)](2021P2_zh_figs/Q34.png)\n\n- A. $xy^{2}=625$\n- B. $x^{2}y=625$\n- C. $\\frac{y^{2}}{x}=625$\n- D. $\\frac{y}{x^{2}}=625$",
    "html": "<p>圖中的圖像顯示 $\\log_{5}x$ 與 $\\log_{5}y$ 之間的線性關係。下列何者必為正確？</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2021P2_zh_figs/Q34.png\" /></p>\n<ul>\n<li>A. $xy^{2}=625$</li>\n<li>B. $x^{2}y=625$</li>\n<li>C. $\\frac{y^{2}}{x}=625$</li>\n<li>D. $\\frac{y}{x^{2}}=625$</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "坐標平面橫軸為 log₅x、縱軸為 log₅y，交於原點 O。一條正斜率直線交負橫軸於 -4，並交正縱軸於 2。"
   },
   {
    "subject": "數學",
@@ -30721,7 +30764,8 @@ window.QB = {
    "text": "The graph in the figure shows the linear relation between $\\log_{5}x$ and $\\log_{5}y$. Which of the following must be true?\n\n\n![Figure Q34 (as printed)](2021P2_figs/Q34.png)\n\n- A. $xy^{2}=625$\n- B. $x^{2}y=625$\n- C. $\\dfrac{y^{2}}{x}=625$\n- D. $\\dfrac{y}{x^{2}}=625$",
    "html": "<p>The graph in the figure shows the linear relation between $\\log_{5}x$ and $\\log_{5}y$. Which of the following must be true?</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2021P2_figs/Q34.png\" /></p>\n<ul>\n<li>A. $xy^{2}=625$</li>\n<li>B. $x^{2}y=625$</li>\n<li>C. $\\dfrac{y^{2}}{x}=625$</li>\n<li>D. $\\dfrac{y}{x^{2}}=625$</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "A Cartesian graph with horizontal axis log_5(x) and vertical axis log_5(y) meeting at origin O. A positively sloped straight line crosses the negative horizontal axis at (-4, 0) and the positive vertical axis at (0, 2)."
   },
   {
    "subject": "數學",
@@ -30840,7 +30884,8 @@ window.QB = {
    "text": "圖中所示為長方形 $ ABCD $，其中 $ AB = 960 \\, \\text{cm} $ 及 $ BC = 597 \\, \\text{cm} $ 。設 $ E $ 、$ F $ 及 $ G $ 分別為 $ AB $ 、$ BC $ 及 $ CD $ 上的點使得 $ AE = 638 \\, \\text{cm} $ 、$ BF = 280 \\, \\text{cm} $ 及 $ CG = 480 \\, \\text{cm} $ 。將 $ AF $ 與 $ EG $ 的交點記為 $ H $ 。求 $ DH $ 準確至最接近的 $ \\text{cm} $。\n\n\n![Figure Q38 (as printed)](2021P2_zh_figs/Q38.png)\n\n- A. $ 728 \\, \\text{cm} $\n- B. $ 729 \\, \\text{cm} $\n- C. $ 741 \\, \\text{cm} $\n- D. $ 742 \\, \\text{cm} $",
    "html": "<p>圖中所示為長方形 $ ABCD $，其中 $ AB = 960 \\, \\text{cm} $ 及 $ BC = 597 \\, \\text{cm} $ 。設 $ E $ 、$ F $ 及 $ G $ 分別為 $ AB $ 、$ BC $ 及 $ CD $ 上的點使得 $ AE = 638 \\, \\text{cm} $ 、$ BF = 280 \\, \\text{cm} $ 及 $ CG = 480 \\, \\text{cm} $ 。將 $ AF $ 與 $ EG $ 的交點記為 $ H $ 。求 $ DH $ 準確至最接近的 $ \\text{cm} $。</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2021P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $ 728 \\, \\text{cm} $</li>\n<li>B. $ 729 \\, \\text{cm} $</li>\n<li>C. $ 741 \\, \\text{cm} $</li>\n<li>D. $ 742 \\, \\text{cm} $</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "水平長方形 ABCD（左上 A、右上 B、右下 C、左下 D）。E 在頂邊 AB 上，F 在右邊 BC 上，G 在底邊 DC 上（均近中點）。線段 AF 與 EG 相交於內部點 H，並繪有線段 DH。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -30857,7 +30902,8 @@ window.QB = {
    "text": "The figure shows the rectangle $ ABCD $, where $ AB = 960 \\text{ cm} $ and $ BC = 597 \\text{ cm} $. Let $ E $, $ F $ and $ G $ be points lying on $ AB $, $ BC $ and $ CD $ respectively such that $ AE = 638 \\text{ cm} $, $ BF = 280 \\text{ cm} $ and $ CG = 480 \\text{ cm} $. Denote the point of intersection of $ AF $ and $ EG $ by $ H $. Find $ DH $ correct to the nearest cm.\n\n\n![Figure Q38 (as printed)](2021P2_figs/Q38.png)\n\n- A. $ 728 \\text{ cm} $\n- B. $ 729 \\text{ cm} $\n- C. $ 741 \\text{ cm} $\n- D. $ 742 \\text{ cm} $",
    "html": "<p>The figure shows the rectangle $ ABCD $, where $ AB = 960 \\text{ cm} $ and $ BC = 597 \\text{ cm} $. Let $ E $, $ F $ and $ G $ be points lying on $ AB $, $ BC $ and $ CD $ respectively such that $ AE = 638 \\text{ cm} $, $ BF = 280 \\text{ cm} $ and $ CG = 480 \\text{ cm} $. Denote the point of intersection of $ AF $ and $ EG $ by $ H $. Find $ DH $ correct to the nearest cm.</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2021P2_figs/Q38.png\" /></p>\n<ul>\n<li>A. $ 728 \\text{ cm} $</li>\n<li>B. $ 729 \\text{ cm} $</li>\n<li>C. $ 741 \\text{ cm} $</li>\n<li>D. $ 742 \\text{ cm} $</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "A horizontal rectangle ABCD (A top-left, B top-right, C bottom-right, D bottom-left). Point E lies on top side AB, F lies on right side BC, and G lies on bottom side DC (near midpoints). Segments AF and EG intersect at interior point H, and segment DH is drawn. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -30874,7 +30920,8 @@ window.QB = {
    "text": "圖中，$ AC $ 為圓 $ ABCD $ 的一直徑。$ EF $ 為該圓在 $ D $ 的切線使得 $ AB \\parallel EC $ 。若 $ \\angle CDF = 49^\\circ $ 及 $ \\angle CED = 31^\\circ $，則 $ \\angle ACB = $\n\n\n![Figure Q39 (as printed)](2021P2_zh_figs/Q39.png)\n\n- A. $ 49^\\circ $\n- B. $ 57^\\circ $\n- C. $ 59^\\circ $\n- D. $ 67^\\circ $",
    "html": "<p>圖中，$ AC $ 為圓 $ ABCD $ 的一直徑。$ EF $ 為該圓在 $ D $ 的切線使得 $ AB \\parallel EC $ 。若 $ \\angle CDF = 49^\\circ $ 及 $ \\angle CED = 31^\\circ $，則 $ \\angle ACB = $</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2021P2_zh_figs/Q39.png\" /></p>\n<ul>\n<li>A. $ 49^\\circ $</li>\n<li>B. $ 57^\\circ $</li>\n<li>C. $ 59^\\circ $</li>\n<li>D. $ 67^\\circ $</li>\n</ul>",
    "file": "2021_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "一圓具有水平直徑 CA（左 C、右 A），下半圓周上有 B，上半圓周上有 D。切線 FDE（左 F、右 E）於 D 點與圓相切。繪有弦 CB、BA、CD 及線段 CE（與切線交於圓外右上方 E），∠ACB 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -30891,7 +30938,8 @@ window.QB = {
    "text": "In the figure, $ AC $ is a diameter of the circle $ ABCD $. $ EF $ is the tangent to the circle at $ D $ such that $ AB \\parallel EC $. If $ \\angle CDF = 49^\\circ $ and $ \\angle CED = 31^\\circ $, then $ \\angle ACB = $\n\n\n![Figure Q39 (as printed)](2021P2_figs/Q39.png)\n\n- A. $ 49^\\circ $\n- B. $ 57^\\circ $\n- C. $ 59^\\circ $\n- D. $ 67^\\circ $",
    "html": "<p>In the figure, $ AC $ is a diameter of the circle $ ABCD $. $ EF $ is the tangent to the circle at $ D $ such that $ AB \\parallel EC $. If $ \\angle CDF = 49^\\circ $ and $ \\angle CED = 31^\\circ $, then $ \\angle ACB = $</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2021P2_figs/Q39.png\" /></p>\n<ul>\n<li>A. $ 49^\\circ $</li>\n<li>B. $ 57^\\circ $</li>\n<li>C. $ 59^\\circ $</li>\n<li>D. $ 67^\\circ $</li>\n</ul>",
    "file": "2021_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "A circle with horizontal diameter CA (C left, A right), point B on the lower-left semicircle, and point D on the upper-left semicircle. A tangent line FDE (F left, E right) touches the circle at D. Chords CB, BA, CD, and segment CE (meeting the tangent at E outside the upper-right arc) are drawn. Angle ACB is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -32570,8 +32618,8 @@ window.QB = {
     "正態分佈",
     "二項分佈"
    ],
-   "text": "10. There are 48 athletes in a running competition. In the first stage, the 48 athletes are randomly divided into 6 groups with 8 athletes in each group. It is given that the time taken by each athlete to finish the race follows a normal distribution with a mean of 12.3 seconds and a standard deviation of 0.5 seconds. Assume that the time taken by each athlete to finish the race is independent of each other.\n(a) Find the probability that a certain athlete finishes the race in more than 12.1 seconds. (2 marks)\n(b) Find the probability that at least 6 athletes finish the race in more than 12.1 seconds in a certain group. (3 marks)\n(c) It is given that Peter finishes the race in 12.1 seconds in a certain group.\n(i) Find the probability that Peter is the 1st athlete to finish the race in his group. (2 marks)\n(ii) Find the probability that Peter is the 3rd athlete to finish the race in his group. (2 marks)\n(d) Among the 48 athletes, 16 of them proceed to the next stage according to the following rule: The 1st and 2nd athletes to finish the race in each group proceed to the next stage. Among the 6 athletes who are the 3rd athlete to finish the race in each group, the 4 athletes who finish the race in the shortest times proceed to the next stage.\n(i) Given that Peter is the 3rd athlete to finish the race in his group, find the probability that he proceeds to the next stage. (2 marks)\n(ii) Find the probability that Peter proceeds to the next stage. (9 marks)",
-   "html": "<p>10. There are 48 athletes in a running competition. In the first stage, the 48 athletes are randomly divided into 6 groups with 8 athletes in each group. It is given that the time taken by each athlete to finish the race follows a normal distribution with a mean of 12.3 seconds and a standard deviation of 0.5 seconds. Assume that the time taken by each athlete to finish the race is independent of each other.</p>\n<p>(a) Find the probability that a certain athlete finishes the race in more than 12.1 seconds. (2 marks)</p>\n<p>(b) Find the probability that at least 6 athletes finish the race in more than 12.1 seconds in a certain group. (3 marks)</p>\n<p>(c) It is given that Peter finishes the race in 12.1 seconds in a certain group.</p>\n<p>(i) Find the probability that Peter is the 1st athlete to finish the race in his group. (2 marks)</p>\n<p>(ii) Find the probability that Peter is the 3rd athlete to finish the race in his group. (2 marks)</p>\n<p>(d) Among the 48 athletes, 16 of them proceed to the next stage according to the following rule: The 1st and 2nd athletes to finish the race in each group proceed to the next stage. Among the 6 athletes who are the 3rd athlete to finish the race in each group, the 4 athletes who finish the race in the shortest times proceed to the next stage.</p>\n<p>(i) Given that Peter is the 3rd athlete to finish the race in his group, find the probability that he proceeds to the next stage. (2 marks)</p>\n<p>(ii) Find the probability that Peter proceeds to the next stage. (9 marks)</p>",
+   "text": "10. There are 48 athletes in a running competition. In the first stage, the 48 athletes are randomly divided into 6 groups with 8 athletes in each group. It is given that the time taken by each athlete to finish the race follows a normal distribution with a mean of 12.3 seconds and a standard deviation of 0.5 seconds. Assume that the time taken by each athlete to finish the race is independent of each other.\n(a) Find the probability that a certain athlete finishes the race in more than 12.1 seconds. (2 marks)\n(b) Find the probability that at least 6 athletes finish the race in more than 12.1 seconds in a certain group. (3 marks)\n(c) It is given that Peter finishes the race in 12.1 seconds in a certain group.\n(i) Find the probability that Peter is the 1st athlete to finish the race in his group.\n(ii) Find the probability that Peter is the 3rd athlete to finish the race in his group.\n(d) Among the 48 athletes, 16 of them proceed to the next stage according to the following rule: The 1st and 2nd athletes to finish the race in each group proceed to the next stage. Among the 6 athletes who are the 3rd athlete to finish the race in each group, the 4 athletes who finish the race in the shortest times proceed to the next stage.\n(i) Given that Peter is the 3rd athlete to finish the race in his group, find the probability that he proceeds to the next stage.\n(ii) Find the probability that Peter proceeds to the next stage. (9 marks)",
+   "html": "<p>10. There are 48 athletes in a running competition. In the first stage, the 48 athletes are randomly divided into 6 groups with 8 athletes in each group. It is given that the time taken by each athlete to finish the race follows a normal distribution with a mean of 12.3 seconds and a standard deviation of 0.5 seconds. Assume that the time taken by each athlete to finish the race is independent of each other.</p>\n<p>(a) Find the probability that a certain athlete finishes the race in more than 12.1 seconds. (2 marks)</p>\n<p>(b) Find the probability that at least 6 athletes finish the race in more than 12.1 seconds in a certain group. (3 marks)</p>\n<p>(c) It is given that Peter finishes the race in 12.1 seconds in a certain group.</p>\n<p>(i) Find the probability that Peter is the 1st athlete to finish the race in his group.</p>\n<p>(ii) Find the probability that Peter is the 3rd athlete to finish the race in his group.</p>\n<p>(d) Among the 48 athletes, 16 of them proceed to the next stage according to the following rule: The 1st and 2nd athletes to finish the race in each group proceed to the next stage. Among the 6 athletes who are the 3rd athlete to finish the race in each group, the 4 athletes who finish the race in the shortest times proceed to the next stage.</p>\n<p>(i) Given that Peter is the 3rd athlete to finish the race in his group, find the probability that he proceeds to the next stage.</p>\n<p>(ii) Find the probability that Peter proceeds to the next stage. (9 marks)</p>",
    "file": "M1_2022_P1_EN.md"
   },
   {
@@ -32727,8 +32775,8 @@ window.QB = {
     "正態分佈",
     "泊松分佈"
    ],
-   "text": "9. In a hospital, the probability that a newborn baby boy is of weight above $3.7\\text{ kg}$ is $0.3085$, while the probability that a newborn baby girl is of weight above $3.7\\text{ kg}$ is $0.1587$. Assume that the probability for a newborn baby to be a boy is equal to the probability for the newborn baby to be a girl.\n(a) Find the probability that a newborn baby in the hospital is of weight above $3.7\\text{ kg}$. (1 mark)\n(b) If a newborn baby in the hospital is of weight above $3.7\\text{ kg}$, find the probability that the baby is a boy. (2 marks)\n(c) It is given that the number of newborn babies per day in the hospital follows a Poisson distribution with a mean of $2.1$.\n(i) Find the probability that there are exactly 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital. (3 marks)\n(ii) Given that there are at most 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital, find the probability that there is exactly 1 newborn baby boy on that day in the hospital. (3 marks)\n(iii) Consider the following statement: \"The probability that no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital is lower than $0.2$.\"\nIs the above statement correct? Explain your answer. (9 marks)",
-   "html": "<p>9. In a hospital, the probability that a newborn baby boy is of weight above $3.7\\text{ kg}$ is $0.3085$, while the probability that a newborn baby girl is of weight above $3.7\\text{ kg}$ is $0.1587$. Assume that the probability for a newborn baby to be a boy is equal to the probability for the newborn baby to be a girl.</p>\n<p>(a) Find the probability that a newborn baby in the hospital is of weight above $3.7\\text{ kg}$. (1 mark)</p>\n<p>(b) If a newborn baby in the hospital is of weight above $3.7\\text{ kg}$, find the probability that the baby is a boy. (2 marks)</p>\n<p>(c) It is given that the number of newborn babies per day in the hospital follows a Poisson distribution with a mean of $2.1$.</p>\n<p>(i) Find the probability that there are exactly 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital. (3 marks)</p>\n<p>(ii) Given that there are at most 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital, find the probability that there is exactly 1 newborn baby boy on that day in the hospital. (3 marks)</p>\n<p>(iii) Consider the following statement: \"The probability that no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital is lower than $0.2$.\"</p>\n<p>Is the above statement correct? Explain your answer. (9 marks)</p>",
+   "text": "9. In a hospital, the probability that a newborn baby boy is of weight above $3.7\\text{ kg}$ is $0.3085$, while the probability that a newborn baby girl is of weight above $3.7\\text{ kg}$ is $0.1587$. Assume that the probability for a newborn baby to be a boy is equal to the probability for the newborn baby to be a girl.\n(a) Find the probability that a newborn baby in the hospital is of weight above $3.7\\text{ kg}$. (1 mark)\n(b) If a newborn baby in the hospital is of weight above $3.7\\text{ kg}$, find the probability that the baby is a boy. (2 marks)\n(c) It is given that the number of newborn babies per day in the hospital follows a Poisson distribution with a mean of $2.1$.\n(i) Find the probability that there are exactly 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital.\n(ii) Given that there are at most 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital, find the probability that there is exactly 1 newborn baby boy on that day in the hospital.\n(iii) Consider the following statement: \"The probability that no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital is lower than $0.2$.\"\nIs the above statement correct? Explain your answer. (9 marks)",
+   "html": "<p>9. In a hospital, the probability that a newborn baby boy is of weight above $3.7\\text{ kg}$ is $0.3085$, while the probability that a newborn baby girl is of weight above $3.7\\text{ kg}$ is $0.1587$. Assume that the probability for a newborn baby to be a boy is equal to the probability for the newborn baby to be a girl.</p>\n<p>(a) Find the probability that a newborn baby in the hospital is of weight above $3.7\\text{ kg}$. (1 mark)</p>\n<p>(b) If a newborn baby in the hospital is of weight above $3.7\\text{ kg}$, find the probability that the baby is a boy. (2 marks)</p>\n<p>(c) It is given that the number of newborn babies per day in the hospital follows a Poisson distribution with a mean of $2.1$.</p>\n<p>(i) Find the probability that there are exactly 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital.</p>\n<p>(ii) Given that there are at most 2 newborn babies and no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital, find the probability that there is exactly 1 newborn baby boy on that day in the hospital.</p>\n<p>(iii) Consider the following statement: \"The probability that no newborn babies are of weight $3.7\\text{ kg}$ or below on a certain day in the hospital is lower than $0.2$.\"</p>\n<p>Is the above statement correct? Explain your answer. (9 marks)</p>",
    "file": "M1_2022_P1_EN.md"
   },
   {
@@ -32990,7 +33038,8 @@ window.QB = {
    "text": "In the figure, the 1st pattern consists of 8 dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $(2n+6)$ dots to the $n$th pattern. Find the number of dots in the 7th pattern.\n![Figure Q14 (as printed)](2022P2_figs/Q14.png)\n*[FIGURE Q14: The figure shows three horizontal rows of dots with right-pointing arrows between them. Dots are arranged in staggered rows, with arrows indicating transitions. No labels, numbers, or markings are printed.]*\n\n- A. 52\n- B. 68\n- C. 86\n- D. 106",
    "html": "<p>In the figure, the 1st pattern consists of 8 dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $(2n+6)$ dots to the $n$th pattern. Find the number of dots in the 7th pattern.\n<img alt=\"Figure Q14 (as printed)\" src=\"2022P2_figs/Q14.png\" />\n<em>[FIGURE Q14: The figure shows three horizontal rows of dots with right-pointing arrows between them. Dots are arranged in staggered rows, with arrows indicating transitions. No labels, numbers, or markings are printed.]</em></p>\n<ul>\n<li>A. 52</li>\n<li>B. 68</li>\n<li>C. 86</li>\n<li>D. 106</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Sequence of three symmetric dot patterns (1st → 2nd → 3rd → ...). 1st: 3 columns with heights 3, 2, 3 (8 dots). 2nd: 5 columns with heights 4, 3, 2, 3, 4 (16 dots). 3rd: 7 columns with heights 5, 4, 3, 2, 3, 4, 5 (26 dots). Image also prints options A. 52, B. 68, C. 86, D. 106."
   },
   {
    "subject": "數學",
@@ -33040,7 +33089,8 @@ window.QB = {
    "text": "In the figure, $M$ and $N$ are points lying on $PQ$ and $QR$ respectively such that $PM : MQ = 5 : 6$ and $QN : NR = 3 : 4$. If the area of the quadrilateral $MNRP$ is $59 \\text{ cm}^{2}$, then the area of $\\Delta MNQ$ is\n![Figure Q17 (as printed)](2022P2_figs/Q17.png)\n*[FIGURE Q17: Right-angled triangle PQR with right angle at Q. Points M, N on PQ, QR respectively. Diagonal PR. No dashed lines, no shading, no angles or numbers printed.]*\n\n- A. $17 \\text{ cm}^{2}$\n- B. $18 \\text{ cm}^{2}$\n- C. $19 \\text{ cm}^{2}$\n- D. $20 \\text{ cm}^{2}$",
    "html": "<p>In the figure, $M$ and $N$ are points lying on $PQ$ and $QR$ respectively such that $PM : MQ = 5 : 6$ and $QN : NR = 3 : 4$. If the area of the quadrilateral $MNRP$ is $59 \\text{ cm}^{2}$, then the area of $\\Delta MNQ$ is\n<img alt=\"Figure Q17 (as printed)\" src=\"2022P2_figs/Q17.png\" />\n<em>[FIGURE Q17: Right-angled triangle PQR with right angle at Q. Points M, N on PQ, QR respectively. Diagonal PR. No dashed lines, no shading, no angles or numbers printed.]</em></p>\n<ul>\n<li>A. $17 \\text{ cm}^{2}$</li>\n<li>B. $18 \\text{ cm}^{2}$</li>\n<li>C. $19 \\text{ cm}^{2}$</li>\n<li>D. $20 \\text{ cm}^{2}$</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Triangle PQR with horizontal base QR and apex P at upper-left. Point M lies on side PQ and point N lies on side QR, connected by interior segment MN."
   },
   {
    "subject": "數學",
@@ -33056,7 +33106,8 @@ window.QB = {
    "text": "In the figure, the perimeter of the rectangle $ABCD$ is $170 \\text{ cm}$. It is given that $EBF$ is a straight line and $\\angle AEB = \\angle BFC = 90^{\\circ}$. If $AE = 24 \\text{ cm}$ and $BC = 34 \\text{ cm}$, then $EF =$\n![Figure Q18 (as printed)](2022P2_figs/Q18.png)\n*[FIGURE Q18: A 3D geometric figure with labeled vertices A, B, C, D, E, F. Solid and dashed lines indicate edges. No angles, numbers, or shading are printed. Right-angle marks are absent.]*\n\n- A. $45 \\text{ cm}$\n- B. $51 \\text{ cm}$\n- C. $61 \\text{ cm}$\n- D. $75 \\text{ cm}$",
    "html": "<p>In the figure, the perimeter of the rectangle $ABCD$ is $170 \\text{ cm}$. It is given that $EBF$ is a straight line and $\\angle AEB = \\angle BFC = 90^{\\circ}$. If $AE = 24 \\text{ cm}$ and $BC = 34 \\text{ cm}$, then $EF =$\n<img alt=\"Figure Q18 (as printed)\" src=\"2022P2_figs/Q18.png\" />\n<em>[FIGURE Q18: A 3D geometric figure with labeled vertices A, B, C, D, E, F. Solid and dashed lines indicate edges. No angles, numbers, or shading are printed. Right-angle marks are absent.]</em></p>\n<ul>\n<li>A. $45 \\text{ cm}$</li>\n<li>B. $51 \\text{ cm}$</li>\n<li>C. $61 \\text{ cm}$</li>\n<li>D. $75 \\text{ cm}$</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Tilted rectangle ABCD (D top, C right, B bottom, A left) standing on horizontal base line EF, with vertex B touching EF. Vertical segments AE and CF drop from A and C to E and F on EF."
   },
   {
    "subject": "數學",
@@ -33072,7 +33123,8 @@ window.QB = {
    "text": "In the figure, $ABC$ is an equilateral triangle. Let $D$ and $E$ be points lying on $AC$ and $BC$ respectively such that $AD = CE$. If $\\angle CBD = 38^\\circ$, then $\\angle AEB =$\n![Figure Q19 (as printed)](2022P2_figs/Q19.png)\n*[FIGURE Q19: Equilateral triangle with A at the top, B at the bottom left and C at the bottom right. D lies on AC, E lies on BC; segments BD and AE are drawn; an arc marks the angle at E. No numbers printed.]*\n\n- A. $73^\\circ$.\n- B. $75^\\circ$.\n- C. $78^\\circ$.\n- D. $82^\\circ$.",
    "html": "<p>In the figure, $ABC$ is an equilateral triangle. Let $D$ and $E$ be points lying on $AC$ and $BC$ respectively such that $AD = CE$. If $\\angle CBD = 38^\\circ$, then $\\angle AEB =$\n<img alt=\"Figure Q19 (as printed)\" src=\"2022P2_figs/Q19.png\" />\n<em>[FIGURE Q19: Equilateral triangle with A at the top, B at the bottom left and C at the bottom right. D lies on AC, E lies on BC; segments BD and AE are drawn; an arc marks the angle at E. No numbers printed.]</em></p>\n<ul>\n<li>A. $73^\\circ$.</li>\n<li>B. $75^\\circ$.</li>\n<li>C. $78^\\circ$.</li>\n<li>D. $82^\\circ$.</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Triangle ABC with horizontal base BC and apex A at top. Point D lies on AC and point E lies on BC; segments BD and AE intersect inside △ABC, and ∠AEB is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -33104,7 +33156,8 @@ window.QB = {
    "text": "The figure shows a parallelogram. Which of the following must be true?\n![Figure Q20 (as printed)](2022P2_figs/Q20.png)\n*[FIGURE Q20: A geometric figure with labeled points a, b, c, d. No angles, units, dashed lines, or right-angle marks. No shading. Lines connect labeled points forming a complex shape.]*\nI. $a + b = 180^\\circ$\nII. $b + c = 360^\\circ$\nIII. $c + d = 540^\\circ$\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
    "html": "<p>The figure shows a parallelogram. Which of the following must be true?\n<img alt=\"Figure Q20 (as printed)\" src=\"2022P2_figs/Q20.png\" />\n<em>[FIGURE Q20: A geometric figure with labeled points a, b, c, d. No angles, units, dashed lines, or right-angle marks. No shading. Lines connect labeled points forming a complex shape.]</em>\nI. $a + b = 180^\\circ$\nII. $b + c = 360^\\circ$\nIII. $c + d = 540^\\circ$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Quadrilateral (parallelogram-like) with horizontal top and bottom sides. Marked interior angles: top-left = b, top-right = a. Marked exterior reflex angles: bottom-left = c, bottom-right = d."
   },
   {
    "subject": "數學",
@@ -33120,7 +33173,8 @@ window.QB = {
    "text": "In the figure, $O$ is the centre of the circle $ABC$. If $\\angle ABO = 36^\\circ$ and $\\angle BOC = 164^\\circ$, then $\\angle ACO =$\n![Figure Q21 (as printed)](2022P2_figs/Q21.png)\n*[FIGURE Q21: Circle with centre O; points A, B and C lie on the circumference; segments AB, AC, OB and OC are drawn; an arc marks the angle at C. No numbers printed.]*\n\n- A. $41^\\circ$.\n- B. $46^\\circ$.\n- C. $52^\\circ$.\n- D. $64^\\circ$.",
    "html": "<p>In the figure, $O$ is the centre of the circle $ABC$. If $\\angle ABO = 36^\\circ$ and $\\angle BOC = 164^\\circ$, then $\\angle ACO =$\n<img alt=\"Figure Q21 (as printed)\" src=\"2022P2_figs/Q21.png\" />\n<em>[FIGURE Q21: Circle with centre O; points A, B and C lie on the circumference; segments AB, AC, OB and OC are drawn; an arc marks the angle at C. No numbers printed.]</em></p>\n<ul>\n<li>A. $41^\\circ$.</li>\n<li>B. $46^\\circ$.</li>\n<li>C. $52^\\circ$.</li>\n<li>D. $64^\\circ$.</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Circle with centre O and points A (top), B (lower-right), and C (lower-left) on the circumference. Chords AB, AC and radii OB, OC are drawn; ∠ACO is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -33136,7 +33190,8 @@ window.QB = {
    "text": "In the figure, $ABC$ is a right-angled triangle with $\\angle ABC = 90^\\circ$. Let $D$ and $E$ be points lying on $AC$ and $BC$ respectively such that $ABED$ is a cyclic quadrilateral. If $AB = 660 \\text{ cm}$, $AD = 572 \\text{ cm}$ and $BE = 275 \\text{ cm}$, then $CD =$\n![Figure Q22 (as printed)](2022P2_figs/Q22.png)\n*[FIGURE Q22: Triangle with A at the bottom left, B at the top and C at the bottom right; D lies on AC and E lies on BC; segment ED is drawn. No right-angle mark and no numbers printed.]*\n\n- A. $429 \\text{ cm}$.\n- B. $715 \\text{ cm}$.\n- C. $728 \\text{ cm}$.\n- D. $845 \\text{ cm}$.",
    "html": "<p>In the figure, $ABC$ is a right-angled triangle with $\\angle ABC = 90^\\circ$. Let $D$ and $E$ be points lying on $AC$ and $BC$ respectively such that $ABED$ is a cyclic quadrilateral. If $AB = 660 \\text{ cm}$, $AD = 572 \\text{ cm}$ and $BE = 275 \\text{ cm}$, then $CD =$\n<img alt=\"Figure Q22 (as printed)\" src=\"2022P2_figs/Q22.png\" />\n<em>[FIGURE Q22: Triangle with A at the bottom left, B at the top and C at the bottom right; D lies on AC and E lies on BC; segment ED is drawn. No right-angle mark and no numbers printed.]</em></p>\n<ul>\n<li>A. $429 \\text{ cm}$.</li>\n<li>B. $715 \\text{ cm}$.</li>\n<li>C. $728 \\text{ cm}$.</li>\n<li>D. $845 \\text{ cm}$.</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Triangle ABC with horizontal base AC and apex B (above left). Point D lies on AC and point E lies on BC, connected by vertical segment ED."
   },
   {
    "subject": "數學",
@@ -33169,7 +33224,8 @@ window.QB = {
    "text": "The figure shows the graph of the straight line $mx + ny = 3$. Which of the following are true?\n![Figure Q24 (as printed)](2022P2_figs/Q24.png)\n*[FIGURE Q24: Cartesian coordinate system with x- and y-axes labeled. Grid lines at integer intervals. No dashed lines, right-angle marks, or shading. No capital letters or angles with units printed.]*\nI. $m <0$\nII. $n >3$\nIII. $m + n = 0$\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
    "html": "<p>The figure shows the graph of the straight line $mx + ny = 3$. Which of the following are true?\n<img alt=\"Figure Q24 (as printed)\" src=\"2022P2_figs/Q24.png\" />\n<em>[FIGURE Q24: Cartesian coordinate system with x- and y-axes labeled. Grid lines at integer intervals. No dashed lines, right-angle marks, or shading. No capital letters or angles with units printed.]</em>\nI. $m &lt;0$\nII. $n &gt;3$\nIII. $m + n = 0$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "Straight line mx + ny = 3 in the xy-plane (origin O), sloping upward. Tick mark -1 on the negative x-axis (x-intercept is left of -1); tick mark 1 on the positive y-axis (y-intercept is between 0 and 1). Image also shows clipped text and options on the left."
   },
   {
    "subject": "數學",
@@ -33417,7 +33473,8 @@ window.QB = {
    "text": "In the figure, $ABCD$ is a circle. $PA$ and $QB$ are the tangents to the circle at $A$ and $B$ respectively. If $\\angle ADC = 79^{\\circ}$, $\\angle CBQ = 39^{\\circ}$ and $\\angle DAP = 42^{\\circ}$, then $\\angle BCD =$\n![Figure Q38 (as printed)](2022P2_figs/Q38.png)\n*[FIGURE Q38: Circle diagram with points A, B, C, D, P, Q. Chord CD horizontal. Arcs and lines connect points. No numbers, angles, or units printed. No dashed lines, right-angle marks, or shading.]*\n\n- A. $76^{\\circ}$\n- B. $79^{\\circ}$\n- C. $81^{\\circ}$\n- D. $82^{\\circ}$",
    "html": "<p>In the figure, $ABCD$ is a circle. $PA$ and $QB$ are the tangents to the circle at $A$ and $B$ respectively. If $\\angle ADC = 79^{\\circ}$, $\\angle CBQ = 39^{\\circ}$ and $\\angle DAP = 42^{\\circ}$, then $\\angle BCD =$\n<img alt=\"Figure Q38 (as printed)\" src=\"2022P2_figs/Q38.png\" />\n<em>[FIGURE Q38: Circle diagram with points A, B, C, D, P, Q. Chord CD horizontal. Arcs and lines connect points. No numbers, angles, or units printed. No dashed lines, right-angle marks, or shading.]</em></p>\n<ul>\n<li>A. $76^{\\circ}$</li>\n<li>B. $79^{\\circ}$</li>\n<li>C. $81^{\\circ}$</li>\n<li>D. $82^{\\circ}$</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Circle with horizontal chord CD (C upper-left, D upper-right) and lower points B (bottom-left) and A (bottom-right) forming quadrilateral ABCD. Tangent lines QB and PA extend upward-outward from B and A respectively; ∠BCD is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -33466,7 +33523,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCDEFGH$ is a cube. Let $\\alpha$ be the angle between $\\triangle AFG$ and $\\triangle AFH$ while $\\beta$ be the angle between $\\triangle AFH$ and $\\triangle FGH$. Which of the following is true?\n<img alt=\"Figure Q40 (as printed)\" src=\"2022P2_figs/Q40.png\" />\n<em>[FIGURE Q40: 3D geometric figure with labeled vertices A, B, C, D, E, F, G, H. Solid and dashed lines indicate edges and hidden lines. No angles, numbers, or shading printed. Right-angle marks absent.]</em></p>\n<ul>\n<li>A. $\\alpha &lt;60^\\circ &lt; \\beta$</li>\n<li>B. $\\alpha &lt; \\beta &lt;60^\\circ$</li>\n<li>C. $60^\\circ &lt; \\alpha &lt; \\beta$</li>\n<li>D. $60^\\circ &lt; \\beta &lt; \\alpha$</li>\n</ul>",
    "file": "2022_P2_題目英文卷.md",
    "report": "In Item 40, many candidates were not aware that $\\alpha = 45^{\\circ}$ and $\\beta = 90^{\\circ}$, and hence gave wrong answers",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "Cube ABCDEFGH (top face ADEF, bottom face BCHG; hidden edges FG, GH, GB dashed). Dotted interior segments FH, AH, and AG are drawn connecting H to F, A to H, and A to G."
   },
   {
    "subject": "數學",
@@ -35031,8 +35089,8 @@ window.QB = {
     "正態分佈",
     "置信區間"
    ],
-   "text": "9. In a city, the antibody level of a virus of a citizen follows a normal distribution with a mean of $\\mu$ units and a standard deviation of 20 units.\n(a) A medical inspection is conducted to estimate $\\mu$. A random sample of 30 citizens of the city is selected and their antibody levels are recorded below.\n\nAntibody level ($x$ units) | Number of citizens\n$10 < x \\le 40$ | 4\n$40 < x \\le 70$ | 9\n$70 < x \\le 100$ | 10\n$100 < x \\le 130$ | 7\n\nConstruct a 98.5% confidence interval for $\\mu$. (4 marks)\n(b) Another random sample of 34 citizens of the city is selected. It is found that the mean of the antibody levels for this sample is 79 units. This sample is combined with the sample in (a). The upper limit of a constructed $\\alpha\\%$ confidence interval for $\\mu$ using the combined sample is 82.9. Find $\\alpha$ correct to the nearest integer. (4 marks)\n(c) Suppose $\\mu = 76$. If the antibody level of a citizen is higher than 60 units, the citizen is classified as well protected; otherwise the citizen is insufficiently protected.\n(i) Find the probability that a citizen of the city is well protected. (5 marks)\n(ii) A random sample of 16 citizens of the city is selected and their antibody levels are inspected one by one. Given that at least 3 selected citizens are insufficiently protected, find the probability that exactly 3 among the final 5 citizens are well protected. (5 marks)",
-   "html": "<p>9. In a city, the antibody level of a virus of a citizen follows a normal distribution with a mean of $\\mu$ units and a standard deviation of 20 units.</p>\n<p>(a) A medical inspection is conducted to estimate $\\mu$. A random sample of 30 citizens of the city is selected and their antibody levels are recorded below.</p>\n<table class=\"m1-table\"><thead><tr><th>Antibody level ($x$ units)</th><th>Number of citizens</th></tr></thead><tbody><tr><td>$10 < x \\le 40$</td><td>4</td></tr><tr><td>$40 < x \\le 70$</td><td>9</td></tr><tr><td>$70 < x \\le 100$</td><td>10</td></tr><tr><td>$100 < x \\le 130$</td><td>7</td></tr></tbody></table>\n<p>Construct a 98.5% confidence interval for $\\mu$. (4 marks)</p>\n<p>(b) Another random sample of 34 citizens of the city is selected. It is found that the mean of the antibody levels for this sample is 79 units. This sample is combined with the sample in (a). The upper limit of a constructed $\\alpha\\%$ confidence interval for $\\mu$ using the combined sample is 82.9. Find $\\alpha$ correct to the nearest integer. (4 marks)</p>\n<p>(c) Suppose $\\mu = 76$. If the antibody level of a citizen is higher than 60 units, the citizen is classified as well protected; otherwise the citizen is insufficiently protected.</p>\n<p>(i) Find the probability that a citizen of the city is well protected. (5 marks)</p>\n<p>(ii) A random sample of 16 citizens of the city is selected and their antibody levels are inspected one by one. Given that at least 3 selected citizens are insufficiently protected, find the probability that exactly 3 among the final 5 citizens are well protected. (5 marks)</p>",
+   "text": "9. In a city, the antibody level of a virus of a citizen follows a normal distribution with a mean of $\\mu$ units and a standard deviation of 20 units.\n(a) A medical inspection is conducted to estimate $\\mu$. A random sample of 30 citizens of the city is selected and their antibody levels are recorded below.\n\nAntibody level ($x$ units) | Number of citizens\n$10 < x \\le 40$ | 4\n$40 < x \\le 70$ | 9\n$70 < x \\le 100$ | 10\n$100 < x \\le 130$ | 7\n\nConstruct a 98.5% confidence interval for $\\mu$. (4 marks)\n(b) Another random sample of 34 citizens of the city is selected. It is found that the mean of the antibody levels for this sample is 79 units. This sample is combined with the sample in (a). The upper limit of a constructed $\\alpha\\%$ confidence interval for $\\mu$ using the combined sample is 82.9. Find $\\alpha$ correct to the nearest integer. (4 marks)\n(c) Suppose $\\mu = 76$. If the antibody level of a citizen is higher than 60 units, the citizen is classified as well protected; otherwise the citizen is insufficiently protected.\n(i) Find the probability that a citizen of the city is well protected.\n(ii) A random sample of 16 citizens of the city is selected and their antibody levels are inspected one by one. Given that at least 3 selected citizens are insufficiently protected, find the probability that exactly 3 among the final 5 citizens are well protected. (5 marks)",
+   "html": "<p>9. In a city, the antibody level of a virus of a citizen follows a normal distribution with a mean of $\\mu$ units and a standard deviation of 20 units.</p>\n<p>(a) A medical inspection is conducted to estimate $\\mu$. A random sample of 30 citizens of the city is selected and their antibody levels are recorded below.</p>\n<table class=\"m1-table\"><thead><tr><th>Antibody level ($x$ units)</th><th>Number of citizens</th></tr></thead><tbody><tr><td>$10 < x \\le 40$</td><td>4</td></tr><tr><td>$40 < x \\le 70$</td><td>9</td></tr><tr><td>$70 < x \\le 100$</td><td>10</td></tr><tr><td>$100 < x \\le 130$</td><td>7</td></tr></tbody></table>\n<p>Construct a 98.5% confidence interval for $\\mu$. (4 marks)</p>\n<p>(b) Another random sample of 34 citizens of the city is selected. It is found that the mean of the antibody levels for this sample is 79 units. This sample is combined with the sample in (a). The upper limit of a constructed $\\alpha\\%$ confidence interval for $\\mu$ using the combined sample is 82.9. Find $\\alpha$ correct to the nearest integer. (4 marks)</p>\n<p>(c) Suppose $\\mu = 76$. If the antibody level of a citizen is higher than 60 units, the citizen is classified as well protected; otherwise the citizen is insufficiently protected.</p>\n<p>(i) Find the probability that a citizen of the city is well protected.</p>\n<p>(ii) A random sample of 16 citizens of the city is selected and their antibody levels are inspected one by one. Given that at least 3 selected citizens are insufficiently protected, find the probability that exactly 3 among the final 5 citizens are well protected. (5 marks)</p>",
    "file": "M1_2023_P1_EN.md"
   },
   {
@@ -35473,7 +35531,8 @@ window.QB = {
    "file": "2023_P2_題目中文卷.md",
    "answer": "D",
    "report": "在第 16 题中，很多考生未有考慮 $\\Delta OBD$ 的面積，其中 $O$ 為圓 $ABCD$ 的圓心，因此錯誤地選 B 為答案。",
-   "answer_pct": 27
+   "answer_pct": 27,
+   "fig_desc": "沿水平直徑 AGCF（左至右：A、E、G、C、F）及垂直弦 DGB（與 AF 交於 G）組成的複合圓圖。最大圓以 AF 為直徑（過 A、D、F、B），中間弧過 D、E、B，右弧過 D、C、B。左側由外弧 DAB 與內弧 DEB 圍成的月牙形區域塗有陰影。"
   },
   {
    "subject": "數學",
@@ -35493,7 +35552,8 @@ window.QB = {
    "file": "2023_P2_題目英文卷.md",
    "answer": "D",
    "report": "In Item 16, many candidates did not consider the area of $\\Delta OBD$, where $O$ is the centre of the circle $ABCD$, and hence wrongly gave Option B as the answer",
-   "answer_pct": 27
+   "answer_pct": 27,
+   "fig_desc": "Compound circle diagram along horizontal diameter AGCF (left to right: A, E, G, C, F) and vertical chord DGB perpendicular to AF at G. Largest circle has diameter AF (passing through A, D, F, B); medium arc passes through D, E, B (closing on the left); right arc passes through D, C, B. The crescent-shaped region on the left between the outer semicircle DAB and the inner arc DEB is shaded."
   },
   {
    "subject": "數學",
@@ -35511,7 +35571,8 @@ window.QB = {
    "html": "<p>圖中，$PQRS$ 為一平行四邊形。設 $X$ 為 $PQ$ 上的一點。將 $PR$ 與 $SX$ 的交點記為 $Y$ 。若 $\\triangle PXY$ 的面積及四邊形 $QRYX$ 的面積分別為 $32\\text{ cm}^2$ 及 $58\\text{ cm}^2$ ，則 $\\triangle RSY$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2023P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $40\\text{ cm}^2$</li>\n<li>B. $50\\text{ cm}^2$</li>\n<li>C. $58\\text{ cm}^2$</li>\n<li>D. $72\\text{ cm}^2$</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 44
+   "answer_pct": 44,
+   "fig_desc": "平行四邊形 PQRS（S 左上、R 右上、P 左下、Q 右下）。點 X 位於底邊 PQ 上（靠近 Q），對角線 PR 與線段 SX 相交於內部點 Y。"
   },
   {
    "subject": "數學",
@@ -35528,7 +35589,8 @@ window.QB = {
    "html": "<p>In the figure, $PQRS$ is a parallelogram. Let $X$ be a point lying on $PQ$. Denote the point of intersection of $PR$ and $SX$ by $Y$. If the area of $\\triangle PXY$ and the area of the quadrilateral $QRYX$ are $32\\text{ cm}^2$ and $58\\text{ cm}^2$ respectively, then the area of $\\triangle RSY$ is\n<img alt=\"Figure Q17 (as printed)\" src=\"2023P2_figs/Q17.png\" />\n<em>[FIGURE Q17: A parallelogram PQRS with diagonals PR and QS intersecting at Y. Points X and Y lie on diagonals. No angles, units, right-angle marks, or shading printed. Dashed lines not present.]</em></p>\n<ul>\n<li>A. $40\\text{ cm}^2$</li>\n<li>B. $50\\text{ cm}^2$</li>\n<li>C. $58\\text{ cm}^2$</li>\n<li>D. $72\\text{ cm}^2$</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 44
+   "answer_pct": 44,
+   "fig_desc": "Parallelogram PQRS (S top-left, R top-right, P bottom-left, Q bottom-right). Point X lies on bottom edge PQ near Q. Diagonal PR and segment SX intersect inside the parallelogram at point Y."
   },
   {
    "subject": "數學",
@@ -35545,7 +35607,8 @@ window.QB = {
    "html": "<p>根據圖中所示，下列何者必為正確？\nI. $a+b=90^\\circ$\nII. $c+d=180^\\circ$\nIII. $a+b+c=d$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2023P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、 II 及 III</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "五邊形狀圖形，左右兩條垂直平行邊（附向上箭頭）上方與兩條向外延伸的斜邊相交，兩斜邊於頂部形成直角（標有直角符號）。標示角：左側外角 = b、右側外角 = a、左下內角 = c、右中內凹角 = d。"
   },
   {
    "subject": "數學",
@@ -35562,7 +35625,8 @@ window.QB = {
    "html": "<p>According to the figure, which of the following must be true\n<img alt=\"Figure Q18 (as printed)\" src=\"2023P2_figs/Q18.png\" />\n<em>[FIGURE Q18: Figure shows a vertical line with labeled segments: top 'a', middle 'a', bottom 'c'. Left side has 'b' and angle 'b'. Right side has 'a' and angle 'a'. Dashed lines connect points. No shading. Right-angle marks at top and bottom.]</em>\nI. $a+b=90^\\circ$\nII. $c+d=180^\\circ$\nIII. $a+b+c=d$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "Pentagon-like figure with two vertical parallel sides (marked with upward arrows) meeting two slanted roof edges at top that form a right angle (90° mark at apex) and extend outward past the vertical sides. Marked angles: exterior angle on left = b, exterior angle on right = a, bottom-left interior = c, middle-right interior reflex = d."
   },
   {
    "subject": "數學",
@@ -35648,7 +35712,8 @@ window.QB = {
    "html": "<p>圖中所示為正方形 $ABCD$ 、正五邊形 $ADEFG$ 及正六邊形 $AGHIJK$。求 $\\angle ABK$。</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2023P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $69^\\circ$</li>\n<li>B. $72^\\circ$</li>\n<li>C. $74^\\circ$</li>\n<li>D. $75^\\circ$</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 52
+   "answer_pct": 52,
+   "fig_desc": "共頂點 A 的三個正多邊形（2023P2_zh_figs/Q20.png）：左上為正方形 ABCD、左下為正五邊形 ADEFG（共邊 AD）、右側為正六邊形 AGHIJK（共邊 AG），並連接線段 BK 構成 △ABK，於 ∠ABK 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -35665,7 +35730,8 @@ window.QB = {
    "html": "<p>The figure shows the square $ABCD$, the regular pentagon $ADEFG$ and the regular hexagon $AGHIJK$. Find $\\angle ABK$.\n<img alt=\"Figure Q20 (as printed)\" src=\"2023P2_figs/Q20.png\" />\n<em>[FIGURE Q20: A geometric figure with labeled points A–J. Lines connect these points, forming multiple intersecting segments. No angles, units, dashed lines, or right-angle marks are printed. No shading is present.]</em></p>\n<ul>\n<li>A. $69^\\circ$</li>\n<li>B. $72^\\circ$</li>\n<li>C. $74^\\circ$</li>\n<li>D. $75^\\circ$</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 52
+   "answer_pct": 52,
+   "fig_desc": "Square ABCD, regular pentagon ADEFG, and regular hexagon AGHIJK sharing vertex A (note: docs/2023P2_figs/Q20.png on disk is wrongly populated with Q22's cyclic quadrilateral RSTU diagram; accurate geometry verified from 2023P2_zh_figs/Q20.png): square ABCD upper-left, pentagon ADEFG lower-left sharing AD, hexagon AGHIJK right sharing AG and AK, with segment BK closing △ABK and an unmarked angle arc at ∠ABK."
   },
   {
    "subject": "數學",
@@ -35683,7 +35749,8 @@ window.QB = {
    "html": "<p>圖中，$PQRS$ 為一長方形。設 $T$ 為 $QR$ 上的一點使得 $\\angle PTS = 90^\\circ$。$PQ$ 的延線與 $ST$ 的延線相交於點 $U$。延長 $PT$ 至點 $V$ 使得 $RT = RV$。下列何者必為正確？</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2023P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $RV \\parallel ST$</li>\n<li>B. $\\angle PTQ = \\angle RTS$</li>\n<li>C. $\\triangle PST \\sim \\triangle UTQ$</li>\n<li>D. $\\triangle PQT \\cong \\triangle TRS$</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 34
+   "answer_pct": 34,
+   "fig_desc": "長方形 PQRS（2023P2_zh_figs/Q21.png）：S 左上、R 右上、P 左下、Q 右下。點 T 位於垂直邊 QR 上；將 ST 延長交 PQ 延線於 U；將 PT 延長至 V，並連接 RV。"
   },
   {
    "subject": "數學",
@@ -35700,7 +35767,8 @@ window.QB = {
    "html": "<p>In the figure, $PQRS$ is a rectangle. Let $T$ be a point lying on $QR$ such that $\\angle PTS = 90^\\circ$. $PQ$ produced and $ST$ produced meet at the point $U$. $PT$ is produced to the point $V$ such that $RT = RV$. Which of the following must be true?\n<img alt=\"Figure Q21 (as printed)\" src=\"2023P2_figs/Q21.png\" />\n<em>[FIGURE Q21: Square PQRS with diagonals PR and QS intersecting at T. Points U and V lie on extensions of sides. Dashed lines connect S to V and P to U. No angles or numbers printed. No shading or right-angle marks shown.]</em></p>\n<ul>\n<li>A. $RV \\parallel ST$</li>\n<li>B. $\\angle PTQ = \\angle RTS$</li>\n<li>C. $\\triangle PST \\sim \\triangle UTQ$</li>\n<li>D. $\\triangle PQT \\cong \\triangle TRS$</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 34
+   "answer_pct": 34,
+   "fig_desc": "Rectangle PQRS (note: docs/2023P2_figs/Q21.png on disk is wrongly populated with Q23's trapezium ABCD diagram; accurate geometry verified from 2023P2_zh_figs/Q21.png): S top-left, R top-right, P bottom-left, Q bottom-right. Point T lies on vertical side QR; ST is extended past T to meet PQ extended at U; PT is extended past T to V, with segment RV drawn."
   },
   {
    "subject": "數學",
@@ -35718,7 +35786,8 @@ window.QB = {
    "html": "<p>圖中所示為圓內接四邊形 $RSTU$ ，其中 $ST=TU$ 。 $RS$ 的延線與 $UT$ 的延線相交於點 $V$ 而 $RU$ 的延線與 $ST$ 的延線相交於點 $W$ 。若 $\\angle RWS=32^\\circ$ 及 $\\angle RVU=48^\\circ$ ，則 $\\angle RSU=$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2023P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $65^\\circ$</li>\n<li>B. $73^\\circ$</li>\n<li>C. $80^\\circ$</li>\n<li>D. $82^\\circ$</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 42
+   "answer_pct": 42,
+   "fig_desc": "由四條直線構成的圖形（2023P2_zh_figs/Q22.png，右端 V 略被裁切）：水平底線 RSV（R 左、S 右、V 最右），頂點 W 在上，直線 RUW 過 U，直線 STW 過 T，直線 UTV 過 T，並連接 US，∠RSU 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -35736,7 +35805,8 @@ window.QB = {
    "html": "<p>The figure shows the cyclic quadrilateral $RSTU$, where $ST= TU$. $RS$ produced and $UT$ produced meet at the point $V$ while $RU$ produced and $ST$ produced meet at the point $W$. If $\\angle RWS=32^\\circ$ and $\\angle RVU=48^\\circ$, then $\\angle RSU=$\n<img alt=\"Figure Q22 (as printed)\" src=\"2023P2_figs/Q22.png\" />\n<em>[FIGURE Q22: A geometric figure with points R, S, T, U, V, W. Lines RS, ST, TV, VW, WR, RU, SV, TW, UV, VW, and diagonal lines. No numbers, angles, dashed lines, or shading. Right-angle marks at S and T.]</em></p>\n<ul>\n<li>A. $65^\\circ$.</li>\n<li>B. $73^\\circ$.</li>\n<li>C. $80^\\circ$.</li>\n<li>D. $82^\\circ$.</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 42
+   "answer_pct": 42,
+   "fig_desc": "Cyclic quadrilateral RSTU (circle not drawn) inside △RWV: horizontal base RSV (R left, S right, V far right), vertex W at top; lines RW (passing through U) and WS (passing through T) meet at W, while lines UV (passing through T) and RV (passing through S) meet at V. Segment US is drawn with an unmarked angle arc at ∠RSU."
   },
   {
    "subject": "數學",
@@ -35754,7 +35824,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一梯形且 $AD//BC$ 。設 $E$ 為 $AD$ 的中點。已知 $\\angle ABE=\\angle BCE=90^\\circ$ 。求 $\\frac{CE}{DE}$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2023P2_zh_figs/Q23.png\" /></p>\n<ul>\n<li>A. $\\frac{1}{2}$</li>\n<li>B. $1$</li>\n<li>C. $\\tan\\alpha$</li>\n<li>D. $\\sin\\alpha\\cos\\alpha$</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 38
+   "answer_pct": 38,
+   "fig_desc": "梯形 ABCD，較長的水平頂邊 AD（D 左、A 右）及較短的水平底邊 BC（C 左、B 右）。點 E 位於 AD 上 C 正上方（垂直線段 EC），並連接 EB，標示 ∠DAB = α。"
   },
   {
    "subject": "數學",
@@ -35771,7 +35842,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a trapezium with $AD//BC$. Let $E$ be the mid-point of $AD$. It is given that $\\angle ABE=\\angle BCE=90^\\circ$. Find $\\dfrac{CE}{DE}$.\n<img alt=\"Figure Q23 (as printed)\" src=\"2023P2_figs/Q23.png\" />\n<em>[FIGURE Q23: Right-angled figure with labeled points A, B, C, D, E. Angle at A marked as α. Dashed lines connect D to E and E to B. Right-angle marks at C and E. No shading.]</em></p>\n<ul>\n<li>A. $\\dfrac{1}{2}$</li>\n<li>B. 1</li>\n<li>C. $\\tan\\alpha$</li>\n<li>D. $\\sin\\alpha\\cos\\alpha$</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 38
+   "answer_pct": 38,
+   "fig_desc": "Trapezium ABCD with longer horizontal top side AD (D left, A right) and shorter horizontal bottom side BC (C left, B right). Point E lies on AD directly above C (vertical segment EC); segment EB is also drawn. Angle ∠DAB is marked α."
   },
   {
    "subject": "數學",
@@ -35962,7 +36034,8 @@ window.QB = {
    "html": "<p>下面的框線圖顯示在某年一些工程師的培訓時數的分佈。求該分佈的上四分位數。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2023P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 20</li>\n<li>B. 40</li>\n<li>C. 60</li>\n<li>D. 70</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 75
+   "answer_pct": 75,
+   "fig_desc": "水平箱形圖，橫軸為「訓練時數」（每 10 單位一條垂直點線，由 0 至 90）。最小值 = 10，下四分位數 = 20，中位數 = 30，上四分位數 = 60，最大值 = 80。"
   },
   {
    "subject": "數學",
@@ -35980,7 +36053,8 @@ window.QB = {
    "html": "<p>The box-and-whisker diagram below shows the distribution of the numbers of training hours of some engineers in a year. Find the upper quartile of the distribution.\n<img alt=\"Figure Q29 (as printed)\" src=\"2023P2_figs/Q29.png\" />\n<em>[FIGURE Q29: Box-and-whisker plot with dashed vertical lines at 0–90. X-axis labeled “Number of traini”. No capital letters, angles, right-angle marks, or shading.]</em></p>\n<ul>\n<li>A. 20</li>\n<li>B. 40</li>\n<li>C. 60</li>\n<li>D. 70</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 75
+   "answer_pct": 75,
+   "fig_desc": "Horizontal box-and-whisker diagram with axis \"Number of training hours\" (vertical dotted grid lines every 10 units from 0 to 90). Left whisker end = 10, lower quartile = 20, median = 30, upper quartile = 60, right whisker end = 80."
   },
   {
    "subject": "數學",
@@ -36316,7 +36390,8 @@ window.QB = {
    "html": "<p>圖中，$P$、$Q$ 及 $R$ 均為圓上的點。$ST$、$TU$ 及 $SU$ 分別為該圓在 $P$、$Q$ 及 $R$ 的切線。$RQ$ 的延線與 $ST$ 的延線相交於點 $V$。若 $\\angle PSR = 34^\\circ$ 及 $\\angle QPT = 46^\\circ$，則 $\\angle PVQ =$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2023P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $17^\\circ$</li>\n<li>B. $22^\\circ$</li>\n<li>C. $27^\\circ$</li>\n<li>D. $28^\\circ$</li>\n</ul>",
    "file": "2023_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 50
+   "answer_pct": 50,
+   "fig_desc": "與 △SUV 三邊相關的圓：水平底線 SPTV（S 左、P 為切點、T、V 最右），斜邊 SRU（R 為切點），直線 UQT（Q 為切點），弦 PQ 及延長線 RQV 相交於 V。∠PVQ 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -36334,7 +36409,8 @@ window.QB = {
    "html": "<p>In the figure, $P$, $Q$ and $R$ are points lying on a circle. $ST$, $TU$ and $SU$ are the tangents to the circle at $P$, $Q$ and $R$ respectively. $RQ$ produced and $ST$ produced meet at the point $V$. If $\\angle PSR = 34^\\circ$ and $\\angle QPT = 46^\\circ$, then $\\angle PVQ =$\n<img alt=\"Figure Q38 (as printed)\" src=\"2023P2_figs/Q38.png\" />\n<em>[FIGURE Q38: Circle with center O, points S, P, T, V on circumference and on horizontal line. Points U, R, V on curved lines. No angles, no dashed lines, no right-angle marks, no shading. All labels are capital letters.]</em></p>\n<ul>\n<li>A. $17^\\circ$</li>\n<li>B. $22^\\circ$</li>\n<li>C. $27^\\circ$</li>\n<li>D. $28^\\circ$</li>\n</ul>",
    "file": "2023_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 50
+   "answer_pct": 50,
+   "fig_desc": "Circle inscribed inside / tangent to three lines forming △SUV (horizontal base SPTV with S left, P tangent point, T, V far right; side SRU tangent at R; straight line RQV passing through Q on circle; chord/segment UQT tangent at Q). Chord PQ is drawn inside the circle. Angle ∠TVQ (at V) is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -38089,8 +38165,8 @@ window.QB = {
     "梯形法",
     "積分法"
    ],
-   "text": "11. The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that $$P = a(-t^2+10t+8)e^{bt},$$ where $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3,-0.1)$ and the intercept on the horizontal axis is 2.5. (a) Express $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ as a linear function of $t$. (1 mark) (b) Find the exact values of $a$ and $b$. (3 marks) (c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks) (d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that $$Q = \\frac{16(2t+5)e^{0.4t}}{4te^{0.4t}+3},$$ where $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. (i) Find $\\displaystyle\\int Q\\,dt$. (2 marks) (ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)",
-   "html": "<p>11. The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that</p>\n<p>$$P = a(-t^2+10t+8)e^{bt},$$</p>\n<p>where $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3,-0.1)$ and the intercept on the horizontal axis is 2.5.</p>\n<p>(a) Express $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ as a linear function of $t$. (1 mark)</p>\n<p>(b) Find the exact values of $a$ and $b$. (3 marks)</p>\n<p>(c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks)</p>\n<p>(d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that</p>\n<p>$$Q = \\frac{16(2t+5)e^{0.4t}}{4te^{0.4t}+3},$$</p>\n<p>where $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day.</p>\n<p>(i) Find $\\displaystyle\\int Q\\,dt$. (2 marks)</p>\n<p>(ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)</p>",
+   "text": "11. The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that $$P = a(-t^2+10t+8)e^{bt},$$ where $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3,-0.1)$ and the intercept on the horizontal axis is 2.5. (a) Express $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ as a linear function of $t$. (1 mark) (b) Find the exact values of $a$ and $b$. (3 marks) (c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks) (d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that $$Q = \\frac{16(2t+5)e^{0.4t}}{4te^{0.4t}+3},$$ where $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. (i) Find $\\displaystyle\\int Q\\,dt$. (ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)",
+   "html": "<p>11. The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that</p>\n<p>$$P = a(-t^2+10t+8)e^{bt},$$</p>\n<p>where $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3,-0.1)$ and the intercept on the horizontal axis is 2.5.</p>\n<p>(a) Express $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ as a linear function of $t$. (1 mark)</p>\n<p>(b) Find the exact values of $a$ and $b$. (3 marks)</p>\n<p>(c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks)</p>\n<p>(d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that</p>\n<p>$$Q = \\frac{16(2t+5)e^{0.4t}}{4te^{0.4t}+3},$$</p>\n<p>where $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day.</p>\n<p>(i) Find $\\displaystyle\\int Q\\,dt$.</p>\n<p>(ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)</p>",
    "file": "M1_2024_P1_EN.md"
   },
   {
@@ -38231,8 +38307,8 @@ window.QB = {
     "正態分佈",
     "期望與方差"
    ],
-   "text": "9. The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that $30.85\\%$ of the pumpkins in the market each weighs more than $5.7$ kg while $78.88\\%$ of the pumpkins each weighs between $(\\mu-1.5)$ kg and $(\\mu+1.5)$ kg. (a) Find $\\mu$ and $\\sigma$. (3 marks) (b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed $5.4$ kg. (2 marks) (c) The following table shows the grades and the prices of the pumpkins in the market. | Weight of a pumpkin ($W$ kg) | $W \\le 3.6$ | $3.6 < W \\le 5.7$ | $W > 5.7$ | |---|---|---|---| | Grade | C | B | A | | Price (\\$) | 50 | 80 | 100 | Suppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley. (i) Find the expected price of the pumpkins in the trolley. (3 marks) (ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)",
-   "html": "<p>9. The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that $30.85\\%$ of the pumpkins in the market each weighs more than $5.7$ kg while $78.88\\%$ of the pumpkins each weighs between $(\\mu-1.5)$ kg and $(\\mu+1.5)$ kg.</p>\n<p>(a) Find $\\mu$ and $\\sigma$. (3 marks)</p>\n<p>(b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed $5.4$ kg. (2 marks)</p>\n<p>(c) The following table shows the grades and the prices of the pumpkins in the market.</p>\n<table class=\"m1-table\"><thead><tr><th>Weight of a pumpkin ($W$ kg)</th><th>$W \\le 3.6$</th><th>$3.6 < W \\le 5.7$</th><th>$W > 5.7$</th></tr></thead><tbody><tr><td>Grade</td><td>C</td><td>B</td><td>A</td></tr><tr><td>Price (\\$)</td><td>50</td><td>80</td><td>100</td></tr></tbody></table>\n<p>Suppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley.</p>\n<p>(i) Find the expected price of the pumpkins in the trolley. (3 marks)</p>\n<p>(ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)</p>",
+   "text": "9. The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that $30.85\\%$ of the pumpkins in the market each weighs more than $5.7$ kg while $78.88\\%$ of the pumpkins each weighs between $(\\mu-1.5)$ kg and $(\\mu+1.5)$ kg. (a) Find $\\mu$ and $\\sigma$. (3 marks) (b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed $5.4$ kg. (2 marks) (c) The following table shows the grades and the prices of the pumpkins in the market. | Weight of a pumpkin ($W$ kg) | $W \\le 3.6$ | $3.6 < W \\le 5.7$ | $W > 5.7$ | |---|---|---|---| | Grade | C | B | A | | Price (\\$) | 50 | 80 | 100 | Suppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley. (i) Find the expected price of the pumpkins in the trolley. (ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)",
+   "html": "<p>9. The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that $30.85\\%$ of the pumpkins in the market each weighs more than $5.7$ kg while $78.88\\%$ of the pumpkins each weighs between $(\\mu-1.5)$ kg and $(\\mu+1.5)$ kg.</p>\n<p>(a) Find $\\mu$ and $\\sigma$. (3 marks)</p>\n<p>(b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed $5.4$ kg. (2 marks)</p>\n<p>(c) The following table shows the grades and the prices of the pumpkins in the market.</p>\n<table class=\"m1-table\"><thead><tr><th>Weight of a pumpkin ($W$ kg)</th><th>$W \\le 3.6$</th><th>$3.6 < W \\le 5.7$</th><th>$W > 5.7$</th></tr></thead><tbody><tr><td>Grade</td><td>C</td><td>B</td><td>A</td></tr><tr><td>Price (\\$)</td><td>50</td><td>80</td><td>100</td></tr></tbody></table>\n<p>Suppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley.</p>\n<p>(i) Find the expected price of the pumpkins in the trolley.</p>\n<p>(ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)</p>",
    "file": "M1_2024_P1_EN.md"
   },
   {
@@ -38666,7 +38742,8 @@ window.QB = {
    "text": "圖中，$ABCD$ 為一正方形。設 $M$ 為 $BC$ 的中點。$E$ 為 $AD$ 上的一點使得 $AE:ED=3:1$ 。$F$ 為 $BC$ 的延線上的一點使得 $EF//AM$ 。$CD$ 與 $EF$ 相交於點 $G$ 而 $AM$ 與 $BG$ 相交於點 $H$ 。若 $\\Delta BMH$ 的面積為 $4\\,\\text{cm}^2$ ，則梯形 $AEGH$ 的面積為\n\n\n![Figure Q17 (as printed)](2024P2_zh_figs/Q17.png)\n\n- A. $12\\,\\text{cm}^2$\n- B. $33\\,\\text{cm}^2$\n- C. $39\\,\\text{cm}^2$\n- D. $45\\,\\text{cm}^2$",
    "html": "<p>圖中，$ABCD$ 為一正方形。設 $M$ 為 $BC$ 的中點。$E$ 為 $AD$ 上的一點使得 $AE:ED=3:1$ 。$F$ 為 $BC$ 的延線上的一點使得 $EF//AM$ 。$CD$ 與 $EF$ 相交於點 $G$ 而 $AM$ 與 $BG$ 相交於點 $H$ 。若 $\\Delta BMH$ 的面積為 $4\\,\\text{cm}^2$ ，則梯形 $AEGH$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2024P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12\\,\\text{cm}^2$</li>\n<li>B. $33\\,\\text{cm}^2$</li>\n<li>C. $39\\,\\text{cm}^2$</li>\n<li>D. $45\\,\\text{cm}^2$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "正方形 ABCD（A 左上、D 右上、B 左下、C 右下）。E 位於 AD、G 位於 CD、M 位於 BC，BC 過 C 延長至 F 使 E–G–F 共線。線段 AM 與 BG 相交於內部點 H。"
   },
   {
    "subject": "數學",
@@ -38683,7 +38760,8 @@ window.QB = {
    "text": "In the figure, $ABCD$ is a square. Let $M$ be the mid-point of $BC$. $E$ is a point lying on $AD$ such that $AE:ED=3:1$. $F$ is a point lying on $BC$ produced such that $EF \\parallel AM$. $CD$ and $EF$ intersect at the point $G$ while $AM$ and $BG$ intersect at the point $H$. If the area of $\\triangle BMH$ is $4 \\text{ cm}^2$, then the area of the trapezium $AEGH$ is\n\n\n![Figure Q17 (as printed)](2024P2_figs/Q17.png)\n\n- A. $12 \\text{ cm}^2$.\n- B. $33 \\text{ cm}^2$.\n- C. $39 \\text{ cm}^2$.\n- D. $45 \\text{ cm}^2$.",
    "html": "<p>In the figure, $ABCD$ is a square. Let $M$ be the mid-point of $BC$. $E$ is a point lying on $AD$ such that $AE:ED=3:1$. $F$ is a point lying on $BC$ produced such that $EF \\parallel AM$. $CD$ and $EF$ intersect at the point $G$ while $AM$ and $BG$ intersect at the point $H$. If the area of $\\triangle BMH$ is $4 \\text{ cm}^2$, then the area of the trapezium $AEGH$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2024P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12 \\text{ cm}^2$.</li>\n<li>B. $33 \\text{ cm}^2$.</li>\n<li>C. $39 \\text{ cm}^2$.</li>\n<li>D. $45 \\text{ cm}^2$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). Point E lies on AD, G on CD, M on BC; BC is extended past C to F so E–G–F are collinear. Segment AM intersects diagonal-like segment BG at point H."
   },
   {
    "subject": "數學",
@@ -38701,7 +38779,8 @@ window.QB = {
    "text": "圖中，$ABC$ 為一直線。已知 $AD=37\\,\\text{cm}$ ，$BC=5\\,\\text{cm}$ ，$BD=12\\,\\text{cm}$ ，$CD=13\\,\\text{cm}$ 及 $CE=9\\,\\text{cm}$ 。若 $\\angle ACE=90^\\circ$ ，求四邊形 $ADCE$ 的周界。\n\n\n![Figure Q18 (as printed)](2024P2_zh_figs/Q18.png)\n\n- A. $76\\,\\text{cm}$\n- B. $90\\,\\text{cm}$\n- C. $100\\,\\text{cm}$\n- D. $180\\,\\text{cm}$",
    "html": "<p>圖中，$ABC$ 為一直線。已知 $AD=37\\,\\text{cm}$ ，$BC=5\\,\\text{cm}$ ，$BD=12\\,\\text{cm}$ ，$CD=13\\,\\text{cm}$ 及 $CE=9\\,\\text{cm}$ 。若 $\\angle ACE=90^\\circ$ ，求四邊形 $ADCE$ 的周界。</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2024P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $76\\,\\text{cm}$</li>\n<li>B. $90\\,\\text{cm}$</li>\n<li>C. $100\\,\\text{cm}$</li>\n<li>D. $180\\,\\text{cm}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "共用水平線 CBA（C 最左、B 靠近 C、A 最右）的兩個三角形：點 D 位於 B 正上方（垂直線段 DB），構成 △CDA 及 △BDA；點 E 位於 C 正下方（垂直線段 CE），構成 △CEA。"
   },
   {
    "subject": "數學",
@@ -38719,7 +38798,8 @@ window.QB = {
    "text": "In the figure, $ABC$ is a straight line. It is given that $AD=37 \\text{ cm}$, $BC=5 \\text{ cm}$, $BD=12 \\text{ cm}$, $CD=13 \\text{ cm}$ and $CE=9 \\text{ cm}$. If $\\angle ACE=90^\\circ$, find the perimeter of the quadrilateral $ADCE$.\n\n\n![Figure Q18 (as printed)](2024P2_figs/Q18.png)\n\n- A. $76 \\text{ cm}$\n- B. $90 \\text{ cm}$\n- C. $100 \\text{ cm}$\n- D. $180 \\text{ cm}$",
    "html": "<p>In the figure, $ABC$ is a straight line. It is given that $AD=37 \\text{ cm}$, $BC=5 \\text{ cm}$, $BD=12 \\text{ cm}$, $CD=13 \\text{ cm}$ and $CE=9 \\text{ cm}$. If $\\angle ACE=90^\\circ$, find the perimeter of the quadrilateral $ADCE$.</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2024P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $76 \\text{ cm}$</li>\n<li>B. $90 \\text{ cm}$</li>\n<li>C. $100 \\text{ cm}$</li>\n<li>D. $180 \\text{ cm}$</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Two triangles sharing horizontal line CBA (C far left, B near C, A far right). Point D lies above B (vertical segment DB) forming △CDA and △BDA; point E lies directly below C (vertical segment CE) forming △CEA."
   },
   {
    "subject": "數學",
@@ -38736,7 +38816,8 @@ window.QB = {
    "text": "根據圖中所示，下列何者必為正確？\n\n\n![Figure Q19 (as printed)](2024P2_zh_figs/Q19.png)\n\n- A. $p+q-r=90^\\circ$\n- B. $p-r+s=180^\\circ$\n- C. $p+q-r+s=270^\\circ$\n- D. $p+q+r-s=540^\\circ$",
    "html": "<p>根據圖中所示，下列何者必為正確？</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2024P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. $p+q-r=90^\\circ$</li>\n<li>B. $p-r+s=180^\\circ$</li>\n<li>C. $p+q-r+s=270^\\circ$</li>\n<li>D. $p+q+r-s=540^\\circ$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "兩條向右的平行射線（附箭頭）之間的折線。由上至下標示四個角：頂端外優角 p、向左凸出的內角 q、向右凸出的外優角 r 及底端鈍內角 s。"
   },
   {
    "subject": "數學",
@@ -38753,7 +38834,8 @@ window.QB = {
    "text": "According to the figure, which of the following must be true?\n\n\n![Figure Q19 (as printed)](2024P2_figs/Q19.png)\n\n- A. $p+q-r=90^\\circ$\n- B. $p-r+s=180^\\circ$\n- C. $p+q-r+s=270^\\circ$\n- D. $p+q+r-s=540^\\circ$",
    "html": "<p>According to the figure, which of the following must be true?</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2024P2_figs/Q19.png\" /></p>\n<ul>\n<li>A. $p+q-r=90^\\circ$</li>\n<li>B. $p-r+s=180^\\circ$</li>\n<li>C. $p+q-r+s=270^\\circ$</li>\n<li>D. $p+q+r-s=540^\\circ$</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Zigzag transversal between two parallel rays pointing right (arrow marks on top and bottom rays). Marked angles from top to bottom: exterior reflex angle p at top vertex, interior angle q pointing left, exterior reflex angle r pointing right, obtuse interior angle s at bottom vertex. Image also shows clipped text and options on the left."
   },
   {
    "subject": "數學",
@@ -38837,7 +38919,8 @@ window.QB = {
    "text": "圖中，$ABCD$ 為一菱形。將 $AC$ 與 $BD$ 的交點記為 $E$。設 $F$ 為一點使得 $BH//EF$ 且 $CFHG$ 為一長方形，其中 $G$ 及 $H$ 分別為 $AC$ 的延線及 $BC$ 的延線上的點。將 $CD$ 與 $EF$ 的交點記為 $I$。下列何者必為正確？\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\Delta ADE \\cong \\Delta HCF$\n\n\n![Figure Q21 (as printed)](2024P2_zh_figs/Q21.png)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
    "html": "<p>圖中，$ABCD$ 為一菱形。將 $AC$ 與 $BD$ 的交點記為 $E$。設 $F$ 為一點使得 $BH//EF$ 且 $CFHG$ 為一長方形，其中 $G$ 及 $H$ 分別為 $AC$ 的延線及 $BC$ 的延線上的點。將 $CD$ 與 $EF$ 的交點記為 $I$。下列何者必為正確？\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\Delta ADE \\cong \\Delta HCF$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2024P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "平行四邊形 ABCD（D 左上、C 右上、A 左下、B 右下），對角線 AC 與 BD 相交於 E。右側以頂點 C 外接四邊形 CFHG（F 左上、H 右上、G 右下），繪有對角線 CH；線段 EF 與邊 DC 相交於點 I。"
   },
   {
    "subject": "數學",
@@ -38856,7 +38939,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a rhombus. Denote the point of intersection of $AC$ and $BD$ by $E$. Let $F$ be a point such that $BH \\parallel EF$ and $CFHG$ is a rectangle, where $G$ and $H$ are points lying on $AC$ produced and $BC$ produced respectively. Denote the point of intersection of $CD$ and $EF$ by $I$. Which of the following must be true?\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\triangle ADE \\equiv \\triangle HCF$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2024P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "B",
-   "report": "In Item 21, many candidates were not aware that $\\angle ABE$ and $\\angle GCH$ are complementary angles. Many candidates wrongly thought that $\\angle ABE = \\angle GCH$, and hence wrongly gave Option D as the answer"
+   "report": "In Item 21, many candidates were not aware that $\\angle ABE$ and $\\angle GCH$ are complementary angles. Many candidates wrongly thought that $\\angle ABE = \\angle GCH$, and hence wrongly gave Option D as the answer",
+   "fig_desc": "Parallelogram ABCD (D top-left, C top-right, A bottom-left, B bottom-right) with diagonals AC and BD intersecting at E. Attached at C is rectangle/parallelogram CFHG (F top-left, H top-right, G bottom-right) with diagonal CH drawn; line EF crosses side DC at point I."
   },
   {
    "subject": "數學",
@@ -38873,7 +38957,8 @@ window.QB = {
    "text": "圖中，$ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE = 46^\\circ$ 及 $\\angle DBE = 16^\\circ$，則 $\\angle APD =$\n\n\n![Figure Q22 (as printed)](2024P2_zh_figs/Q22.png)\n\n- A. $104^\\circ$\n- B. $108^\\circ$\n- C. $120^\\circ$\n- D. $135^\\circ$",
    "html": "<p>圖中，$ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE = 46^\\circ$ 及 $\\angle DBE = 16^\\circ$，則 $\\angle APD =$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2024P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $104^\\circ$</li>\n<li>B. $108^\\circ$</li>\n<li>C. $120^\\circ$</li>\n<li>D. $135^\\circ$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "圓周上有 A（右上）、B（右中）、C（左下）、D（左下偏上）及 E（左中）五點。繪有弦 AB、AC、EB 及 DB，AC 與 DB 相交於點 P，∠DPA 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -38890,7 +38975,8 @@ window.QB = {
    "text": "In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE=46^\\circ$ and $\\angle DBE=16^\\circ$, then $\\angle APD=$\n\n\n![Figure Q22 (as printed)](2024P2_figs/Q22.png)\n\n- A. $104^\\circ$.\n- B. $108^\\circ$.\n- C. $120^\\circ$.\n- D. $135^\\circ$.",
    "html": "<p>In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE=46^\\circ$ and $\\angle DBE=16^\\circ$, then $\\angle APD=$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2024P2_figs/Q22.png\" /></p>\n<ul>\n<li>A. $104^\\circ$.</li>\n<li>B. $108^\\circ$.</li>\n<li>C. $120^\\circ$.</li>\n<li>D. $135^\\circ$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Circle with points A (top-right), B (middle-right), C (bottom-left), D (lower-left), and E (middle-left). Chords AB, AC, EB, and DB are drawn; AC and DB intersect at point P, with an unmarked angle arc at ∠DPA."
   },
   {
    "subject": "數學",
@@ -38906,7 +38992,8 @@ window.QB = {
    "text": "圖中，$ABC$ 為一直線。$\\frac{BC}{AD} =$\n\n\n![Figure Q23 (as printed)](2024P2_zh_figs/Q23.png)\n\n- A. $\\frac{\\sin \\theta}{\\tan \\phi}$\n- B. $\\frac{\\tan \\phi}{\\sin \\theta}$\n- C. $\\frac{\\cos \\theta}{\\tan \\phi}$\n- D. $\\frac{\\tan \\phi}{\\cos \\theta}$",
    "html": "<p>圖中，$ABC$ 為一直線。$\\frac{BC}{AD} =$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2024P2_zh_figs/Q23.png\" /></p>\n<ul>\n<li>A. $\\frac{\\sin \\theta}{\\tan \\phi}$</li>\n<li>B. $\\frac{\\tan \\phi}{\\sin \\theta}$</li>\n<li>C. $\\frac{\\cos \\theta}{\\tan \\phi}$</li>\n<li>D. $\\frac{\\tan \\phi}{\\cos \\theta}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "直角三角形 ACD（底邊 ABC 水平，C 處標直角，頂點 D 在右上）。點 B 位於 AC 上並連接 DB。標示角：∠DAC = θ、∠DBC = φ。"
   },
   {
    "subject": "數學",
@@ -38922,7 +39009,8 @@ window.QB = {
    "text": "In the figure, $ABC$ is a straight line. $\\dfrac{BC}{AD}=$\n\n\n![Figure Q23 (as printed)](2024P2_figs/Q23.png)\n\n- A. $\\dfrac{\\sin\\theta}{\\tan\\phi}$.\n- B. $\\dfrac{\\tan\\phi}{\\sin\\theta}$.\n- C. $\\dfrac{\\cos\\theta}{\\tan\\phi}$.\n- D. $\\dfrac{\\tan\\phi}{\\cos\\theta}$.",
    "html": "<p>In the figure, $ABC$ is a straight line. $\\dfrac{BC}{AD}=$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2024P2_figs/Q23.png\" /></p>\n<ul>\n<li>A. $\\dfrac{\\sin\\theta}{\\tan\\phi}$.</li>\n<li>B. $\\dfrac{\\tan\\phi}{\\sin\\theta}$.</li>\n<li>C. $\\dfrac{\\cos\\theta}{\\tan\\phi}$.</li>\n<li>D. $\\dfrac{\\tan\\phi}{\\cos\\theta}$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "Right-angled triangle ACD (horizontal base ABC, right-angle mark at C, vertex D at top-right). Point B lies on AC between A and C; segment DB is drawn. Marked angles: ∠DAC = θ, ∠DBC = φ. Image also prints the stem snippet and options A–D on the left."
   },
   {
    "subject": "數學",
@@ -39105,9 +39193,10 @@ window.QB = {
     "四分位數"
    ],
    "text": "下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。\n\n![image](2024P2_figs/Q29.png)\n\n\n![Figure Q29 (as printed)](2024P2_zh_figs/Q29.png)\n\n- A. 248\n- B. 275\n- C. 336\n- D. 360",
-   "html": "<p>下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。</p>\n<p><img alt=\"image\" src=\"2024P2_figs/Q29.png\" /></p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2024P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 248</li>\n<li>B. 275</li>\n<li>C. 336</li>\n<li>D. 360</li>\n</ul>",
+   "html": "<p>下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。</p>\n<p><img alt=\"image\" src=\"2024P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. 248</li>\n<li>B. 275</li>\n<li>C. 336</li>\n<li>D. 360</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "水平箱形圖（由 2024P2_figs/Q29.png 顯示，橫軸為代幣數目）：最小值 = 136，下四分位數 = 163，中位數 = 224，上四分位數 = m，最大值 = 472。（註：額外引用的 2024P2_zh_figs/Q29.png 屬誤裁圖，僅顯示選項 B. 2/3、C. 7/15。）"
   },
   {
    "subject": "數學",
@@ -39125,7 +39214,8 @@ window.QB = {
    "text": "The box-and-whisker diagram below shows the distribution of the numbers of tokens got by a group of children in a game. If the range of the distribution is the triple of its inter-quartile range, find $m$.\n\n\n![Figure Q29 (as printed)](2024P2_figs/Q29.png)\n\n- A. 248\n- B. 275\n- C. 336\n- D. 360",
    "html": "<p>The box-and-whisker diagram below shows the distribution of the numbers of tokens got by a group of children in a game. If the range of the distribution is the triple of its inter-quartile range, find $m$.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2024P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. 248</li>\n<li>B. 275</li>\n<li>C. 336</li>\n<li>D. 360</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Horizontal box-and-whisker diagram with axis \"Number of tokens\". Left whisker end = 136, lower quartile = 163, median = 224, upper quartile = m, right whisker end = 472."
   },
   {
    "subject": "數學",
@@ -39312,7 +39402,8 @@ window.QB = {
    "text": "圖中的圖像顯示 $y^3$ 與 $\\sqrt{x}$ 之間的線性關係。若 $x=36$，則 $y=$\n\n\n![Figure Q34 (as printed)](2024P2_zh_figs/Q34.png)\n\n- A. $-64$\n- B. $-16$\n- C. $-8$\n- D. $-4$",
    "html": "<p>圖中的圖像顯示 $y^3$ 與 $\\sqrt{x}$ 之間的線性關係。若 $x=36$，則 $y=$</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2024P2_zh_figs/Q34.png\" /></p>\n<ul>\n<li>A. $-64$</li>\n<li>B. $-16$</li>\n<li>C. $-8$</li>\n<li>D. $-4$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "以 √x 為橫軸、y³ 為縱軸（原點 O）的線性圖像。直線向下傾斜，y³ 截距為 32，√x 截距為 2。"
   },
   {
    "subject": "數學",
@@ -39329,7 +39420,8 @@ window.QB = {
    "text": "The graph in the figure shows the linear relation between $y^3$ and $\\sqrt{x}$. If $x=36$, then $y=$\n\n\n![Figure Q34 (as printed)](2024P2_figs/Q34.png)\n\n- A. $-64$.\n- B. $-16$.\n- C. $-8$.\n- D. $-4$.",
    "html": "<p>The graph in the figure shows the linear relation between $y^3$ and $\\sqrt{x}$. If $x=36$, then $y=$</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2024P2_figs/Q34.png\" /></p>\n<ul>\n<li>A. $-64$.</li>\n<li>B. $-16$.</li>\n<li>C. $-8$.</li>\n<li>D. $-4$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Linear graph with vertical axis y³ and horizontal axis √x (origin O). Straight line slopes downward crossing the y³-axis at 32 and the √x-axis at 2."
   },
   {
    "subject": "數學",
@@ -39448,7 +39540,8 @@ window.QB = {
    "text": "圖中，$T A$ 為圓 $A B C D E$ 在點 $A$ 的切線。$B C$ 的延線與 $E D$ 的延線相交於點 $P$ 。若 $\\angle A C B=43^{\\circ}$ ，$\\angle D A T=55^{\\circ}$ 及 $\\angle C P D=29^{\\circ}$ ，則 $\\angle C B E=$\n\n\n![Figure Q38 (as printed)](2024P2_zh_figs/Q38.png)\n\n- A. $64^{\\circ}$\n- B. $69^{\\circ}$\n- C. $72^{\\circ}$\n- D. $78^{\\circ}$",
    "html": "<p>圖中，$T A$ 為圓 $A B C D E$ 在點 $A$ 的切線。$B C$ 的延線與 $E D$ 的延線相交於點 $P$ 。若 $\\angle A C B=43^{\\circ}$ ，$\\angle D A T=55^{\\circ}$ 及 $\\angle C P D=29^{\\circ}$ ，則 $\\angle C B E=$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2024P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $64^{\\circ}$</li>\n<li>B. $69^{\\circ}$</li>\n<li>C. $72^{\\circ}$</li>\n<li>D. $78^{\\circ}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "圓周上有 A（右）、B（右下）、C（左下）、D（左上）及 E（頂）五點。將弦 ED 及 BC 向左延長相交於圓外一點 P；繪有弦 AC、AD 及 EB；切線 AT 由 A 向左上方伸出。∠CBE 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -39465,7 +39558,8 @@ window.QB = {
    "text": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB=43^\\circ$, $\\angle DAT=55^\\circ$ and $\\angle CPD=29^\\circ$, then $\\angle CBE=$\n\n\n![Figure Q38 (as printed)](2024P2_figs/Q38.png)\n\n- A. $64^\\circ$.\n- B. $69^\\circ$.\n- C. $72^\\circ$.\n- D. $78^\\circ$.",
    "html": "<p>In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB=43^\\circ$, $\\angle DAT=55^\\circ$ and $\\angle CPD=29^\\circ$, then $\\angle CBE=$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2024P2_figs/Q38.png\" /></p>\n<ul>\n<li>A. $64^\\circ$.</li>\n<li>B. $69^\\circ$.</li>\n<li>C. $72^\\circ$.</li>\n<li>D. $78^\\circ$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Circle with points A (right), B (bottom-right), C (bottom-left), D (upper-left), and E (top). Chords ED and BC are extended left to meet at external point P. Chords AC, AD, and EB are drawn; tangent AT extends up-left from A. Angle ∠CBE is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -39548,7 +39642,8 @@ window.QB = {
    "text": "圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。已知 $\\angle PQR = 90^\\circ$，$\\angle QPS = 30^\\circ$ 及 $\\angle QRS = 45^\\circ$，則 $\\cos \\angle PRS =$\n\n\n![Figure Q40 (as printed)](2024P2_zh_figs/Q40.png)\n\n- A. $\\frac{1}{2}$\n- B. $\\frac{3}{4}$\n- C. $\\frac{\\sqrt{2}}{4}$\n- D. $\\frac{\\sqrt{3}}{6}$",
    "html": "<p>圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。已知 $\\angle PQR = 90^\\circ$，$\\angle QPS = 30^\\circ$ 及 $\\angle QRS = 45^\\circ$，則 $\\cos \\angle PRS =$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2024P2_zh_figs/Q40.png\" /></p>\n<ul>\n<li>A. $\\frac{1}{2}$</li>\n<li>B. $\\frac{3}{4}$</li>\n<li>C. $\\frac{\\sqrt{2}}{4}$</li>\n<li>D. $\\frac{\\sqrt{3}}{6}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "四面體 PQRS，頂點 S 位於三角形底面 PQR 上方（R 左下、P 右下、Q 後方內部）。外邊 SR、SP、RP 為實線；後方隱藏棱 SQ、RQ、PQ 為點線。"
   },
   {
    "subject": "數學",
@@ -39565,7 +39660,8 @@ window.QB = {
    "text": "In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on the horizontal ground. It is given that $Q$ is vertically below $S$. If $\\angle PQR=90^\\circ$, $\\angle QPS=30^\\circ$ and $\\angle QRS=45^\\circ$, then $\\cos\\angle PRS=$\n\n\n![Figure Q40 (as printed)](2024P2_figs/Q40.png)\n\n- A. $\\dfrac{1}{2}$.\n- B. $\\dfrac{3}{4}$.\n- C. $\\dfrac{\\sqrt{2}}{4}$.\n- D. $\\dfrac{\\sqrt{3}}{6}$.",
    "html": "<p>In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on the horizontal ground. It is given that $Q$ is vertically below $S$. If $\\angle PQR=90^\\circ$, $\\angle QPS=30^\\circ$ and $\\angle QRS=45^\\circ$, then $\\cos\\angle PRS=$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2024P2_figs/Q40.png\" /></p>\n<ul>\n<li>A. $\\dfrac{1}{2}$.</li>\n<li>B. $\\dfrac{3}{4}$.</li>\n<li>C. $\\dfrac{\\sqrt{2}}{4}$.</li>\n<li>D. $\\dfrac{\\sqrt{3}}{6}$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Tetrahedron PQRS with apex S above triangular base PQR (R bottom-left, P bottom-right, Q rear inside). Solid outer edges are SR, SP, RP; hidden interior edges SQ, RQ, PQ are dotted."
   },
   {
    "subject": "數學",
@@ -41522,7 +41618,8 @@ window.QB = {
    "html": "<p>圖中，直線 $L$ 的方程為 $px+qy=7$。下列何者正確？\nI. $p&gt;7$\nII. $q&gt;7$\nIII. $q&gt;p$</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2025P2_zh_figs/Q14.png\" /></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "直角坐標系（原點 O）中的向下傾斜直線 L。正 y 軸標有刻度 1（y 截距大於 1）；正 x 軸標有刻度 1（x 截距介乎 0 與 1 之間）。"
   },
   {
    "subject": "數學",
@@ -41540,7 +41637,8 @@ window.QB = {
    "html": "<p>In the figure, the equation of the straight line $ L $ is $ px+qy=7 $. Which of the following is/are true?\nI. $ p&gt;7 $\nII. $ q&gt;7 $\nIII. $ q&gt;p $</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2025P2_figs/Q14.png\" /></p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "Straight line L in the xy-plane (origin O), sloping downward. Tick mark 1 on the positive y-axis (L's y-intercept is greater than 1); tick mark 1 on the positive x-axis (L's x-intercept is between 0 and 1)."
   },
   {
    "subject": "數學",
@@ -41631,7 +41729,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一平行四邊形。設 $E$ 、$F$ 及 $G$ 分別為 $AB$ 、$AD$ 及 $CD$ 上的點使得 $BE=3AE$ 、$2DF=3AF$ 及 $DG=2CG$ 。已知 $BC$ 的延線與 $EG$ 的延線相交於點 $H$ 。若 $\\triangle CGH$ 的面積為 $16\\ \\text{cm}^2$ ，則四邊形 $DFEG$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2025P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $46\\ \\text{cm}^2$</li>\n<li>B. $49\\ \\text{cm}^2$</li>\n<li>C. $105\\ \\text{cm}^2$</li>\n<li>D. $115\\ \\text{cm}^2$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "平行四邊形 ABCD（D 左上、C 右上、A 左下、B 右下）。點 E 在 AB 上、F 在 AD 上（連接 EF）、G 在 CD 上；將 EG 向右上延長，與過 C 延長的 BC 相交於點 H。"
   },
   {
    "subject": "數學",
@@ -41650,7 +41749,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a parallelogram. Let $E$, $F$ and $G$ be points lying on $AB$, $AD$ and $CD$ respectively such that $BE = 3AE$, $2DF = 3AF$ and $DG = 2CG$. It is given that $BC$ produced and $EG$ produced meet at the point $H$. If the area of $\\triangle CGH$ is $16$ cm$^2$, then the area of the quadrilateral $DFEG$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2025P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $46$ cm$^2$</li>\n<li>B. $49$ cm$^2$</li>\n<li>C. $105$ cm$^2$</li>\n<li>D. $115$ cm$^2$</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "Parallelogram ABCD (D top-left, C top-right, A bottom-left, B bottom-right). Point E lies on AB, F on AD (segment EF drawn), G on CD. Line EG is extended up-right to meet BC extended past C at point H."
   },
   {
    "subject": "數學",
@@ -41668,7 +41768,8 @@ window.QB = {
    "html": "<p>圖中所示為三角形 $WXY$ 。設 $Z$ 為 $WY$ 上的一點使得 $WY:XY=XY:YZ$ 。若 $WX=65\\text{ cm}$ 、$WZ=25\\text{ cm}$ 及 $XZ=60\\text{ cm}$ ，則 $XY=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2025P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $131\\text{ cm}$</li>\n<li>B. $144\\text{ cm}$</li>\n<li>C. $156\\text{ cm}$</li>\n<li>D. $169\\text{ cm}$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 44
+   "answer_pct": 44,
+   "fig_desc": "三角形 WXY，底邊 WY 水平（W 左、Y 右），頂點 X 在上方。點 Z 位於 WY 上，連接垂直線段 XZ。"
   },
   {
    "subject": "數學",
@@ -41686,7 +41787,8 @@ window.QB = {
    "html": "<p>The figure shows the triangle $ WXY $. Let $ Z $ be a point lying on $ WY $ such that $ WY : XY = XY : YZ $. If $ WX = 65 \\, \\text{cm} $, $ WZ = 25 \\, \\text{cm} $ and $ XZ = 60 \\, \\text{cm} $, then $ XY = $</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2025P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $ 131 \\, \\text{cm} $.</li>\n<li>B. $ 144 \\, \\text{cm} $.</li>\n<li>C. $ 156 \\, \\text{cm} $.</li>\n<li>D. $ 169 \\, \\text{cm} $.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 44
+   "answer_pct": 44,
+   "fig_desc": "Triangle WXY with horizontal base WY (W left, Y right) and apex X above. Point Z lies on WY between W and Y, connected to X by vertical segment XZ."
   },
   {
    "subject": "數學",
@@ -41705,7 +41807,8 @@ window.QB = {
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 19 题中，很多考生未有察覺 $\\angle ABG = \\angle BFG$ 或 $\\angle BFG = \\angle DEF$，因此錯誤地選 A 或 B 為答案。",
    "answer": "D",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "正方形 ABCD（C 左上、D 右上、B 左下、A 右下），對角線 AC 過 C 向左上延長至 F 及 G。上方連有四邊形 CDEF（F 左上、E 右上），並繪有線段 BF、DF 及 BG。"
   },
   {
    "subject": "數學",
@@ -41724,7 +41827,8 @@ window.QB = {
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 19, many candidates were not aware that $\\angle ABG = \\angle BFG$ or $\\angle BFG = \\angle DEF$, and hence wrongly gave Option A or Option B as the answer",
    "answer": "D",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "Square ABCD (C top-left, D top-right, B bottom-left, A bottom-right) with diagonal AC extended up-left past C to F and further to G. Parallelogram/rhombus CDEF attached above-left (F top-left, E top-right); segments BF, DF, and BG are drawn."
   },
   {
    "subject": "數學",
@@ -41778,7 +41882,8 @@ window.QB = {
    "html": "<p>已知 $PQRS$ 為一梯形且 $PQ//SR$ 。若 $PS=41\\text{ cm}$ 、$RS=53\\text{ cm}$ 、$\\angle PSR=120^\\circ$ 及 $\\angle QRS=150^\\circ$ ，則 $PQ=$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2025P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $82\\text{ cm}$</li>\n<li>B. $100\\text{ cm}$</li>\n<li>C. $106\\text{ cm}$</li>\n<li>D. $135\\text{ cm}$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 39
+   "answer_pct": 39,
+   "fig_desc": "【裁切異常】2025P2_zh_figs/Q20.png 僅顯示上一題圖形右下角頂點 B 及本題部分文字（「已知 PQRS 為一梯形且 PQ//SR。若 PS=41 cm、RS=53 cm……及 ∠QRS=150°，則 PQ = A. 82 cm」），未有包含完整梯形 PQRS 圖形。"
   },
   {
    "subject": "數學",
@@ -41815,7 +41920,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一長方形。已知 $AE=20\\text{ cm}$ 及 $\\angle AED=90^\\circ$。若 $\\triangle ADE$ 的面積為 $150\\text{ cm}^2$，則由 $E$ 至 $CD$ 的垂直距離為</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2025P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $8\\text{ cm}$。</li>\n<li>B. $9\\text{ cm}$。</li>\n<li>C. $12\\text{ cm}$。</li>\n<li>D. $15\\text{ cm}$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 58
+   "answer_pct": 58,
+   "fig_desc": "正方形/矩形 ABCD（B 左上、C 右上、A 左下、D 右下），內部點 E 分別連接底邊兩頂點 A 及 D（AE、DE）。"
   },
   {
    "subject": "數學",
@@ -41834,7 +41940,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a rectangle. It is given that $AE = 20 \\text{ cm}$ and $\\angle AED = 90^\\circ$. If the area of $\\triangle ADE$ is $150 \\text{ cm}^2$, then the perpendicular distance from $E$ to $CD$ is</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2025P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. $8 \\text{ cm}$.</li>\n<li>B. $9 \\text{ cm}$.</li>\n<li>C. $12 \\text{ cm}$.</li>\n<li>D. $15 \\text{ cm}$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 58
+   "answer_pct": 58,
+   "fig_desc": "Square/rectangle ABCD (B top-left, C top-right, A bottom-left, D bottom-right). Interior point E is connected to bottom vertices A and D by segments AE and DE."
   },
   {
    "subject": "數學",
@@ -41853,7 +41960,8 @@ window.QB = {
    "html": "<p>圖中，$RSTUV$ 為一圓。已知 $RT//VU$ 及 $RT$ 為 $\\angle SRU$ 的角平分線。若 $\\angle RTS=\\angle URV=33^\\circ$，則 $\\angle RUT=$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2025P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $36^\\circ$。</li>\n<li>B. $49^\\circ$。</li>\n<li>C. $65^\\circ$。</li>\n<li>D. $71^\\circ$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 41
+   "answer_pct": 41,
+   "fig_desc": "圓周上有 R（右）、S（右下）、T（左下）、U（左）及 V（左上）五點。繪有弦 UV、VR、RS、ST、TU、UR 及 RT，∠TUR 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -41872,7 +41980,8 @@ window.QB = {
    "html": "<p>In the figure, $RSTUV$ is a circle. It is given that $RT \\parallel VU$ and $RT$ is the angle bisector of $\\angle SRU$. If $\\angle RTS = \\angle URV = 33^\\circ$, then $\\angle RUT =$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2025P2_figs/Q22.png\" /></p>\n<ul>\n<li>A. $36^\\circ$.</li>\n<li>B. $49^\\circ$.</li>\n<li>C. $65^\\circ$.</li>\n<li>D. $71^\\circ$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 41
+   "answer_pct": 41,
+   "fig_desc": "Circle with five points R (right), S (lower-right), T (bottom-left), U (left), and V (top-left) on the circumference. Chords UV, VR, RS, ST, TU, UR, and RT are drawn; ∠TUR is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -41891,7 +42000,8 @@ window.QB = {
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 23 题中，很多考生誤以為 AC = CD，因此錯誤地選 B 為答案。",
    "answer": "C",
-   "answer_pct": 23
+   "answer_pct": 23,
+   "fig_desc": "平行四邊形 ABCD（A 上中、B 右上、D 左下、C 下中），繪有垂直對角線 AC。"
   },
   {
    "subject": "數學",
@@ -41910,7 +42020,8 @@ window.QB = {
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 23, many candidates wrongly thought that $AC = CD$, and hence wrongly gave Option B as the answer",
    "answer": "C",
-   "answer_pct": 23
+   "answer_pct": 23,
+   "fig_desc": "Parallelogram ABCD (A top-middle, B top-right, D bottom-left, C bottom-middle) with vertical diagonal AC drawn."
   },
   {
    "subject": "數學",
@@ -42115,7 +42226,8 @@ window.QB = {
    "html": "<p>下面的棒形圖顯示一些教師在某月內的閱書數目的分佈。求該分佈的四分位數間距。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2025P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 1</li>\n<li>B. 2</li>\n<li>C. 3</li>\n<li>D. 4</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 73
+   "answer_pct": 73,
+   "fig_desc": "直棒形圖（縱軸「教師人數」刻度 0、2、4、6、8；【裁切異常】底部橫軸數值被截去僅見頂部）。五條斜線填充直棒由左至右高度依次為：4、8、6、2、2。"
   },
   {
    "subject": "數學",
@@ -42480,7 +42592,8 @@ window.QB = {
    "html": "<p>圖中，$ AC $ 為圓 $ ABCD $ 的一直徑。將 $ AC $ 與 $ BD $ 的交點記為 $ E $。已知 $ TD $ 為該圓在 $ D $ 的切線。若 $ \\angle BEC = 96^\\circ $ 及 $ \\angle CDT = 41^\\circ $，則 $ \\angle CDE = $</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2025P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $ 47^\\circ $</li>\n<li>B. $ 48^\\circ $</li>\n<li>C. $ 52^\\circ $</li>\n<li>D. $ 55^\\circ $</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 44
+   "answer_pct": 44,
+   "fig_desc": "圓周上有 A（左上）、B（左下）、C（右下）及 D（右上）四點。弦 AC 與弦 BD 在圓內相交於點 E，並繪有弦 CD。切線 DT 由 D 向右下伸出，∠BDC 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -42498,7 +42611,8 @@ window.QB = {
    "html": "<p>In the figure, $ AC $ is a diameter of the circle $ ABCD $. Denote the point of intersection of $ AC $ and $ BD $ by $ E $. It is given that $ TD $ is the tangent to the circle at $ D $. If $ \\angle BEC = 96^\\circ $ and $ \\angle CDT = 41^\\circ $, then $ \\angle CDE = $</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2025P2_figs/Q38.png\" /></p>\n<ul>\n<li>A. $ 47^\\circ $</li>\n<li>B. $ 48^\\circ $</li>\n<li>C. $ 52^\\circ $</li>\n<li>D. $ 55^\\circ $</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 44
+   "answer_pct": 44,
+   "fig_desc": "Circle with four points A (upper-left), B (bottom-left), C (lower-right), and D (upper-right) on the circumference. Chords AC and BD intersect inside the circle at point E, and chord CD is drawn. Tangent DT extends down-right from D; ∠BDC is marked with an angle arc."
   },
   {
    "subject": "數學",

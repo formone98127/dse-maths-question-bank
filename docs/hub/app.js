@@ -405,12 +405,12 @@ const SUBJECT_EN = { "數學": "Maths", "經濟": "Econ", "化學": "Chem",
 /* 全卷解題影片對應表：key = `${r.id}|${r.year}|${r.paper}`（影片涵蓋中英，中英文卷卡片共用） */
 const PAPER_VIDEOS = {
   "math|2012|卷一": {
-    id: "WhnJGLglfwY",
-    url: "https://youtu.be/WhnJGLglfwY",
-    embed: "https://www.youtube-nocookie.com/embed/WhnJGLglfwY",
-    title: "2012 DSE Maths Core Paper 1 數學必修部分 卷一全卷 Q1–Q19 解題方法分析｜Dr.hkdse",
-    label: "全卷解題影片 13:27",
-    note: "原創同構題拆解（甲部 Q1–Q14＋乙部 Q15–Q19 慢速及解題思路提示）· 本頻道獨立教學，與考評局無關。",
+    id: "j1CipNV2wpc",
+    url: "https://youtu.be/j1CipNV2wpc",
+    embed: "https://www.youtube-nocookie.com/embed/j1CipNV2wpc",
+    title: "2012 DSE Maths Core Paper 1 數學必修部分 卷一 全卷 Q1–Q19 真題解題方法分析｜Dr.hkdse",
+    label: "全卷解題影片 26:52",
+    note: "真題解題（抽象數學條件＋原創推導；全片數學符號以 LaTeX 排版）· 本頻道獨立教學，與考評局無關。",
   },
   "m1|2012|M1": {
     id: "ESHAlYKBzyY",

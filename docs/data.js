@@ -63498,7 +63498,7 @@ window.QB = {
     "矩陣"
    ],
    "text": "設 $M$ 為矩陣 $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中 $k \\neq 0$ 。 (a) 求 $M^{-1}$ 。 (b) 若 $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求 $k$ 的值。 (5分)",
-   "html": "<p>設  $M$  為矩陣  $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中  $k \\neq 0$  。</p>\n<p>(a) 求  $M^{-1}$  。</p>\n<p>(b) 若  $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求  $k$  的值。</p>\n<p>(5分)</p>\n<p>0</p>",
+   "html": "<p>設  $M$  為矩陣  $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中  $k \\neq 0$  。</p>\n<p>(a) 求  $M^{-1}$  。</p>\n<p>(b) 若  $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求  $k$  的值。</p>\n<p>(5分)</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "((a)) 良好。約有半數考生能正確地求得逆矩陣。部分考生在求M的逆矩陣時，運用了餘因子矩陣，而不是伴隨矩陣。部分考生遺漏了所有負號，而使用了 [1 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 1 √x²+4x²+3=√(x+2)²-1。\n令人滿意。部分考生利用了一些與(a)部分無謂的方法。 一些普遍的錯誤包括： - 些略了矩陣乘法的非交換性質，然後得出： [1 1 1 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 1 √x²+4x²+3=√(x+2)²-1。"
   },
@@ -64118,7 +64118,7 @@ window.QB = {
     "積分法"
    ],
    "text": "(a) 利用代換積分法,求 $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$ 。 (b) 考慮曲線 $\\Gamma : y = 4x^{2} - 4x$ ,其中 $1 \\leq x \\leq 4$ 。設 $R$ 為 $\\Gamma$、直線 $y = 48$ 與兩軸圍成的區域。求 $R$ 繞 $y$ 軸旋轉所得的旋轉體的體積。(8分)",
-   "html": "<p>(a) 利用代換積分法,求  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$  。</p>\n<p>(b) 考慮曲線  $\\Gamma : y = 4x^{2} - 4x$  ,其中  $1 \\leq x \\leq 4$  。設  $R$  為  $\\Gamma$、直線 $y = 48$  與兩軸圍成的區域。求  $R$  繞  $y$  軸旋轉所得的旋轉體的體積。(8分)</p>\n<p>(8分)</p>",
+   "html": "<p>(a) 利用代換積分法,求  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$  。</p>\n<p>(b) 考慮曲線  $\\Gamma : y = 4x^{2} - 4x$  ,其中  $1 \\leq x \\leq 4$  。設  $R$  為  $\\Gamma$、直線 $y = 48$  與兩軸圍成的區域。求  $R$  繞  $y$  軸旋轉所得的旋轉體的體積。(8分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a) (b)) 甚佳。大部分考生能利用適當的代換來得出 ∫(1+√t+1)2dt。 平平。很多考生未能以 y 表 x，且部分考生未能求得定積分的下限及上限。因此，很多考生未能求得 R 購 y 輪旋轉所得的旋轉體的體積。\n一般表現"
   },

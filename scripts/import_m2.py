@@ -5,7 +5,7 @@ import pathlib
 import re
 import sys
 
-REPO = pathlib.Path("/home/one/hub_repo")
+REPO = pathlib.Path(__file__).resolve().parent.parent
 DATA = REPO / "docs/data.js"
 
 TAG_RULES = [

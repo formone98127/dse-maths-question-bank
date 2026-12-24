@@ -17,6 +17,7 @@ const CATALOG = [
   { id: "m2", name: "數學（延伸部分 M2）", year: 2019, paper: "M2", lang: "英文", hash: "#2019P2MQ1" , path: "https://hkdse.exampaper.cloud/#2019P2MQ1"},
   { id: "m2", name: "數學（延伸部分 M2）", year: 2018, paper: "M2", lang: "英文", hash: "#2018P2MQ1" , path: "https://hkdse.exampaper.cloud/#2018P2MQ1"},
   { id: "m2", name: "數學（延伸部分 M2）", year: 2015, paper: "M2", lang: "英文", hash: "#2015P2MQ1" , path: "https://hkdse.exampaper.cloud/#2015P2MQ1"},
+  { id: "m2", name: "數學（延伸部分 M2）", year: 2012, paper: "M2", lang: "英文", hash: "#2012P2MQ1" , path: "https://hkdse.exampaper.cloud/#2012P2MQ1"},
   { id: "m1", name: "數學（延伸部分 M1）", year: 2012, paper: "M1", lang: "英文", hash: "#2012P1MQ1" , path: "https://hkdse.exampaper.cloud/#2012P1MQ1"},
   { id: "m1", name: "數學（延伸部分 M1）", year: 2013, paper: "M1", lang: "英文", hash: "#2013P1MQ1" , path: "https://hkdse.exampaper.cloud/#2013P1MQ1"},
   { id: "m1", name: "數學（延伸部分 M1）", year: 2014, paper: "M1", lang: "英文", hash: "#2014P1MQ1" , path: "https://hkdse.exampaper.cloud/#2014P1MQ1"},

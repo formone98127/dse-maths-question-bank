@@ -420,6 +420,14 @@ const PAPER_VIDEOS = {
     label: "全卷解題影片 12:24",
     note: "原創同構題拆解（動態圖表＋思考 5 秒倒數＋易錯陷阱警示）· 本頻道獨立教學，與考評局無關。",
   },
+  "math|2012|卷二": {
+    id: "5AfMXcb_A6g",
+    url: "https://youtu.be/5AfMXcb_A6g",
+    embed: "https://www.youtube-nocookie.com/embed/5AfMXcb_A6g",
+    title: "2012 DSE Maths Core Paper 2 數學必修部分 卷二全卷 Q1–Q45 MC 解題方法分析｜Dr.hkdse",
+    label: "全卷解題影片 24:26",
+    note: "原創同構 MC 拆解（即時刪錯項＋MC 捷徑＋乙部 3s 思路倒數）· 本頻道獨立教學，與考評局無關。",
+  },
 };
 function rowHtml(r) {
   const en = r.lang === "英文";

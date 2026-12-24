@@ -1,6 +1,6 @@
 window.QB = {
  "generated": "2026-12-24 restore",
- "count": 3913,
+ "count": 3967,
  "questions": [
   {
    "subject": "數學",
@@ -62,8 +62,8 @@ window.QB = {
    "tags": [
     "統計"
    ],
-   "text": "Tom conducts a survey on the numbers of hours spent on doing homework in a week by secondary students. Questionnaires are sent out and twenty of them are returned. The stem-and-leaf diagram below shows the numbers of hours recorded in the twenty questionnaires:\n\n| Stem (tens) | Leaf (units) |\n|--------------|--------------|\n| 1           | 0 0 1 1 2 3 4 5 5 6 6 7 7 |\n| 2           | 0 0 0 5 8 |\n| 3           | 4 6         |\n\n(a) Find the mean and the median of the numbers of hours recorded in the twenty questionnaires. (2 marks)\n\n(b) Tom receives four more questionnaires. He finds that the mean of the numbers of hours recorded in these four questionnaires is 18. It is found that the numbers of hours recorded in two of these four questionnaires are 19 and 20.\n\n(i) Write down the mean of the numbers of hours recorded in the twenty-four questionnaires. (2 marks)\n\n(ii) Is it possible that the median of the numbers of hours recorded in the twenty-four questionnaires is the same as the median found in (a)? Explain your answer. (4 marks)",
-   "html": "<p>Tom conducts a survey on the numbers of hours spent on doing homework in a week by secondary students. Questionnaires are sent out and twenty of them are returned. The stem-and-leaf diagram below shows the numbers of hours recorded in the twenty questionnaires:</p>\n<table>\n<thead>\n<tr>\n<th>Stem (tens)</th>\n<th>Leaf (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>0 0 1 1 2 3 4 5 5 6 6 7 7</td>\n</tr>\n<tr>\n<td>2</td>\n<td>0 0 0 5 8</td>\n</tr>\n<tr>\n<td>3</td>\n<td>4 6</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Find the mean and the median of the numbers of hours recorded in the twenty questionnaires. (2 marks)</p>\n<p>(b) Tom receives four more questionnaires. He finds that the mean of the numbers of hours recorded in these four questionnaires is 18. It is found that the numbers of hours recorded in two of these four questionnaires are 19 and 20.</p>\n<p>(i) Write down the mean of the numbers of hours recorded in the twenty-four questionnaires. (2 marks)</p>\n<p>(ii) Is it possible that the median of the numbers of hours recorded in the twenty-four questionnaires is the same as the median found in (a)? Explain your answer. (4 marks)</p>",
+   "text": "Tom conducts a survey on the numbers of hours spent on doing homework in a week by secondary students. Questionnaires are sent out and twenty of them are returned. The stem-and-leaf diagram below shows the numbers of hours recorded in the twenty questionnaires:\n\n| Stem (tens) | Leaf (units) |\n|--------------|--------------|\n| 1           | 0 0 1 1 2 3 4 5 5 6 6 7 7 |\n| 2           | 0 0 0 5 8 |\n| 3           | 4 6         |\n\n(a) Find the mean and the median of the numbers of hours recorded in the twenty questionnaires. (2 marks)\n\n(b) Tom receives four more questionnaires. He finds that the mean of the numbers of hours recorded in these four questionnaires is 18. It is found that the numbers of hours recorded in two of these four questionnaires are 19 and 20.\n\n(i) Write down the mean of the numbers of hours recorded in the twenty-four questionnaires.\n\n(ii) Is it possible that the median of the numbers of hours recorded in the twenty-four questionnaires is the same as the median found in (a)? Explain your answer. (4 marks)",
+   "html": "<p>Tom conducts a survey on the numbers of hours spent on doing homework in a week by secondary students. Questionnaires are sent out and twenty of them are returned. The stem-and-leaf diagram below shows the numbers of hours recorded in the twenty questionnaires:</p>\n<table>\n<thead>\n<tr>\n<th>Stem (tens)</th>\n<th>Leaf (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>0 0 1 1 2 3 4 5 5 6 6 7 7</td>\n</tr>\n<tr>\n<td>2</td>\n<td>0 0 0 5 8</td>\n</tr>\n<tr>\n<td>3</td>\n<td>4 6</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Find the mean and the median of the numbers of hours recorded in the twenty questionnaires. (2 marks)</p>\n<p>(b) Tom receives four more questionnaires. He finds that the mean of the numbers of hours recorded in these four questionnaires is 18. It is found that the numbers of hours recorded in two of these four questionnaires are 19 and 20.</p>\n<p>(i) Write down the mean of the numbers of hours recorded in the twenty-four questionnaires.</p>\n<p>(ii) Is it possible that the median of the numbers of hours recorded in the twenty-four questionnaires is the same as the median found in (a)? Explain your answer. (4 marks)</p>",
    "file": "2012_P1_題目英文卷.md",
    "report": "Very good. Most candidates were able to obtain the correct mean and median.Very good. Most candidates were able to obtain the correct mean of the numbers of hours recorded in the twenty-four questionnaires.Fair. Many candidates were able to get the sum of the numbers of hours recorded in the two other questionnaires but they were unable to give a complete explanation why the median of the numbers of hours recorded in the twenty-four questionnaires and the median found in (a) are different"
   },
@@ -129,8 +129,8 @@ window.QB = {
     "立體圖形",
     "求積法"
    ],
-   "text": "Figure 3(a) shows a solid metal right circular cone of base radius 48 cm and height 96 cm.\n\n![Figure Q12 as printed](2012P1_figs/Q12.png)\n\n(a) Find the volume of the circular cone in terms of π. (2 marks)\n\n(b) A hemispherical vessel of radius 60 cm is held vertically on a horizontal surface. The vessel is fully filled with milk.\n\n(i) Find the volume of the milk in the vessel in terms of π. (2 marks)\n\n(ii) The circular cone is now held vertically in the vessel as shown in Figure 3(b). A craftsman claims that the volume of the milk remaining in the vessel is greater than 0.3 m³. Do you agree? Explain your answer. (5 marks)",
-   "html": "<p>Figure 3(a) shows a solid metal right circular cone of base radius 48 cm and height 96 cm.</p>\n<p><img alt=\"Figure Q12 as printed\" src=\"2012P1_figs/Q12.png\" /></p>\n<p>(a) Find the volume of the circular cone in terms of π. (2 marks)</p>\n<p>(b) A hemispherical vessel of radius 60 cm is held vertically on a horizontal surface. The vessel is fully filled with milk.</p>\n<p>(i) Find the volume of the milk in the vessel in terms of π. (2 marks)</p>\n<p>(ii) The circular cone is now held vertically in the vessel as shown in Figure 3(b). A craftsman claims that the volume of the milk remaining in the vessel is greater than 0.3 m³. Do you agree? Explain your answer. (5 marks)</p>",
+   "text": "Figure 3(a) shows a solid metal right circular cone of base radius 48 cm and height 96 cm.\n\n![Figure Q12 as printed](2012P1_figs/Q12.png)\n\n(a) Find the volume of the circular cone in terms of π. (2 marks)\n\n(b) A hemispherical vessel of radius 60 cm is held vertically on a horizontal surface. The vessel is fully filled with milk.\n\n(i) Find the volume of the milk in the vessel in terms of π.\n\n(ii) The circular cone is now held vertically in the vessel as shown in Figure 3(b). A craftsman claims that the volume of the milk remaining in the vessel is greater than 0.3 m³. Do you agree? Explain your answer. (5 marks)",
+   "html": "<p>Figure 3(a) shows a solid metal right circular cone of base radius 48 cm and height 96 cm.</p>\n<p><img alt=\"Figure Q12 as printed\" src=\"2012P1_figs/Q12.png\" /></p>\n<p>(a) Find the volume of the circular cone in terms of π. (2 marks)</p>\n<p>(b) A hemispherical vessel of radius 60 cm is held vertically on a horizontal surface. The vessel is fully filled with milk.</p>\n<p>(i) Find the volume of the milk in the vessel in terms of π.</p>\n<p>(ii) The circular cone is now held vertically in the vessel as shown in Figure 3(b). A craftsman claims that the volume of the milk remaining in the vessel is greater than 0.3 m³. Do you agree? Explain your answer. (5 marks)</p>",
    "file": "2012_P1_題目英文卷.md",
    "report": "Very good. A few candidates omitted π in the answer.Good. Some candidates wrongly calculated the volume of the sphere instead of the volume of the hemisphere.Poor. Most candidates mistakenly thought that the volume of the milk remaining in the vessel was equal to the difference of the volume of the circular cone and volume of the hemisphere",
    "fig_desc": "3D diagram of a right circular cone placed upright with its base inside a hemispherical bowl (curved opening at top; cone apex above the bowl rim). Dashed ovals show the hidden lower circular rim and the cone base seated horizontally inside the hemisphere."
@@ -1411,7 +1411,8 @@ window.QB = {
    "html": "<p>圖中，第 1 個圖案包含 1 粒貼子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 $n$ 粒貼子所組成。求第 8 個圖案的貼子數目。</p>\n<p><img alt=\"Figure Q12 (as printed)\" src=\"2012P2_zh_figs/Q12.png\" /></p>\n<ul>\n<li>A. 22</li>\n<li>B. 29</li>\n<li>C. 36</li>\n<li>D. 37</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 74
+   "answer_pct": 74,
+   "fig_desc": "圖示一組由左至右以空心箭頭連接的圓點圖案：第 1 幅有 1 粒圓點；箭頭後下一幅有 4 粒圓點（底行橫排 3 粒、最右上方多 1 粒）；再下一幅有 7 粒圓點（底行 4 粒、中行靠右 2 粒、頂行最右 1 粒），末尾箭頭後以「…」表示繼續延伸。"
   },
   {
    "subject": "數學",
@@ -1428,7 +1429,8 @@ window.QB = {
    "html": "<p>In the figure, the 1st pattern consists of 1 dot. For any positive integer $ n $, the $(n+1)$th pattern is formed by adding $ n $ dots to the $ n $th pattern. Find the number of dots in the 8th pattern.</p>\n<p><img alt=\"Figure Q12 (as printed)\" src=\"2012P2_figs/Q12.png\" /></p>\n<ul>\n<li>A. 22</li>\n<li>B. 29</li>\n<li>C. 36</li>\n<li>D. 37</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 74
+   "answer_pct": 74,
+   "fig_desc": "A sequence of dot patterns connected left-to-right by hollow arrows: the 1st picture has 1 dot; the next picture shown has 4 dots (3 in a bottom row plus 1 above the rightmost dot); the next picture shown has 7 dots (4 in the bottom row, 2 above the rightmost two dots, and 1 above the rightmost dot), followed by an arrow and ellipsis (...)."
   },
   {
    "subject": "數學",
@@ -1519,7 +1521,8 @@ window.QB = {
    "html": "<p>圖中，四邊形 $ABCD$ 的面積為</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2012P2_zh_figs/Q15.png\" /></p>\n<ul>\n<li>A. $144 \\text{ cm}^2$。</li>\n<li>B. $160 \\text{ cm}^2$。</li>\n<li>C. $178 \\text{ cm}^2$。</li>\n<li>D. $288 \\text{ cm}^2$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 89
+   "answer_pct": 89,
+   "fig_desc": "四邊形 ABCD 由兩個共斜邊 AC 的直角三角形 ABC 與 ADC 組成：水平底邊 BA 垂直於鉛垂邊 AC（∠BAC = 90°），斜邊 BC = 26 cm；右側三角形 ADC 中 ∠ADC = 90°，CD = 6 cm，AD = 8 cm。"
   },
   {
    "subject": "數學",
@@ -1537,7 +1540,8 @@ window.QB = {
    "html": "<p>In the figure, the area of quadrilateral $ ABCD $ is</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2012P2_figs/Q15.png\" /></p>\n<ul>\n<li>A. $ 144 \\text{ cm}^2 $.</li>\n<li>B. $ 160 \\text{ cm}^2 $.</li>\n<li>C. $ 178 \\text{ cm}^2 $.</li>\n<li>D. $ 288 \\text{ cm}^2 $.</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 89
+   "answer_pct": 89,
+   "fig_desc": "A quadrilateral ABCD formed by two right-angled triangles sharing hypotenuse AC: in triangle ABC, horizontal base BA is perpendicular to vertical side AC (right-angle mark at A) with hypotenuse BC = 26 cm; in triangle ADC on the right, right-angle mark at D with CD = 6 cm and AD = 8 cm."
   },
   {
    "subject": "數學",
@@ -1555,7 +1559,8 @@ window.QB = {
    "html": "<p>圖中，扇形 $OAB$ 及扇形 $OCD$ 的圓心均為 $O$。若 $\\overset{\\frown}{AB}=12\\pi \\text{ cm}$、$\\overset{\\frown}{CD}=16\\pi \\text{ cm}$ 及 $OA=30 \\text{ cm}$，則 $AC=$</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2012P2_zh_figs/Q16.png\" /></p>\n<ul>\n<li>A. $5 \\text{ cm}$。</li>\n<li>B. $10 \\text{ cm}$。</li>\n<li>C. $20 \\text{ cm}$。</li>\n<li>D. $40 \\text{ cm}$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 82
+   "answer_pct": 82,
+   "fig_desc": "以頂點 O 為圓心的兩個同心扇形：較小的內扇形 OAB 與較大的外扇形 OCD 共用圓心角 ∠O，其中 A 在半徑 OC 上，B 在半徑 OD 上。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -1574,7 +1579,8 @@ window.QB = {
    "html": "<p>In the figure, $OAB$ and $OCD$ are sectors with centre $O$. If $\\widehat{AB} = 12\\pi \\text{ cm}$, $\\widehat{CD} = 16\\pi \\text{ cm}$ and $OA = 30 \\text{ cm}$, then $AC =$</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2012P2_figs/Q16.png\" /></p>\n<ul>\n<li>A. $5 \\text{ cm}$.</li>\n<li>B. $10 \\text{ cm}$.</li>\n<li>C. $20 \\text{ cm}$.</li>\n<li>D. $40 \\text{ cm}$.</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 82
+   "answer_pct": 82,
+   "fig_desc": "Two concentric circular sectors centered at vertex O: a smaller inner sector OAB and a larger outer sector OCD sharing the same central angle at O, with A lying on OC and B lying on OD. Arcs AB and CD are concave toward O. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -1592,7 +1598,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一平行四邊形。$E$ 及 $F$ 分別為 $AB$ 及 $CD$ 上的點。$AD$ 的延線與 $EF$ 的延線相交於 $G$。已知 $DF:FC=3:4$ 及 $AD:DG=1:1$。若 $\\triangle DFG$ 的面積為 $3 \\text{ cm}^2$，則平行四邊形 $ABCD$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2012P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12 \\text{ cm}^2$。</li>\n<li>B. $14 \\text{ cm}^2$。</li>\n<li>C. $18 \\text{ cm}^2$。</li>\n<li>D. $21 \\text{ cm}^2$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 43
+   "answer_pct": 43,
+   "fig_desc": "平行四邊形 ABCD（水平底邊為 AB，頂邊為 DC，左下為 A、右下為 B、右上為 C、左上為 D）。邊 AD 向上延長至 G；點 E 位於 AB 上較接近 B 的位置，線段 GE 與頂邊 DC 相交於 F。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -1611,7 +1618,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a parallelogram. $E$ and $F$ are points lying on $AB$ and $CD$ respectively. $AD$ produced and $EF$ produced meet at $G$. It is given that $DF:FC = 3:4$ and $AD:DG = 1:1$. If the area of $\\triangle DFG$ is $3 \\text{ cm}^2$, then the area of the parallelogram $ABCD$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2012P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12 \\text{ cm}^2$.</li>\n<li>B. $14 \\text{ cm}^2$.</li>\n<li>C. $18 \\text{ cm}^2$.</li>\n<li>D. $21 \\text{ cm}^2$.</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 43
+   "answer_pct": 43,
+   "fig_desc": "A parallelogram ABCD with horizontal bottom base AB and top side DC (A at bottom-left, B at bottom-right, C at top-right, D at top-left). Side AD is extended upward past D to G. Point E lies on base AB closer to B than to A, and segment GE cuts side DC at point F. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -1628,7 +1636,8 @@ window.QB = {
    "html": "<p>圖中，$D$ 為 $AC$ 上的一點使得 $BD$ 垂直於 $AC$。若 $BC=\\ell$，則 $AB=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2012P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $\\dfrac{\\ell\\sin\\alpha}{\\cos\\beta}$。</li>\n<li>B. $\\dfrac{\\ell\\sin\\beta}{\\cos\\alpha}$。</li>\n<li>C. $\\dfrac{\\ell\\cos\\alpha}{\\sin\\beta}$。</li>\n<li>D. $\\dfrac{\\ell\\cos\\beta}{\\sin\\alpha}$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 70
+   "answer_pct": 70,
+   "fig_desc": "三角形 ABC 的水平底邊為 CA（左下為 C，右下為 A），頂點 B 在上方。鉛垂線段 BD 垂直於 CA 並交於 D（∠BDA 標有直角符號）。角 ∠BCD 標示為 α，角 ∠ABD（BD 與 BA 之間）標示為 β。"
   },
   {
    "subject": "數學",
@@ -1647,7 +1656,8 @@ window.QB = {
    "html": "<p>In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. If $BC = \\ell$, then $AB =$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2012P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $\\dfrac{\\ell \\sin \\alpha}{\\cos \\beta}$.</li>\n<li>B. $\\dfrac{\\ell \\sin \\beta}{\\cos \\alpha}$.</li>\n<li>C. $\\dfrac{\\ell \\cos \\alpha}{\\sin \\beta}$.</li>\n<li>D. $\\dfrac{\\ell \\cos \\beta}{\\sin \\alpha}$.</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 70
+   "answer_pct": 70,
+   "fig_desc": "A triangle ABC with horizontal base CA (C at bottom-left, A at bottom-right) and apex B at the top. A vertical altitude BD meets base CA at D with a right-angle mark at ∠BDA. Angle BCD at C is marked alpha, and angle ABD at B (between BD and BA) is marked beta."
   },
   {
    "subject": "數學",
@@ -1734,7 +1744,8 @@ window.QB = {
    "html": "<p>圖中，$O$ 為圓 $ABCD$ 的圓心。若 $\\angle BAO=28^\\circ$、$\\angle BCD=114^\\circ$ 及 $\\angle CDO=42^\\circ$，則 $\\angle ABC=$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2012P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $90^\\circ$。</li>\n<li>B. $96^\\circ$。</li>\n<li>C. $100^\\circ$。</li>\n<li>D. $138^\\circ$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 71
+   "answer_pct": 71,
+   "fig_desc": "圓心為 O 的圓，圓周上按順時針方向依次有點 A（左下）、B（左上）、C（右上）及 D（右下）。圖中繪有半徑 OA、OD 及弦 AB、BC、CD。已知角標示為 ∠OAB = 28°、∠BCD = 114°、∠ODC = 42°，∠ABC 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -1753,7 +1764,8 @@ window.QB = {
    "html": "<p>In the figure, $O$ is the centre of the circle $ABCD$. If $\\angle BAO = 28^\\circ$, $\\angle BCD = 114^\\circ$ and $\\angle CDO = 42^\\circ$, then $\\angle ABC =$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2012P2_figs/Q20.png\" /></p>\n<ul>\n<li>A. $90^\\circ$</li>\n<li>B. $96^\\circ$</li>\n<li>C. $100^\\circ$</li>\n<li>D. $138^\\circ$</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 71
+   "answer_pct": 71,
+   "fig_desc": "A circle centered at O with four points A, B, C, and D on the circumference in clockwise order (A at lower-left, B at top-left, C at upper-right, D at lower-right). Radii OA and OD and chords AB, BC, and CD are drawn. Marked angles: ∠OAB = 28°, ∠BCD = 114°, ∠ODC = 42°, and ∠ABC is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -1771,7 +1783,8 @@ window.QB = {
    "html": "<p>圖中，$AB$ 為圓 $ABCD$ 的一直徑。若 $AB=12 \\text{ cm}$ 及 $CD=6 \\text{ cm}$，則陰影區域的面積為</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2012P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $(12\\pi-9) \\text{ cm}^2$。</li>\n<li>B. $(12\\pi+9) \\text{ cm}^2$。</li>\n<li>C. $(12\\pi-9\\sqrt{3}) \\text{ cm}^2$。</li>\n<li>D. $(12\\pi+9\\sqrt{3}) \\text{ cm}^2$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "圓內有一條略向右上方傾斜的弦／直徑 AB（左為 A，右為 B），下半圓周上有兩點 D（左下）及 C（右下），並繪有弦 AD、DC 及 CB。由 AB 與下半圓弧（含弦 AD、DC、CB）所圍成的區域以斜線陰影標示。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -1790,7 +1803,8 @@ window.QB = {
    "html": "<p>In the figure, $AB$ is a diameter of the circle $ABCD$. If $AB = 12 \\text{ cm}$ and $CD = 6 \\text{ cm}$, then the area of the shaded region is</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2012P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. $(12\\pi - 9) \\text{ cm}^2$</li>\n<li>B. $(12\\pi + 9) \\text{ cm}^2$</li>\n<li>C. $(12\\pi - 9\\sqrt{3}) \\text{ cm}^2$</li>\n<li>D. $(12\\pi + 9\\sqrt{3}) \\text{ cm}^2$</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "A circle with diameter AB inclined slightly upward to the right (A on the left, B on the right), and two points D (bottom-left) and C (bottom-right) on the lower semicircle. Chords AD, DC, and CB are drawn. The entire lower region bounded by chord AB, chords AD, DC, and CB, and the minor arcs AD and CB is shaded with diagonal hatching. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -1916,7 +1930,8 @@ window.QB = {
    "file": "2012_P2_題目中文卷.md",
    "answer": "C",
    "report": "在第 25 题中，很多考生忽略了 $a$ 及 $c$ 均為負數，並誤以爲 $a < c$，因此選了錯誤的答案。",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "直角坐標平面（原點 O）上有兩條斜率皆為正的直線 L1 及 L2，相交於第一象限。L1 具負 x 截距、正 y 截距且斜率較緩；L2 具正 x 截距、負 y 截距且斜率較陡。"
   },
   {
    "subject": "數學",
@@ -1934,7 +1949,8 @@ window.QB = {
    "file": "2012_P2_題目英文卷.md",
    "answer": "C",
    "report": "In Item 25, many candidates overlooked that $a$ and $c$ are negative numbers and mistakenly thought that $a < c$, and hence gave wrong answers",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "A Cartesian plane with origin O showing two increasing straight lines L1 and L2 intersecting in the first quadrant. Line L1 has a negative x-intercept, a positive y-intercept, and a shallower positive slope; line L2 has a positive x-intercept, a negative y-intercept, and a steeper positive slope."
   },
   {
    "subject": "數學",
@@ -1952,7 +1968,8 @@ window.QB = {
    "html": "<p>圖中，圓的半徑及圓心的坐標分別為 $r$ 及 $(h,k)$。下列何者正確？\nI. $h+k&gt;0$\nII. $r-h&gt;0$\nIII. $r-k&gt;0$</p>\n<p><img alt=\"Figure Q26 (as printed)\" src=\"2012P2_zh_figs/Q26.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "直角坐標平面（原點 O）上有一圓，整個圓位於 x 軸上方（與 x 軸不相交），圓心在第二象限（負 x、正 y）。圓周與正 y 軸交於兩個不同點。"
   },
   {
    "subject": "數學",
@@ -1971,7 +1988,8 @@ window.QB = {
    "html": "<p>In the figure, the radius of the circle and the coordinates of the centre are $ r $ and $ (h, k) $ respectively. Which of the following are true? I. $ h + k &gt; 0 $ II. $ r - h &gt; 0 $ III. $ r - k &gt; 0 $</p>\n<p><img alt=\"Figure Q26 (as printed)\" src=\"2012P2_figs/Q26.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "A Cartesian plane with origin O showing a circle lying entirely above the x-axis (no intersection with the x-axis), with its centre in the second quadrant (negative x, positive y). The circle intersects the positive y-axis at two distinct points."
   },
   {
    "subject": "數學",
@@ -2060,7 +2078,8 @@ window.QB = {
    "html": "<p>下面的棒形圖顯示一群女生擁有指環的數目的分佈。求該分佈的標準差準確至二位小數。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2012P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 1.04</li>\n<li>B. 1.16</li>\n<li>C. 1.19</li>\n<li>D. 2.09</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 71
+   "answer_pct": 71,
+   "fig_desc": "幹葉圖「幹（十位）｜葉（個位）」：幹 5 對應 0、5、6、6、8；幹 6 對應 1、4、5、5、7、8、8、9；幹 7 對應 3、4、4、6、7、9；幹 8 為空；幹 9 對應 1（共 20 個數據）。"
   },
   {
    "subject": "數學",
@@ -2079,7 +2098,8 @@ window.QB = {
    "html": "<p>The bar chart below shows the distribution of the numbers of rings owned by the girls in a group. Find the standard deviation of the distribution correct to 2 decimal places.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2012P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. 1.04</li>\n<li>B. 1.16</li>\n<li>C. 1.19</li>\n<li>D. 2.09</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 71
+   "answer_pct": 71,
+   "fig_desc": "A stem-and-leaf diagram titled 'Stem (tens) | Leaf (units)': stem 5 has leaves 0 5 6 6 8; stem 6 has leaves 1 4 5 5 7 8 8 9; stem 7 has leaves 3 4 4 6 7 9; stem 8 is empty; stem 9 has leaf 1 (20 data values total)."
   },
   {
    "subject": "數學",
@@ -2209,7 +2229,8 @@ window.QB = {
    "html": "<p>圖中的圖像顯示 $x$ 與 $\\log_3 y$ 之間的線性關係。若 $y=mn^x$，則 $n=$</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2012P2_zh_figs/Q32.png\" /></p>\n<ul>\n<li>A. $\\dfrac{1}{81}$。</li>\n<li>B. $\\dfrac{1}{9}$。</li>\n<li>C. $9$。</li>\n<li>D. $81$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 43
+   "answer_pct": 43,
+   "fig_desc": "坐標平面橫軸為 x、縱軸為 log₃y，交於原點 O。圖中繪有一條正斜率直線，交負 x 軸於 -2，並交正縱軸於 4。"
   },
   {
    "subject": "數學",
@@ -2228,7 +2249,8 @@ window.QB = {
    "html": "<p>The graph in the figure shows the linear relation between $ x $ and $ \\log_3 y $. If $ y = mn^x $, then $ n = $</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2012P2_figs/Q32.png\" /></p>\n<ul>\n<li>A. $ \\dfrac{1}{81} $</li>\n<li>B. $ \\dfrac{1}{9} $</li>\n<li>C. 9</li>\n<li>D. 81</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 43
+   "answer_pct": 43,
+   "fig_desc": "A Cartesian graph with horizontal axis x and vertical axis log_3(y) meeting at origin O. A straight line with positive slope crosses the negative x-axis at (-2, 0) and the positive vertical axis at (0, 4)."
   },
   {
    "subject": "數學",
@@ -2353,7 +2375,8 @@ window.QB = {
    "file": "2012_P2_題目中文卷.md",
    "answer": "D",
    "report": "在第36題中，很多考生不熟悉二元一次不等式的圖像表示，因此選了錯誤的答案。",
-   "answer_pct": 37
+   "answer_pct": 37,
+   "fig_desc": "直角坐標平面（原點 O）上有三條直線：水平線 y = 3、正斜率直線 y = x + 3（過 (0, 3)）及負斜率直線 y = 6 - 2x（過正 x 軸上 x = 3）。由 y = 3（底邊）、y = x + 3（左上）及 y = 6 - 2x（右上）所圍成的三角形區域以斜線陰影標示。"
   },
   {
    "subject": "數學",
@@ -2373,7 +2396,8 @@ window.QB = {
    "file": "2012_P2_題目英文卷.md",
    "answer": "D",
    "report": "In Item 36, many candidates were not familiar with the graphical representation of linear inequalities in two unknowns, and hence gave wrong answers",
-   "answer_pct": 37
+   "answer_pct": 37,
+   "fig_desc": "A Cartesian plane with origin O showing three boundary lines: horizontal line y = 3, positively sloped line y = x + 3 (passing through (0, 3) and (-3, 0)), and negatively sloped line y = 6 - 2x (passing through (3, 0) and meeting y = 3 and y = x + 3 in the first quadrant). The bounded triangular region enclosed between y = 3 (bottom), y = x + 3 (upper-left), and y = 6 - 2x (upper-right) is shaded with diagonal hatching."
   },
   {
    "subject": "數學",
@@ -2425,7 +2449,8 @@ window.QB = {
    "html": "<p>下列何者可表示在同一直角坐標系上 $y=f(x)$ 的圖像及 $y=f(x-2)+1$ 的圖像？</p>\n<ul>\n<li>A. <img alt=\"Figure Q38A\" src=\"2012P2_zh_figs/Q38A.png\" /></li>\n<li>B. <img alt=\"Figure Q38B\" src=\"2012P2_zh_figs/Q38B.png\" /></li>\n<li>C. <img alt=\"Figure Q38C\" src=\"2012P2_zh_figs/Q38C.png\" /></li>\n<li>D. <img alt=\"Figure Q38D\" src=\"2012P2_zh_figs/Q38D.png\" /></li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 63
+   "answer_pct": 63,
+   "fig_desc": "四個選項坐標圖（原點 O），每幅均有兩條開口向上的全等拋物線，分別標示為 y = f(x)（頂點在原點 O）及 y = f(x-2)+1。選項 A：平移曲線頂點在第三象限（左下）。選項 B：頂點在第四象限（右下）。選項 C：頂點在第一象限（右上）。選項 D：頂點在第二象限（左上）。"
   },
   {
    "subject": "數學",
@@ -2442,7 +2467,8 @@ window.QB = {
    "html": "<p>Which of the following may represent the graph of $ y = f(x) $ and the graph of $ y = f(x-2) + 1 $ on the same rectangular coordinate system?</p>\n<ul>\n<li>A. <img alt=\"Figure Q38A\" src=\"2012P2_figs/Q38A.png\" /></li>\n<li>B. <img alt=\"Figure Q38B\" src=\"2012P2_figs/Q38B.png\" /></li>\n<li>C. <img alt=\"Figure Q38C\" src=\"2012P2_figs/Q38C.png\" /></li>\n<li>D. <img alt=\"Figure Q38D\" src=\"2012P2_figs/Q38D.png\" /></li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 63
+   "answer_pct": 63,
+   "fig_desc": "Four option graphs on Cartesian planes with origin O, each showing two congruent upward-opening parabolas labeled y = f(x) (vertex at O) and y = f(x-2)+1. Option A: shifted parabola vertex is in Quadrant III (left and down from O). Option B: shifted parabola vertex is in Quadrant IV (right and down from O). Option C: shifted parabola vertex is in Quadrant I (right and up from O). Option D: shifted parabola vertex is in Quadrant II (left and up from O)."
   },
   {
    "subject": "數學",
@@ -2460,7 +2486,8 @@ window.QB = {
    "html": "<p>圖中所示為</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2012P2_zh_figs/Q39.png\" /></p>\n<ul>\n<li>A. $y=1+3\\cos\\dfrac{x^\\circ}{2}$ 的圖像。</li>\n<li>B. $y=1+3\\cos 2x^\\circ$ 的圖像。</li>\n<li>C. $y=4+3\\cos\\dfrac{x^\\circ}{2}$ 的圖像。</li>\n<li>D. $y=4+3\\cos 2x^\\circ$ 的圖像。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "直角坐標圖（原點 O），橫軸 x 由 0 至 180，縱軸為 y。一條平滑的對稱餘弦狀曲線由最高點 (0, 7) 下降至最低點 (90, 1)，再上升回最高點 (180, 7)。圖中以點線標示 y = 7、y = 1、x = 90 及 x = 180。"
   },
   {
    "subject": "數學",
@@ -2479,7 +2506,8 @@ window.QB = {
    "html": "<p>The figure shows</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2012P2_figs/Q39.png\" /></p>\n<ul>\n<li>A. the graph of $ y = 1 + 3 \\cos \\dfrac{x^\\circ}{2} $.</li>\n<li>B. the graph of $ y = 1 + 3 \\cos 2x^\\circ $.</li>\n<li>C. the graph of $ y = 4 + 3 \\cos \\dfrac{x^\\circ}{2} $.</li>\n<li>D. the graph of $ y = 4 + 3 \\cos 2x^\\circ $.</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "A Cartesian graph with horizontal axis x (from 0 to 180) and vertical axis y meeting at origin O. A smooth symmetric cosine-shaped curve starts at maximum (0, 7), descends to a minimum at (90, 1), and rises back to maximum (180, 7). Dotted lines mark y = 7, y = 1, x = 90, and x = 180."
   },
   {
    "subject": "數學",
@@ -2533,7 +2561,8 @@ window.QB = {
    "file": "2012_P2_題目中文卷.md",
    "answer": "D",
    "report": "考生在第 40 題中表現未如理想，只有 30% 的考生答對。 在第 40 題中，很多考生誤以爲平面 ABC 與平面 BCD 間之交角爲 ∠ACD ，因此錯誤地選 C 為答案。",
-   "answer_pct": 30
+   "answer_pct": 30,
+   "fig_desc": "三維四面體 ABCD。頂點 A 在上方，底面三角形 BCD 在下方（B 在左、C 在前下、D 在右）。稜邊 AB、AC、AD、BC 及 CD 為實線，後方的底邊 BD 為虛線。"
   },
   {
    "subject": "數學",
@@ -2553,7 +2582,8 @@ window.QB = {
    "file": "2012_P2_題目英文卷.md",
    "answer": "D",
    "report": "Candidates' performance on Item 40 was unsatisfactory. Only 30% of the candidates gave the correct answer. In Item 40, many candidates mistakenly thought that the angle between the plane ABC and the plane BCD was ∠ACD, and hence wrongly gave Option C as the answer",
-   "answer_pct": 30
+   "answer_pct": 30,
+   "fig_desc": "A 3D wireframe tetrahedron ABCD. Apex A is at the top; base triangle BCD lies below with B at the left, C at the front-bottom, and D at the right. Solid edges are AB, AC, AD, BC, and CD; the back horizontal base edge BD is drawn as a dashed line."
   },
   {
    "subject": "數學",
@@ -2571,7 +2601,8 @@ window.QB = {
    "html": "<p>圖中，$PQ$ 為圓 $ABC$ 在 $O$ 的切線，其中 $O$ 為半圓 $PBQ$ 的圓心。已知 $BCP$ 為一直線。若 $\\angle BPQ=12^\\circ$，則 $\\angle BAC=$</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2012P2_zh_figs/Q41.png\" /></p>\n<ul>\n<li>A. $18^\\circ$。</li>\n<li>B. $24^\\circ$。</li>\n<li>C. $36^\\circ$。</li>\n<li>D. $54^\\circ$。</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 47
+   "answer_pct": 47,
+   "fig_desc": "以 PQ 為水平直徑、圓心為 O（以短線標示）的半圓。另一圓於 O 點與直徑 PQ 相切，與半圓交於右側點 B，並與半圓內側相交。點 A 位於半圓外圓周的左上方。圖中繪有線段 AB、PB（與圓再交於 C）及弦 AC，∠BAC 以弧線標示。"
   },
   {
    "subject": "數學",
@@ -2590,7 +2621,8 @@ window.QB = {
    "html": "<p>In the figure, $PQ$ is the tangent to the circle $ABC$ at $O$, where $O$ is the centre of the semicircle $PBQ$. It is given that $BCP$ is a straight line. If $\\angle BPQ = 12^\\circ$, then $\\angle BAC =$</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2012P2_figs/Q41.png\" /></p>\n<ul>\n<li>A. $18^\\circ$</li>\n<li>B. $24^\\circ$</li>\n<li>C. $36^\\circ$</li>\n<li>D. $54^\\circ$</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 47
+   "answer_pct": 47,
+   "fig_desc": "A semicircle on horizontal diameter POQ with centre O marked by a tick mark. A circle lies tangent to diameter PQ at O and intersects the semicircle at point B on the right and cuts the interior near the left. Point A lies on the upper-left arc of the circle outside the semicircle. Segments AB and BP (cutting the circle again at C) and chord AC are drawn; ∠BAC is marked with an arc."
   },
   {
    "subject": "數學",
@@ -2790,7 +2822,8 @@ window.QB = {
    "html": "<p>圖中所示為 $y=a(x+b)^2$ 的圖像，其中 $a$ 及 $b$ 均為常數。下列何者正確？</p>\n<p><img alt=\"Figure Q6 (as printed)\" src=\"2012P2_zh_figs/Q06.png\" /></p>\n<ul>\n<li>A. $a&gt;0$ 及 $b&gt;0$</li>\n<li>B. $a&gt;0$ 及 $b&lt;0$</li>\n<li>C. $a&lt;0$ 及 $b&gt;0$</li>\n<li>D. $a&lt;0$ 及 $b&lt;0$</li>\n</ul>",
    "file": "2012_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "直角坐標平面上繪有一條開口向下的拋物線，標示為 y = a(x + b)²。其頂點位於正 x 軸上（O 點右側）並與 x 軸相切，圖像其餘部分位於 x 軸下方，並與負 y 軸相交。"
   },
   {
    "subject": "數學",
@@ -2807,7 +2840,8 @@ window.QB = {
    "html": "<p>The figure shows the graph of $ y = a(x + b)^2 $, where $ a $ and $ b $ are constants. Which of the following is true?</p>\n<p><img alt=\"Figure Q6 (as printed)\" src=\"2012P2_figs/Q06.png\" /></p>\n<ul>\n<li>A. $ a &gt; 0 $ and $ b &gt; 0 $</li>\n<li>B. $ a &gt; 0 $ and $ b &lt; 0 $</li>\n<li>C. $ a &lt; 0 $ and $ b &gt; 0 $</li>\n<li>D. $ a &lt; 0 $ and $ b &lt; 0 $</li>\n</ul>",
    "file": "2012_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "A Cartesian graph with x-axis and y-axis meeting at origin O. A downward-opening parabola labeled y = a(x + b)^2 lies below the x-axis except at its vertex, which is tangent to the positive x-axis to the right of O, and crosses the negative y-axis."
   },
   {
    "subject": "數學",
@@ -3650,8 +3684,8 @@ window.QB = {
     "集中趨勢",
     "統計"
    ],
-   "text": "The ages of the members of Committee \\( A \\) are shown as follows:\n\n| 17 | 18 | 21 | 21 | 22 | 22 | 23 | 23 | 23 | 31 |\n|----|----|----|----|----|----|----|----|----|----|\n| 31 | 34 | 35 | 36 | 47 | 47 | 58 | 68 | 69 | 69 |\n\n(a) Write down the median and the mode of the ages of the members of Committee \\( A \\). (2 marks)\n\n(b) The stem-and-leaf diagram below shows the distribution of the ages of the members of Committee \\( B \\). It is given that the range of this distribution is 47.\n\n| Stem (tens) | Leaf (units) |\n|--------------|--------------|\n| 2 | \\( a \\) 5 6 7 |\n| 3 | 3 3 8 |\n| 4 | 3 |\n| 5 | 1 2 9 |\n| 6 | 7 \\( b \\) |\n\n(i) Find \\( a \\) and \\( b \\). (2 marks)\n\n(ii) From each committee, a member is randomly selected as the representative of that committee. The two representatives can join a competition when the difference of their ages exceeds 40. Find the probability that these two representatives can join the competition. (4 marks)",
-   "html": "<p>The ages of the members of Committee ( A ) are shown as follows:</p>\n<table>\n<thead>\n<tr>\n<th>17</th>\n<th>18</th>\n<th>21</th>\n<th>21</th>\n<th>22</th>\n<th>22</th>\n<th>23</th>\n<th>23</th>\n<th>23</th>\n<th>31</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>31</td>\n<td>34</td>\n<td>35</td>\n<td>36</td>\n<td>47</td>\n<td>47</td>\n<td>58</td>\n<td>68</td>\n<td>69</td>\n<td>69</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Write down the median and the mode of the ages of the members of Committee ( A ). (2 marks)</p>\n<p>(b) The stem-and-leaf diagram below shows the distribution of the ages of the members of Committee ( B ). It is given that the range of this distribution is 47.</p>\n<table>\n<thead>\n<tr>\n<th>Stem (tens)</th>\n<th>Leaf (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>( a ) 5 6 7</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3 3 8</td>\n</tr>\n<tr>\n<td>4</td>\n<td>3</td>\n</tr>\n<tr>\n<td>5</td>\n<td>1 2 9</td>\n</tr>\n<tr>\n<td>6</td>\n<td>7 ( b )</td>\n</tr>\n</tbody>\n</table>\n<p>(i) Find ( a ) and ( b ). (2 marks)</p>\n<p>(ii) From each committee, a member is randomly selected as the representative of that committee. The two representatives can join a competition when the difference of their ages exceeds 40. Find the probability that these two representatives can join the competition. (4 marks)</p>",
+   "text": "The ages of the members of Committee \\( A \\) are shown as follows:\n\n| 17 | 18 | 21 | 21 | 22 | 22 | 23 | 23 | 23 | 31 |\n|----|----|----|----|----|----|----|----|----|----|\n| 31 | 34 | 35 | 36 | 47 | 47 | 58 | 68 | 69 | 69 |\n\n(a) Write down the median and the mode of the ages of the members of Committee \\( A \\). (2 marks)\n\n(b) The stem-and-leaf diagram below shows the distribution of the ages of the members of Committee \\( B \\). It is given that the range of this distribution is 47.\n\n| Stem (tens) | Leaf (units) |\n|--------------|--------------|\n| 2 | \\( a \\) 5 6 7 |\n| 3 | 3 3 8 |\n| 4 | 3 |\n| 5 | 1 2 9 |\n| 6 | 7 \\( b \\) |\n\n(i) Find \\( a \\) and \\( b \\).\n\n(ii) From each committee, a member is randomly selected as the representative of that committee. The two representatives can join a competition when the difference of their ages exceeds 40. Find the probability that these two representatives can join the competition. (4 marks)",
+   "html": "<p>The ages of the members of Committee ( A ) are shown as follows:</p>\n<table>\n<thead>\n<tr>\n<th>17</th>\n<th>18</th>\n<th>21</th>\n<th>21</th>\n<th>22</th>\n<th>22</th>\n<th>23</th>\n<th>23</th>\n<th>23</th>\n<th>31</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>31</td>\n<td>34</td>\n<td>35</td>\n<td>36</td>\n<td>47</td>\n<td>47</td>\n<td>58</td>\n<td>68</td>\n<td>69</td>\n<td>69</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Write down the median and the mode of the ages of the members of Committee ( A ). (2 marks)</p>\n<p>(b) The stem-and-leaf diagram below shows the distribution of the ages of the members of Committee ( B ). It is given that the range of this distribution is 47.</p>\n<table>\n<thead>\n<tr>\n<th>Stem (tens)</th>\n<th>Leaf (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>( a ) 5 6 7</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3 3 8</td>\n</tr>\n<tr>\n<td>4</td>\n<td>3</td>\n</tr>\n<tr>\n<td>5</td>\n<td>1 2 9</td>\n</tr>\n<tr>\n<td>6</td>\n<td>7 ( b )</td>\n</tr>\n</tbody>\n</table>\n<p>(i) Find ( a ) and ( b ).</p>\n<p>(ii) From each committee, a member is randomly selected as the representative of that committee. The two representatives can join a competition when the difference of their ages exceeds 40. Find the probability that these two representatives can join the competition. (4 marks)</p>",
    "file": "2013_P1_題目英文卷.md",
    "report": "Very good. Most candidates were able to write down the correct median and mode.Fair. Many candidates overlooked the answer $a = 0$ and $b = 7$.Poor. Most candidates were unable to get the correct probability"
   },
@@ -5061,7 +5095,8 @@ window.QB = {
    "html": "<p>圖中所示為直線 $x+ay+b=0$ 的圖像。下列何者正確？\nI. $a&lt;0$\nII. $b&lt;0$\nIII. $a&lt;b$</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2013P2_zh_figs/Q14.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 21
+   "answer_pct": 21,
+   "fig_desc": "直角坐標平面（原點 O）上一條正斜率直線，標示為 x + ay + b = 0。該直線與正 x 軸相交，並與負 y 軸相交於 0 與 -1 之間（-1 刻度標於該 y 截距下方）。"
   },
   {
    "subject": "數學",
@@ -5079,7 +5114,8 @@ window.QB = {
    "file": "2013_P2_題目英文卷.md",
    "answer": "D",
    "report": "In Item 14, many candidates overlooked that the y-intercept is greater than -1 and mistakenly thought that $a \\geq b$ , and hence wrongly gave Option A as the answer",
-   "answer_pct": 21
+   "answer_pct": 21,
+   "fig_desc": "A Cartesian graph with origin O showing a straight line labeled x + ay + b = 0 with positive slope. It crosses the positive x-axis to the right of O and crosses the negative y-axis strictly between O and -1 (a tick mark for -1 is shown below the y-intercept)."
   },
   {
    "subject": "數學",
@@ -5097,7 +5133,8 @@ window.QB = {
    "html": "<p>圖中，正八邊形被分為八個完全相同的等腰三角形，且其中四個均塗上陰影。該八邊形的反射對稱軸的數目為</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2013P2_zh_figs/Q15.png\" /></p>\n<ul>\n<li>A. $2$。</li>\n<li>B. $4$。</li>\n<li>C. $8$。</li>\n<li>D. $16$。</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 71
+   "answer_pct": 71,
+   "fig_desc": "一個正八邊形由中心連至 8 個頂點分成 8 個全等等腰三角形，深灰色陰影與白色相間排列（4 個陰影、4 個白色）。圖上未標示文字或數字。"
   },
   {
    "subject": "數學",
@@ -5114,7 +5151,8 @@ window.QB = {
    "html": "<p>In the figure, the regular octagon is divided into eight identical isosceles triangles and four of them are shaded. The number of axes of reflectional symmetry of the octagon is</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2013P2_figs/Q15.png\" /></p>\n<ul>\n<li>A. 2.</li>\n<li>B. 4.</li>\n<li>C. 8.</li>\n<li>D. 16.</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 71
+   "answer_pct": 71,
+   "fig_desc": "A regular octagon divided from its centre into 8 congruent isosceles triangles alternating between dark-gray shaded and unshaded (4 shaded, 4 unshaded). No labels or numbers are printed."
   },
   {
    "subject": "數學",
@@ -5132,7 +5170,8 @@ window.QB = {
    "html": "<p>圖中，半圓 $ABC$ 的直徑為 $3 \\text{ cm}$。若 $AC=2 \\text{ cm}$，求陰影區域的面積準確至最接近的 $0.01 \\text{ cm}^2$。</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2013P2_zh_figs/Q16.png\" /></p>\n<ul>\n<li>A. $0.23 \\text{ cm}^2$</li>\n<li>B. $0.52 \\text{ cm}^2$</li>\n<li>C. $0.64 \\text{ cm}^2$</li>\n<li>D. $1.07 \\text{ cm}^2$</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 33
+   "answer_pct": 33,
+   "fig_desc": "以 AB 為水平直徑（左為 A，右為 B）的半圓。點 C 位於上半圓弧最高點略左位置，圖中繪有弦 AC，弦 AC 與弧 AC 所圍成的弓形區域以波紋陰影標示。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -5149,7 +5188,8 @@ window.QB = {
    "html": "<p>In the figure, the diameter of the semicircle $ABC$ is $3 \\text{ cm}$. If $AC = 2 \\text{ cm}$, find the area of the shaded region correct to the nearest $0.01 \\text{ cm}^2$.</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2013P2_figs/Q16.png\" /></p>\n<ul>\n<li>A. $0.23 \\text{ cm}^2$</li>\n<li>B. $0.52 \\text{ cm}^2$</li>\n<li>C. $0.64 \\text{ cm}^2$</li>\n<li>D. $1.07 \\text{ cm}^2$</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 33
+   "answer_pct": 33,
+   "fig_desc": "A semicircle on horizontal diameter AB (A on the left, B on the right). A point C lies on the upper arc slightly left of the top peak, and chord AC is drawn. The minor circular segment between chord AC and arc AC is shaded with wavy hatching. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -5168,7 +5208,8 @@ window.QB = {
    "html": "<p>圖中的固體由某直立圓錐體及某半球體組成，兩部分的底相同。該圓錐體的底半徑及高分別為 $3 \\text{ cm}$ 及 $4 \\text{ cm}$。求該固體的總表面積。</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2013P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $30\\pi \\text{ cm}^2$</li>\n<li>B. $33\\pi \\text{ cm}^2$</li>\n<li>C. $48\\pi \\text{ cm}^2$</li>\n<li>D. $51\\pi \\text{ cm}^2$</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "由一個直立圓錐體與一個半球體上下疊合而成的立體（兩者共用同一個圓形截面，後方圓弧為虛線、前方為實線）。圖上未標示文字或數字。"
   },
   {
    "subject": "數學",
@@ -5187,7 +5228,8 @@ window.QB = {
    "html": "<p>In the figure, the solid consists of a right circular cone and a hemisphere with a common base. The base radius and the height of the circular cone are $3 \\text{ cm}$ and $4 \\text{ cm}$ respectively. Find the total surface area of the solid.</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2013P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $30\\pi \\text{ cm}^2$</li>\n<li>B. $33\\pi \\text{ cm}^2$</li>\n<li>C. $48\\pi \\text{ cm}^2$</li>\n<li>D. $51\\pi \\text{ cm}^2$</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "A 3D wireframe solid formed by an upright right circular cone mounted directly on top of a solid hemisphere sharing the same circular base/equatorial circle (back arc dashed, front arc solid). No labels or numbers are printed."
   },
   {
    "subject": "數學",
@@ -5205,7 +5247,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一梯形且 $AD\\parallel BC$ 及 $AD:BC=2:3$。設 $E$ 為 $BC$ 的中點。$AC$ 與 $DE$ 相交於 $F$。若 $\\triangle CEF$ 的面積為 $36 \\text{ cm}^2$，則梯形 $ABCD$ 的面積為</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2013P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $216 \\text{ cm}^2$。</li>\n<li>B. $264 \\text{ cm}^2$。</li>\n<li>C. $280 \\text{ cm}^2$。</li>\n<li>D. $320 \\text{ cm}^2$。</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 37
+   "answer_pct": 37,
+   "fig_desc": "梯形 ABCD（頂邊 AD 與底邊 BC 平行且 AD 較短；左上為 A、右上為 D、左下為 B、右下為 C）。點 E 位於底邊 BC 中點附近，對角線 AC 與線段 DE 相交於點 F。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -5223,7 +5266,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a trapezium with $AD \\parallel BC$ and $AD : BC = 2 : 3$. Let $E$ be the mid-point of $BC$. If the area of $\\triangle CEF$ is $36 \\text{ cm}^2$, then the area of the trapezium $ABCD$ is</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2013P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $216 \\text{ cm}^2$</li>\n<li>B. $264 \\text{ cm}^2$</li>\n<li>C. $280 \\text{ cm}^2$</li>\n<li>D. $320 \\text{ cm}^2$</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 37
+   "answer_pct": 37,
+   "fig_desc": "A trapezium ABCD with parallel horizontal sides AD (top, shorter) and BC (bottom, longer); A is top-left, D is top-right, B is bottom-left, C is bottom-right. Point E lies on base BC near its midpoint. Diagonal AC and segment DE are drawn and intersect at point F. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -5241,7 +5285,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一圓。$AC$ 與 $BD$ 相交於 $E$。若 $AB=AD$ 及 $AD\\parallel BC$，則 $\\angle BAE=$</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2013P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. $53^\\circ$。</li>\n<li>B. $57^\\circ$。</li>\n<li>C. $69^\\circ$。</li>\n<li>D. $74^\\circ$。</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "圓周上有四點 A（左）、D（頂）、C（右）及 B（左下）。圖中繪有弦 AB、AD、BC 及兩條交於內部點 E 的對角線 AC 與 BD。角 ∠DEC 標示為 74°，∠BAC 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -5260,7 +5305,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at $E$. If $AB = AD$ and $AD \\parallel BC$, then $\\angle BAE =$</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2013P2_figs/Q19.png\" /></p>\n<ul>\n<li>A. $53^\\circ$.</li>\n<li>B. $57^\\circ$.</li>\n<li>C. $69^\\circ$.</li>\n<li>D. $74^\\circ$.</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 56
+   "answer_pct": 56,
+   "fig_desc": "A circle with four points A (left), D (top), C (right), and B (bottom-left) on the circumference. Chords AB, AD, BC, AC, and BD are drawn, with diagonals AC and BD intersecting at interior point E. Angle DEC is labeled 74°, and ∠BAC is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -5311,7 +5357,8 @@ window.QB = {
    "html": "<p>圖中，由 $O$ 測 $P$ 的方位為 $\\text{S}86^\\circ\\text{E}$，且由 $O$ 測 $Q$ 的方位為 $\\text{N}32^\\circ\\text{E}$。若 $P$ 及 $Q$ 與 $O$ 等距，則由 $Q$ 測 $P$ 的方位為</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2013P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $\\text{N}24^\\circ\\text{W}$。</li>\n<li>B. $\\text{N}27^\\circ\\text{W}$。</li>\n<li>C. $\\text{S}24^\\circ\\text{E}$。</li>\n<li>D. $\\text{S}27^\\circ\\text{E}$。</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 58
+   "answer_pct": 58,
+   "fig_desc": "三角形 OPQ，頂點 O 處繪有指北（North，向上箭頭）與指東（East，向右箭頭）方向標。點 Q 位於 O 的東北方，點 P 位於 O 的東南偏東方向，並繪有線段 OP、OQ 及 PQ。圖上未標示角度或長度。"
   },
   {
    "subject": "數學",
@@ -5328,7 +5375,8 @@ window.QB = {
    "html": "<p>In the figure, the bearing of $P$ from $O$ is S86°E and the bearing of $Q$ from $O$ is N32°E. If $P$ and $Q$ are equidistant from $O$, then the bearing of $P$ from $Q$ is</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2013P2_figs/Q20.png\" /></p>\n<ul>\n<li>A. N24°W.</li>\n<li>B. N27°W.</li>\n<li>C. S24°E.</li>\n<li>D. S27°E.</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 58
+   "answer_pct": 58,
+   "fig_desc": "A triangle OPQ with a compass rose centered at O showing vertical arrow labeled 'North' and horizontal arrow labeled 'East'. Point Q lies northeast of O (in the first quadrant relative to O), and point P lies east-southeast of O (slightly below the East ray). Segments OP, OQ, and PQ are drawn. No angle or length values are printed."
   },
   {
    "subject": "數學",
@@ -5598,7 +5646,8 @@ window.QB = {
    "html": "<p>下面的散點圖顯示 $x$ 與 $y$ 之間的關係。下列何者可表示 $x$ 與 $y$ 之間的關係？</p>\n<p><img alt=\"Figure Q28 (as printed)\" src=\"2013P2_zh_figs/Q28.png\" /></p>\n<ul>\n<li>A. 當 $x$ 增加時，$y$ 增加。</li>\n<li>B. 當 $x$ 增加時，$y$ 減少。</li>\n<li>C. $y$ 隨 $x^2$ 反變。</li>\n<li>D. $y$ 隨 $x^3$ 正變。</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 80
+   "answer_pct": 80,
+   "fig_desc": "直角坐標散點圖（原點 O），橫軸為 x、縱軸為 y。第一象限內以「×」標示的多個數據點呈明顯向右上方傾斜的帶狀分佈，顯示 x 與 y 之間有強正相關。圖上未標示數值刻度。"
   },
   {
    "subject": "數學",
@@ -5617,7 +5666,8 @@ window.QB = {
    "html": "<p>The scatter diagram below shows the relation between $x$ and $y$. Which of the following may represent the relation between $x$ and $y$?</p>\n<p><img alt=\"Figure Q28 (as printed)\" src=\"2013P2_figs/Q28.png\" /></p>\n<ul>\n<li>A. $y$ increases when $x$ increases.</li>\n<li>B. $y$ decreases when $x$ increases.</li>\n<li>C. $y$ varies inversely as $x^2$.</li>\n<li>D. $y$ varies directly as $x^{-3}$.</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 80
+   "answer_pct": 80,
+   "fig_desc": "A Cartesian scatter diagram with axes x and y meeting at origin O. Points plotted as crosses (x) form a clearly upward-sloping linear band in the first quadrant showing a strong positive correlation between x and y. No numerical scales are printed."
   },
   {
    "subject": "數學",
@@ -5636,7 +5686,8 @@ window.QB = {
    "html": "<p>下面的幹葉圖顯示某些工人的時薪（以元為單位）的分佈。</p>\n<p>:::stemleaf\n幹（十位） | 葉（個位）\n4 | 0 2 2 2 4 4 4 7\n5 | 0 0 1 2 2 6 8 9\n6 | 3 5 5 7\n7 | 0\n8 | 2 6\n9 | 5\n:::</p>\n<p>下列哪一個框線圖可表示他們時薪的分佈？</p>\n<ul>\n<li>A. <img alt=\"Figure Q29A\" src=\"2013P2_zh_figs/Q29A.png\" /></li>\n<li>B. <img alt=\"Figure Q29B\" src=\"2013P2_zh_figs/Q29B.png\" /></li>\n<li>C. <img alt=\"Figure Q29C\" src=\"2013P2_zh_figs/Q29C.png\" /></li>\n<li>D. <img alt=\"Figure Q29D\" src=\"2013P2_zh_figs/Q29D.png\" /></li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 57
+   "answer_pct": 57,
+   "fig_desc": "四個水平框線圖選項（A–D，無刻度）：A 左右兩鬚極短，中位數偏寬框左側；B 左鬚長、右鬚短，中位數偏框左側；C 左右對稱，兩鬚等長，中位數位於框正中；D 左鬚短、右鬚長，中位數偏框左側。"
   },
   {
    "subject": "數學",
@@ -5655,7 +5706,8 @@ window.QB = {
    "html": "<p>The stem-and-leaf diagram below shows the distribution of the hourly wages (in dollars) of some workers.\n:::stemleaf\nStem (tens) | Leaf (units)\n4 | 0 2 2 2 4 4 4 7\n5 | 0 0 1 2 2 6 8 9\n6 | 3 5 5 7\n7 | 0\n8 | 2 6\n9 | 5\n:::\nWhich of the following box-and-whisker diagrams may represent the distribution of their hourly wages?</p>\n<ul>\n<li>A. <img alt=\"Figure Q29A\" src=\"2013P2_figs/Q29A.png\" /></li>\n<li>B. <img alt=\"Figure Q29B\" src=\"2013P2_figs/Q29B.png\" /></li>\n<li>C. <img alt=\"Figure Q29C\" src=\"2013P2_figs/Q29C.png\" /></li>\n<li>D. <img alt=\"Figure Q29D\" src=\"2013P2_figs/Q29D.png\" /></li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 57
+   "answer_pct": 57,
+   "fig_desc": "Four horizontal box-and-whisker diagrams for options A–D (unlabeled axes): A has a very short left whisker, median near the left of a wide box, and very short right whisker; B has a long left whisker, median left of center inside a medium box, and short right whisker; C is nearly symmetric with medium equal whiskers and median centered in the box; D has a short left whisker, median left of center inside a medium box, and a long right whisker."
   },
   {
    "subject": "數學",
@@ -5709,7 +5761,8 @@ window.QB = {
    "html": "<p>下面的圓形圖顯示 $X$ 文具店及 $Y$ 文具店在某月從銷售文具所得的盈利的分佈。下列何者必為正確？</p>\n<p><img alt=\"Figure Q30 (as printed)\" src=\"2013P2_zh_figs/Q30.png\" /></p>\n<ul>\n<li>A. 在該月，$X$ 文具店從銷售鉛筆所得的盈利與 $Y$ 文具店相同。</li>\n<li>B. 在該月，$X$ 文具店從銷售原子筆和筆記簿所得的總盈利少於該店從銷售間尺和鉛筆所得的總盈利。</li>\n<li>C. $k=14$</li>\n<li>D. $\\theta=36^\\circ$</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 54
+   "answer_pct": 54,
+   "fig_desc": "圓形圖顯示文具店 X 的盈利分佈：原子筆 60°、筆記簿 θ、間尺 68°、鉛筆 36°、其他 162°。【註：原裁圖未包含文具店 Y 的圓形圖。】"
   },
   {
    "subject": "數學",
@@ -5726,7 +5779,8 @@ window.QB = {
    "html": "<p>The pie charts below show the distributions of the profits of stationery shop $ X $ and stationery shop $ Y $ from the sales of stationery in a certain month. Which of the following must be true?\nDistribution of the profits of stationery shop $ X $\nDistribution of the profits of stationery shop $ Y $</p>\n<p><img alt=\"Figure Q30 (as printed)\" src=\"2013P2_figs/Q30.png\" /></p>\n<ul>\n<li>A. In that month, the profit from the sales of pencils of stationery shop $ X $ is the same as that of stationery shop $ Y $.</li>\n<li>B. In that month, the total profit from the sales of pens and notebooks of stationery shop $ X $ is less than the total profit from the sales of rulers and pencils of the shop.</li>\n<li>C. $ k = 14 $</li>\n<li>D. $ \\theta = 36^\\circ $</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 54
+   "answer_pct": 54,
+   "fig_desc": "A single pie chart showing the distribution of stationery profits for Shop X: Pen 60°, Notebook theta, Ruler 68°, Pencil 36°, and Others 162°. [FLAG: Shop Y's pie chart is not present in the cropped image on disk.]"
   },
   {
    "subject": "數學",
@@ -5781,7 +5835,8 @@ window.QB = {
    "html": "<p>上圖所示為 $y=ab^x$ 的圖像，其中 $a$ 及 $b$ 均為常數。下列哪一個圖像可表示 $x$ 與 $\\log_7 y$ 之間的關係？</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2013P2_zh_figs/Q32.png\" /></p>\n<ul>\n<li>A. <img alt=\"Figure Q32A\" src=\"2013P2_zh_figs/Q32A.png\" /></li>\n<li>B. <img alt=\"Figure Q32B\" src=\"2013P2_zh_figs/Q32B.png\" /></li>\n<li>C. <img alt=\"Figure Q32C\" src=\"2013P2_zh_figs/Q32C.png\" /></li>\n<li>D. <img alt=\"Figure Q32D\" src=\"2013P2_zh_figs/Q32D.png\" /></li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "題幹圖顯示一條遞減指數曲線 y = ab^x，交正 y 軸於 3 並漸近正 x 軸。四個選項（x 與 log₇y 的直線圖像）：A 正斜率、正縱截距、負橫截距；B 負斜率、正縱截距、正橫截距；C 負斜率、負縱截距、負橫截距；D 正斜率、負縱截距、正橫截距。"
   },
   {
    "subject": "數學",
@@ -5800,7 +5855,8 @@ window.QB = {
    "html": "<p>The figure above shows the graph of $y = ab^x$, where $a$ and $b$ are constants. Which of the following graphs may represent the relation between $x$ and $\\log_7 y$?</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2013P2_figs/Q32.png\" /></p>\n<ul>\n<li>A. <img alt=\"Figure Q32A\" src=\"2013P2_figs/Q32A.png\" /></li>\n<li>B. <img alt=\"Figure Q32B\" src=\"2013P2_figs/Q32B.png\" /></li>\n<li>C. <img alt=\"Figure Q32C\" src=\"2013P2_figs/Q32C.png\" /></li>\n<li>D. <img alt=\"Figure Q32D\" src=\"2013P2_figs/Q32D.png\" /></li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "Stem figure: Cartesian graph of a decreasing exponential curve labeled y = ab^x crossing the positive y-axis at 3 and approaching the positive x-axis asymptotically. Options (shown together in composite scans Q32A/B.png): straight-line graphs of log_7(y) versus x — A: positive slope, positive vertical intercept, negative x-intercept; B: negative slope, positive vertical intercept, positive x-intercept; C: negative slope, negative vertical intercept, negative x-intercept; D: positive slope, negative vertical intercept, positive x-intercept. [FLAG: EN option images Q32A–D.png are composite multi-option crops rather than single isolated graphs.]"
   },
   {
    "subject": "數學",
@@ -6032,7 +6088,8 @@ window.QB = {
    "html": "<p>設 $h$ 及 $k$ 均為常數。圖中所示為 $y=h+k\\tan 2x^\\circ$ 的圖像，其中 $0\\le x\\le\\alpha$。下列何者正確？\nI. $h&gt;0$\nII. $k&lt;0$\nIII. $\\tan\\alpha^\\circ=\\dfrac{1}{k}$</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2013P2_zh_figs/Q39.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 29
+   "answer_pct": 29,
+   "fig_desc": "直角坐標平面（原點 O）第一象限內有一條遞減且向下凹的曲線，標示為 y = h + k tan(2x°)。曲線由正 y 軸上的 (0, 2) 下降至交正 x 軸於 α。"
   },
   {
    "subject": "數學",
@@ -6052,7 +6109,8 @@ window.QB = {
    "file": "2013_P2_題目英文卷.md",
    "answer": "A",
    "report": "In Item 39, many candidates were not familiar with the trigonometric graph and mistakenly thought that $\\tan \\alpha^{\\circ} = \\frac{1}{k}$, and hence gave wrong answers",
-   "answer_pct": 29
+   "answer_pct": 29,
+   "fig_desc": "A Cartesian graph with origin O showing a decreasing concave-down curve labeled y = h + k tan(2x°) in the first quadrant. It starts at (0, 2) on the positive y-axis and decreases smoothly to cross the positive x-axis at alpha."
   },
   {
    "subject": "數學",
@@ -6140,7 +6198,8 @@ window.QB = {
    "html": "<p>圖中，$O$ 為圓 $ABC$ 的圓心。$DE$ 為該圓在 $A$ 的切線。若 $AB$ 為 $\\angle CAE$ 的角平分線，則 $\\angle ACO=$</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2013P2_zh_figs/Q41.png\" /></p>\n<ul>\n<li>A. $26^\\circ$。</li>\n<li>B. $28^\\circ$。</li>\n<li>C. $31^\\circ$。</li>\n<li>D. $34^\\circ$。</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 39
+   "answer_pct": 39,
+   "fig_desc": "圓心為 O 的圓，底部切線 DAE（左為 D、右為 E）於 A 點與圓相切。圓周上另有兩點 B（右側）及 C（左上方），並繪有半徑 OB、OC 及弦 AB、AC。圓心角 ∠BOC（上方）標示為 124°，∠ACO 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -6158,7 +6217,8 @@ window.QB = {
    "html": "<p>In the figure, $ O $ is the centre of the circle $ ABC $. $ DE $ is the tangent to the circle at $ A $. If $ AB $ is the angle bisector of $ \\angle CAE $, then $ \\angle ACO = $</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2013P2_figs/Q41.png\" /></p>\n<ul>\n<li>A. $ 26^\\circ $</li>\n<li>B. $ 28^\\circ $</li>\n<li>C. $ 31^\\circ $</li>\n<li>D. $ 34^\\circ $</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 39
+   "answer_pct": 39,
+   "fig_desc": "A circle centered at O with horizontal tangent line DAE touching the circle at bottom point A (D to the left, E to the right). Points B (right) and C (upper-left) lie on the circumference. Radii OB and OC and chords AB and AC are drawn. Reflex/obtuse central angle ∠BOC (above O) is labeled 124°, and inscribed angle ∠ACO at C is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -6389,7 +6449,8 @@ window.QB = {
    "html": "<p>圖中所示為 $y=-2x^2+ax+b$ 的圖像，其中 $a$ 及 $b$ 均為常數。該圖像的對稱軸的方程為</p>\n<p><img alt=\"Figure Q7 (as printed)\" src=\"2013P2_zh_figs/Q7.png\" /></p>\n<ul>\n<li>A. $x=2$。</li>\n<li>B. $x=3$。</li>\n<li>C. $x=5$。</li>\n<li>D. $y=8$。</li>\n</ul>",
    "file": "2013_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "直角坐標平面（原點 O）上一條開口向下的拋物線，標示為 y = -2x² + ax + b。其 y 截距標示於負 y 軸 -10，較小的 x 截距標示於正 x 軸 1，較大的 x 截距位於正 x 軸更右側。"
   },
   {
    "subject": "數學",
@@ -6408,7 +6469,8 @@ window.QB = {
    "html": "<p>The figure shows the graph of $ y = -2x^2 + ax + b $, where $ a $ and $ b $ are constants. The equation of the axis of symmetry of the graph is</p>\n<p><img alt=\"Figure Q7 (as printed)\" src=\"2013P2_figs/Q07.png\" /></p>\n<ul>\n<li>A. $ x = 2 $.</li>\n<li>B. $ x = 3 $.</li>\n<li>C. $ x = 5 $.</li>\n<li>D. $ y = 8 $.</li>\n</ul>",
    "file": "2013_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "A Cartesian graph with origin O showing a downward-opening parabola labeled y = -2x^2 + ax + b. Its y-intercept is marked at -10 on the negative y-axis, its smaller x-intercept is marked at 1 on the positive x-axis, and its larger x-intercept lies further right on the positive x-axis."
   },
   {
    "subject": "數學",
@@ -6612,8 +6674,8 @@ window.QB = {
    "tags": [
     "圓的方程"
    ],
-   "text": "The circle \\( C \\) passes through the point \\( A(6,11) \\) and the centre of \\( C \\) is the point \\( G(0,3) \\).\n\n(a) Find the equation of \\( C \\). (2 marks)\n\n(b) \\( P \\) is a moving point in the rectangular coordinate plane such that \\( AP = GP \\). Denote the locus of \\( P \\) by \\( \\Gamma \\).\n\n(i) Find the equation of \\( \\Gamma \\). (3 marks)\n\n(ii) Describe the geometric relationship between \\( \\Gamma \\) and the line segment \\( AG \\). (2 marks)\n\n(iii) If \\( \\Gamma \\) cuts \\( C \\) at \\( Q \\) and \\( R \\), find the perimeter of the quadrilateral \\( AQGR \\). (5 marks)",
-   "html": "<p>The circle ( C ) passes through the point ( A(6,11) ) and the centre of ( C ) is the point ( G(0,3) ).</p>\n<p>(a) Find the equation of ( C ). (2 marks)</p>\n<p>(b) ( P ) is a moving point in the rectangular coordinate plane such that ( AP = GP ). Denote the locus of ( P ) by ( \\Gamma ).</p>\n<p>(i) Find the equation of ( \\Gamma ). (3 marks)</p>\n<p>(ii) Describe the geometric relationship between ( \\Gamma ) and the line segment ( AG ). (2 marks)</p>\n<p>(iii) If ( \\Gamma ) cuts ( C ) at ( Q ) and ( R ), find the perimeter of the quadrilateral ( AQGR ). (5 marks)</p>",
+   "text": "The circle \\( C \\) passes through the point \\( A(6,11) \\) and the centre of \\( C \\) is the point \\( G(0,3) \\).\n\n(a) Find the equation of \\( C \\). (2 marks)\n\n(b) \\( P \\) is a moving point in the rectangular coordinate plane such that \\( AP = GP \\). Denote the locus of \\( P \\) by \\( \\Gamma \\).\n\n(i) Find the equation of \\( \\Gamma \\).\n\n(ii) Describe the geometric relationship between \\( \\Gamma \\) and the line segment \\( AG \\).\n\n(iii) If \\( \\Gamma \\) cuts \\( C \\) at \\( Q \\) and \\( R \\), find the perimeter of the quadrilateral \\( AQGR \\). (5 marks)",
+   "html": "<p>The circle ( C ) passes through the point ( A(6,11) ) and the centre of ( C ) is the point ( G(0,3) ).</p>\n<p>(a) Find the equation of ( C ). (2 marks)</p>\n<p>(b) ( P ) is a moving point in the rectangular coordinate plane such that ( AP = GP ). Denote the locus of ( P ) by ( \\Gamma ).</p>\n<p>(i) Find the equation of ( \\Gamma ).</p>\n<p>(ii) Describe the geometric relationship between ( \\Gamma ) and the line segment ( AG ).</p>\n<p>(iii) If ( \\Gamma ) cuts ( C ) at ( Q ) and ( R ), find the perimeter of the quadrilateral ( AQGR ). (5 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
    "report": "（a）Good. Some candidates wrongly thought that the centre of C was the point A(6,11) instead of the point G(0,3). [(b) (i)] Good. Many candidates were able to find the equation of Γ. Some candidates wrongly thought that the slope of Γ was -4/3 even though they knew that Γ is perpendicular to the line segment AG. [(ii)] Good. Many candidates were able to state that Γ is perpendicular to the line segment AG but some candidates wrongly thought that Γ was the angle bisector of the line segment AG. [(iii)] Poor. Most candidates were not aware that the quadrilateral AQGR is a rhombus, hence were unable to find the perimeter of the quadrilateral AQGR"
   },
@@ -6785,8 +6847,8 @@ window.QB = {
     "立體圖形",
     "三角比"
    ],
-   "text": "Figure 6(a) shows a solid pyramid \\( VABCD \\) with a rectangular base, where \\( AB = 18 \\, \\text{cm} \\), \\( BC = 10 \\, \\text{cm} \\), \\( VB = VC = 30 \\, \\text{cm} \\) and \\( \\angle VAB = \\angle VDC = 110^\\circ \\).\n\n\n\n![Figure Q17](2014P1_figs/Q17.png)\n\n\n(a) Find \\( \\angle VBA \\).\n\n(b) \\( P \\), \\( Q \\), \\( M \\) and \\( N \\) are the mid-points of \\( AB \\), \\( CD \\), \\( VB \\) and \\( VC \\) respectively. A geometric model is made by cutting off \\( PBCQNM \\) from \\( VABCD \\) as shown in Figure 6(b). A craftsman claims that the area of the trapezium \\( PQNM \\) is less than \\( 70 \\, \\text{cm}^2 \\). Do you agree? Explain your answer. (5 marks)",
-   "html": "<p>Figure 6(a) shows a solid pyramid ( VABCD ) with a rectangular base, where ( AB = 18 \\, \\text{cm} ), ( BC = 10 \\, \\text{cm} ), ( VB = VC = 30 \\, \\text{cm} ) and ( \\angle VAB = \\angle VDC = 110^\\circ ).</p>\n<p><img alt=\"Figure Q17\" src=\"2014P1_figs/Q17.png\" /></p>\n<p>(a) Find ( \\angle VBA ).</p>\n<p>(b) ( P ), ( Q ), ( M ) and ( N ) are the mid-points of ( AB ), ( CD ), ( VB ) and ( VC ) respectively. A geometric model is made by cutting off ( PBCQNM ) from ( VABCD ) as shown in Figure 6(b). A craftsman claims that the area of the trapezium ( PQNM ) is less than ( 70 \\, \\text{cm}^2 ). Do you agree? Explain your answer. (5 marks)</p>",
+   "text": "Figure 6(a) shows a solid pyramid \\( VABCD \\) with a rectangular base, where \\( AB = 18 \\, \\text{cm} \\), \\( BC = 10 \\, \\text{cm} \\), \\( VB = VC = 30 \\, \\text{cm} \\) and \\( \\angle VAB = \\angle VDC = 110^\\circ \\).\n\n\n\n![Figure Q17](2014P1_figs/Q17.png)\n\n\n(a) Find \\( \\angle VBA \\). (2 marks)\n\n(b) \\( P \\), \\( Q \\), \\( M \\) and \\( N \\) are the mid-points of \\( AB \\), \\( CD \\), \\( VB \\) and \\( VC \\) respectively. A geometric model is made by cutting off \\( PBCQNM \\) from \\( VABCD \\) as shown in Figure 6(b). A craftsman claims that the area of the trapezium \\( PQNM \\) is less than \\( 70 \\, \\text{cm}^2 \\). Do you agree? Explain your answer. (5 marks)",
+   "html": "<p>Figure 6(a) shows a solid pyramid ( VABCD ) with a rectangular base, where ( AB = 18 \\, \\text{cm} ), ( BC = 10 \\, \\text{cm} ), ( VB = VC = 30 \\, \\text{cm} ) and ( \\angle VAB = \\angle VDC = 110^\\circ ).</p>\n<p><img alt=\"Figure Q17\" src=\"2014P1_figs/Q17.png\" /></p>\n<p>(a) Find ( \\angle VBA ). (2 marks)</p>\n<p>(b) ( P ), ( Q ), ( M ) and ( N ) are the mid-points of ( AB ), ( CD ), ( VB ) and ( VC ) respectively. A geometric model is made by cutting off ( PBCQNM ) from ( VABCD ) as shown in Figure 6(b). A craftsman claims that the area of the trapezium ( PQNM ) is less than ( 70 \\, \\text{cm}^2 ). Do you agree? Explain your answer. (5 marks)</p>",
    "file": "2014_P1_題目英文卷.md",
    "report": "Good. Many candidates were able to obtain ∠VB",
    "fig_desc": "Triangle ACE with horizontal base AC and apex E. Point B lies on AC between A and C, and point D lies inside triangle ACE on the segment connecting B and E (forming a bent line BDE). Segment CD is also drawn."
@@ -7948,7 +8010,8 @@ window.QB = {
    "text": "圖中，$AB=AE$ 及 $\\angle BAE=\\angle BCD=\\angle CDE=90^\\circ$。若 $BC=CD=DE=16 \\text{ cm}$，則五邊形 $ABCDE$ 的面積為\n\n\n![Figure Q15 (as printed)](2014P2_zh_figs/Q15.png)\n\n- A. $71 \\text{ cm}^2$。\n- B. $128 \\text{ cm}^2$。\n- C. $192 \\text{ cm}^2$。\n- D. $224 \\text{ cm}^2$。",
    "html": "<p>圖中，$AB=AE$ 及 $\\angle BAE=\\angle BCD=\\angle CDE=90^\\circ$。若 $BC=CD=DE=16 \\text{ cm}$，則五邊形 $ABCDE$ 的面積為</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2014P2_zh_figs/Q15.png\" /></p>\n<ul>\n<li>A. $71 \\text{ cm}^2$。</li>\n<li>B. $128 \\text{ cm}^2$。</li>\n<li>C. $192 \\text{ cm}^2$。</li>\n<li>D. $224 \\text{ cm}^2$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "凹五邊形 ABCDE：底邊 CD 水平，左邊 BC 及右邊 DE 垂直，頂端向內凹陷成 V 形，由 BA 及 AE 相交於內部點 A。"
   },
   {
    "subject": "數學",
@@ -7966,7 +8029,8 @@ window.QB = {
    "text": "In the figure, $AB = AE$ and $\\angle BAE = \\angle BCD = \\angle CDE = 90^\\circ$. If $BC = CD = DE = 16 \\text{ cm}$, then the area of the pentagon $ABCDE$ is\n\n\n![Figure Q15 (as printed)](2014P2_figs/Q15.png)\n\n- A. $71 \\text{ cm}^2$.\n- B. $128 \\text{ cm}^2$.\n- C. $192 \\text{ cm}^2$.\n- D. $224 \\text{ cm}^2$.",
    "html": "<p>In the figure, $AB = AE$ and $\\angle BAE = \\angle BCD = \\angle CDE = 90^\\circ$. If $BC = CD = DE = 16 \\text{ cm}$, then the area of the pentagon $ABCDE$ is</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2014P2_figs/Q15.png\" /></p>\n<ul>\n<li>A. $71 \\text{ cm}^2$.</li>\n<li>B. $128 \\text{ cm}^2$.</li>\n<li>C. $192 \\text{ cm}^2$.</li>\n<li>D. $224 \\text{ cm}^2$.</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Concave pentagon ABCDE: horizontal bottom edge CD, vertical left edge BC, vertical right edge DE, and upper V-shaped indentation BA and AE meeting at interior point A."
   },
   {
    "subject": "數學",
@@ -7984,7 +8048,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一正方形。延長 $BC$ 至 $G$ 使得 $\\angle CDG=25^\\circ$。$E$ 為 $AB$ 上的一點使得 $AE=CG$。若 $F$ 為 $BC$ 上的一點使得 $\\angle CDF=20^\\circ$，則 $\\angle DFE=$</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2014P2_zh_figs/Q16.png\" /></p>\n<ul>\n<li>A. $60^\\circ$。</li>\n<li>B. $65^\\circ$。</li>\n<li>C. $70^\\circ$。</li>\n<li>D. $73^\\circ$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
    "answer": "C",
-   "report": "在第 16 题中，很多考生誤以為 $\\Delta DEF \\cong \\Delta DFG$ 而非 $\\Delta DEF \\cong \\Delta DGF$。因此錯誤地選 B 為答案。"
+   "report": "在第 16 题中，很多考生誤以為 $\\Delta DEF \\cong \\Delta DFG$ 而非 $\\Delta DEF \\cong \\Delta DGF$。因此錯誤地選 B 為答案。",
+   "fig_desc": "正方形 ABCD（A 左上、B 左下、C 右下、D 右上），邊 BC 過 C 延長至 G。點 E 位於 AB 上，點 F 位於 BC 上。繪有線段 DE、EF、DF 及 DG，∠EFD 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -8002,7 +8067,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a square. $BC$ is produced to $G$ such that $\\angle CDG = 25^\\circ$. $E$ is a point lying on $AB$ such that $AE = CG$. If $F$ is a point lying on $BC$ such that $\\angle CDF = 20^\\circ$, then $\\angle DFE =$</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2014P2_figs/Q16.png\" /></p>\n<ul>\n<li>A. $60^\\circ$.</li>\n<li>B. $65^\\circ$.</li>\n<li>C. $70^\\circ$.</li>\n<li>D. $73^\\circ$.</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
    "answer": "C",
-   "report": "In Item 16, many candidates wrongly thought that $\\Delta DEF \\cong \\Delta DFG$ instead of $\\Delta DEF \\cong \\Delta DGF$, and hence wrongly gave Option B as the answer"
+   "report": "In Item 16, many candidates wrongly thought that $\\Delta DEF \\cong \\Delta DFG$ instead of $\\Delta DEF \\cong \\Delta DGF$, and hence wrongly gave Option B as the answer",
+   "fig_desc": "Square ABCD (A top-left, B bottom-left, C bottom-right, D top-right) with side BC extended past C to G. Point E lies on AB and point F lies on BC. Segments DE, EF, DF, and DG are drawn; ∠EFD is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -8020,7 +8086,8 @@ window.QB = {
    "html": "<p>圖中，$B$ 為 $AC$ 上的一點使得 $AB:BC=3:2$。已知 $AE\\parallel BD$。若 $\\triangle BCD$ 的面積及 $\\triangle CDE$ 的面積分別為 $4 \\text{ cm}^2$ 及 $8 \\text{ cm}^2$，則梯形 $ABDE$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2014P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $18 \\text{ cm}^2$。</li>\n<li>B. $21 \\text{ cm}^2$。</li>\n<li>C. $27 \\text{ cm}^2$。</li>\n<li>D. $33 \\text{ cm}^2$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
    "answer": "D",
-   "report": "在第 17 题中，很多考生忽略了相似圖形的面積比是對應長度比之平方，因此選了錯誤的答案。"
+   "report": "在第 17 题中，很多考生忽略了相似圖形的面積比是對應長度比之平方，因此選了錯誤的答案。",
+   "fig_desc": "三角形 ACE，底邊 AC 水平，頂點為 E。點 B 位於 AC 上（介乎 A 與 C 之間），內部點 D 分別連接 E、B、C（ED、BD、CD）。"
   },
   {
    "subject": "數學",
@@ -8039,7 +8106,8 @@ window.QB = {
    "html": "<p>In the figure, $B$ is a point lying on $AC$ such that $AB:BC = 3:2$. It is given that $AE \\parallel BD$. If the area of $\\triangle BCD$ and the area of $\\triangle CDE$ are $4 \\text{ cm}^2$ and $8 \\text{ cm}^2$ respectively, then the area of the trapezium $ABDE$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2014P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $18 \\text{ cm}^2$.</li>\n<li>B. $21 \\text{ cm}^2$.</li>\n<li>C. $27 \\text{ cm}^2$.</li>\n<li>D. $33 \\text{ cm}^2$.</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
    "answer": "D",
-   "report": "In Item 17, many candidates overlooked that the ratio of areas of the similar figures is the square of the ratio of the corresponding lengths, and hence gave wrong answers"
+   "report": "In Item 17, many candidates overlooked that the ratio of areas of the similar figures is the square of the ratio of the corresponding lengths, and hence gave wrong answers",
+   "fig_desc": "Triangle ACE with horizontal base AC and apex E. Point B lies on AC between A and C; interior point D is connected to E, B, and C by segments ED, BD, and CD."
   },
   {
    "subject": "數學",
@@ -8056,7 +8124,8 @@ window.QB = {
    "text": "圖中，$\\angle ABD=\\angle ADC=\\angle BCD=90^\\circ$。若 $AB=\\ell$，則 $CD=$\n\n\n![Figure Q18 (as printed)](2014P2_zh_figs/Q18.png)\n\n- A. $\\ell\\sin\\theta$。\n- B. $\\ell\\cos\\theta$。\n- C. $\\ell\\sin\\theta\\tan\\theta$。\n- D. $\\dfrac{\\ell\\tan\\theta}{\\cos\\theta}$。",
    "html": "<p>圖中，$\\angle ABD=\\angle ADC=\\angle BCD=90^\\circ$。若 $AB=\\ell$，則 $CD=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2014P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $\\ell\\sin\\theta$。</li>\n<li>B. $\\ell\\cos\\theta$。</li>\n<li>C. $\\ell\\sin\\theta\\tan\\theta$。</li>\n<li>D. $\\dfrac{\\ell\\tan\\theta}{\\cos\\theta}$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "四邊形 ABCD，對角線 BD 水平，頂點 A 在右上（AB 垂直），頂點 C 在左下。標示 ∠BAD = θ。"
   },
   {
    "subject": "數學",
@@ -8074,7 +8143,8 @@ window.QB = {
    "text": "In the figure, $\\angle ABD = \\angle ADC = \\angle BCD = 90^\\circ$. If $AB = \\ell$, then $CD =$\n\n\n![Figure Q18 (as printed)](2014P2_figs/Q18.png)\n\n- A. $\\ell \\sin \\theta$.\n- B. $\\ell \\cos \\theta$.\n- C. $\\ell \\sin \\theta \\tan \\theta$.\n- D. $\\dfrac{\\ell \\tan \\theta}{\\cos \\theta}$.",
    "html": "<p>In the figure, $\\angle ABD = \\angle ADC = \\angle BCD = 90^\\circ$. If $AB = \\ell$, then $CD =$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2014P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $\\ell \\sin \\theta$.</li>\n<li>B. $\\ell \\cos \\theta$.</li>\n<li>C. $\\ell \\sin \\theta \\tan \\theta$.</li>\n<li>D. $\\dfrac{\\ell \\tan \\theta}{\\cos \\theta}$.</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "Quadrilateral ABCD with horizontal diagonal BD, vertex A at upper-right (AB vertical), and vertex C at lower-left. Angle ∠BAD is marked θ."
   },
   {
    "subject": "數學",
@@ -8159,7 +8229,8 @@ window.QB = {
    "text": "圖中，$AC$ 將圓 $ABCDE$ 的一直徑。若 $\\angle ADE=28^\\circ$，則 $\\angle CBE=$\n\n\n![Figure Q20 (as printed)](2014P2_zh_figs/Q20.png)\n\n- A. $56^\\circ$。\n- B. $62^\\circ$。\n- C. $72^\\circ$。\n- D. $76^\\circ$。",
    "html": "<p>圖中，$AC$ 將圓 $ABCDE$ 的一直徑。若 $\\angle ADE=28^\\circ$，則 $\\angle CBE=$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2014P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $56^\\circ$。</li>\n<li>B. $62^\\circ$。</li>\n<li>C. $72^\\circ$。</li>\n<li>D. $76^\\circ$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "圓周上依序有 A（右上）、B（左上）、C（左下）、D（右下）及 E（右中）五點。繪有弦 BC、AC、AD、ED 及 BE，∠CBE 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -8177,7 +8248,8 @@ window.QB = {
    "text": "In the figure, $AC$ is a diameter of the circle $ABCDE$. If $\\angle ADE = 28^\\circ$, then $\\angle CBE =$\n\n\n![Figure Q20 (as printed)](2014P2_figs/Q20.png)\n\n- A. $56^\\circ$.\n- B. $62^\\circ$.\n- C. $72^\\circ$.\n- D. $76^\\circ$.",
    "html": "<p>In the figure, $AC$ is a diameter of the circle $ABCDE$. If $\\angle ADE = 28^\\circ$, then $\\angle CBE =$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2014P2_figs/Q20.png\" /></p>\n<ul>\n<li>A. $56^\\circ$.</li>\n<li>B. $62^\\circ$.</li>\n<li>C. $72^\\circ$.</li>\n<li>D. $76^\\circ$.</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Circle with five points A (top-right), B (upper-left), C (bottom-left), D (bottom-right), and E (middle-right) on the circumference. Chords BC, AC, AD, ED, and BE are drawn; ∠CBE is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -8195,7 +8267,8 @@ window.QB = {
    "html": "<p>圖中，$O$ 為圓 $ABCDEF$ 的圓心。$\\triangle PQR$ 與該圓相交於 $A$、$B$、$C$、$D$、$E$ 及 $F$。若 $\\angle QPR=38^\\circ$ 及 $AB=CD=EF$，則 $\\angle QOR=$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2014P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $109^\\circ$。</li>\n<li>B. $117^\\circ$。</li>\n<li>C. $123^\\circ$。</li>\n<li>D. $142^\\circ$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
    "answer": "A",
-   "report": "在第21題中，很多考生不熟悉圓的弦之性質，因此選了錯誤的答案。"
+   "report": "在第21題中，很多考生不熟悉圓的弦之性質，因此選了錯誤的答案。",
+   "fig_desc": "三角形 PQR，底邊 RQ 水平（R 左、Q 右），頂點 P 位於偏左上方。圓心為 O 的圓與三邊分別交於六點：PR 上有 F、E（F 上、E 下），RQ 上有 D、C（D 左、C 右），PQ 上有 A、B（A 上、B 下）。繪有半徑 OR 及 OQ（於 O 處標有 ∠ROQ 角弧）。"
   },
   {
    "subject": "數學",
@@ -8213,7 +8286,8 @@ window.QB = {
    "html": "<p>In the figure, $O$ is the centre of the circle $ABCDEF$. $\\triangle PQR$ intersects the circle at $A$, $B$, $C$, $D$, $E$ and $F$. If $\\angle QPR = 38^\\circ$ and $AB = CD = EF$, then $\\angle QOR =$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2014P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. $109^\\circ$.</li>\n<li>B. $117^\\circ$.</li>\n<li>C. $123^\\circ$.</li>\n<li>D. $142^\\circ$.</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
    "answer": "A",
-   "report": "In Item 21, many candidates were not familiar with the properties of chords of a circle, and hence gave wrong answers"
+   "report": "In Item 21, many candidates were not familiar with the properties of chords of a circle, and hence gave wrong answers",
+   "fig_desc": "Triangle PQR with horizontal base RQ (R left, Q right) and apex P above left. A circle with centre O intersects the three sides at six points: F and E on PR (F upper, E lower), D and C on RQ (D left, C right), and A and B on PQ (A upper, B lower). Radii OR and OQ are drawn; ∠ROQ is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -8332,7 +8406,8 @@ window.QB = {
    "text": "圖中，該兩直線相交於正 $y$ 軸上的一點。下列何者正確？\nI. $a<0$\nII. $c>0$\nIII. $b=d$\n\n\n![Figure Q25 (as printed)](2014P2_zh_figs/Q25.png)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
    "html": "<p>圖中，該兩直線相交於正 $y$ 軸上的一點。下列何者正確？\nI. $a&lt;0$\nII. $c&gt;0$\nIII. $b=d$</p>\n<p><img alt=\"Figure Q25 (as printed)\" src=\"2014P2_zh_figs/Q25.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "直角坐標系（原點 O）中兩條直線相交於同一個正 y 截距：直線 ax + by = 1 斜率為正（負 x 截距），直線 cx + dy = 1 斜率為負（正 x 截距）。"
   },
   {
    "subject": "數學",
@@ -8349,7 +8424,8 @@ window.QB = {
    "text": "In the figure, the two straight lines intersect at a point on the positive y-axis. Which of the following are true?\nI. $ a < 0 $\nII. $ c > 0 $\nIII. $ b = d $\n\n\n![Figure Q25 (as printed)](2014P2_figs/Q25.png)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
    "html": "<p>In the figure, the two straight lines intersect at a point on the positive y-axis. Which of the following are true?\nI. $ a &lt; 0 $\nII. $ c &gt; 0 $\nIII. $ b = d $</p>\n<p><img alt=\"Figure Q25 (as printed)\" src=\"2014P2_figs/Q25.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Two straight lines in the xy-plane (origin O) intersecting at the same positive y-intercept: line ax + by = 1 slopes upward (negative x-intercept) and line cx + dy = 1 slopes downward (positive x-intercept)."
   },
   {
    "subject": "數學",
@@ -8467,7 +8543,8 @@ window.QB = {
    "text": "下面的圓形圖顯示偉明於某星期的支出。偉明於該星期在衣物上的支出為 $\\$240$。求他於該星期在交通上的支出。\n\n\n![Figure Q29 (as printed)](2014P2_zh_figs/Q29.png)\n\n- A. $\\$40$\n- B. $\\$60$\n- C. $\\$90$\n- D. $\\$135$",
    "html": "<p>下面的圓形圖顯示偉明於某星期的支出。偉明於該星期在衣物上的支出為 $\\$240$。求他於該星期在交通上的支出。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2014P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. $\\$40$</li>\n<li>B. $\\$60$</li>\n<li>C. $\\$90$</li>\n<li>D. $\\$135$</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "圓形圖分成四個扇形：衣物（160°）、其他（50°）、膳食（直角記號 = 90°）及交通（未標度數）。"
   },
   {
    "subject": "數學",
@@ -8485,7 +8562,8 @@ window.QB = {
    "text": "The pie chart below shows the expenditure of John in a certain week. John spends \\$240 on clothing that week. Find his expenditure on transportation that week.\n\n\n![Figure Q29 (as printed)](2014P2_figs/Q29.png)\n\n- A. $40\n- B. $60\n- C. $90\n- D. $135",
    "html": "<p>The pie chart below shows the expenditure of John in a certain week. John spends \\$240 on clothing that week. Find his expenditure on transportation that week.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2014P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. $40</li>\n<li>B. $60</li>\n<li>C. $90</li>\n<li>D. $135</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Pie chart with four sectors: Clothing (160°), Others (50°), Meals (right-angle mark = 90°), and Transportation (unlabelled angle)."
   },
   {
    "subject": "數學",
@@ -8610,7 +8688,8 @@ window.QB = {
    "text": "圖中所示為在同一直角坐標系上 $y=b^x$ 的圖像及 $y=c^x$ 的圖像，其中 $b$ 及 $c$ 均為正常數。若一水平線 $L$ 分別與 $y$ 軸、$y=b^x$ 的圖像及 $y=c^x$ 的圖像相交於 $A$、$B$ 及 $C$，則下列何者正確？\nI. $b<c$\nII. $bc>1$\nIII. $\\dfrac{AB}{AC}=\\log_b c$\n\n\n![Figure Q32 (as printed)](2014P2_zh_figs/Q32.png)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
    "html": "<p>圖中所示為在同一直角坐標系上 $y=b^x$ 的圖像及 $y=c^x$ 的圖像，其中 $b$ 及 $c$ 均為正常數。若一水平線 $L$ 分別與 $y$ 軸、$y=b^x$ 的圖像及 $y=c^x$ 的圖像相交於 $A$、$B$ 及 $C$，則下列何者正確？\nI. $b<c$\nII. $bc>1$\nIII. $\\dfrac{AB}{AC}=\\log_b c$</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2014P2_zh_figs/Q32.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "直角坐標系（原點 O）中的指數曲線 y = bˣ 及 y = cˣ，兩者皆遞增且交於同一正 y 截距 (0, 1)，在 x > 0 時 y = bˣ 較 y = cˣ 陡峭。y 截距上方的水平線 L 依次與 y 軸交於 A、與 y = bˣ 交於 B、與 y = cˣ 交於 C（由左至右為 A–B–C）。"
   },
   {
    "subject": "數學",
@@ -8628,7 +8707,8 @@ window.QB = {
    "text": "The figure shows the graph of $y=b^x$ and the graph of $y=c^x$ on the same rectangular coordinate system, where $b$ and $c$ are positive constants. If a horizontal line $L$ cuts the $y$-axis, the graph of $y=b^x$ and the graph of $y=c^x$ at $A$, $B$ and $C$ respectively, which of the following are true?\nI. $b<c$\nII. $bc>1$\nIII. $\\dfrac{AB}{AC}=\\log_b c$\n\n\n![Figure Q32 (as printed)](2014P2_figs/Q32.png)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
    "html": "<p>The figure shows the graph of $y=b^x$ and the graph of $y=c^x$ on the same rectangular coordinate system, where $b$ and $c$ are positive constants. If a horizontal line $L$ cuts the $y$-axis, the graph of $y=b^x$ and the graph of $y=c^x$ at $A$, $B$ and $C$ respectively, which of the following are true?\nI. $b<c$\nII. $bc>1$\nIII. $\\dfrac{AB}{AC}=\\log_b c$</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2014P2_figs/Q32.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Exponential graphs y = b^x and y = c^x in the xy-plane (origin O), both increasing and crossing at the same positive y-intercept (0, 1), with y = b^x rising steeper than y = c^x for x > 0. A horizontal line L above the y-intercept meets the y-axis at A, y = b^x at B, and y = c^x at C (order A–B–C left to right)."
   },
   {
    "subject": "數學",
@@ -8812,7 +8892,8 @@ window.QB = {
    "text": "下列何者可表示在同一直角坐標系上 $y=f(x)$ 的圖像及 $y=1-f(x)$ 的圖像？\n\n- A. ![Figure Q38A](2014P2_zh_figs/Q38A.png)\n- B. ![Figure Q38B](2014P2_zh_figs/Q38B.png)\n- C. ![Figure Q38C](2014P2_zh_figs/Q38C.png)\n- D. ![Figure Q38D](2014P2_zh_figs/Q38D.png)",
    "html": "<p>下列何者可表示在同一直角坐標系上 $y=f(x)$ 的圖像及 $y=1-f(x)$ 的圖像？</p>\n<ul>\n<li>A. <img alt=\"Figure Q38A\" src=\"2014P2_zh_figs/Q38A.png\" /></li>\n<li>B. <img alt=\"Figure Q38B\" src=\"2014P2_zh_figs/Q38B.png\" /></li>\n<li>C. <img alt=\"Figure Q38C\" src=\"2014P2_zh_figs/Q38C.png\" /></li>\n<li>D. <img alt=\"Figure Q38D\" src=\"2014P2_zh_figs/Q38D.png\" /></li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "四個選項圖（皆於第一／第四象限內比較開口向上的拋物線 y = f(x) 與開口向下的拋物線 y = 1 - f(x)）。A：對稱軸相同；y = f(x) 整條在 x 軸上方，y = 1 - f(x) 頂點在 x 軸上方並與 x 軸相交兩點。B：y = f(x) 偏右並在 x 軸上方，y = 1 - f(x) 偏左並整條在 x 軸下方。C：對稱軸相同；y = f(x) 頂點在 x 軸下方並與 x 軸相交兩點，y = 1 - f(x) 整條在 x 軸下方。D：y = f(x) 偏左並在 x 軸上方，y = 1 - f(x) 偏右並整條在 x 軸下方。"
   },
   {
    "subject": "數學",
@@ -8830,7 +8911,8 @@ window.QB = {
    "text": "Which of the following may represent the graph of $ y = f(x) $ and the graph of $ y = 1 - f(x) $ on the same rectangular coordinate system?\n\n- A. ![Figure Q38A](2014P2_figs/Q38A.png)\n- B. ![Figure Q38B](2014P2_figs/Q38B.png)\n- C. ![Figure Q38C](2014P2_figs/Q38C.png)\n- D. ![Figure Q38D](2014P2_figs/Q38D.png)",
    "html": "<p>Which of the following may represent the graph of $ y = f(x) $ and the graph of $ y = 1 - f(x) $ on the same rectangular coordinate system?</p>\n<ul>\n<li>A. <img alt=\"Figure Q38A\" src=\"2014P2_figs/Q38A.png\" /></li>\n<li>B. <img alt=\"Figure Q38B\" src=\"2014P2_figs/Q38B.png\" /></li>\n<li>C. <img alt=\"Figure Q38C\" src=\"2014P2_figs/Q38C.png\" /></li>\n<li>D. <img alt=\"Figure Q38D\" src=\"2014P2_figs/Q38D.png\" /></li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "Four option graphs in quadrant I comparing y = f(x) (upward parabola) and y = 1 - f(x) (downward parabola). A: same axis of symmetry; y = f(x) lies entirely above the x-axis while y = 1 - f(x) crosses the x-axis twice (vertex above x-axis). B: y = f(x) shifted right above the x-axis; y = 1 - f(x) shifted left entirely below the x-axis. C: same axis of symmetry; y = f(x) crosses the x-axis twice (vertex below x-axis) while y = 1 - f(x) lies entirely below the x-axis. D: y = f(x) shifted left above the x-axis; y = 1 - f(x) shifted right entirely below the x-axis."
   },
   {
    "subject": "數學",
@@ -8916,7 +8998,8 @@ window.QB = {
    "text": "圖中，$AB$ 為立於水平地面 $BCD$ 上的鉛垂柱，其中 $\\angle CBD=90^\\circ$。若平面 $ACD$ 與水平地面間之交角為 $\\theta$，則 $\\tan\\theta=$\n\n\n![Figure Q40 (as printed)](2014P2_zh_figs/Q40.png)\n\n- A. $\\dfrac{8}{15}$。\n- B. $\\dfrac{15}{8}$。\n- C. $\\dfrac{15}{17}$。\n- D. $\\dfrac{17}{15}$。",
    "html": "<p>圖中，$AB$ 為立於水平地面 $BCD$ 上的鉛垂柱，其中 $\\angle CBD=90^\\circ$。若平面 $ACD$ 與水平地面間之交角為 $\\theta$，則 $\\tan\\theta=$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2014P2_zh_figs/Q40.png\" /></p>\n<ul>\n<li>A. $\\dfrac{8}{15}$。</li>\n<li>B. $\\dfrac{15}{8}$。</li>\n<li>C. $\\dfrac{15}{17}$。</li>\n<li>D. $\\dfrac{17}{15}$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "立體圖：垂直線段 AB（高 8 m，實線）豎立於水平三角形底面 BCD 上（底邊皆為虛線：BC = 8 m、BD = 15 m 及 CD）。點線斜邊 AC 及 AD 連接頂點 A 與 C、D。"
   },
   {
    "subject": "數學",
@@ -8934,7 +9017,8 @@ window.QB = {
    "text": "In the figure, $ AB $ is a vertical pole standing on the horizontal ground $ BCD $, where $ \\angle CBD = 90^\\circ $. If the angle between the plane $ ACD $ and the horizontal ground is $ \\theta $, then $ \\tan \\theta = $\n\n\n![Figure Q40 (as printed)](2014P2_figs/Q40.png)\n\n- A. $ \\dfrac{8}{15} $\n- B. $ \\dfrac{15}{8} $\n- C. $ \\dfrac{15}{17} $\n- D. $ \\dfrac{17}{15} $",
    "html": "<p>In the figure, $ AB $ is a vertical pole standing on the horizontal ground $ BCD $, where $ \\angle CBD = 90^\\circ $. If the angle between the plane $ ACD $ and the horizontal ground is $ \\theta $, then $ \\tan \\theta = $</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2014P2_figs/Q40.png\" /></p>\n<ul>\n<li>A. $ \\dfrac{8}{15} $</li>\n<li>B. $ \\dfrac{15}{8} $</li>\n<li>C. $ \\dfrac{15}{17} $</li>\n<li>D. $ \\dfrac{17}{15} $</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "3D diagram of vertical segment AB (height 8 m, solid) standing on horizontal triangular base BCD (dashed edges: BC = 8 m, BD = 15 m, and CD). Dotted slant segments AC and AD connect apex A to C and D."
   },
   {
    "subject": "數學",
@@ -8952,7 +9036,8 @@ window.QB = {
    "text": "圖中，$PQS$ 為一圓。延長 $PQ$ 至 $R$ 使得 $RS$ 為圓在 $S$ 的切線。$I$ 為 $\\triangle QRS$ 的內心。若 $\\angle IRQ=12^\\circ$ 及 $\\angle PSQ=70^\\circ$，則 $\\angle QPS=$\n\n\n![Figure Q41 (as printed)](2014P2_zh_figs/Q41.png)\n\n- A. $24^\\circ$。\n- B. $37^\\circ$。\n- C. $43^\\circ$。\n- D. $62^\\circ$。",
    "html": "<p>圖中，$PQS$ 為一圓。延長 $PQ$ 至 $R$ 使得 $RS$ 為圓在 $S$ 的切線。$I$ 為 $\\triangle QRS$ 的內心。若 $\\angle IRQ=12^\\circ$ 及 $\\angle PSQ=70^\\circ$，則 $\\angle QPS=$</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2014P2_zh_figs/Q41.png\" /></p>\n<ul>\n<li>A. $24^\\circ$。</li>\n<li>B. $37^\\circ$。</li>\n<li>C. $43^\\circ$。</li>\n<li>D. $62^\\circ$。</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "通過 P（左下）、S（頂）及 Q（右下）三點的圓，構成圓內接 △PSQ。弦 PQ 過 Q 延長至圓外一點 R，線段 RS 在點 S 與圓相切。∠SPR 處標有角弧；△QRS 內部標有一交叉點 I，並連接 IR。"
   },
   {
    "subject": "數學",
@@ -8969,7 +9054,8 @@ window.QB = {
    "text": "In the figure, $ PQS $ is a circle. $ PQ $ is produced to $ R $ such that $ RS $ is the tangent to the circle at $ S $. $ I $ is the in-centre of $ \\triangle QRS $. If $ \\angle IRQ = 12^\\circ $ and $ \\angle PSQ = 70^\\circ $, then $ \\angle QPS = $\n\n\n![Figure Q41 (as printed)](2014P2_figs/Q41.png)\n\n- A. $ 24^\\circ $\n- B. $ 37^\\circ $\n- C. $ 43^\\circ $\n- D. $ 62^\\circ $",
    "html": "<p>In the figure, $ PQS $ is a circle. $ PQ $ is produced to $ R $ such that $ RS $ is the tangent to the circle at $ S $. $ I $ is the in-centre of $ \\triangle QRS $. If $ \\angle IRQ = 12^\\circ $ and $ \\angle PSQ = 70^\\circ $, then $ \\angle QPS = $</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2014P2_figs/Q41.png\" /></p>\n<ul>\n<li>A. $ 24^\\circ $</li>\n<li>B. $ 37^\\circ $</li>\n<li>C. $ 43^\\circ $</li>\n<li>D. $ 62^\\circ $</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Circle passing through P (bottom-left), S (top), and Q (lower-right), forming inscribed △PSQ. Chord PQ is extended past Q to external point R, and segment RS touches the circle tangentially at S. Angle ∠SPR is marked with an arc; point I (marked ×) lies inside △QRS with segment IR drawn."
   },
   {
    "subject": "數學",
@@ -9121,7 +9207,8 @@ window.QB = {
    "text": "圖中所示為 $y=mx^2+x+n$ 的圖像，其中 $m$ 及 $n$ 均為常數。下列何者正確？\n\n\n![Figure Q5 (as printed)](2014P2_zh_figs/Q05.png)\n\n- A. $m<0$ 及 $n<0$\n- B. $m<0$ 及 $n>0$\n- C. $m>0$ 及 $n<0$\n- D. $m>0$ 及 $n>0$",
    "html": "<p>圖中所示為 $y=mx^2+x+n$ 的圖像，其中 $m$ 及 $n$ 均為常數。下列何者正確？</p>\n<p><img alt=\"Figure Q5 (as printed)\" src=\"2014P2_zh_figs/Q05.png\" /></p>\n<ul>\n<li>A. $m&lt;0$ 及 $n&lt;0$</li>\n<li>B. $m&lt;0$ 及 $n&gt;0$</li>\n<li>C. $m&gt;0$ 及 $n&lt;0$</li>\n<li>D. $m&gt;0$ 及 $n&gt;0$</li>\n</ul>",
    "file": "2014_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "直角坐標系中的拋物線 y = mx² + x + n（原點 O）。開口向上，頂點位於第三象限（x < 0、y < 0），有兩個負 x 截距，y 截距為負數。"
   },
   {
    "subject": "數學",
@@ -9138,7 +9225,8 @@ window.QB = {
    "text": "The figure shows the graph of $ y = mx^2 + x + n $, where $ m $ and $ n $ are constants. Which of the following is true?\n\n\n![Figure Q5 (as printed)](2014P2_figs/Q05.png)\n\n- A. $ m < 0 $ and $ n < 0 $\n- B. $ m < 0 $ and $ n > 0 $\n- C. $ m > 0 $ and $ n < 0 $\n- D. $ m > 0 $ and $ n > 0 $",
    "html": "<p>The figure shows the graph of $ y = mx^2 + x + n $, where $ m $ and $ n $ are constants. Which of the following is true?</p>\n<p><img alt=\"Figure Q5 (as printed)\" src=\"2014P2_figs/Q05.png\" /></p>\n<ul>\n<li>A. $ m &lt; 0 $ and $ n &lt; 0 $</li>\n<li>B. $ m &lt; 0 $ and $ n &gt; 0 $</li>\n<li>C. $ m &gt; 0 $ and $ n &lt; 0 $</li>\n<li>D. $ m &gt; 0 $ and $ n &gt; 0 $</li>\n</ul>",
    "file": "2014_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Graph of parabola y = mx^2 + x + n in the xy-plane (origin O). Opens upward, vertex in quadrant III (x < 0, y < 0), two negative x-intercepts, and a negative y-intercept."
   },
   {
    "subject": "數學",
@@ -10355,8 +10443,8 @@ window.QB = {
    "tags": [
     "統計"
    ],
-   "text": "The speeds of cars passing a checkpoint on a highway follow a normal distribution with a mean of $\\mu$ km/h and a standard deviation of 16 km/h.\n(a) A survey on the speeds of cars to estimate $\\mu$ is conducted.\n(i) A random sample of 25 cars is taken and the stem-and-leaf diagram below shows the distribution of their speeds (in km/h):\n[Stem-and-leaf diagram missing in OCR source; see Marking Scheme]\n(7 marks) (5 marks)",
-   "html": "<p>The speeds of cars passing a checkpoint on a highway follow a normal distribution with a mean of $\\mu$ km/h and a standard deviation of 16 km/h.</p>\n<p>(a) A survey on the speeds of cars to estimate $\\mu$ is conducted.</p>\n<p>(i) A random sample of 25 cars is taken and the stem-and-leaf diagram below shows the distribution of their speeds (in km/h):</p>\n<p><em>[Stem-and-leaf diagram missing in OCR source; see Marking Scheme]</em></p>\n<p>(7 marks) (5 marks)</p>",
+   "text": "9. The speeds of cars passing a checkpoint on a highway follow a normal distribution with a mean of $\\mu$ km/h and a standard deviation of $16$ km/h.\n(a) A survey on the speeds of cars to estimate $\\mu$ is conducted.\n(i) A random sample of $25$ cars is taken and the stem-and-leaf diagram below shows the distribution of their speeds (in km/h):\n:::stemleaf\nStem (tens) | Leaf (units)\n6 | 0 0 1 1 1 2 2 3 4 4 5 5 6 6 7\n7 | 1 1 2 3 5 5 6\n8 | 3 6 7\n:::\nFind a $95\\%$ confidence interval for $\\mu$.\n(ii) Find the least sample size to be taken such that the width of a $97.5\\%$ confidence interval for $\\mu$ is less than $9$. (7 marks)\n(b) Suppose that $\\mu = 66$. If the speed of a car passing the checkpoint exceeds $90$ km/h, a penalty ticket will be issued.\n(i) If a car passes the checkpoint, find the probability that a penalty ticket will be issued.\n(ii) If $12$ cars pass the checkpoint, find the probability that more than $2$ penalty tickets will be issued. (5 marks)",
+   "html": "<p>9. The speeds of cars passing a checkpoint on a highway follow a normal distribution with a mean of $\\mu$ km/h and a standard deviation of $16$ km/h.</p>\n<p>(a) A survey on the speeds of cars to estimate $\\mu$ is conducted.</p>\n<p>(i) A random sample of $25$ cars is taken and the stem-and-leaf diagram below shows the distribution of their speeds (in km/h):</p>\n<table><tr><th>Stem (tens)</th><th>Leaf (units)</th></tr><tr><td>6</td><td>0 0 1 1 1 2 2 3 4 4 5 5 6 6 7</td></tr><tr><td>7</td><td>1 1 2 3 5 5 6</td></tr><tr><td>8</td><td>3 6 7</td></tr></table>\n<p>Find a $95\\%$ confidence interval for $\\mu$.</p>\n<p>(ii) Find the least sample size to be taken such that the width of a $97.5\\%$ confidence interval for $\\mu$ is less than $9$.</p>\n<p>(7 marks)</p>\n<p>(b) Suppose that $\\mu = 66$. If the speed of a car passing the checkpoint exceeds $90$ km/h, a penalty ticket will be issued.</p>\n<p>(i) If a car passes the checkpoint, find the probability that a penalty ticket will be issued.</p>\n<p>(ii) If $12$ cars pass the checkpoint, find the probability that more than $2$ penalty tickets will be issued.</p>\n<p>(5 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -10681,7 +10769,8 @@ window.QB = {
    "text": "圖中，第 1 個圖案包含 5 粒點子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 4 粒點子所組成。求第 6 個圖案的點子數目。\n\n\n![Figure Q13 (as printed)](2015P2_zh_figs/Q13.png)\n\n- A. 21\n- B. 25\n- C. 29\n- D. 33",
    "html": "<p>圖中，第 1 個圖案包含 5 粒點子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 4 粒點子所組成。求第 6 個圖案的點子數目。</p>\n<p><img alt=\"Figure Q13 (as printed)\" src=\"2015P2_zh_figs/Q13.png\" /></p>\n<ul>\n<li>A. 21</li>\n<li>B. 25</li>\n<li>C. 29</li>\n<li>D. 33</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "三個對稱十字形圓點圖案的規律序列（第 1 → 第 2 → 第 3 → ...）：第 1 個有 5 點（中心 1 點，四方向各 1 點）；第 2 個有 9 點（四方向各 2 點）；第 3 個有 13 點（四方向各 3 點）。"
   },
   {
    "subject": "數學",
@@ -10697,7 +10786,8 @@ window.QB = {
    "text": "In the figure, the 1st pattern consists of 5 dots. For any positive integer $ n $, the $(n+1)$th pattern is formed by adding 4 dots to the $ n $th pattern. Find the number of dots in the 6th pattern.\n\n\n![Figure Q13 (as printed)](2015P2_figs/Q13.png)\n\n- A. 21\n- B. 25\n- C. 29\n- D. 33",
    "html": "<p>In the figure, the 1st pattern consists of 5 dots. For any positive integer $ n $, the $(n+1)$th pattern is formed by adding 4 dots to the $ n $th pattern. Find the number of dots in the 6th pattern.</p>\n<p><img alt=\"Figure Q13 (as printed)\" src=\"2015P2_figs/Q13.png\" /></p>\n<ul>\n<li>A. 21</li>\n<li>B. 25</li>\n<li>C. 29</li>\n<li>D. 33</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Sequence of three symmetric cross-shaped dot patterns (1st → 2nd → 3rd → ...). 1st: 5 dots (1 centre + 1 on each of 4 arms); 2nd: 9 dots (1 + 2 per arm); 3rd: 13 dots (1 + 3 per arm). Image also prints options A. 21, B. 25, C. 29, D. 33 below."
   },
   {
    "subject": "數學",
@@ -10746,7 +10836,8 @@ window.QB = {
    "text": "圖中，$N$ 為 $AC$ 上的一點且 $E$ 為 $DN$ 上的一點。若 $DN=6\\text{ cm}$ 及 $EN=5\\text{ cm}$，則 $\\triangle ABC$ 的面積為\n\n\n![Figure Q15 (as printed)](2015P2_zh_figs/Q15.png)\n\n- A. $24\\text{ cm}^2$。\n- B. $30\\text{ cm}^2$。\n- C. $96\\text{ cm}^2$。\n- D. $192\\text{ cm}^2$。",
    "html": "<p>圖中，$N$ 為 $AC$ 上的一點且 $E$ 為 $DN$ 上的一點。若 $DN=6\\text{ cm}$ 及 $EN=5\\text{ cm}$，則 $\\triangle ABC$ 的面積為</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2015P2_zh_figs/Q15.png\" /></p>\n<ul>\n<li>A. $24\\text{ cm}^2$。</li>\n<li>B. $30\\text{ cm}^2$。</li>\n<li>C. $96\\text{ cm}^2$。</li>\n<li>D. $192\\text{ cm}^2$。</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "四邊形 ABCD，繪有對角線 AC（A 右上、B 右下、C 左下、D 左上）。B 處標有直角記號（BC = 16 cm），CD = 10 cm。線段 EN 垂直於 AC（垂足為 N，附直角記號），點 E 位於 D 附近，AE = 13 cm。"
   },
   {
    "subject": "數學",
@@ -10763,7 +10854,8 @@ window.QB = {
    "text": "In the figure, $ N $ is a point lying on $ AC $ and $ E $ is a point lying on $ DN $. If $ DN=6 \\text{ cm} $ and $ EN=5 \\text{ cm} $, then the area of $ \\triangle ABC $ is\n\n\n![Figure Q15 (as printed)](2015P2_figs/Q15.png)\n\n- A. $ 24 \\text{ cm}^2 $.\n- B. $ 30 \\text{ cm}^2 $.\n- C. $ 96 \\text{ cm}^2 $.\n- D. $ 192 \\text{ cm}^2 $.",
    "html": "<p>In the figure, $ N $ is a point lying on $ AC $ and $ E $ is a point lying on $ DN $. If $ DN=6 \\text{ cm} $ and $ EN=5 \\text{ cm} $, then the area of $ \\triangle ABC $ is</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2015P2_figs/Q15.png\" /></p>\n<ul>\n<li>A. $ 24 \\text{ cm}^2 $.</li>\n<li>B. $ 30 \\text{ cm}^2 $.</li>\n<li>C. $ 96 \\text{ cm}^2 $.</li>\n<li>D. $ 192 \\text{ cm}^2 $.</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Quadrilateral ABCD with diagonal AC drawn (A top-right, B bottom-right, C bottom-left, D top-left). Right-angle mark at B (BC = 16 cm). Side CD = 10 cm. Point E lies near D on an interior line segment EN perpendicular to AC at N (right-angle mark at N); AE = 13 cm."
   },
   {
    "subject": "數學",
@@ -10780,7 +10872,8 @@ window.QB = {
    "text": "一直立圓錐體的高及底半徑分別為 $12\\text{ cm}$ 及 $9\\text{ cm}$ 。 圖中所示的平截頭體是從該圓錐體切去其上部分而成。 該平截頭體的高為 $8\\text{ cm}$ 。 求該平截頭體的體積。\n\n\n![Figure Q16 (as printed)](2015P2_zh_figs/Q16.png)\n\n- A. $210\\pi\\text{ cm}^3$\n- B. $312\\pi\\text{ cm}^3$\n- C. $324\\pi\\text{ cm}^3$\n- D. $936\\pi\\text{ cm}^3$",
    "html": "<p>一直立圓錐體的高及底半徑分別為 $12\\text{ cm}$ 及 $9\\text{ cm}$ 。 圖中所示的平截頭體是從該圓錐體切去其上部分而成。 該平截頭體的高為 $8\\text{ cm}$ 。 求該平截頭體的體積。</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2015P2_zh_figs/Q16.png\" /></p>\n<ul>\n<li>A. $210\\pi\\text{ cm}^3$</li>\n<li>B. $312\\pi\\text{ cm}^3$</li>\n<li>C. $324\\pi\\text{ cm}^3$</li>\n<li>D. $936\\pi\\text{ cm}^3$</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "立體圖：正立圓台（平截頭體），上方為較小水平圓頂（實線橢圓），下方為較大水平圓底（前半圓實線、後半圓虛線）。"
   },
   {
    "subject": "數學",
@@ -10797,7 +10890,8 @@ window.QB = {
    "text": "The height and the base radius of a right circular cone are 12 cm and 9 cm respectively. The figure shows a frustum which is made by cutting off the upper part of the circular cone. The height of the frustum is 8 cm. Find the volume of the frustum.\n\n\n![Figure Q16 (as printed)](2015P2_figs/Q16.png)\n\n- A. $210\\pi\\ \\text{cm}^3$\n- B. $312\\pi\\ \\text{cm}^3$\n- C. $324\\pi\\ \\text{cm}^3$\n- D. $936\\pi\\ \\text{cm}^3$",
    "html": "<p>The height and the base radius of a right circular cone are 12 cm and 9 cm respectively. The figure shows a frustum which is made by cutting off the upper part of the circular cone. The height of the frustum is 8 cm. Find the volume of the frustum.</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2015P2_figs/Q16.png\" /></p>\n<ul>\n<li>A. $210\\pi\\ \\text{cm}^3$</li>\n<li>B. $312\\pi\\ \\text{cm}^3$</li>\n<li>C. $324\\pi\\ \\text{cm}^3$</li>\n<li>D. $936\\pi\\ \\text{cm}^3$</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "3D diagram of an upright circular frustum (truncated cone) with a smaller circular top face (solid oval) and larger circular base (front arc solid, back arc dashed)."
   },
   {
    "subject": "數學",
@@ -10815,7 +10909,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一平行四邊形。$E$ 為 $CD$ 上的一點使得 $DE:EC=2:3$ 。$AD$ 的延線與 $BE$ 的延線相交於 $F$ ，而 $AE$ 的延線與 $BC$ 的延線相交於 $G$ 。若 $\\triangle DEF$ 的面積為 $8\\text{ cm}^2$ ，則 $\\triangle CEG$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2015P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12\\text{ cm}^2$</li>\n<li>B. $18\\text{ cm}^2$</li>\n<li>C. $20\\text{ cm}^2$</li>\n<li>D. $27\\text{ cm}^2$</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
    "answer": "D",
-   "report": "在第 17 题中，很多考生誤以為 $\\Delta CEG$ 與 $\\Delta DEF$ 相似，因此錯誤地選 B 為答案。"
+   "report": "在第 17 题中，很多考生誤以為 $\\Delta CEG$ 與 $\\Delta DEF$ 相似，因此錯誤地選 B 為答案。",
+   "fig_desc": "平行四邊形 ABCD（A 左上、D 上中、B 左下、C 下中），將 AD 向右延長至 F、BC 向右延長至 G。線段 AG 與 CD 相交於 E；線段 BE 過 E 延長至 F。"
   },
   {
    "subject": "數學",
@@ -10833,7 +10928,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a parallelogram. $E$ is a point lying on $CD$ such that $DE:EC=2:3$. $AD$ produced and $BE$ produced meet at $F$ while $AE$ produced and $BC$ produced meet at $G$. If the area of $\\triangle DEF$ is $8\\ \\text{cm}^2$, then the area of $\\triangle CEG$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2015P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12\\ \\text{cm}^2$</li>\n<li>B. $18\\ \\text{cm}^2$</li>\n<li>C. $20\\ \\text{cm}^2$</li>\n<li>D. $27\\ \\text{cm}^2$</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
    "answer": "D",
-   "report": "In Item 17, many candidates wrongly thought that $\\Delta CEG$ and $\\Delta DEF$ were similar, and hence wrongly gave Option B as the answer"
+   "report": "In Item 17, many candidates wrongly thought that $\\Delta CEG$ and $\\Delta DEF$ were similar, and hence wrongly gave Option B as the answer",
+   "fig_desc": "Parallelogram ABCD (A top-left, D top-middle, B bottom-left, C bottom-middle) with AD extended right to F and BC extended right to G. Diagonal line AG intersects CD at E; line BE extends upward through E to F."
   },
   {
    "subject": "數學",
@@ -10850,7 +10946,8 @@ window.QB = {
    "text": "圖中，$\\frac{AD}{AB}=$\n\n\n![Figure Q18 (as printed)](2015P2_zh_figs/Q18.png)\n\n- A. $\\cos\\alpha\\tan\\beta$\n- B. $\\sin\\alpha\\tan\\beta$\n- C. $\\frac{\\cos\\alpha}{\\tan\\beta}$\n- D. $\\frac{\\sin\\alpha}{\\tan\\beta}$",
    "html": "<p>圖中，$\\frac{AD}{AB}=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2015P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $\\cos\\alpha\\tan\\beta$</li>\n<li>B. $\\sin\\alpha\\tan\\beta$</li>\n<li>C. $\\frac{\\cos\\alpha}{\\tan\\beta}$</li>\n<li>D. $\\frac{\\sin\\alpha}{\\tan\\beta}$</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "兩個共用垂直邊 AC 的直角三角形：左側為 △ABC（直角在 A，∠ABC = β），右側為 △ADC（直角在 D，∠CAD = α）。"
   },
   {
    "subject": "數學",
@@ -10867,7 +10964,8 @@ window.QB = {
    "text": "In the figure, $\\dfrac{AD}{AB}=$\n\n\n![Figure Q18 (as printed)](2015P2_figs/Q18.png)\n\n- A. $\\cos\\alpha\\tan\\beta$\n- B. $\\sin\\alpha\\tan\\beta$\n- C. $\\dfrac{\\cos\\alpha}{\\tan\\beta}$\n- D. $\\dfrac{\\sin\\alpha}{\\tan\\beta}$",
    "html": "<p>In the figure, $\\dfrac{AD}{AB}=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2015P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $\\cos\\alpha\\tan\\beta$</li>\n<li>B. $\\sin\\alpha\\tan\\beta$</li>\n<li>C. $\\dfrac{\\cos\\alpha}{\\tan\\beta}$</li>\n<li>D. $\\dfrac{\\sin\\alpha}{\\tan\\beta}$</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "Two right-angled triangles sharing vertical side AC: △ABC on the left (right angle at A, ∠ABC = β) and △ADC on the right (right angle at D, ∠CAD = α)."
   },
   {
    "subject": "數學",
@@ -10883,7 +10981,8 @@ window.QB = {
    "text": "$\\frac{\\cos 180^\\circ}{1+\\sin (90^\\circ+\\theta)}+\\frac{\\cos 360^\\circ}{1+\\sin (270^\\circ+\\theta)}=$\n\n\n![Figure Q19 (as printed)](2015P2_zh_figs/Q19.png)\n\n- A. $0$\n- B. $\\frac{2}{\\cos \\theta}$\n- C. $\\frac{2 \\cos \\theta}{\\sin^2 \\theta}$\n- D. $\\frac{2 \\sin \\theta}{\\cos^2 \\theta}$",
    "html": "<p>$\\frac{\\cos 180^\\circ}{1+\\sin (90^\\circ+\\theta)}+\\frac{\\cos 360^\\circ}{1+\\sin (270^\\circ+\\theta)}=$</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2015P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. $0$</li>\n<li>B. $\\frac{2}{\\cos \\theta}$</li>\n<li>C. $\\frac{2 \\cos \\theta}{\\sin^2 \\theta}$</li>\n<li>D. $\\frac{2 \\sin \\theta}{\\cos^2 \\theta}$</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "圓周上依序有 A（左）、B（頂）、C（右上）、D（右）及 E（下）五點。繪有弦 AB、BC、CD、水平弦 AD、弦 CE 及 AE。標示 ∠BAD = 58°，並於 ∠AEC 處畫有未標度數的角弧。"
   },
   {
    "subject": "數學",
@@ -10965,7 +11064,8 @@ window.QB = {
    "text": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $\\angle BAD = 58^\\circ$ and $BC = CD$, then $\\angle AEC =$\n\n\n![Figure Q20 (as printed)](2015P2_figs/Q20.png)\n\n- A. $32^\\circ$.\n- B. $58^\\circ$.\n- C. $61^\\circ$.\n- D. $64^\\circ$.",
    "html": "<p>In the figure, $AD$ is a diameter of the circle $ABCDE$. If $\\angle BAD = 58^\\circ$ and $BC = CD$, then $\\angle AEC =$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2015P2_figs/Q20.png\" /></p>\n<ul>\n<li>A. $32^\\circ$.</li>\n<li>B. $58^\\circ$.</li>\n<li>C. $61^\\circ$.</li>\n<li>D. $64^\\circ$.</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Circle with five points A (left), B (top), C (upper-right), D (right), and E (bottom) on the circumference. Chords AB, BC, CD, horizontal chord AD, CE, and AE are drawn. ∠BAD is marked 58°, and ∠AEC has an unmarked angle arc."
   },
   {
    "subject": "數學",
@@ -11131,7 +11231,8 @@ window.QB = {
    "text": "In the figure, the equations of the straight lines $ L_1 $ and $ L_2 $ are $ ax = 1 $ and $ bx + cy = 1 $ respectively. Which of the following are true?\nI. $ a < 0 $\nII. $ a < b $\nIII. $ c > 0 $\n\n\n![Figure Q25 (as printed)](2015P2_figs/Q25.png)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
    "html": "<p>In the figure, the equations of the straight lines $ L_1 $ and $ L_2 $ are $ ax = 1 $ and $ bx + cy = 1 $ respectively. Which of the following are true?\nI. $ a &lt; 0 $\nII. $ a &lt; b $\nIII. $ c &gt; 0 $</p>\n<p><img alt=\"Figure Q25 (as printed)\" src=\"2015P2_figs/Q25.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Two straight lines in the xy-plane (origin O): vertical line L₁ to the left of the y-axis (negative x-intercept), and line L₂ with positive slope (negative x-intercept, positive y-intercept). L₁ and L₂ intersect in quadrant III."
   },
   {
    "subject": "數學",
@@ -11227,7 +11328,8 @@ window.QB = {
    "text": "The bar chart below shows the distribution of the numbers of keys owned by the students in a class. Find the probability that a randomly selected student from the class owns 3 keys.\n\n\n![Figure Q28 (as printed)](2015P2_figs/Q28.png)\n\n- A. $\\dfrac{1}{5}$\n- B. $\\dfrac{2}{11}$\n- C. $\\dfrac{4}{11}$\n- D. $\\dfrac{9}{11}$",
    "html": "<p>The bar chart below shows the distribution of the numbers of keys owned by the students in a class. Find the probability that a randomly selected student from the class owns 3 keys.</p>\n<p><img alt=\"Figure Q28 (as printed)\" src=\"2015P2_figs/Q28.png\" /></p>\n<ul>\n<li>A. $\\dfrac{1}{5}$</li>\n<li>B. $\\dfrac{2}{11}$</li>\n<li>C. $\\dfrac{4}{11}$</li>\n<li>D. $\\dfrac{9}{11}$</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "Vertical bar chart with horizontal axis \"Number of keys\" (1, 2, 3, 4, 5) and vertical axis \"Number of students\" (ticks at 4, 8, 12, 16). Hatched bar heights: 1 → 12, 2 → 16, 3 → 8, 4 → 4, 5 → 4."
   },
   {
    "subject": "數學",
@@ -11261,7 +11363,8 @@ window.QB = {
    "text": "The box-and-whisker diagram below shows the distribution of the numbers of books read by some teachers in a term. Find the inter-quartile range of the distribution.\n\n\n![Figure Q29 (as printed)](2015P2_figs/Q29.png)\n\n- A. 20\n- B. 35\n- C. 40\n- D. 45",
    "html": "<p>The box-and-whisker diagram below shows the distribution of the numbers of books read by some teachers in a term. Find the inter-quartile range of the distribution.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2015P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. 20</li>\n<li>B. 35</li>\n<li>C. 40</li>\n<li>D. 45</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "Horizontal box-and-whisker diagram with axis \"Number of books read\" (vertical grid lines every 5 units from 10 to 70). Left whisker end = 15, lower quartile = 25, median = 40, upper quartile = 45, right whisker end = 60."
   },
   {
    "subject": "數學",
@@ -11395,7 +11498,8 @@ window.QB = {
    "html": "<p>The graph in the figure shows the linear relation between $\\log_3 x$ and $\\log_3 y$. Which of the following must be true?</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2015P2_figs/Q32.png\" /></p>\n<ul>\n<li>A. $x^2 y^3 = 729$</li>\n<li>B. $x^3 y^2 = 729$</li>\n<li>C. $x^2 + y^3 = 729$</li>\n<li>D. $x^3 + y^2 = 729$</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
    "answer": "A",
-   "report": "In Item 32, many candidates were not familiar with the properties of logarithm, and hence gave wrong answers"
+   "report": "In Item 32, many candidates were not familiar with the properties of logarithm, and hence gave wrong answers",
+   "fig_desc": "Linear graph with vertical axis log₃ y and horizontal axis log₃ x (origin O). Straight line slopes downward crossing the log₃ y-axis at 2 and the log₃ x-axis at 3."
   },
   {
    "subject": "數學",
@@ -11508,7 +11612,8 @@ window.QB = {
    "text": "圖中所示為一陰影區域（包括邊界在內）。若 $ (a, b) $ 為陰影區域中的一點，則下列何者正確？\nI. $ a \\leq 4 $\nII. $ a \\geq b - 5 $\nIII. $ a \\geq 10 - 2b $\n\n\n![Figure Q36 (as printed)](2015P2_zh_figs/Q36.png)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I 、 II 及 III ![Graph](2015P2_figs/Q36.png)",
    "html": "<p>圖中所示為一陰影區域（包括邊界在內）。若 $ (a, b) $ 為陰影區域中的一點，則下列何者正確？\nI. $ a \\leq 4 $\nII. $ a \\geq b - 5 $\nIII. $ a \\geq 10 - 2b $</p>\n<p><img alt=\"Figure Q36 (as printed)\" src=\"2015P2_zh_figs/Q36.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、 II 及 III <img alt=\"Graph\" src=\"2015P2_figs/Q36.png\" /></li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "線性規劃圖（直角坐標系，原點 O）。陰影三角形區域由三條直線圍成：上邊界 y = x + 5（正斜率）、下邊界 x + 2y = 10（負斜率，兩者相交於正 y 軸上）及右邊界垂直線 x = 4。"
   },
   {
    "subject": "數學",
@@ -11525,7 +11630,8 @@ window.QB = {
    "text": "The figure shows a shaded region (including the boundary). If $ (a, b) $ is a point lying in the shaded region, which of the following are true?\nI. $ a \\leq 4 $\nII. $ a \\geq b - 5 $\nIII. $ a \\geq 10 - 2b $\n\n\n![Figure Q36 (as printed)](2015P2_figs/Q36.png)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
    "html": "<p>The figure shows a shaded region (including the boundary). If $ (a, b) $ is a point lying in the shaded region, which of the following are true?\nI. $ a \\leq 4 $\nII. $ a \\geq b - 5 $\nIII. $ a \\geq 10 - 2b $</p>\n<p><img alt=\"Figure Q36 (as printed)\" src=\"2015P2_figs/Q36.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Linear programming graph in the xy-plane (origin O). Shaded triangular region bounded by y = x + 5 (positive slope, top boundary), x + 2y = 10 (negative slope, bottom boundary; both intersect on the positive y-axis), and vertical line x = 4 (right boundary)."
   },
   {
    "subject": "數學",
@@ -11607,7 +11713,8 @@ window.QB = {
    "text": "設 $ k $ 為一正常數且 $ -180^\\circ < \\theta < 180^\\circ $。若圖中所示為 $ y = \\sin(kx^\\circ + \\theta) $ 的圖像，則\n\n\n![Figure Q39 (as printed)](2015P2_zh_figs/Q39.png)\n\n- A. $ k = \\frac{1}{2} $ 及 $ \\theta = -30^\\circ $\n- B. $ k = \\frac{1}{2} $ 及 $ \\theta = 30^\\circ $\n- C. $ k = 2 $ 及 $ \\theta = -30^\\circ $\n- D. $ k = 2 $ 及 $ \\theta = 30^\\circ $",
    "html": "<p>設 $ k $ 為一正常數且 $ -180^\\circ &lt; \\theta &lt; 180^\\circ $。若圖中所示為 $ y = \\sin(kx^\\circ + \\theta) $ 的圖像，則</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2015P2_zh_figs/Q39.png\" /></p>\n<ul>\n<li>A. $ k = \\frac{1}{2} $ 及 $ \\theta = -30^\\circ $</li>\n<li>B. $ k = \\frac{1}{2} $ 及 $ \\theta = 30^\\circ $</li>\n<li>C. $ k = 2 $ 及 $ \\theta = -30^\\circ $</li>\n<li>D. $ k = 2 $ 及 $ \\theta = 30^\\circ $</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "直角坐標系（原點 O）中的正弦/餘弦曲線。y 截距為正，在 O 左側穿過 x 軸；於 0 與 75 之間達極大值，在 x = 75 處向下穿過 x 軸，於 75 與 165 之間達極小值，再在 x = 165 處向上穿過 x 軸。"
   },
   {
    "subject": "數學",
@@ -11623,7 +11730,8 @@ window.QB = {
    "text": "Let $ k $ be a positive constant and $ -180^\\circ < \\theta < 180^\\circ $. If the figure shows the graph of $ y = \\sin(kx^\\circ + \\theta) $, then\n\n\n![Figure Q39 (as printed)](2015P2_figs/Q39.png)\n\n- A. $ k = \\dfrac{1}{2} $ and $ \\theta = -30^\\circ $\n- B. $ k = \\dfrac{1}{2} $ and $ \\theta = 30^\\circ $\n- C. $ k = 2 $ and $ \\theta = -30^\\circ $\n- D. $ k = 2 $ and $ \\theta = 30^\\circ $",
    "html": "<p>Let $ k $ be a positive constant and $ -180^\\circ &lt; \\theta &lt; 180^\\circ $. If the figure shows the graph of $ y = \\sin(kx^\\circ + \\theta) $, then</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2015P2_figs/Q39.png\" /></p>\n<ul>\n<li>A. $ k = \\dfrac{1}{2} $ and $ \\theta = -30^\\circ $</li>\n<li>B. $ k = \\dfrac{1}{2} $ and $ \\theta = 30^\\circ $</li>\n<li>C. $ k = 2 $ and $ \\theta = -30^\\circ $</li>\n<li>D. $ k = 2 $ and $ \\theta = 30^\\circ $</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Sinusoidal curve in the xy-plane (origin O). Positive y-intercept; crosses the x-axis just left of O, peaks between 0 and 75, crosses the x-axis downward at 75, troughs between 75 and 165, and crosses the x-axis upward at 165."
   },
   {
    "subject": "數學",
@@ -11672,7 +11780,8 @@ window.QB = {
    "text": "圖中，$AB$ 及 $AC$ 分別為圓在 $B$ 及 $C$ 的切線。$BD$ 為該圓的一直徑。$AC$ 的延線與 $BD$ 的延線相交於 $E$。若 $AB=6\\text{ cm}$ 及 $AE=10\\text{ cm}$，則 $BD=$\n\n\n![Figure Q40 (as printed)](2015P2_zh_figs/Q40.png)\n\n- A. $3\\text{ cm}$\n- B. $5\\text{ cm}$\n- C. $6\\text{ cm}$\n- D. $8\\text{ cm}$",
    "html": "<p>圖中，$AB$ 及 $AC$ 分別為圓在 $B$ 及 $C$ 的切線。$BD$ 為該圓的一直徑。$AC$ 的延線與 $BD$ 的延線相交於 $E$。若 $AB=6\\text{ cm}$ 及 $AE=10\\text{ cm}$，則 $BD=$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2015P2_zh_figs/Q40.png\" /></p>\n<ul>\n<li>A. $3\\text{ cm}$</li>\n<li>B. $5\\text{ cm}$</li>\n<li>C. $6\\text{ cm}$</li>\n<li>D. $8\\text{ cm}$</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "圓的水平直徑 DB（D 左、B 右）向左延長至圓外一點 E。垂直線段 AB 在點 B 與圓相切，直線 ACE 在上方圓弧的點 C 處與圓相切，構成外框三角形 ABE。"
   },
   {
    "subject": "數學",
@@ -11689,7 +11798,8 @@ window.QB = {
    "text": "In the figure, $ AB $ and $ AC $ are the tangents to the circle at $ B $ and $ C $ respectively. $ BD $ is a diameter of the circle. $ AC $ produced and $ BD $ produced meet at $ E $. If $ AB = 6 \\text{ cm} $ and $ AE = 10 \\text{ cm} $, then $ BD = $\n\n\n![Figure Q40 (as printed)](2015P2_figs/Q40.png)\n\n- A. $ 3 \\text{ cm} $.\n- B. $ 5 \\text{ cm} $.\n- C. $ 6 \\text{ cm} $.\n- D. $ 8 \\text{ cm} $.",
    "html": "<p>In the figure, $ AB $ and $ AC $ are the tangents to the circle at $ B $ and $ C $ respectively. $ BD $ is a diameter of the circle. $ AC $ produced and $ BD $ produced meet at $ E $. If $ AB = 6 \\text{ cm} $ and $ AE = 10 \\text{ cm} $, then $ BD = $</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2015P2_figs/Q40.png\" /></p>\n<ul>\n<li>A. $ 3 \\text{ cm} $.</li>\n<li>B. $ 5 \\text{ cm} $.</li>\n<li>C. $ 6 \\text{ cm} $.</li>\n<li>D. $ 8 \\text{ cm} $.</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "Circle with horizontal diameter DB (D left, B right) extended left beyond D to external point E. Vertical segment AB touches the circle tangentially at B, and straight line ACE touches the circle tangentially at C on the upper arc, forming right-triangle-like outline △ABE."
   },
   {
    "subject": "數學",
@@ -11970,7 +12080,8 @@ window.QB = {
    "text": "圖中所示為 $y=a(x+b)^2$ 的圖像，其中 $a$ 及 $b$ 均為常數。下列何者正確？\n\n\n![Figure Q8 (as printed)](2015P2_zh_figs/Q08.png)\n\n- A. $a<0$ 及 $b<0$\n- B. $a<0$ 及 $b>0$\n- C. $a>0$ 及 $b<0$\n- D. $a>0$ 及 $b>0$",
    "html": "<p>圖中所示為 $y=a(x+b)^2$ 的圖像，其中 $a$ 及 $b$ 均為常數。下列何者正確？</p>\n<p><img alt=\"Figure Q8 (as printed)\" src=\"2015P2_zh_figs/Q08.png\" /></p>\n<ul>\n<li>A. $a&lt;0$ 及 $b&lt;0$</li>\n<li>B. $a&lt;0$ 及 $b&gt;0$</li>\n<li>C. $a&gt;0$ 及 $b&lt;0$</li>\n<li>D. $a&gt;0$ 及 $b&gt;0$</li>\n</ul>",
    "file": "2015_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "直角坐標系中的拋物線 y = a(x + b)²（原點 O）。開口向上，與負 x 軸相切（頂點於 x < 0、y = 0），y 截距為正數。"
   },
   {
    "subject": "數學",
@@ -11987,7 +12098,8 @@ window.QB = {
    "text": "The figure shows the graph of $ y = a(x+b)^2 $, where $ a $ and $ b $ are constants. Which of the following is true?\n\n\n![Figure Q8 (as printed)](2015P2_figs/Q08.png)\n\n- A. $ a < 0 $ and $ b < 0 $\n- B. $ a < 0 $ and $ b > 0 $\n- C. $ a > 0 $ and $ b < 0 $\n- D. $ a > 0 $ and $ b > 0 $",
    "html": "<p>The figure shows the graph of $ y = a(x+b)^2 $, where $ a $ and $ b $ are constants. Which of the following is true?</p>\n<p><img alt=\"Figure Q8 (as printed)\" src=\"2015P2_figs/Q08.png\" /></p>\n<ul>\n<li>A. $ a &lt; 0 $ and $ b &lt; 0 $</li>\n<li>B. $ a &lt; 0 $ and $ b &gt; 0 $</li>\n<li>C. $ a &gt; 0 $ and $ b &lt; 0 $</li>\n<li>D. $ a &gt; 0 $ and $ b &gt; 0 $</li>\n</ul>",
    "file": "2015_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Graph of parabola y = a(x + b)^2 in the xy-plane (origin O). Opens upward, tangent to the negative x-axis (vertex at x < 0, y = 0), and has a positive y-intercept."
   },
   {
    "subject": "數學",
@@ -13852,7 +13964,8 @@ window.QB = {
    "html": "<p>In the figure, the 1st pattern consists of $9$ dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $5$ dots to the $n$th pattern. Find the number of dots in the 7th pattern.\n<img alt=\"Figure Q14 (as printed)\" src=\"2016P2_figs/Q14.png\" />\n<em>[FIGURE Q14: Figure shows a dot pattern with arrows indicating progression. No capital letters, numbers, angles, dashed lines, or shading. Dots form a triangular grid, increasing in rows and columns per stage.]</em></p>\n<ul>\n<li>A. $29$</li>\n<li>B. $34$</li>\n<li>C. $39$</li>\n<li>D. $44$</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 92
+   "answer_pct": 92,
+   "fig_desc": "A sequence of dot patterns connected left-to-right by hollow arrows, ending with ellipsis (...): Pattern 1 has 9 dots (left column of 4, right column of 5, aligned at the bottom); Pattern 2 has 14 dots (columns of 4, 5, 5 from left to right); Pattern 3 has 19 dots (columns of 4, 5, 5, 5 from left to right)."
   },
   {
    "subject": "數學",
@@ -13869,7 +13982,8 @@ window.QB = {
    "html": "<p>根據圖中所示，下列何者必為正確？\nI. $a + c = 180^\\circ$\nII. $a + b - c = 180^\\circ$\nIII. $b + c = 360^\\circ$</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2016P2_zh_figs/Q15.png\" /></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "兩條平行射線（標有同向單箭頭，均向右上方傾斜）之間以兩段折線相連。標示角：c 為左上折角內側鈍角；b 為中間折點右側優角；a 為右下折角銳角。"
   },
   {
    "subject": "數學",
@@ -13886,7 +14000,8 @@ window.QB = {
    "html": "<p>According to the figure, which of the following must be true?\n<img alt=\"Figure Q15 (as printed)\" src=\"2016P2_figs/Q15.png\" />\n<em>[FIGURE Q15: A geometric figure with three circles labeled a, b, c. Lines connect centers. No angles, units, dashed lines, or right-angle marks. No shading. All labels are lowercase letters.]</em>\nI. $a+c=180^\\circ$\nII. $a+b-c=180^\\circ$\nIII. $b+c=360^\\circ$</p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "Two parallel rays marked with single arrow heads (upper-left pointing up-right, lower-right pointing up-right) connected by a two-segment zigzag path. Marked angles: angle c is the interior angle under the upper-left ray (below the bend), angle b is the reflex angle on the right side of the middle vertex, and angle a is the acute angle between the vertical-ish segment and the lower-right ray."
   },
   {
    "subject": "數學",
@@ -13903,7 +14018,8 @@ window.QB = {
    "html": "<p>圖中，$ABC$ 為一直線。若 $AB = 24\\, \\text{cm}$、$AD = 40\\, \\text{cm}$、$BD = 32\\, \\text{cm}$ 及 $CD = 68\\, \\text{cm}$，則 $BC =$</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2016P2_zh_figs/Q16.png\" /></p>\n<ul>\n<li>A. $43\\, \\text{cm}$</li>\n<li>B. $54\\, \\text{cm}$</li>\n<li>C. $55\\, \\text{cm}$</li>\n<li>D. $60\\, \\text{cm}$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 80
+   "answer_pct": 80,
+   "fig_desc": "三角形 ACD，左側 AD 近鉛垂（左上為 A，左下為 D），右下為頂點 C。點 B 位於邊 AC 上較接近 A 的位置，線段 DB 將三角形分成 ABD 及 BCD。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -13920,7 +14036,8 @@ window.QB = {
    "html": "<p>In the figure, $ABC$ is a straight line. If $AB=24\\text{ cm}$, $AD=40\\text{ cm}$, $BD=32\\text{ cm}$ and $CD=68\\text{ cm}$, then $BC=$\n<img alt=\"Figure Q16 (as printed)\" src=\"2016P2_figs/Q16.png\" />\n<em>[FIGURE Q16: Right-angled figure with points A, B, C, D. Solid lines form quadrilateral ABCD with right angle at D. Diagonal AC and DB intersect. No numbers, angles, shading, or dashed lines printed.]</em></p>\n<ul>\n<li>A. $43\\text{ cm}$.</li>\n<li>B. $54\\text{ cm}$.</li>\n<li>C. $55\\text{ cm}$.</li>\n<li>D. $60\\text{ cm}$.</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 80
+   "answer_pct": 80,
+   "fig_desc": "A triangle ACD with vertical left side AD (A at top-left, D at bottom-left) and vertex C at bottom-right. Point B lies on hypotenuse/side AC closer to A than to C, and segment DB is drawn dividing triangle ACD into two triangles ABD and BCD. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -13937,7 +14054,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一平行四邊形。$E$ 為 $CD$ 上的一點使得 $BE = CE$。若 $\\angle ADC = 114^\\circ$，則 $\\angle ABE =$</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2016P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $48^\\circ$</li>\n<li>B. $57^\\circ$</li>\n<li>C. $62^\\circ$</li>\n<li>D. $66^\\circ$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 55
+   "answer_pct": 55,
+   "fig_desc": "平行四邊形 ABCD（水平底邊 AB、頂邊 DC；左下 A、右下 B、右上 C、左上 D）。點 E 位於頂邊 DC 中點略左位置，繪有線段 BE，∠ABE 以未標值弧線標示。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -13954,7 +14072,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a parallelogram. $E$ is a point lying on $CD$ such that $BE=CE$. If $\\angle ADC=114^\\circ$, then $\\angle ABE=$\n<img alt=\"Figure Q17 (as printed)\" src=\"2016P2_figs/Q17.png\" />\n<em>[FIGURE Q17: A parallelogram ABCD with point E on DC. Lines AE and BE drawn. No numbers, angles, dashed lines, or shading printed. Right-angle marks absent.]</em></p>\n<ul>\n<li>A. $48^\\circ$.</li>\n<li>B. $57^\\circ$.</li>\n<li>C. $62^\\circ$.</li>\n<li>D. $66^\\circ$.</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 55
+   "answer_pct": 55,
+   "fig_desc": "A parallelogram ABCD with horizontal bottom side AB and top side DC (A at bottom-left, B at bottom-right, C at top-right, D at top-left). Point E lies on top side DC slightly left of midpoint, and segment BE is drawn. Angle ABE is marked with an unlabeled arc. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -13971,7 +14090,8 @@ window.QB = {
    "html": "<p>圖中所示為一直立角柱體。求該角柱體的體積。</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2016P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $216\\, \\text{cm}^3$</li>\n<li>B. $240\\, \\text{cm}^3$</li>\n<li>C. $300\\, \\text{cm}^3$</li>\n<li>D. $328\\, \\text{cm}^3$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 79
+   "answer_pct": 79,
+   "fig_desc": "一個直立柱體，其截面為直角梯形：左側鉛垂邊高 5 cm（左上及左下角均標有直角符號），水平頂邊長 4 cm，柱體厚度（向後右延伸的稜邊）長 6 cm，前方右側斜邊長 13 cm。"
   },
   {
    "subject": "數學",
@@ -13988,7 +14108,8 @@ window.QB = {
    "html": "<p>The figure shows a right prism. Find the volume of the prism.\n<img alt=\"Figure Q18 (as printed)\" src=\"2016P2_figs/Q18.png\" />\n<em>[FIGURE Q18: A composite polygon figure with labeled sides: 6 cm, 4 cm, 13 cm, and an unlabeled vertical side. Two right-angle marks. No capital letters or shading. No dashed lines. Units are cm.]</em></p>\n<ul>\n<li>A. $216 \\text{ cm}^{3}$</li>\n<li>B. $240 \\text{ cm}^{3}$</li>\n<li>C. $300 \\text{ cm}^{3}$</li>\n<li>D. $328 \\text{ cm}^{3}$</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 79
+   "answer_pct": 79,
+   "fig_desc": "A 3D right prism whose vertical left cross-section is a right-angled trapezium: vertical left edge height = 5 cm (right-angle marks at top-left and bottom-left corners), horizontal top edge = 4 cm, prism depth (slanted edge going back-right) = 6 cm, and slanted front-right face edge = 13 cm."
   },
   {
    "subject": "數學",
@@ -14005,7 +14126,8 @@ window.QB = {
    "html": "<p>圖中，扇形 $OAB$ 及扇形 $OCD$ 的圓心均為 $O$，其中 $OA=33\\, \\text{cm}$ 及 $OC=39\\, \\text{cm}$。陰影區域 $ABDC$ 的面積為 $72\\pi\\, \\text{cm}^2$。下列何者正確？\nI. 扇形 $OAB$ 的角為 $60^\\circ$。\nII. 扇形 $OAB$ 的面積為 $11\\pi\\, \\text{cm}^2$。\nIII. 扇形 $OCD$ 的周界為 $13\\pi\\, \\text{cm}$。</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2016P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "以左側頂點 O 為圓心的兩個同心扇形：內扇形 OAB（A 在下、B 在上）及外扇形 OCD（A 在半徑 OC 上、B 在半徑 OD 上）。由弧 AB、弧 CD 及線段 AC、BD 圍成的環帶區域以斜線陰影標示。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -14022,7 +14144,8 @@ window.QB = {
    "html": "<p>In the figure, $OAB$ and $OCD$ are sectors with centre $O$, where $OA=33 \\text{ cm}$ and $OC=39 \\text{ cm}$. The area of the shaded region $ABDC$ is $72 \\pi \\mathrm{cm}^{2}$. Which of the following is/are true?\n<img alt=\"Figure Q19 (as printed)\" src=\"2016P2_figs/Q19.png\" />\n<em>[FIGURE Q19: Figure shows a shaded quadrilateral ABCD with point O. Lines OA, OB, OC, OD are drawn. No angles or units printed. No dashed lines or right-angle marks. Shading is hatched diagonally.]</em>\nI. The angle of the sector $OAB$ is $60^{\\circ}$.\nII. The area of the sector $OAB$ is $11 \\pi \\mathrm{cm}^{2}$.\nIII. The perimeter of the sector $OCD$ is $13 \\pi \\mathrm{cm}$.</p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "Two concentric circular sectors centered at vertex O on the left: inner sector OAB (A below, B above) and outer sector OCD (A on OC, B on OD). The annular band bounded by arcs AB and CD and straight segments AC and BD is shaded with diagonal hatching. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -14074,7 +14197,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$、$CDEF$ 及 $EFGH$ 均為正方形。$AG$ 分別與 $CD$ 及 $EF$ 相交於 $P$ 及 $Q$。求四邊形 $DEQP$ 的面積與四邊形 $ABCP$ 的面積之比。</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2016P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $1:2$</li>\n<li>B. $2:3$</li>\n<li>C. $3:5$</li>\n<li>D. $4:9$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 51
+   "answer_pct": 51,
+   "fig_desc": "水平長方形 ABGH 由兩條鉛垂線段 DC 及 EF 分成三個相鄰矩形（頂邊依序為 A、D、E、H；底邊依序為 B、C、F、G）。對角線 AG 由左上 A 連至右下 G，分別與 DC 交於 P、與 EF 交於 Q。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -14092,7 +14216,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$, $CDEF$ and $EFGH$ are squares. $AG$ cuts $CD$ and $EF$ at $P$ and $Q$ respectively. Find the ratio of the area of quadrilateral $DEQP$ to the area of quadrilateral $ABCP$.\n<img alt=\"Figure Q20 (as printed)\" src=\"2016P2_figs/Q20.png\" />\n<em>[FIGURE Q20: Rectangular grid with labeled vertices A, B, C, D, E, F, G, H, and points P, Q on segments. No numbers, angles, dashed lines, or shading. Right-angle marks at corners.]</em></p>\n<ul>\n<li>A. $1:2$</li>\n<li>B. $2:3$</li>\n<li>C. $3:5$</li>\n<li>D. $4:9$</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 51
+   "answer_pct": 51,
+   "fig_desc": "A horizontal rectangle ABGH divided by two vertical segments DC and EF into three adjacent rectangles/squares (top vertices A, D, E, H; bottom vertices B, C, F, G from left to right). Diagonal AG runs from top-left A to bottom-right G, crossing DC at P and EF at Q. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -14109,7 +14234,8 @@ window.QB = {
    "html": "<p>圖中，$AD=$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2016P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $AB\\cos a + BC\\cos c$</li>\n<li>B. $AB\\cos a + BC\\sin c$</li>\n<li>C. $AB\\sin a + BC\\cos c$</li>\n<li>D. $AB\\sin a + BC\\sin c$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 57
+   "answer_pct": 57,
+   "fig_desc": "四邊形 ABCD，左側 AD 鉛垂、底邊 DC 水平，∠ADC 標有直角符號（A 左上、D 左下、C 右下、B 在右側且低於 A）。∠DAB 標示為 a，∠DCB 標示為 c。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -14126,7 +14252,8 @@ window.QB = {
    "html": "<p>In the figure, $AD=$\n<img alt=\"Figure Q21 (as printed)\" src=\"2016P2_figs/Q21.png\" />\n<em>[FIGURE Q21: Right-angled figure with points A, B, C, D. Segments labeled 'a' and 'c'. Right-angle marks at D. No shading or dashed lines. No angle units printed.]</em></p>\n<ul>\n<li>A. $AB\\cos a + BC\\cos c$</li>\n<li>B. $AB\\cos a + BC\\sin c$</li>\n<li>C. $AB\\sin a + BC\\cos c$</li>\n<li>D. $AB\\sin a + BC\\sin c$</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 57
+   "answer_pct": 57,
+   "fig_desc": "A quadrilateral ABCD with vertical left side AD and horizontal bottom side DC meeting at a right-angle mark at D (A top-left, D bottom-left, C bottom-right, B on the right below A's height). Angle DAB is marked a, and angle DCB is marked c. No numerical values are printed."
   },
   {
    "subject": "數學",
@@ -14144,7 +14271,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一菱形。$C$ 為圓 $BDE$ 的圓心且 $ADE$ 為一直線。$BE$ 與 $CD$ 相交於 $F$。若 $\\angle ADC = 118^\\circ$，則 $\\angle DFE=$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2016P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $59^\\circ$</li>\n<li>B. $62^\\circ$</li>\n<li>C. $78^\\circ$</li>\n<li>D. $87^\\circ$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 54
+   "answer_pct": 54,
+   "fig_desc": "一圓通過 B（底）、D（右）及 E（右上）。四邊形 ABCD 底邊 AB 水平（B 在左、A 在右），頂邊 CD 平行 AB（C 在圓內），邊 AD 延長至圓周上的 E，線段 BE 與 CD 相交於 F。∠EFD 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -14162,7 +14290,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a rhombus. $C$ is the centre of the circle $BDE$ and $ADE$ is a straight line. $BE$ and $CD$ intersect at $F$. If $\\angle ADC =118^\\circ$, then $\\angle DFE=$\n<img alt=\"Figure Q22 (as printed)\" src=\"2016P2_figs/Q22.png\" />\n<em>[FIGURE Q22: Circle diagram with labeled points A, B, C, D, E, F. No angles or numbers shown. No dashed lines, right-angle marks, or shading. Lines connect labeled points forming chords and secants.]</em></p>\n<ul>\n<li>A. $59^\\circ$</li>\n<li>B. $62^\\circ$</li>\n<li>C. $78^\\circ$</li>\n<li>D. $87^\\circ$</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 54
+   "answer_pct": 54,
+   "fig_desc": "A circle passing through points B (bottom), D (right), and E (upper-right). Outside/overlapping it, polygon ABCD has horizontal bottom edge AB (B on left, A on right), side AD extended through D to E, and side CB extended upward-right from C (inside the circle) — straight segment BE passes through the interior and intersects horizontal segment CD at F. Angle EFD is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -14179,7 +14308,8 @@ window.QB = {
    "html": "<p>下面的圖形包含八個完全相同的正六邊形。該圖形的反射對稱軸的數目為</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2016P2_zh_figs/Q23.png\" /></p>\n<ul>\n<li>A. 2</li>\n<li>B. 4</li>\n<li>C. 6</li>\n<li>D. 8</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 82
+   "answer_pct": 82,
+   "fig_desc": "由 8 個全等正六邊形拼成的對稱圖形：中間兩個相鄰正六邊形（沿左下至右上斜排），右上側與左下側各對稱拼接 3 個正六邊形（構成成對稱排列的六邊形簇）。圖上未標示文字或數字。"
   },
   {
    "subject": "數學",
@@ -14196,7 +14326,8 @@ window.QB = {
    "html": "<p>The figure below consists of eight identical regular hexagons. The number of axes of reflectional symmetry of the figure is\n<img alt=\"Figure Q23 (as printed)\" src=\"2016P2_figs/Q23.png\" />\n<em>[FIGURE Q23: Hexagonal grid pattern with no labels, numbers, angles, dashed lines, or shading. All hexagons are identical, outlined in black, arranged in a tessellated, staggered formation.]</em></p>\n<ul>\n<li>A. 2</li>\n<li>B. 4</li>\n<li>C. 6</li>\n<li>D. 8</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 82
+   "answer_pct": 82,
+   "fig_desc": "A cluster of 8 congruent regular hexagons joined edge-to-edge in a symmetric diagonal-stepped arrangement: a central pair of hexagons flanked symmetrically by a group of 3 hexagons at the upper-right and a group of 3 hexagons at the lower-left (forming a figure with rotational and reflectional symmetry). No labels or numbers are printed."
   },
   {
    "subject": "數學",
@@ -14391,7 +14522,8 @@ window.QB = {
    "html": "<p>某袋子內有 1 個紅球、3 個黃球及 6 個白球。在一幸運抽獎中，從該袋子內隨機抽出一個球，並將根據下表獲得若干個代幣：</p>\n<table>\n<thead>\n<tr><th>所抽出的球的顏色</th><th>紅</th><th>黃</th><th>白</th></tr>\n</thead>\n<tbody>\n<tr><td>所獲代幣的數目</td><td>90</td><td>20</td><td>10</td></tr>\n</tbody>\n</table>\n<p>求在該幸運抽獎中所獲代幣的數目的期望值。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2016P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 10</li>\n<li>B. 21</li>\n<li>C. 40</li>\n<li>D. 61</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 69
+   "answer_pct": 69,
+   "fig_desc": "一個兩列代幣派發表格：「所抽出的球的顏色」對應「紅：90」、「黃：20」、「白：10」（第二列標籤為「所獲代幣的數目」）。"
   },
   {
    "subject": "數學",
@@ -14528,7 +14660,8 @@ window.QB = {
    "html": "<p>圖中的圖像顯示 $x$ 與 $\\log_9y$ 之間的線性關係。若 $y=ab^x$，則 $b=$</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2016P2_zh_figs/Q32.png\" /></p>\n<ul>\n<li>A. $-2$</li>\n<li>B. $\\frac{1}{81}$</li>\n<li>C. $\\frac{1}{2}$</li>\n<li>D. $3$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "坐標平面橫軸為 x、縱軸為 log₉y，交於原點 O。一條正斜率直線交負縱軸於 -2，並交正橫軸於 4。"
   },
   {
    "subject": "數學",
@@ -14546,7 +14679,8 @@ window.QB = {
    "html": "<p>The graph in the figure shows the linear relation between $x$ and $\\log_9y$. If $y=ab^x$, then $b=$\n<img alt=\"Figure Q32 (as printed)\" src=\"2016P2_figs/Q32.png\" />\n<em>[FIGURE Q32: Cartesian coordinate system graph with x-axis and y-axis labeled. y-axis labeled \"log₉ y\". Points marked: (4, 4) and (0, -2). No dashed lines, right-angle marks, or shading.]</em></p>\n<ul>\n<li>A. $-2$.</li>\n<li>B. $\\dfrac{1}{81}$.</li>\n<li>C. $\\dfrac{1}{2}$.</li>\n<li>D. $3$.</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 40
+   "answer_pct": 40,
+   "fig_desc": "A Cartesian graph with horizontal axis x and vertical axis log_9(y) meeting at origin O. A positively sloped straight line crosses the negative vertical axis at (0, -2) and the positive horizontal axis at (4, 0)."
   },
   {
    "subject": "數學",
@@ -14636,7 +14770,8 @@ window.QB = {
    "html": "<p>圖中，$PQ$ 及 $SR$ 均平行於 $x$ 軸。若 $(x,y)$ 為陰影區域 $PQRS$ （包括邊界在內）中的一點，則 $7y-5x+3$ 於哪一點達至其最大值？</p>\n<ul>\n<li>A. $P$</li>\n<li>B. $Q$</li>\n<li>C. $R$</li>\n<li>D. $S$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 47
+   "answer_pct": 47,
+   "fig_desc": "直角坐標平面第一象限（原點 O）內有兩條遞減直線（分別由 (0, 24) 連至 (12, 0) 及由 (0, 24) 連至 (24, 0)）及兩條水平線 y = 6、y = 12。由這四條直線圍成的斜線陰影平行四邊形區域 PQRS 頂點為：P（左下，y = 6 與過 (12, 0) 之直線交點）、Q（右下，y = 6 與過 (24, 0) 之直線交點）、R（右上，y = 12 與過 (24, 0) 之直線交點）及 S（左上，y = 12 與過 (12, 0) 之直線交點）。"
   },
   {
    "subject": "數學",
@@ -14654,7 +14789,8 @@ window.QB = {
    "html": "<p>In the figure, $PQ$ and $SR$ are parallel to the $x$-axis. If $(x, y)$ is a point lying in the shaded region $PQRS$ (including the boundary), at which point does $7y-5x+3$ attain its greatest value?\n<img alt=\"Figure Q35 (as printed)\" src=\"2016P2_figs/Q35.png\" />\n<em>[FIGURE Q35: Cartesian coordinate system with axes labeled x and y. Points O, P, Q, R, S labeled. Lines from (0,24) to (24,0) and (0,0) to (24,24) intersecting. Shaded quadrilateral PQRS. Grid lines at y=6, y=12, y=24.]</em></p>\n<ul>\n<li>A. $P$</li>\n<li>B. $Q$</li>\n<li>C. $R$</li>\n<li>D. $S$</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 47
+   "answer_pct": 47,
+   "fig_desc": "A Cartesian plane in the first quadrant (origin O) bounded by two decreasing straight lines from (0, 24) to (12, 0) and (0, 24) to (24, 0), and two horizontal lines at y = 6 and y = 12. The diagonally hatched shaded region PQRS is enclosed between these four lines: P (lower-left on y=6 and line to (12,0)), Q (lower-right on y=6 and line to (24,0)), R (upper-right on y=12 and line to (24,0)), and S (upper-left on y=12 and line to (12,0))."
   },
   {
    "subject": "數學",
@@ -14709,7 +14845,8 @@ window.QB = {
    "html": "<p>設 $a$ 及 $b$ 均為常數。若圖中所示為 $y = a \\cos 2x^\\circ$ 的圖像，則</p>\n<p><img alt=\"Figure Q37 (as printed)\" src=\"2016P2_zh_figs/Q37.png\" /></p>\n<ul>\n<li>A. $a = -2$ 及 $b = 90^\\circ$</li>\n<li>B. $a = -2$ 及 $b = 360^\\circ$</li>\n<li>C. $a = 2$ 及 $b = 90^\\circ$</li>\n<li>D. $a = 2$ 及 $b = 360^\\circ$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 46
+   "answer_pct": 46,
+   "fig_desc": "直角坐標平面（原點 O）上一條對稱於鉛垂點線 x = b 的波形曲線：在 x = 0 處由負 y 值（最小值）上升，穿過正 x 軸後在 (b, 2) 處達至最高點（以點線標示 y = 2 及 x = b），再對稱下降穿過另一正 x 軸截距回到負最小值。"
   },
   {
    "subject": "數學",
@@ -14726,7 +14863,8 @@ window.QB = {
    "html": "<p>Let $a$ and $b$ be constants. If the figure shows the graph of $y = a \\cos 2x^\\circ$, then\n<img alt=\"Figure Q37 (as printed)\" src=\"2016P2_figs/Q37.png\" />\n<em>[FIGURE Q37: Cartesian coordinate system graph with curve, labeled points O, b, and y=2. Dotted horizontal line at y=2. No angles, shading, or right-angle marks.]</em></p>\n<ul>\n<li>A. $a = -2$ and $b = 90$.</li>\n<li>B. $a = -2$ and $b = 360$.</li>\n<li>C. $a = 2$ and $b = 90$.</li>\n<li>D. $a = 2$ and $b = 360$.</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 46
+   "answer_pct": 46,
+   "fig_desc": "A Cartesian graph with origin O showing one full cosine-like wave symmetric about vertical dotted line x = b. At x = 0 it starts at a negative y-value (minimum), rises through a positive x-intercept to peak at (b, 2) (dotted lines to y = 2 and x = b), then descends symmetrically through a second positive x-intercept back to a negative minimum."
   },
   {
    "subject": "數學",
@@ -14778,7 +14916,8 @@ window.QB = {
    "file": "2016_P2_題目中文卷.md",
    "answer": "A",
    "report": "在第39題中，很多考生不熟悉三維空間的應用題，因此選了錯誤的答案。",
-   "answer_pct": 35
+   "answer_pct": 35,
+   "fig_desc": "三維長方體 ABCDEFGH：底面 ABCD（前左 A、前右 B、後右 C、後左 D；AB = 16 cm，BC = 12 cm），頂面 EFGH（F 在 A 上、G 在 B 上、H 在 C 上、E 在 D 上）。後方鉛垂邊 ED 及底面對角線 AC、BD 為虛線，對角線交於 P。鉛垂邊 CH 上有一點 Q，標示 CQ = 9 cm、QH = 15 cm。點線連接 F、P 及 Q 構成三角形 FPQ。"
   },
   {
    "subject": "數學",
@@ -14796,7 +14935,8 @@ window.QB = {
    "file": "2016_P2_題目英文卷.md",
    "answer": "A",
    "report": "In Item 39, many candidates were not familiar with 3-dimensional problems, and hence gave wrong answers",
-   "answer_pct": 35
+   "answer_pct": 35,
+   "fig_desc": "A 3D wireframe rectangular cuboid ABCDEFGH: bottom face ABCD (A front-left, B front-right, C back-right, D back-left; AB = 16 cm, BC = 12 cm), top face EFGH (F above A, G above B, H above C, E above D). Back vertical edge ED is dashed, bottom diagonals AC and BD are dashed and intersect at P. On vertical right-back edge CH, point Q lies between C and H with CQ = 9 cm and QH = 15 cm. Dotted lines connect F, P, and Q to form triangle FPQ."
   },
   {
    "subject": "數學",
@@ -14848,7 +14988,8 @@ window.QB = {
    "html": "<p>圖中，$AC$ 為圓 $ABCD$ 的一直徑。$PB$ 及 $PD$ 均為該圓的切線。$AD$ 的延線與 $BC$ 的延線相交於 $Q$。若 $\\angle BPD=68^\\circ$，則 $\\angle AQB=$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2016P2_zh_figs/Q40.png\" /></p>\n<ul>\n<li>A. $22^\\circ$</li>\n<li>B. $28^\\circ$</li>\n<li>C. $32^\\circ$</li>\n<li>D. $34^\\circ$</li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 38
+   "answer_pct": 38,
+   "fig_desc": "一圓通過四點 A（左上）、B（左下）、C（右下）及 D（右上）。切線 BP 由 B 向右水平延伸至 P；線段 PD 由 P 經 C（下方）連至 D；AD 向右延長至 Q，BC 向右上方延長並與 AQ 交於 Q。圖中繪有弦 AC，∠AQB 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -14866,7 +15007,8 @@ window.QB = {
    "html": "<p>In the figure, $AC$ is a diameter of the circle $ABCD$. $PB$ and $PD$ are tangents to the circle. $AD$ produced and $BC$ produced meet at $Q$. If $\\angle BPD =68^\\circ$, then $\\angle AQB =$\n<img alt=\"Figure Q40 (as printed)\" src=\"2016P2_figs/Q40.png\" />\n<em>[FIGURE Q40: Circle with points A, B, C, D on circumference. Chord AB, secant ADQ, tangent PC. Dashed lines AC, BC. No angles, no right-angle marks, no shading. Labels: A, B, C, D, P, Q, O.]</em></p>\n<ul>\n<li>A. $22^\\circ$.</li>\n<li>B. $28^\\circ$.</li>\n<li>C. $32^\\circ$.</li>\n<li>D. $34^\\circ$.</li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 38
+   "answer_pct": 38,
+   "fig_desc": "A circle passing through four vertices A (upper-left), B (bottom-left), C (lower-right), and D (upper-right). Tangent line BP extends horizontally rightward from B to P; side AD is extended rightward past D to Q; chord BC is extended up-right past C to meet AQ at Q; line PD passes through C-side meeting BP at P (i.e. D-C-P is straight). Diagonal AC is drawn and ∠AQB is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -15197,7 +15339,8 @@ window.QB = {
    "html": "<p>若 $-1 &lt; a &lt; 0$，則下列何者可表示 $y = (ax + 1)^2 + a$ 的圖像？</p>\n<ul>\n<li>A. <img alt=\"A\" src=\"2016P2_zh_figs/Q9A.png\" /></li>\n<li>B. <img alt=\"B\" src=\"2016P2_zh_figs/Q9B.png\" /></li>\n<li>C. <img alt=\"C\" src=\"2016P2_zh_figs/Q9C.png\" /></li>\n<li>D. <img alt=\"D\" src=\"2016P2_zh_figs/Q9D.png\" /></li>\n</ul>",
    "file": "2016_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 46
+   "answer_pct": 46,
+   "fig_desc": "四個拋物線選項坐標圖（原點 O）：選項 A 開口向下、頂點在第一象限、負 y 截距；選項 B 開口向上、頂點在第四象限、負 y 截距；選項 C 開口向下、頂點在第一象限、正 y 截距；選項 D 開口向上、頂點在第四象限、正 y 截距。"
   },
   {
    "subject": "數學",
@@ -15214,7 +15357,8 @@ window.QB = {
    "html": "<p>If $-1 &lt; a &lt;0$, which of the following may represent the graph of $y = (ax + 1)^2 + a$?</p>\n<ul>\n<li>A. <img alt=\"\" src=\"2016P2_figs/Q9A.png\" /></li>\n<li>B. <img alt=\"\" src=\"2016P2_figs/Q9B.png\" /></li>\n<li>C. <img alt=\"\" src=\"2016P2_figs/Q9C.png\" /></li>\n<li>D. <img alt=\"\" src=\"2016P2_figs/Q9D.png\" /></li>\n</ul>",
    "file": "2016_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 46
+   "answer_pct": 46,
+   "fig_desc": "Four option Cartesian graphs (origin O) of parabolas: Option A opens downward with vertex in Quadrant I and negative y-intercept; Option B opens upward with vertex in Quadrant IV and negative y-intercept; Option C opens downward with vertex in Quadrant I and positive y-intercept; Option D opens upward with vertex in Quadrant IV and positive y-intercept."
   },
   {
    "subject": "數學",
@@ -16617,7 +16761,8 @@ window.QB = {
    "text": "圖中，第 1 個圖案包含 1 粒點子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 $(2n+2)$ 粒點子所組成。求第 7 個圖案的點子數目。\n\n\n![Figure Q13 (as printed)](2017P2_zh_figs/Q13.png)\n\n- A. $41$\n- B. $55$\n- C. $71$\n- D. $161$",
    "html": "<p>圖中，第 1 個圖案包含 1 粒點子。對任意正整數 $n$，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 $(2n+2)$ 粒點子所組成。求第 7 個圖案的點子數目。</p>\n<p><img alt=\"Figure Q13 (as printed)\" src=\"2017P2_zh_figs/Q13.png\" /></p>\n<ul>\n<li>A. $41$</li>\n<li>B. $55$</li>\n<li>C. $71$</li>\n<li>D. $161$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "由左至右以空心箭頭連接的對稱圓點圖案（末尾為「…」）：第 1 個有 1 粒；第 2 個有 5 粒（中心 1 粒，左右各一列 2 粒）；第 3 個有 11 粒（中心 1 粒，左右各向外擴展至 2、3 粒兩列）；第 4 個有 19 粒（中心 1 粒，左右對稱向外擴展至 2、3、4 粒三列）。"
   },
   {
    "subject": "數學",
@@ -16633,7 +16778,8 @@ window.QB = {
    "text": "In the figure, the 1st pattern consists of 1 dot. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $(2n+2)$ dots to the $n$th pattern. Find the number of dots in the 7th pattern.\n![Figure Q13 (as printed)](2017P2_figs/Q13.png)\n*[FIGURE Q13: The figure shows a sequence of arrows pointing right, each followed by a cluster of black dots arranged in a pattern that expands horizontally and vertically. No labels, numbers, angles, dashed lines, or shading are present.]*\n\n- A. 41\n- B. 55\n- C. 71\n- D. 161",
    "html": "<p>In the figure, the 1st pattern consists of 1 dot. For any positive integer $n$, the $(n+1)$th pattern is formed by adding $(2n+2)$ dots to the $n$th pattern. Find the number of dots in the 7th pattern.\n<img alt=\"Figure Q13 (as printed)\" src=\"2017P2_figs/Q13.png\" />\n<em>[FIGURE Q13: The figure shows a sequence of arrows pointing right, each followed by a cluster of black dots arranged in a pattern that expands horizontally and vertically. No labels, numbers, angles, dashed lines, or shading are present.]</em></p>\n<ul>\n<li>A. 41</li>\n<li>B. 55</li>\n<li>C. 71</li>\n<li>D. 161</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "A sequence of symmetric dot patterns connected left-to-right by hollow arrows ending with ellipsis (...): Pattern 1 has 1 dot; Pattern 2 has 5 dots (1 center + 2 on left column + 2 on right column); Pattern 3 has 11 dots (1 center + columns of 2,3 on right and 2,3 on left); Pattern 4 has 19 dots (1 center + symmetric wings expanding to 4 dots on outer columns). (Note: EN scan also includes printed options A. 41, B. 55, C. 71, D. 161 below.)"
   },
   {
    "subject": "數學",
@@ -16650,7 +16796,8 @@ window.QB = {
    "text": "圖中，$D$ 為 $AC$ 上的一點使得 $BD$ 垂直於 $AC$。已知 $AC=14\\text{ cm}$ 及 $BD=12\\text{ cm}$。若 $\\triangle ABD$ 的面積較 $\\triangle BCD$ 的面積大 $24\\text{ cm}^2$，則 $\\triangle ABC$ 的周界為\n\n\n![Figure Q14 (as printed)](2017P2_zh_figs/Q14.png)\n\n- A. $30\\text{ cm}$\n- B. $42\\text{ cm}$\n- C. $54\\text{ cm}$\n- D. $84\\text{ cm}$",
    "html": "<p>圖中，$D$ 為 $AC$ 上的一點使得 $BD$ 垂直於 $AC$。已知 $AC=14\\text{ cm}$ 及 $BD=12\\text{ cm}$。若 $\\triangle ABD$ 的面積較 $\\triangle BCD$ 的面積大 $24\\text{ cm}^2$，則 $\\triangle ABC$ 的周界為</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2017P2_zh_figs/Q14.png\" /></p>\n<ul>\n<li>A. $30\\text{ cm}$</li>\n<li>B. $42\\text{ cm}$</li>\n<li>C. $54\\text{ cm}$</li>\n<li>D. $84\\text{ cm}$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "三角形 ABC 的水平底邊為 AC（左下為 A，右下為 C），頂點 B 在上方。鉛垂高 BD 交 AC 於 D（∠BDC 標有直角符號）。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -16667,7 +16814,8 @@ window.QB = {
    "text": "In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. It is given that $AC=14$ cm and $BD=12$ cm. If the area of $\\triangle ABD$ is greater than the area of $\\triangle BCD$ by $24$ cm$^2$, then the perimeter of $\\triangle ABC$ is\n![Figure Q14 (as printed)](2017P2_figs/Q14.png)\n*[FIGURE Q14: Right triangle ABC with right angle at D on AC. Vertices labeled A, B, C, D. BD is perpendicular to AC. No numbers, angles, or shading. No dashed lines.]*\n\n- A. 30 cm.\n- B. 42 cm.\n- C. 54 cm.\n- D. 84 cm. A B C D",
    "html": "<p>In the figure, $D$ is a point lying on $AC$ such that $BD$ is perpendicular to $AC$. It is given that $AC=14$ cm and $BD=12$ cm. If the area of $\\triangle ABD$ is greater than the area of $\\triangle BCD$ by $24$ cm$^2$, then the perimeter of $\\triangle ABC$ is\n<img alt=\"Figure Q14 (as printed)\" src=\"2017P2_figs/Q14.png\" />\n<em>[FIGURE Q14: Right triangle ABC with right angle at D on AC. Vertices labeled A, B, C, D. BD is perpendicular to AC. No numbers, angles, or shading. No dashed lines.]</em></p>\n<ul>\n<li>A. 30 cm.</li>\n<li>B. 42 cm.</li>\n<li>C. 54 cm.</li>\n<li>D. 84 cm. A B C D</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "A triangle ABC with horizontal base AC (A bottom-left, C bottom-right) and apex B at the top. Vertical altitude BD meets base AC at D with a right-angle mark at ∠BDC. Side AB appears slightly longer than BC. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -16719,7 +16867,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 及 $BEDF$ 均為平行四邊形。$E$ 為 $BC$ 上的一點使得 $BE:EC=2:3$。$AC$ 分別與 $BF$ 及 $DE$ 相交於 $G$ 及 $H$。若 $\\Delta ABG$ 的面積為 $135\\, \\text{cm}^2$，則四邊形 $DFGH$ 的面積為</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2017P2_zh_figs/Q16.png\" /></p>\n<ul>\n<li>A. $60\\, \\text{cm}^2$</li>\n<li>B. $81\\, \\text{cm}^2$</li>\n<li>C. $90\\, \\text{cm}^2$</li>\n<li>D. $144\\, \\text{cm}^2$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
    "answer": "D",
-   "report": "在第 16 题中，很多考生誤以為四邊形 DFGH 的面積與 $\\Delta ABG$ 的面積之比為 2:3，因此錯誤地選 C 為答案。"
+   "report": "在第 16 题中，很多考生誤以為四邊形 DFGH 的面積與 $\\Delta ABG$ 的面積之比為 2:3，因此錯誤地選 C 為答案。",
+   "fig_desc": "平行四邊形 ABCD，水平底邊為 CB（左下為 C、右下為 B），頂邊為 DA（左上為 D、右上為 A），繪有對角線 AC。點 E 在底邊 CB 上、點 F 在頂邊 DA 上，線段 DE 與 BF 分別與對角線 AC 相交於 H 及 G。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -16737,7 +16886,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ and $BEDF$ are parallelograms. $E$ is a point lying on $BC$ such that $BE:EC=2:3$. $AC$ cuts $BF$ and $DE$ at $G$ and $H$ respectively. If the area of $\\triangle ABG$ is $135\\, \\text{cm}^2$, then the area of the quadrilateral $DFGH$ is\n<img alt=\"Figure Q16 (as printed)\" src=\"2017P2_figs/Q16.png\" />\n<em>[FIGURE Q16: A parallelogram ABCD with points E, F on sides CB, DA respectively. Diagonals AC, BD intersect at G. Lines AE, CF intersect at H. No numbers, angles, dashed lines, or shading printed.]</em></p>\n<ul>\n<li>A. $60\\, \\text{cm}^2$.</li>\n<li>B. $81\\, \\text{cm}^2$.</li>\n<li>C. $90\\, \\text{cm}^2$.</li>\n<li>D. $144\\, \\text{cm}^2$.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
    "answer": "D",
-   "report": "In Item 16, many candidates wrongly thought that the ratio of the area of the quadrilateral DFGH to the area of $\\Delta ABG$ was 2:3, and hence wrongly gave Option C as the answer"
+   "report": "In Item 16, many candidates wrongly thought that the ratio of the area of the quadrilateral DFGH to the area of $\\Delta ABG$ was 2:3, and hence wrongly gave Option C as the answer",
+   "fig_desc": "A parallelogram ABCD with horizontal bottom side CB (C bottom-left, B bottom-right) and top side DA (D top-left, A top-right). Diagonal AC is drawn. Point E lies on CB near its midpoint, and point F lies on DA near its midpoint. Segments DE and BF cross diagonal AC at points H and G respectively. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -16754,7 +16904,8 @@ window.QB = {
    "html": "<p>圖中，$ABC$ 為一等邊三角形，其邊長為 $16\\, \\text{cm}$。$D$ 及 $E$ 分別為 $AB$ 及 $BC$ 上的點使得 $AD=4\\, \\text{cm}$ 及 $\\angle CDE=60^\\circ$。求 $CE$。</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2017P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $9\\, \\text{cm}$</li>\n<li>B. $10\\, \\text{cm}$</li>\n<li>C. $12\\, \\text{cm}$</li>\n<li>D. $13\\, \\text{cm}$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
    "answer": "D",
-   "report": "在第 17 题中，很多考生誤以為 $\\Delta ACD \\cong \\Delta BDE$ 而非 $\\Delta ACD \\sim \\Delta BDE$，因此錯誤地選 C 為答案。"
+   "report": "在第 17 题中，很多考生誤以為 $\\Delta ACD \\cong \\Delta BDE$ 而非 $\\Delta ACD \\sim \\Delta BDE$，因此錯誤地選 C 為答案。",
+   "fig_desc": "三角形 ABC 的水平底邊為 AB（左下為 A、右下為 B），頂點 C 在上方。點 D 位於底邊 AB 上較接近 A 的位置，點 E 位於邊 BC 上較接近 B 的位置，圖中繪有線段 CD 及 DE。"
   },
   {
    "subject": "數學",
@@ -16771,7 +16922,8 @@ window.QB = {
    "html": "<p>In the figure, $ABC$ is an equilateral triangle of side $16\\, \\text{cm}$. $D$ and $E$ are points lying on $AB$ and $BC$ respectively such that $AD=4\\, \\text{cm}$ and $\\angle CDE=60^\\circ$. Find $CE$.\n<img alt=\"Figure Q17 (as printed)\" src=\"2017P2_figs/Q17.png\" />\n<em>[FIGURE Q17: A triangle ABC with points D on AB and E on BC. Lines CD and AE intersect. No numbers, angles, dashed lines, or right-angle marks are printed. No shading.]</em></p>\n<ul>\n<li>A. $9\\, \\text{cm}$.</li>\n<li>B. $10\\, \\text{cm}$.</li>\n<li>C. $12\\, \\text{cm}$.</li>\n<li>D. $13\\, \\text{cm}$.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
    "answer": "D",
-   "report": "In Item 17, many candidates wrongly thought that $\\Delta ACD \\cong \\Delta BDE$ instead of $\\Delta ACD \\sim \\Delta BDE$, and hence wrongly gave Option C as the answer"
+   "report": "In Item 17, many candidates wrongly thought that $\\Delta ACD \\cong \\Delta BDE$ instead of $\\Delta ACD \\sim \\Delta BDE$, and hence wrongly gave Option C as the answer",
+   "fig_desc": "An equilateral-looking triangle ABC with horizontal base AB (A bottom-left, B bottom-right) and apex C at the top. Point D lies on base AB closer to A than to B, and point E lies on side BC closer to B than to C. Segments CD and DE are drawn. (Note: EN scan contains slightly cropped question stem text at top margin.)"
   },
   {
    "subject": "數學",
@@ -16787,7 +16939,8 @@ window.QB = {
    "text": "圖中，$AB=BC$ 及 $D$ 為 $AE$ 上的一點使得 $AC=AD$。若 $AE//BC$，則 $\\angle ABC=$\n\n\n![Figure Q18 (as printed)](2017P2_zh_figs/Q18.png)\n\n- A. $44^\\circ$。\n- B. $56^\\circ$。\n- C. $62^\\circ$。\n- D. $68^\\circ$。",
    "html": "<p>圖中，$AB=BC$ 及 $D$ 為 $AE$ 上的一點使得 $AC=AD$。若 $AE//BC$，則 $\\angle ABC=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2017P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $44^\\circ$。</li>\n<li>B. $56^\\circ$。</li>\n<li>C. $62^\\circ$。</li>\n<li>D. $68^\\circ$。</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "四邊形 ABCD，頂邊 BC 與底邊 AD 水平（AD 向右延長至 E）；左上為 B、右上為 C、左下為 A、右下為 D，繪有對角線 AC。外角 ∠CDE 標示為 124°，內角 ∠ABC 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -16803,7 +16956,8 @@ window.QB = {
    "text": "In the figure, $AB = BC$ and $D$ is a point lying on $AE$ such that $AC = AD$. If $AE \\parallel BC$, then $\\angle ABC=$\n![Figure Q18 (as printed)](2017P2_figs/Q18.png)\n*[FIGURE Q18: A geometric figure with labeled points A, B, C, D, E. Angle D is marked 124°. No dashed lines, right-angle marks, or shading. Lines AB, BC, CD, DE, and AC are drawn.]*\n\n- A. $44^\\circ$.\n- B. $56^\\circ$.\n- C. $62^\\circ$.\n- D. $68^\\circ$.",
    "html": "<p>In the figure, $AB = BC$ and $D$ is a point lying on $AE$ such that $AC = AD$. If $AE \\parallel BC$, then $\\angle ABC=$\n<img alt=\"Figure Q18 (as printed)\" src=\"2017P2_figs/Q18.png\" />\n<em>[FIGURE Q18: A geometric figure with labeled points A, B, C, D, E. Angle D is marked 124°. No dashed lines, right-angle marks, or shading. Lines AB, BC, CD, DE, and AC are drawn.]</em></p>\n<ul>\n<li>A. $44^\\circ$.</li>\n<li>B. $56^\\circ$.</li>\n<li>C. $62^\\circ$.</li>\n<li>D. $68^\\circ$.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "A quadrilateral ABCD with parallel-looking horizontal sides BC (top) and AD (bottom, extended rightward to E). A is bottom-left, B is top-left, C is top-right, D is bottom-right. Diagonal AC is drawn. Exterior angle ∠CDE is labeled 124°, and interior angle ∠ABC is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -16819,7 +16973,8 @@ window.QB = {
    "text": "圖中，連接 $A$ 與 $H$ 的線段的長度為\n\n\n![Figure Q19 (as printed)](2017P2_zh_figs/Q19.png)\n\n- A. $6$。\n- B. $8$。\n- C. $9$。\n- D. $10$。",
    "html": "<p>圖中，連接 $A$ 與 $H$ 的線段的長度為</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2017P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. $6$。</li>\n<li>B. $8$。</li>\n<li>C. $9$。</li>\n<li>D. $10$。</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "一條直角折線螺旋路徑 A-B-C-D-E-F-G-H，每個轉角 B、C、D、E、F、G 均標有直角符號。由 A 出發各段方向與長度依序為：AB = 1（向上）、BC = 2（向左）、CD = 4（向下）、DE = 5（向右）、EF = 6（向上）、FG = 9（向左）、GH = 11（向下）。"
   },
   {
    "subject": "數學",
@@ -16835,7 +16990,8 @@ window.QB = {
    "text": "In the figure, the length of the line segment joining $A$ and $H$ is\n![Figure Q19 (as printed)](2017P2_figs/Q19.png)\n*[FIGURE Q19: Rectangular figure with labeled vertices G, F, E, H, A, B, C, D. Numbers: 9 (top), 6 (right), 5 (bottom), 4 (left), 2, 1. Right-angle marks at corners. No shading or dashed lines.]*\n\n- A. 6.\n- B. 8.\n- C. 9.\n- D. 10.",
    "html": "<p>In the figure, the length of the line segment joining $A$ and $H$ is\n<img alt=\"Figure Q19 (as printed)\" src=\"2017P2_figs/Q19.png\" />\n<em>[FIGURE Q19: Rectangular figure with labeled vertices G, F, E, H, A, B, C, D. Numbers: 9 (top), 6 (right), 5 (bottom), 4 (left), 2, 1. Right-angle marks at corners. No shading or dashed lines.]</em></p>\n<ul>\n<li>A. 6.</li>\n<li>B. 8.</li>\n<li>C. 9.</li>\n<li>D. 10.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "A rectangular spiral polygonal path A-B-C-D-E-F-G-H with right-angle symbols at every corner B, C, D, E, F, and G. Starting at A and going sequentially with labeled segment lengths: AB = 1 (up), BC = 2 (left), CD = 4 (down), DE = 5 (right), EF = 6 (up), FG = 9 (left), GH = 11 (down)."
   },
   {
    "subject": "數學",
@@ -16920,7 +17076,8 @@ window.QB = {
    "text": "圖中，$AD$ 為圓 $ABCDE$ 的一直徑。若 $BC=CD$ 及 $\\angle ABC=110^\\circ$，則 $\\angle BED=$\n\n\n![Figure Q21 (as printed)](2017P2_zh_figs/Q21.png)\n\n- A. $20^\\circ$。\n- B. $35^\\circ$。\n- C. $40^\\circ$。\n- D. $55^\\circ$。",
    "html": "<p>圖中，$AD$ 為圓 $ABCDE$ 的一直徑。若 $BC=CD$ 及 $\\angle ABC=110^\\circ$，則 $\\angle BED=$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2017P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $20^\\circ$。</li>\n<li>B. $35^\\circ$。</li>\n<li>C. $40^\\circ$。</li>\n<li>D. $55^\\circ$。</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "一圓具有水平直徑 AD（左為 A、右為 D）。圓周上另有 B（左上）、C（右上）及 E（右下）。繪有弦 AB、BC、CD、DE 及穿過 AD 的弦 BE。∠BED 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -16937,7 +17094,8 @@ window.QB = {
    "text": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $BC=CD$ and $\\angle ABC=110^\\circ$, then $\\angle BED=$\n![Figure Q21 (as printed)](2017P2_figs/Q21.png)\n*[FIGURE Q21: Circle diagram with points A, B, C, D, E labeled. Solid lines connect points. No numbers, angles, units, dashed lines, or right-angle marks. No shading.]*\n\n- A. $20^\\circ$.\n- B. $35^\\circ$.\n- C. $40^\\circ$.\n- D. $55^\\circ$.",
    "html": "<p>In the figure, $AD$ is a diameter of the circle $ABCDE$. If $BC=CD$ and $\\angle ABC=110^\\circ$, then $\\angle BED=$\n<img alt=\"Figure Q21 (as printed)\" src=\"2017P2_figs/Q21.png\" />\n<em>[FIGURE Q21: Circle diagram with points A, B, C, D, E labeled. Solid lines connect points. No numbers, angles, units, dashed lines, or right-angle marks. No shading.]</em></p>\n<ul>\n<li>A. $20^\\circ$.</li>\n<li>B. $35^\\circ$.</li>\n<li>C. $40^\\circ$.</li>\n<li>D. $55^\\circ$.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "A circle with horizontal diameter AD (A on left, D on right). Points B (upper-left), C (upper-right), and E (lower-right) lie on the circumference. Chords AB, BC, CD, DE, and BE (crossing AD) are drawn. Angle BED is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -16953,7 +17111,8 @@ window.QB = {
    "text": "圖中，$ABCD$ 為一長方形。若 $E$ 為 $CD$ 上的一點使得 $\\angle CBE=40^\\circ$，求 $\\angle AED$ 準確至最接近的度。\n\n\n![Figure Q22 (as printed)](2017P2_zh_figs/Q22.png)\n\n- A. $33^\\circ$\n- B. $43^\\circ$\n- C. $47^\\circ$\n- D. $57^\\circ$",
    "html": "<p>圖中，$ABCD$ 為一長方形。若 $E$ 為 $CD$ 上的一點使得 $\\angle CBE=40^\\circ$，求 $\\angle AED$ 準確至最接近的度。</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2017P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $33^\\circ$</li>\n<li>B. $43^\\circ$</li>\n<li>C. $47^\\circ$</li>\n<li>D. $57^\\circ$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "長方形 ABCD（左下 A、右下 B、右上 C、左上 D），邊長標示為 AB = 3 cm、BC = 2 cm。點 E 位於頂邊 DC 中點附近，繪有線段 AE 及 BE。∠EBC 標示為 40°，∠AED 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -16969,7 +17128,8 @@ window.QB = {
    "text": "In the figure, $ABCD$ is a rectangle. If $E$ is a point lying on $CD$ such that $\\angle CBE=40^\\circ$, find $\\angle AED$ correct to the nearest degree.\n![Figure Q22 (as printed)](2017P2_figs/Q22.png)\n*[FIGURE Q22: Rectangular ABCD, AB=3 cm, BC=2 cm. Point E on DC. ∠EBC=40°. Diagonal AE and BE drawn. Right-angle marks at A and B. No shading or dashed lines.]*\n\n- A. $33^\\circ$.\n- B. $43^\\circ$.\n- C. $47^\\circ$.\n- D. $57^\\circ$.",
    "html": "<p>In the figure, $ABCD$ is a rectangle. If $E$ is a point lying on $CD$ such that $\\angle CBE=40^\\circ$, find $\\angle AED$ correct to the nearest degree.\n<img alt=\"Figure Q22 (as printed)\" src=\"2017P2_figs/Q22.png\" />\n<em>[FIGURE Q22: Rectangular ABCD, AB=3 cm, BC=2 cm. Point E on DC. ∠EBC=40°. Diagonal AE and BE drawn. Right-angle marks at A and B. No shading or dashed lines.]</em></p>\n<ul>\n<li>A. $33^\\circ$.</li>\n<li>B. $43^\\circ$.</li>\n<li>C. $47^\\circ$.</li>\n<li>D. $57^\\circ$.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "A rectangle ABCD (A bottom-left, B bottom-right, C top-right, D top-left) with labeled dimensions AB = 3 cm and BC = 2 cm. Point E lies on top side DC near its midpoint; segments AE and BE are drawn. Angle EBC is labeled 40°, and angle AED is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -16986,7 +17146,8 @@ window.QB = {
    "html": "<p>圖中，直線 $L_1$ 及直線 $L_2$ 的方程分別為 $x+my=n$ 及 $x+py=q$。下列何者正確？\nI. $m<p$\nII. $n>q$\nIII. $n+m&lt;p+q$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2017P2_zh_figs/Q23.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
    "answer": "A",
-   "report": "在第23題中，很多考生忽略了 $m + n = 0$ ， $p < 0$ 及 $q < 0$ ，因此錯誤地選B或C為答案。"
+   "report": "在第23題中，很多考生忽略了 $m + n = 0$ ， $p < 0$ 及 $q < 0$ ，因此錯誤地選B或C為答案。",
+   "fig_desc": "直角坐標平面（原點 O）上有兩條正斜率直線 L1 及 L2，相交於第三象限。L1 斜率較緩，具正 x 截距，y 截距標示於負 y 軸 -1。L2 斜率較陡，具負 x 截距。"
   },
   {
    "subject": "數學",
@@ -17003,7 +17164,8 @@ window.QB = {
    "html": "<p>In the figure, the equations of the straight lines $L_1$ and $L_2$ are $x+my=n$ and $x+py=q$ respectively. Which of the following are true?\n<img alt=\"Figure Q23 (as printed)\" src=\"2017P2_figs/Q23.png\" />\n<em>[FIGURE Q23: Cartesian coordinate system with x and y axes, origin O, labeled lines L1 and L2. Horizontal line at y=0. No dashed lines, right-angle marks, or shading. No angles or numerical units printed.]</em>\nI. $m<p$\nII. $n>q$\nIII. $n+m&lt;p+q$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
    "answer": "A",
-   "report": "In Item 23, many candidates overlooked that $m + n = 0$, $p < 0$ and $q < 0$, and hence wrongly gave Option B or Option C as the answer"
+   "report": "In Item 23, many candidates overlooked that $m + n = 0$, $p < 0$ and $q < 0$, and hence wrongly gave Option B or Option C as the answer",
+   "fig_desc": "A Cartesian plane (origin O) showing two increasing straight lines L1 and L2 intersecting in the third quadrant. Line L1 has a shallower positive slope, positive x-intercept, and y-intercept labeled -1 on the negative y-axis. Line L2 has a steeper positive slope, negative x-intercept, and crosses the negative y-axis below -1 (outside the cropped view)."
   },
   {
    "subject": "數學",
@@ -17151,7 +17313,8 @@ window.QB = {
    "text": "下面的棒形圖顯示某群小童在一遊戲中所獲代幣的數目的分佈。若從該群中隨機選出一名小童，求所選出的小童在該遊戲中獲得少於 5 個代幣的概率。\n\n\n![Figure Q28 (as printed)](2017P2_zh_figs/Q28.png)\n\n- A. $\\frac{2}{3}$\n- B. $\\frac{2}{5}$\n- C. $\\frac{5}{12}$\n- D. $\\frac{7}{25}$",
    "html": "<p>下面的棒形圖顯示某群小童在一遊戲中所獲代幣的數目的分佈。若從該群中隨機選出一名小童，求所選出的小童在該遊戲中獲得少於 5 個代幣的概率。</p>\n<p><img alt=\"Figure Q28 (as printed)\" src=\"2017P2_zh_figs/Q28.png\" /></p>\n<ul>\n<li>A. $\\frac{2}{3}$</li>\n<li>B. $\\frac{2}{5}$</li>\n<li>C. $\\frac{5}{12}$</li>\n<li>D. $\\frac{7}{25}$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "斜線陰影垂直棒形圖，縱軸標示兒童數目（點線水平格線為 5、10、15、20），橫軸為 3、4、5、6、7。各組高度為：3 對應 5，4 對應 20，5 對應 15，6 對應 10，7 對應 10。"
   },
   {
    "subject": "數學",
@@ -17167,7 +17330,8 @@ window.QB = {
    "text": "The bar chart below shows the distribution of the numbers of tokens got by a group of children in a game. If a child is randomly selected from the group, find the probability that the selected child gets fewer than 5 tokens in the game.\n![Figure Q28 (as printed)](2017P2_figs/Q28.png)\n*[FIGURE Q28: Bar chart: vertical axis titled \"Number of children\" (0, 5, 10, 15, 20), horizontal axis titled \"Number of tokens got\" (3 to 7). Bar heights are 5, 20, 15, 10 and 10.]*\n\n- A. $\\dfrac{2}{3}$\n- B. $\\dfrac{2}{5}$\n- C. $\\dfrac{5}{12}$\n- D. $\\dfrac{7}{25}$",
    "html": "<p>The bar chart below shows the distribution of the numbers of tokens got by a group of children in a game. If a child is randomly selected from the group, find the probability that the selected child gets fewer than 5 tokens in the game.\n<img alt=\"Figure Q28 (as printed)\" src=\"2017P2_figs/Q28.png\" />\n<em>[FIGURE Q28: Bar chart: vertical axis titled \"Number of children\" (0, 5, 10, 15, 20), horizontal axis titled \"Number of tokens got\" (3 to 7). Bar heights are 5, 20, 15, 10 and 10.]</em></p>\n<ul>\n<li>A. $\\dfrac{2}{3}$</li>\n<li>B. $\\dfrac{2}{5}$</li>\n<li>C. $\\dfrac{5}{12}$</li>\n<li>D. $\\dfrac{7}{25}$</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "A diagonally hatched vertical bar chart with vertical axis labeled 'Number of children' (dotted horizontal gridlines at 5, 10, 15, 20) and horizontal axis categories 3, 4, 5, 6, 7. Exact bar heights: category 3 = 5, category 4 = 20, category 5 = 15, category 6 = 10, category 7 = 10."
   },
   {
    "subject": "數學",
@@ -17184,7 +17348,8 @@ window.QB = {
    "text": "下面的框線圖顯示一班學生在某星期的上網時數的分佈。求該分佈的下四分位數。\n\n\n![Figure Q29 (as printed)](2017P2_zh_figs/Q29.png)\n\n- A. 5\n- B. 15\n- C. 25\n- D. 40",
    "html": "<p>下面的框線圖顯示一班學生在某星期的上網時數的分佈。求該分佈的下四分位數。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2017P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 5</li>\n<li>B. 15</li>\n<li>C. 25</li>\n<li>D. 40</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "水平框線圖，下方數線由 0 至 60（每 5 單位畫有鉛垂點線格線）。關鍵數值：最小值 5，下四分位數（框左邊）15，中位數（框內直線）20，上四分位數（框右邊）40，最大值 55。"
   },
   {
    "subject": "數學",
@@ -17201,7 +17366,8 @@ window.QB = {
    "text": "The box-and-whisker diagram below shows the distribution of the numbers of online hours spent by a class of students in a certain week. Find the lower quartile of the distribution.\n![Figure Q29 (as printed)](2017P2_figs/Q29.png)\n*[FIGURE Q29: Bar chart with vertical axis labeled 0–20 in increments of 5, horizontal axis labeled 3–7. Bars at 3,4,5,6,7 have heights 5,20,15,10,10. Dotted grid lines. Bars shaded diagonally.]*\n\n- A. 5\n- B. 15\n- C. 25\n- D. 40",
    "html": "<p>The box-and-whisker diagram below shows the distribution of the numbers of online hours spent by a class of students in a certain week. Find the lower quartile of the distribution.\n<img alt=\"Figure Q29 (as printed)\" src=\"2017P2_figs/Q29.png\" />\n<em>[FIGURE Q29: Bar chart with vertical axis labeled 0–20 in increments of 5, horizontal axis labeled 3–7. Bars at 3,4,5,6,7 have heights 5,20,15,10,10. Dotted grid lines. Bars shaded diagonally.]</em></p>\n<ul>\n<li>A. 5</li>\n<li>B. 15</li>\n<li>C. 25</li>\n<li>D. 40</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "A horizontal box-and-whisker diagram above a number line labeled 0 to 60 (vertical dotted gridlines every 5 units). Key values: minimum = 5, lower quartile (left edge of box) = 15, median (vertical bar inside box) = 20, upper quartile (right edge of box) = 40, maximum = 55."
   },
   {
    "subject": "數學",
@@ -17281,7 +17447,8 @@ window.QB = {
    "text": "上圖所示為 $y=f(x)$ 的圖像。若 $g(x)=f\\left(\\frac{x}{2}\\right)$，則下列何者可表示 $y=g(x)$ 的圖像？\n\n\n![Figure Q31 (as printed)](2017P2_zh_figs/Q31.png)\n\n- A. ![Figure Q31A](2017P2_zh_figs/Q31A.png)\n- B. ![Figure Q31B](2017P2_zh_figs/Q31B.png)\n- C. ![Figure Q31C](2017P2_zh_figs/Q31C.png)\n- D. ![Figure Q31D](2017P2_zh_figs/Q31D.png)",
    "html": "<p>上圖所示為 $y=f(x)$ 的圖像。若 $g(x)=f\\left(\\frac{x}{2}\\right)$，則下列何者可表示 $y=g(x)$ 的圖像？</p>\n<p><img alt=\"Figure Q31 (as printed)\" src=\"2017P2_zh_figs/Q31.png\" /></p>\n<ul>\n<li>A. <img alt=\"Figure Q31A\" src=\"2017P2_zh_figs/Q31A.png\" /></li>\n<li>B. <img alt=\"Figure Q31B\" src=\"2017P2_zh_figs/Q31B.png\" /></li>\n<li>C. <img alt=\"Figure Q31C\" src=\"2017P2_zh_figs/Q31C.png\" /></li>\n<li>D. <img alt=\"Figure Q31D\" src=\"2017P2_zh_figs/Q31D.png\" /></li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "題幹圖：開口向下的拋物線 y = g(x)，x 截距為 -24 及 8，y 截距為 10。四個選項開口向下拋物線（皆標 y = g(x)）：選項 A x 截距 -6、2，y 截距 5；選項 B x 截距 -6、2，y 截距 10；選項 C x 截距 -24、8，y 截距 5；選項 D x 截距 -24、8，y 截距 10。"
   },
   {
    "subject": "數學",
@@ -17297,7 +17464,8 @@ window.QB = {
    "text": "![Figure Q31 (as printed)](2017P2_figs/Q31.png)\n\n*[FIGURE Q31: Cartesian coordinate system graph of y = f(x). Labeled points: (-12, 0), (4, 0), (0, 10). No dashed lines, right-angle marks, or shading.]*\nThe figure above shows the graph of $y=f(x)$. If $g(x)=f\\left(\\frac{x}{2}\\right)$, which of the following may represent the graph of $y=g(x)$?\n\n- A. ![](2017P2_figs/Q31A.png)\n- B. ![](2017P2_figs/Q31B.png)\n- C. ![](2017P2_figs/Q31C.png)\n- D. ![](2017P2_figs/Q31D.png)",
    "html": "<p><img alt=\"Figure Q31 (as printed)\" src=\"2017P2_figs/Q31.png\" /></p>\n<p><em>[FIGURE Q31: Cartesian coordinate system graph of y = f(x). Labeled points: (-12, 0), (4, 0), (0, 10). No dashed lines, right-angle marks, or shading.]</em>\nThe figure above shows the graph of $y=f(x)$. If $g(x)=f\\left(\\frac{x}{2}\\right)$, which of the following may represent the graph of $y=g(x)$?</p>\n<ul>\n<li>A. <img alt=\"\" src=\"2017P2_figs/Q31A.png\" /></li>\n<li>B. <img alt=\"\" src=\"2017P2_figs/Q31B.png\" /></li>\n<li>C. <img alt=\"\" src=\"2017P2_figs/Q31C.png\" /></li>\n<li>D. <img alt=\"\" src=\"2017P2_figs/Q31D.png\" /></li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "D"
+   "answer": "D",
+   "fig_desc": "Stem graph: downward-opening parabola labeled y = g(x) with x-intercepts at -24 and 8, and y-intercept at 10. Four option downward-opening parabolas labeled y = g(x): Option A has x-intercepts -6, 2 and y-intercept 5; Option B has x-intercepts -6, 2 and y-intercept 10; Option C has x-intercepts -24, 8 and y-intercept 5; Option D has x-intercepts -24, 8 and y-intercept 10 (identical to stem image)."
   },
   {
    "subject": "數學",
@@ -17346,7 +17514,8 @@ window.QB = {
    "text": "圖中的圖像顯示 $ x $ 與 $ \\sqrt{y} $ 之間的線性關係。下列何者必為正確？\n\n\n![Figure Q33 (as printed)](2017P2_zh_figs/Q33.png)\n\n- A. $ y = x^2 - 4x + 8 $\n- B. $ y = x^2 + 4x + 8 $\n- C. $ y = 4x^2 - 32x + 64 $\n- D. $ y = 4x^2 + 32x + 64 $",
    "html": "<p>圖中的圖像顯示 $ x $ 與 $ \\sqrt{y} $ 之間的線性關係。下列何者必為正確？</p>\n<p><img alt=\"Figure Q33 (as printed)\" src=\"2017P2_zh_figs/Q33.png\" /></p>\n<ul>\n<li>A. $ y = x^2 - 4x + 8 $</li>\n<li>B. $ y = x^2 + 4x + 8 $</li>\n<li>C. $ y = 4x^2 - 32x + 64 $</li>\n<li>D. $ y = 4x^2 + 32x + 64 $</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "坐標平面橫軸為 x、縱軸為 √y，交於原點 O。一條負斜率直線交正縱軸於 8，並交正橫軸於 4。"
   },
   {
    "subject": "數學",
@@ -17363,7 +17532,8 @@ window.QB = {
    "text": "The graph in the figure shows the linear relation between $x$ and $\\sqrt{y}$. Which of the following must be true?\n![Figure Q33 (as printed)](2017P2_figs/Q33.png)\n*[FIGURE Q33: Cartesian coordinate system graph. Axes labeled x and y. Points marked: (0, √8) and (4, 0). No dashed lines, right-angle marks, or shading.]*\n\n- A. $y = x^2 - 4x + 8$\n- B. $y = x^2 + 4x + 8$\n- C. $y =4x^2 - 32x + 64$\n- D. $y =4x^2 + 32x + 64$",
    "html": "<p>The graph in the figure shows the linear relation between $x$ and $\\sqrt{y}$. Which of the following must be true?\n<img alt=\"Figure Q33 (as printed)\" src=\"2017P2_figs/Q33.png\" />\n<em>[FIGURE Q33: Cartesian coordinate system graph. Axes labeled x and y. Points marked: (0, √8) and (4, 0). No dashed lines, right-angle marks, or shading.]</em></p>\n<ul>\n<li>A. $y = x^2 - 4x + 8$</li>\n<li>B. $y = x^2 + 4x + 8$</li>\n<li>C. $y =4x^2 - 32x + 64$</li>\n<li>D. $y =4x^2 + 32x + 64$</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "A Cartesian graph with horizontal axis x and vertical axis sqrt(y) meeting at origin O. A straight line with negative slope crosses the positive vertical axis at (0, 8) and the positive horizontal axis at (4, 0)."
   },
   {
    "subject": "數學",
@@ -17510,7 +17680,8 @@ window.QB = {
    "text": "圖中，$ABCD$ 為一長方形。若 $E$ 為 $AC$ 上的一點使得 $AE=30\\text{ cm}$，則 $DE=$\n\n\n![Figure Q38 (as printed)](2017P2_zh_figs/Q38.png)\n\n- A. $3\\sqrt{65}\\text{ cm}$\n- B. $5\\sqrt{29}\\text{ cm}$\n- C. $\\sqrt{641}\\text{ cm}$\n- D. $\\sqrt{697}\\text{ cm}$",
    "html": "<p>圖中，$ABCD$ 為一長方形。若 $E$ 為 $AC$ 上的一點使得 $AE=30\\text{ cm}$，則 $DE=$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2017P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $3\\sqrt{65}\\text{ cm}$</li>\n<li>B. $5\\sqrt{29}\\text{ cm}$</li>\n<li>C. $\\sqrt{641}\\text{ cm}$</li>\n<li>D. $\\sqrt{697}\\text{ cm}$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "長方形 ABCD（左下 A、右下 B、右上 C、左上 D），邊長標示為 AB = 28 cm、BC = 21 cm。繪有對角線 AC，點 E 位於 AC 上較接近 C 的位置，並繪有線段 DE。"
   },
   {
    "subject": "數學",
@@ -17527,7 +17698,8 @@ window.QB = {
    "text": "In the figure, $ABCD$ is a rectangle. If $E$ is a point lying on $AC$ such that $AE = 30 \\, \\text{cm}$, then $DE =$\n![Figure Q38 (as printed)](2017P2_figs/Q38.png)\n*[FIGURE Q38: Rectangular ABCD, AB=28 cm, BC=21 cm. Point E inside. Solid lines connect A to E, E to C, and A to C. No dashed lines, right-angle marks, or shading.]*\n\n- A. $3\\sqrt{65} \\, \\text{cm}$.\n- B. $5\\sqrt{29} \\, \\text{cm}$.\n- C. $\\sqrt{641} \\, \\text{cm}$.\n- D. $\\sqrt{697} \\, \\text{cm}$.",
    "html": "<p>In the figure, $ABCD$ is a rectangle. If $E$ is a point lying on $AC$ such that $AE = 30 \\, \\text{cm}$, then $DE =$\n<img alt=\"Figure Q38 (as printed)\" src=\"2017P2_figs/Q38.png\" />\n<em>[FIGURE Q38: Rectangular ABCD, AB=28 cm, BC=21 cm. Point E inside. Solid lines connect A to E, E to C, and A to C. No dashed lines, right-angle marks, or shading.]</em></p>\n<ul>\n<li>A. $3\\sqrt{65} \\, \\text{cm}$.</li>\n<li>B. $5\\sqrt{29} \\, \\text{cm}$.</li>\n<li>C. $\\sqrt{641} \\, \\text{cm}$.</li>\n<li>D. $\\sqrt{697} \\, \\text{cm}$.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "A rectangle ABCD (A bottom-left, B bottom-right, C top-right, D top-left) with labeled sides AB = 28 cm and BC = 21 cm. Diagonal AC is drawn from A to C, and point E lies on diagonal AC closer to C than to A. Segment DE is drawn."
   },
   {
    "subject": "數學",
@@ -17543,7 +17715,8 @@ window.QB = {
    "text": "圖中，$AD$ 為立於水平地面 $BCD$ 上的鉛垂柱。若 $AB=25\\text{ m}$、$AD=15\\text{ m}$、$BC=29\\text{ m}$ 及 $CD=21\\text{ m}$，求 $AB$ 與平面 $ACD$ 間的交角準確至最接近的度。\n\n\n![Figure Q39 (as printed)](2017P2_zh_figs/Q39.png)\n\n- A. $53^\\circ$\n- B. $54^\\circ$\n- C. $69^\\circ$\n- D. $70^\\circ$",
    "html": "<p>圖中，$AD$ 為立於水平地面 $BCD$ 上的鉛垂柱。若 $AB=25\\text{ m}$、$AD=15\\text{ m}$、$BC=29\\text{ m}$ 及 $CD=21\\text{ m}$，求 $AB$ 與平面 $ACD$ 間的交角準確至最接近的度。</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2017P2_zh_figs/Q39.png\" /></p>\n<ul>\n<li>A. $53^\\circ$</li>\n<li>B. $54^\\circ$</li>\n<li>C. $69^\\circ$</li>\n<li>D. $70^\\circ$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "三維圖示：粗實線鉛垂線段 AD 立於底面三角形 BCD（點線邊 BD、CD 及 BC；B 左下、C 右下、D 居下中）的頂點 D 處；頂端 A 至 B 及 A 至 C 的斜邊以虛線繪出。圖上未標示數值。"
   },
   {
    "subject": "數學",
@@ -17559,7 +17732,8 @@ window.QB = {
    "text": "In the figure, $AD$ is a vertical pole standing on the horizontal ground $BCD$. If $AB = 25 \\, \\text{m}$, $AD = 15 \\, \\text{m}$, $BC = 29 \\, \\text{m}$ and $CD = 21 \\, \\text{m}$, find the angle between $AB$ and the plane $ACD$ correct to the nearest degree.\n![Figure Q39 (as printed)](2017P2_figs/Q39.png)\n*[FIGURE Q39: Figure shows a vertical line segment AD with dashed concentric arcs around it. Points A, B, D labeled. No angles, numbers, or shading. Right-angle marks absent. Dashed lines form curved paths from A to B via D.]*\n\n- A. 53°\n- B. 54°\n- C. 69°\n- D. 70°",
    "html": "<p>In the figure, $AD$ is a vertical pole standing on the horizontal ground $BCD$. If $AB = 25 \\, \\text{m}$, $AD = 15 \\, \\text{m}$, $BC = 29 \\, \\text{m}$ and $CD = 21 \\, \\text{m}$, find the angle between $AB$ and the plane $ACD$ correct to the nearest degree.\n<img alt=\"Figure Q39 (as printed)\" src=\"2017P2_figs/Q39.png\" />\n<em>[FIGURE Q39: Figure shows a vertical line segment AD with dashed concentric arcs around it. Points A, B, D labeled. No angles, numbers, or shading. Right-angle marks absent. Dashed lines form curved paths from A to B via D.]</em></p>\n<ul>\n<li>A. 53°</li>\n<li>B. 54°</li>\n<li>C. 69°</li>\n<li>D. 70°</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "A"
+   "answer": "A",
+   "fig_desc": "A 3D diagram of a vertical pole/edge AD (bold solid vertical segment) standing at vertex D inside base triangle BCD (drawn with dotted edges BD, CD, and BC; B bottom-left, C bottom-right, D center-bottom). Slanted edges AB and AC from top vertex A to B and C are drawn as dashed lines. No numerical labels are printed."
   },
   {
    "subject": "數學",
@@ -17608,7 +17782,8 @@ window.QB = {
    "text": "圖中，$O$ 為圓 $ABC$ 的圓心。$DE$ 為圓在 $A$ 的切線。若 $\\angle BAD = 68^\\circ$ 及 $\\angle BCO = 26^\\circ$，則 $\\angle ABC =$\n\n\n![Figure Q40 (as printed)](2017P2_zh_figs/Q40.png)\n\n- A. $42^\\circ$\n- B. $48^\\circ$\n- C. $54^\\circ$\n- D. $64^\\circ$",
    "html": "<p>圖中，$O$ 為圓 $ABC$ 的圓心。$DE$ 為圓在 $A$ 的切線。若 $\\angle BAD = 68^\\circ$ 及 $\\angle BCO = 26^\\circ$，則 $\\angle ABC =$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2017P2_zh_figs/Q40.png\" /></p>\n<ul>\n<li>A. $42^\\circ$</li>\n<li>B. $48^\\circ$</li>\n<li>C. $54^\\circ$</li>\n<li>D. $64^\\circ$</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "圓心為 O 的圓，底部水平切線 DAE（左為 D、右為 E）於 A 點與圓相切。圓周上有 B（左上）及 C（右），繪有半徑 OA、OC 及弦 AB、BC。∠ABC 以未標值弧線標示。"
   },
   {
    "subject": "數學",
@@ -17625,7 +17800,8 @@ window.QB = {
    "text": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $\\angle BAD =68^\\circ$ and $\\angle BCO =26^\\circ$, then $\\angle ABC =$\n![Figure Q40 (as printed)](2017P2_figs/Q40.png)\n*[FIGURE Q40: Circle with center O, points A, B, C, D, E labeled. OA perpendicular to line DE at A. No angles, no dashed lines, no right-angle marks, no shading.]*\n\n- A. $42^\\circ$.\n- B. $48^\\circ$.\n- C. $54^\\circ$.\n- D. $64^\\circ$.",
    "html": "<p>In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $\\angle BAD =68^\\circ$ and $\\angle BCO =26^\\circ$, then $\\angle ABC =$\n<img alt=\"Figure Q40 (as printed)\" src=\"2017P2_figs/Q40.png\" />\n<em>[FIGURE Q40: Circle with center O, points A, B, C, D, E labeled. OA perpendicular to line DE at A. No angles, no dashed lines, no right-angle marks, no shading.]</em></p>\n<ul>\n<li>A. $42^\\circ$.</li>\n<li>B. $48^\\circ$.</li>\n<li>C. $54^\\circ$.</li>\n<li>D. $64^\\circ$.</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "B"
+   "answer": "B",
+   "fig_desc": "A circle centered at O with horizontal tangent line DAE touching the circle at bottom point A (D left, E right). Points B (upper-left) and C (right) lie on the circumference. Radii OA and OC and chords AB and BC are drawn. Angle ABC is marked with an unlabeled arc."
   },
   {
    "subject": "數學",
@@ -17937,7 +18113,8 @@ window.QB = {
    "text": "圖中所示為 $ y = (px+5)^2 + q $ 的圖像，其中 $ p $ 及 $ q $ 均為常數。下列何者正確？\n\n\n![Figure Q9 (as printed)](2017P2_zh_figs/Q09.png)\n\n- A. $ p < 0 $ 及 $ q < 0 $\n- B. $ p < 0 $ 及 $ q > 0 $\n- C. $ p > 0 $ 及 $ q < 0 $\n- D. $ p > 0 $ 及 $ q > 0 $",
    "html": "<p>圖中所示為 $ y = (px+5)^2 + q $ 的圖像，其中 $ p $ 及 $ q $ 均為常數。下列何者正確？</p>\n<p><img alt=\"Figure Q9 (as printed)\" src=\"2017P2_zh_figs/Q09.png\" /></p>\n<ul>\n<li>A. $ p &lt; 0 $ 及 $ q &lt; 0 $</li>\n<li>B. $ p &lt; 0 $ 及 $ q &gt; 0 $</li>\n<li>C. $ p &gt; 0 $ 及 $ q &lt; 0 $</li>\n<li>D. $ p &gt; 0 $ 及 $ q &gt; 0 $</li>\n</ul>",
    "file": "2017_P2_題目中文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "直角坐標平面（原點 O）上一條開口向上的拋物線，標示為 y = (px + 5)² + q。其頂點位於第三象限（負 x、負 y），有兩個負 x 截距，並與正 y 軸相交。"
   },
   {
    "subject": "數學",
@@ -17953,7 +18130,8 @@ window.QB = {
    "text": "The figure shows the graph of $y = (px + 5)^2 + q$, where $p$ and $q$ are constants. Which of the following is true?\n![Figure Q9 (as printed)](2017P2_figs/Q09.png)\n*[FIGURE Q9: A parabola graph with equation y = (px + 5)² + q. Axes labeled x and y. Origin marked as O. No dashed lines, right-angle marks, or shading. No angles or units printed.]*\n\n- A. $p < 0$ and $q < 0$\n- B. $p < 0$ and $q > 0$\n- C. $p > 0$ and $q < 0$\n- D. $p > 0$ and $q > 0$",
    "html": "<p>The figure shows the graph of $y = (px + 5)^2 + q$, where $p$ and $q$ are constants. Which of the following is true?\n<img alt=\"Figure Q9 (as printed)\" src=\"2017P2_figs/Q09.png\" />\n<em>[FIGURE Q9: A parabola graph with equation y = (px + 5)² + q. Axes labeled x and y. Origin marked as O. No dashed lines, right-angle marks, or shading. No angles or units printed.]</em></p>\n<ul>\n<li>A. $p &lt; 0$ and $q &lt; 0$</li>\n<li>B. $p &lt; 0$ and $q &gt; 0$</li>\n<li>C. $p &gt; 0$ and $q &lt; 0$</li>\n<li>D. $p &gt; 0$ and $q &gt; 0$</li>\n</ul>",
    "file": "2017_P2_題目英文卷.md",
-   "answer": "C"
+   "answer": "C",
+   "fig_desc": "A Cartesian graph with origin O showing an upward-opening parabola labeled y = (px + 5)^2 + q. Its vertex lies in the third quadrant (negative x, negative y), it has two negative x-intercepts, and it crosses the positive y-axis."
   },
   {
    "subject": "數學",
@@ -19357,7 +19535,8 @@ window.QB = {
    "html": "<p>圖中，$ ABCDEFGH $ 為八邊形，其中所有的量度均準確至最接近的 $ \\text{cm} $ 。設 $ x \\text{cm}^2 $ 為該八邊形的實際面積。求 $ x $ 值的範圍。</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2018P2_zh_figs/Q14.png\" /></p>\n<ul>\n<li>A. $ 13 &lt; x &lt; 23 $</li>\n<li>B. $ 13 &lt; x &lt; 27 $</li>\n<li>C. $ 17 &lt; x &lt; 23 $</li>\n<li>D. $ 17 &lt; x &lt; 27 $</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 42
+   "answer_pct": 42,
+   "fig_desc": "U 形直角八邊形 ABCDEFGH（全部八個角均標有虛線直角符號）。底邊 BC = 6 cm，左邊 AB = 4 cm，右邊 CD = 4 cm；頂部中央凹下缺口 HGFE，兩側垂直邊 HG = 2 cm、EF = 2 cm，缺口底邊 GF = 2 cm。"
   },
   {
    "subject": "數學",
@@ -19374,7 +19553,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCDEFGH$ is an octagon, where all the measurements are correct to the nearest cm. Let $x\\ \\mathrm{cm}^{2}$ be the actual area of the octagon. Find the range of values of $x$.</p>\n<p>[FIGURE Q14: 八邊形 A(左上)-H(上)-E(右上)-D(右)-C(右下)-B(左下)，中間底部有 2cm 寬缺口 G-F（上方標 2 cm），左邊 AB 與右邊 CD 各標 4 cm，底邊 B-C 標 6 cm，A、H、E、D、B、C 各處有直角記號]</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2018P2_figs/Q14.png\" /></p>\n<ul>\n<li>A. $13&lt;x&lt;23$</li>\n<li>B. $13&lt;x&lt;27$</li>\n<li>C. $17&lt;x&lt;23$</li>\n<li>D. $17&lt;x&lt;27$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 42
+   "answer_pct": 42,
+   "fig_desc": "U-shaped rectilinear octagon ABCDEFGH (all eight corners marked with dotted right-angle symbols). Bottom side BC = 6 cm, left side AB = 4 cm, right side CD = 4 cm. A rectangular notch HGFE is cut from the top centre: vertical sides HG = 2 cm, EF = 2 cm, bottom of notch GF = 2 cm."
   },
   {
    "subject": "數學",
@@ -19392,7 +19572,8 @@ window.QB = {
    "html": "<p>圖中，實心直立三角柱體的體積為</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2018P2_zh_figs/Q15.png\" /></p>\n<ul>\n<li>A. $544\\, \\text{cm}^3$。</li>\n<li>B. $600\\, \\text{cm}^3$。</li>\n<li>C. $660\\, \\text{cm}^3$。</li>\n<li>D. $720\\, \\text{cm}^3$。</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 83
+   "answer_pct": 83,
+   "fig_desc": "立體圖：直立三角柱體（楔形）平放於矩形底面上，右下後方標有直角符號。前左底邊 = 12 cm，左側斜邊 = 17 cm，右側垂直高 = 8 cm。"
   },
   {
    "subject": "數學",
@@ -19409,7 +19590,8 @@ window.QB = {
    "html": "<p>In the figure, the volume of the solid right triangular prism is</p>\n<p>[FIGURE Q15: 直立三稜柱，頂邊標 17 cm，前下斜邊標 12 cm，右側豎邊標 8 cm（直角記號）]</p>\n<p><img alt=\"Figure Q15 (as printed)\" src=\"2018P2_figs/Q15.png\" /></p>\n<ul>\n<li>A. $544\\ \\mathrm{cm}^{3}$</li>\n<li>B. $600\\ \\mathrm{cm}^{3}$</li>\n<li>C. $660\\ \\mathrm{cm}^{3}$</li>\n<li>D. $720\\ \\mathrm{cm}^{3}$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 83
+   "answer_pct": 83,
+   "fig_desc": "3D diagram of a right triangular prism (wedge) resting on its rectangular base. Right-angle mark at the back-right bottom corner. Front-left horizontal edge = 12 cm, left slanted edge = 17 cm, right vertical edge = 8 cm."
   },
   {
    "subject": "數學",
@@ -19427,7 +19609,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一平行四邊形。$E$ 為$BC$上的一點使得$BE:EC=5:3$。$AE$ 與$BD$相交於點$F$。若$\\triangle ABF$的面積為$120\\, \\text{cm}^2$，則四邊形$CDFE$的面積為</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2018P2_zh_figs/Q16.png\" /></p>\n<ul>\n<li>A. $237\\, \\text{cm}^2$。</li>\n<li>B. $307\\, \\text{cm}^2$。</li>\n<li>C. $312\\, \\text{cm}^2$。</li>\n<li>D. $429\\, \\text{cm}^2$。</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 39
+   "answer_pct": 39,
+   "fig_desc": "平行四邊形 ABCD（A 左上、D 右上、B 左下、C 右下）。點 E 位於 BC 上，對角線 BD 與線段 AE 在平行四邊形內相交於點 F。"
   },
   {
    "subject": "數學",
@@ -19445,7 +19628,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a parallelogram. $E$ is a point lying on $BC$ such that $BE:EC=5:3$. $AE$ and $BD$ intersect at the point $F$. If the area of $\\triangle ABF$ is $120\\ \\mathrm{cm}^{2}$, then the area of the quadrilateral $CDFE$ is</p>\n<p>[FIGURE Q16: 平行四邊形 A(上中)-D(右上)-C(右下)-B(左下)，E 在 BC 上，對角線 BD 與 AE 交於 F]</p>\n<p><img alt=\"Figure Q16 (as printed)\" src=\"2018P2_figs/Q16.png\" /></p>\n<ul>\n<li>A. $237\\ \\mathrm{cm}^{2}$</li>\n<li>B. $307\\ \\mathrm{cm}^{2}$</li>\n<li>C. $312\\ \\mathrm{cm}^{2}$</li>\n<li>D. $429\\ \\mathrm{cm}^{2}$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 39
+   "answer_pct": 39,
+   "fig_desc": "Parallelogram ABCD (A top-left, D top-right, B bottom-left, C bottom-right). Point E lies on BC; diagonal BD and segment AE intersect inside the parallelogram at point F."
   },
   {
    "subject": "數學",
@@ -19463,7 +19647,8 @@ window.QB = {
    "file": "2018_P2_題目中文卷.md",
    "answer": "B",
    "report": "在第 17 题中，很多考生誤以為 $OC = 24 \\mathrm{~cm}$ 及 $\\angle BOC = 60^{\\circ}$，因此錯誤地選 C 為答案。",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "圓心在底部 O 的扇形 OACD，上方圓弧依序有 D、C、B、A 四點。點線水平弦 DA 依次穿過 E（在垂直虛線半徑 OC 上）及 F（點 B 正下方）；繪有虛線半徑 OB 及點線垂線 BF（垂足在 DA 上）。"
   },
   {
    "subject": "數學",
@@ -19482,7 +19667,8 @@ window.QB = {
    "file": "2018_P2_題目英文卷.md",
    "answer": "B",
    "report": "In Item 17, many candidates wrongly thought that OC = 24 cm and $\\angle BOC = 60^{\\circ}$ , and hence wrongly gave Option C as the answer",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "Sector OACD with centre O at the bottom and arc D–C–B–A across the top. Dotted horizontal chord DA passes through E (on vertical dashed radius OC) and F (under point B on arc CA). Dashed segment OB joins O to B; dotted vertical segment BF drops from B to F on DA."
   },
   {
    "subject": "數學",
@@ -19499,7 +19685,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一菱形。$E$ 及 $F$ 分別為 $AB$ 及 $AD$ 上的點使得 $AE=AF$ 及 $\\angle ECF=42^\\circ$。若 $\\angle BAD=110^\\circ$，則 $\\angle BEC=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2018P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $70^\\circ$</li>\n<li>B. $76^\\circ$</li>\n<li>C. $80^\\circ$</li>\n<li>D. $84^\\circ$</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 78
+   "answer_pct": 78,
+   "fig_desc": "四邊形 ABCD（C 左上、D 右上、B 左下、A 右下；AB 及 CD 水平）。點 E 位於 AB 上，點 F 位於 AD 上；繪有線段 CE 及 CF，∠CEB 處標有未標度數的角弧。"
   },
   {
    "subject": "數學",
@@ -19518,7 +19705,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a rhombus. $E$ and $F$ are points lying on $AB$ and $AD$ respectively such that $AE=AF$ and $\\angle ECF=42^{\\circ}$. If $\\angle BAD=110^{\\circ}$, then $\\angle BEC=$</p>\n<p>[FIGURE Q18: 菱形 A(右下)-B(左下)-C(左上)-D(右上)，E 在 BA 延線上（近 A），F 在 AD 上，連 CE、CF；∠BEC 有弧標]</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2018P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $70^{\\circ}$</li>\n<li>B. $76^{\\circ}$</li>\n<li>C. $80^{\\circ}$</li>\n<li>D. $84^{\\circ}$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 78
+   "answer_pct": 78,
+   "fig_desc": "Quadrilateral ABCD (C top-left, D top-right, B bottom-left, A bottom-right; AB horizontal, CD horizontal). Point E lies on AB and point F lies on AD; segments CE and CF are drawn, with an unmarked angle arc at ∠CEB."
   },
   {
    "subject": "數學",
@@ -19536,7 +19724,8 @@ window.QB = {
    "file": "2018_P2_題目中文卷.md",
    "answer": "D",
    "report": "在第 19 题中，很多考生忽略了 $\\angle CDF = \\angle CFD = 72^{\\circ}$ 且未能求得 $\\angle AFB$ ，因此錯誤地選 A 為答案。",
-   "answer_pct": 24
+   "answer_pct": 24,
+   "fig_desc": "五邊形 ABCDE（B 左下、A 右下、E 右中、D 頂、C 左中；AB 水平）。對角線 AD 與 CE 相交於內部點 F，並連接 BF。"
   },
   {
    "subject": "數學",
@@ -19556,7 +19745,8 @@ window.QB = {
    "file": "2018_P2_題目英文卷.md",
    "answer": "D",
    "report": "In Item 19, many candidates overlooked that $\\angle CDF = \\angle CFD = 72^{\\circ}$ and were unable to find $\\angle AFB$, and hence wrongly gave Option A as the answer",
-   "answer_pct": 24
+   "answer_pct": 24,
+   "fig_desc": "Pentagon ABCDE (B bottom-left, A bottom-right, E middle-right, D top, C middle-left; AB horizontal). Diagonals AD and CE intersect at interior point F, and segment BF is drawn."
   },
   {
    "subject": "數學",
@@ -19608,7 +19798,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一正方形。$E$ 為 $AB$ 的延線上的一點使得 $BE=4\\text{ cm}$。$BC$ 與 $DE$ 相交於點 $F$。若 $EF=5\\text{ cm}$，則 $DF=$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2018P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $12\\text{ cm}$</li>\n<li>B. $15\\text{ cm}$</li>\n<li>C. $16\\text{ cm}$</li>\n<li>D. $20\\text{ cm}$</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 48
+   "answer_pct": 48,
+   "fig_desc": "正方形 ABCD（C 左上、D 右上、B 左下、A 右下）。底邊 AB 向左延長至點 E，直線 ED 與垂直邊 BC 相交於點 F。"
   },
   {
    "subject": "數學",
@@ -19626,7 +19817,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a square. $E$ is a point lying on $AB$ produced such that $BE=4\\ \\mathrm{cm}$. $BC$ and $DE$ intersect at the point $F$. If $EF=5\\ \\mathrm{cm}$, then $DF=$</p>\n<p>[FIGURE Q20: 正方形 C(左上)-D(右上)-A(右下)-B(左下)，E 在 BA 向左延長線上，連 DE 與 BC 交於 F]</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2018P2_figs/Q20.png\" /></p>\n<ul>\n<li>A. $12\\ \\mathrm{cm}$</li>\n<li>B. $15\\ \\mathrm{cm}$</li>\n<li>C. $16\\ \\mathrm{cm}$</li>\n<li>D. $20\\ \\mathrm{cm}$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 48
+   "answer_pct": 48,
+   "fig_desc": "Square ABCD (C top-left, D top-right, B bottom-left, A bottom-right). Bottom side AB is extended left to point E. Straight line ED intersects vertical side BC at point F."
   },
   {
    "subject": "數學",
@@ -19644,7 +19836,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一梯形且 $\\angle ABC = \\angle BAD = 90^\\circ$。$E$ 及 $F$ 均為 $AB$ 上的點使得 $E$ 與 $F$ 將 $AB$ 分成三等分。下列何者必為正確？\nI. $AF \\sin \\alpha = BE \\sin \\beta$\nII. $CE \\cos \\alpha = DF \\cos \\beta$\nIII. $AD \\tan \\alpha = BC \\tan \\beta$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2018P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、II 及 III</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "四邊形 ABCD，底邊 AB 水平，左邊 AD 垂直（A 處標直角）且右邊 BC 垂直較高（B 處標直角）。點 E、F 依序位於 AB 上（A–E–F–B），線段 CE 與 DF 相交於內部。標示角：∠CEB = α、∠DFA = β。"
   },
   {
    "subject": "數學",
@@ -19663,7 +19856,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a trapezium with $\\angle ABC=\\angle BAD=90^{\\circ}$. $E$ and $F$ are points lying on $AB$ such that $E$ and $F$ divide $AB$ into three equal parts. Which of the following must be true?\nI. $AF\\sin\\alpha=BE\\sin\\beta$\nII. $CE\\cos\\alpha=DF\\cos\\beta$\nIII. $AD\\tan\\alpha=BC\\tan\\beta$ [FIGURE Q21: 梯形 A(左下)-D(左上)-C(右上)-B(右下)，∠A、∠B 為直角；AB 上由左至右為 A、E、F、B，α 在 E、β 在 F；連 DE、CE]</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2018P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "Quadrilateral ABCD with horizontal base AB, vertical left side AD (right angle at A), and taller vertical right side BC (right angle at B). Points E and F lie on AB in order A–E–F–B. Segments CE and DF intersect inside the quadrilateral. Marked angles: ∠CEB = α, ∠DFA = β."
   },
   {
    "subject": "數學",
@@ -19681,7 +19875,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一圓。$AD$ 的延線與 $BC$ 的延線相交於點 $E$。已知 $BD = DE$、$\\angle BAC = 66^\\circ$ 及 $\\angle ABD = 30^\\circ$。求 $\\angle CED$。</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2018P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $20^\\circ$</li>\n<li>B. $28^\\circ$</li>\n<li>C. $36^\\circ$</li>\n<li>D. $42^\\circ$</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "圓周上有 A（左上）、B（左下）、C（右下）、D（右中）四點。繪有弦 AB、BC、AD、AC 及 BD。將弦 AD 及 BC 分別過 D 及 C 延長，相交於圓外右側一點 E，∠AEB 處標有未標度數的角弧。"
   },
   {
    "subject": "數學",
@@ -19700,7 +19895,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a circle. $AD$ produced and $BC$ produced meet at the point $E$. It is given that $BD=DE$, $\\angle BAC=60^{\\circ}$ and $\\angle ABD=30^{\\circ}$. Find $\\angle CED$.</p>\n<p>[FIGURE Q22: 圓上一點 A（左上方）與 B（左）在圓周，D 在圓上偏右，C 在圓上右下方；AD 延長與 BC 延長交於圓外 E（右）；連 AB、BC、CA、AD、BD、CD]</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2018P2_figs/Q22.png\" /></p>\n<ul>\n<li>A. $20^{\\circ}$</li>\n<li>B. $28^{\\circ}$</li>\n<li>C. $36^{\\circ}$</li>\n<li>D. $42^{\\circ}$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 45
+   "answer_pct": 45,
+   "fig_desc": "Circle through A (top-left), B (bottom-left), C (bottom-right), and D (middle-right). Chords AB, BC, AD, AC, and BD are drawn. Chords AD and BC are extended past D and C respectively to meet at external point E on the right; ∠AEB has an unmarked angle arc."
   },
   {
    "subject": "數學",
@@ -19717,7 +19913,8 @@ window.QB = {
    "html": "<p>下面的圖形包含八個完全相同的正方形。該圖形的旋轉對稱的折式數目為</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2018P2_zh_figs/Q23.png\" /></p>\n<ul>\n<li>A. $2^\\circ$</li>\n<li>B. $4^\\circ$</li>\n<li>C. $6^\\circ$</li>\n<li>D. $8^\\circ$</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 75
+   "answer_pct": 75,
+   "fig_desc": "由 8 個全等正方形組成的風車形圖案：中央為一個傾斜的 2×2（4 個）正方形陣列，外圍四邊按旋轉方向各延伸出 1 個正方形（具 4 重旋轉對稱，無反射對稱軸）。"
   },
   {
    "subject": "數學",
@@ -19735,7 +19932,8 @@ window.QB = {
    "html": "<p>The figure below consists of eight identical squares. The number of folds of rotational symmetry of the figure is</p>\n<p>[FIGURE Q23: 由八個相同正方形斜向排列成的圖形（2×4 方格旋轉 45°）]</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2018P2_figs/Q23.png\" /></p>\n<ul>\n<li>A. $2$</li>\n<li>B. $4$</li>\n<li>C. $6$</li>\n<li>D. $8$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 75
+   "answer_pct": 75,
+   "fig_desc": "Pinwheel-like figure formed by 8 congruent squares: a tilted 2×2 block of 4 central squares with 1 additional square attached to each outer corner side in cyclic rotational order (4-fold rotational symmetry, no axes of reflection symmetry)."
   },
   {
    "subject": "數學",
@@ -19998,7 +20196,8 @@ window.QB = {
    "html": "<p>下面的幹葉圖顯示 20 名學生在一年內閱書數目的分佈。\n:::stemleaf\n幹（十位） | 葉（個位）\n2 | 1 2 2 8\n3 | a a\n4 | 0 2 4 5 5 7 8\n5 | 3\n6 | b b 9 9\n7 | 0 8\n:::\n若上述分佈的四分位數間距至多為 25，則下列何者必為正確？\nI. 5 ≤ a ≤\nII. 0 ≤ b ≤ 4\nIII. 1 ≤ a - b ≤ 6</p>\n<p><img alt=\"Figure Q30 (as printed)\" src=\"2018P2_zh_figs/Q30.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III 乙部</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 43
+   "answer_pct": 43,
+   "fig_desc": "幹葉圖（顯示 20 名學生在一年內閱書數目；幹：十位，葉：個位）：2 | 1 2 2 8；3 | a a；4 | 0 2 4 5 5 7；5 | 3；6 | b b 9 9；7 | 0 8。"
   },
   {
    "subject": "數學",
@@ -20035,7 +20234,8 @@ window.QB = {
    "html": "<p>設 $f(x)$ 為二次函數。下圖可表示 $y=f(x)$ 的圖像及</p>\n<p><img alt=\"Figure Q31 (as printed)\" src=\"2018P2_zh_figs/Q31.png\" /></p>\n<ul>\n<li>A. $y=-3f(x)$ 的圖像。</li>\n<li>B. $y=f(-3x)$ 的圖像。</li>\n<li>C. $y=-f(x+4)$ 的圖像。</li>\n<li>D. $y=f(-x+11)$ 的圖像。</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 66
+   "answer_pct": 66,
+   "fig_desc": "直角坐標系（原點 O）中的兩條拋物線。開口向下的拋物線與 x 軸交於 2 及 5（頂點在 x 軸上方）；開口向上的拋物線與 x 軸交於 6 及 9（頂點在 x 軸下方）。"
   },
   {
    "subject": "數學",
@@ -20053,7 +20253,8 @@ window.QB = {
    "html": "<p>Let $f(x)$ be a quadratic function. The figure below may represent the graph of $y=f(x)$ and</p>\n<p>[FIGURE Q31: 同一坐標系畫出兩條拋物線——一條開口向下（x 軸截距 2 與 6，頂點在 x=4 上方）；另一條開口向上（x 軸截距約 5 與 9，最低點在 7 附近）；標 x、y、O]</p>\n<p><img alt=\"Figure Q31 (as printed)\" src=\"2018P2_figs/Q31.png\" /></p>\n<ul>\n<li>A. the graph of $y=-3f(x)$.</li>\n<li>B. the graph of $y=f(-3x)$.</li>\n<li>C. the graph of $y=-f(x+4)$.</li>\n<li>D. the graph of $y=f(-x+11)$.</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 66
+   "answer_pct": 66,
+   "fig_desc": "Two parabolas in the xy-plane (origin O). Downward-opening parabola crosses the x-axis at 2 and 5 (vertex above the x-axis). Upward-opening parabola crosses the x-axis at 6 and 9 (vertex below the x-axis)."
   },
   {
    "subject": "數學",
@@ -20071,7 +20272,8 @@ window.QB = {
    "html": "<p>圖中所示為在同一直角坐標系上 $y=\\log_a x$ 的圖像及 $y=\\log_b x$ 的圖像，其中 $a$ 及 $b$ 均為正常數。若一垂直線分別與 $y=\\log_a x$ 的圖像、$y=\\log_b x$ 的圖像及 $x$ 軸相交於點 $A$ 、點 $B$ 及點 $C$ ，則下列何者正確？\nI. $a&gt;1$\nII. $a&gt;b$\nIII. $\\frac{AB}{BC}=\\log_a \\frac{b}{a}$</p>\n<p><img alt=\"Figure Q32 (as printed)\" src=\"2018P2_zh_figs/Q32.png\" /></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 34
+   "answer_pct": 34,
+   "fig_desc": "直角坐標系（原點 O）中的兩條遞增對數曲線 y = logₐ x 及 y = log_b x，皆於同一正 x 截距 (1, 0) 相交；在 x > 1 時 y = logₐ x 位於 y = log_b x 上方。於 x > 1 處繪有一條垂直線，由上至下依次與 y = logₐ x 交於 A、與 y = log_b x 交於 B、與 x 軸交於 C。"
   },
   {
    "subject": "數學",
@@ -20108,7 +20310,8 @@ window.QB = {
    "file": "2018_P2_題目中文卷.md",
    "answer": "D",
    "report": "在第33題中，很多考生誤以為 $L$ 的斜率是 $\\log_4 k$，因此錯誤地選 $C$ 為答案。",
-   "answer_pct": 30
+   "answer_pct": 30,
+   "fig_desc": "以 log₄ x 為橫軸、log₄ y 為縱軸（原點 O）的線性圖像。直線 L 斜率為正，於 log₄ y 軸上有正截距。"
   },
   {
    "subject": "數學",
@@ -20127,7 +20330,8 @@ window.QB = {
    "file": "2018_P2_題目英文卷.md",
    "answer": "D",
    "report": "In Item 33, many candidates wrongly thought that the slope of L was $\\log_{4} k$ , and hence wrongly gave Option C as the answer",
-   "answer_pct": 30
+   "answer_pct": 30,
+   "fig_desc": "Linear graph of straight line L in the log₄x–log₄y plane (origin O). Line L slopes upward with a positive vertical intercept on the log₄y-axis."
   },
   {
    "subject": "數學",
@@ -20319,7 +20523,8 @@ window.QB = {
    "file": "2018_P2_題目中文卷.md",
    "answer": "B",
    "report": "在第 39 题中，很多考生誤以為 $\\angle ABC = \\angle AED$ ，因此錯誤地選 C 為答案。",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "圓周上有 A（底）、B（右）、C（頂）、D（左下）四點，繪有弦 AB、BC 及 CD。切線 EAT 在點 A 與圓相切，並與過 D 延長的弦 CD 相交於圓外一點 E。∠ABC 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -20338,7 +20543,8 @@ window.QB = {
    "file": "2018_P2_題目英文卷.md",
    "answer": "B",
    "report": "In Item 39, many candidates wrongly thought that $\\angle ABC = \\angle AED$, and hence wrongly gave Option C as the answer",
-   "answer_pct": 28
+   "answer_pct": 28,
+   "fig_desc": "Circle with points A (bottom), B (right), C (top), and D (lower-left) on the circumference. Chords AB, BC, and CD are drawn. Tangent EAT touches the circle at A and meets chord CD extended past D at external point E. Angle ∠ABC is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -20429,7 +20635,8 @@ window.QB = {
    "html": "<p>圖中，$ABCDEFGH$ 為一長方體。設 $X$ 為 $DE$ 上的一點使得 $DX = 9\\, \\text{cm}$ 及 $EX = 4\\, \\text{cm}$。將 $BX$ 與平面 $ABGF$ 間的交角記為 $\\theta$。求 $\\cos\\theta$。</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2018P2_zh_figs/Q41.png\" /></p>\n<ul>\n<li>A. $\\frac{3}{5}$</li>\n<li>B. $\\frac{4}{5}$</li>\n<li>C. $\\frac{8}{17}$</li>\n<li>D. $\\frac{15}{17}$</li>\n</ul>",
    "file": "2018_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 35
+   "answer_pct": 35,
+   "fig_desc": "長方體 ABCDEFGH（前面 ABGF、後面 CDEH；AB = 12 cm、BC = 8 cm；後方隱藏棱 AD、DC、DE 為虛線）。點 X 位於垂直後棱 DE 上，以點線連接至前右下頂點 B（XB）。"
   },
   {
    "subject": "數學",
@@ -20447,7 +20654,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCDEFGH$ is a rectangular block. Let $X$ be a point lying on $DE$ such that $DX=9\\ \\mathrm{cm}$ and $EX=4\\ \\mathrm{cm}$. Denote the angle between $BX$ and the plane $ABGF$ by $\\theta$. Find $\\cos\\theta$.</p>\n<p>[FIGURE Q41: 長方體 ABCDEFGH（前左下 A、前右下 B，底邊 AB 標 12 cm；右側深度標 8 cm；D 在 A 後方，E 在 D 上方，F 左前上，G 右後上，H 後右上）；虛線 DE、DC、DX；X 在 DE 上；實線 BX]</p>\n<p><img alt=\"Figure Q41 (as printed)\" src=\"2018P2_figs/Q41.png\" /></p>\n<ul>\n<li>A. $\\dfrac{3}{5}$</li>\n<li>B. $\\dfrac{4}{5}$</li>\n<li>C. $\\dfrac{8}{17}$</li>\n<li>D. $\\dfrac{15}{17}$</li>\n</ul>",
    "file": "2018_P2_題目英文卷.md",
    "answer": "D",
-   "answer_pct": 35
+   "answer_pct": 35,
+   "fig_desc": "Rectangular cuboid ABCDEFGH (front face ABGF, back face CDEH; AB = 12 cm, BC = 8 cm; hidden edges AD, DC, DE dashed). Point X lies on vertical rear edge DE, connected to bottom-front-right vertex B by dotted interior segment XB."
   },
   {
    "subject": "數學",
@@ -20645,7 +20853,8 @@ window.QB = {
    "file": "2018_P2_題目中文卷.md",
    "answer": "D",
    "report": "在第6題中，很多考生忽略了 $a$ 及 $c$ 均為負數且誤以為 $ad < b$ 及 $bc > 3d$ ，因此錯誤地選C為答案。",
-   "answer_pct": 22
+   "answer_pct": 22,
+   "fig_desc": "直角坐標系（原點 O）中的兩條直線 L₁ 及 L₂，皆斜率為正，於第二象限（x < 0、y > 0）相交。L₁ 較 L₂ 陡峭（L₁ 的 y 截距高於 L₂，L₁ 的 x 截距在 L₂ 的 x 截距右側且皆為負數）。"
   },
   {
    "subject": "數學",
@@ -22211,8 +22420,8 @@ window.QB = {
     "泊松分佈",
     "正態分佈"
    ],
-   "text": "9. The number of matches won by a basketball team in a season follows a Poisson distribution with a mean of 3 matches per season. The points scored by the team in a match follows a normal distribution with a mean of 66 points and a standard deviation of 10 points. (a) Find the probability that the team wins fewer than 6 matches in a certain season. (3 marks) (b) Find the probability that the team scores higher than 70 points in a certain match. (2 marks) (c) The team receives a certificate if the team wins a match and scores more than 70 points in that match. The team is awarded a bonus in a certain season if the team receives more than 2 certificates in that season. (i) Find the probability that the team wins exactly 3 matches in a certain season and is awarded a bonus in that season. (3 marks) (ii) If the team wins exactly 4 matches in a certain season, find the probability that the team is awarded a bonus in that season. (3 marks) (iii) Given that the team wins fewer than 6 matches in a certain season, find the probability that the team is awarded a bonus in that season. (7 marks)",
-   "html": "<p>9. The number of matches won by a basketball team in a season follows a Poisson distribution with a mean of 3 matches per season. The points scored by the team in a match follows a normal distribution with a mean of 66 points and a standard deviation of 10 points.</p>\n<p>(a) Find the probability that the team wins fewer than 6 matches in a certain season. (3 marks)</p>\n<p>(b) Find the probability that the team scores higher than 70 points in a certain match. (2 marks)</p>\n<p>(c) The team receives a certificate if the team wins a match and scores more than 70 points in that match. The team is awarded a bonus in a certain season if the team receives more than 2 certificates in that season.</p>\n<p>(i) Find the probability that the team wins exactly 3 matches in a certain season and is awarded a bonus in that season. (3 marks)</p>\n<p>(ii) If the team wins exactly 4 matches in a certain season, find the probability that the team is awarded a bonus in that season. (3 marks)</p>\n<p>(iii) Given that the team wins fewer than 6 matches in a certain season, find the probability that the team is awarded a bonus in that season. (7 marks)</p>",
+   "text": "9. The number of matches won by a basketball team in a season follows a Poisson distribution with a mean of 3 matches per season. The points scored by the team in a match follows a normal distribution with a mean of 66 points and a standard deviation of 10 points. (a) Find the probability that the team wins fewer than 6 matches in a certain season. (3 marks) (b) Find the probability that the team scores higher than 70 points in a certain match. (2 marks) (c) The team receives a certificate if the team wins a match and scores more than 70 points in that match. The team is awarded a bonus in a certain season if the team receives more than 2 certificates in that season. (i) Find the probability that the team wins exactly 3 matches in a certain season and is awarded a bonus in that season. (ii) If the team wins exactly 4 matches in a certain season, find the probability that the team is awarded a bonus in that season. (iii) Given that the team wins fewer than 6 matches in a certain season, find the probability that the team is awarded a bonus in that season. (7 marks)",
+   "html": "<p>9. The number of matches won by a basketball team in a season follows a Poisson distribution with a mean of 3 matches per season. The points scored by the team in a match follows a normal distribution with a mean of 66 points and a standard deviation of 10 points.</p>\n<p>(a) Find the probability that the team wins fewer than 6 matches in a certain season. (3 marks)</p>\n<p>(b) Find the probability that the team scores higher than 70 points in a certain match. (2 marks)</p>\n<p>(c) The team receives a certificate if the team wins a match and scores more than 70 points in that match. The team is awarded a bonus in a certain season if the team receives more than 2 certificates in that season.</p>\n<p>(i) Find the probability that the team wins exactly 3 matches in a certain season and is awarded a bonus in that season.</p>\n<p>(ii) If the team wins exactly 4 matches in a certain season, find the probability that the team is awarded a bonus in that season.</p>\n<p>(iii) Given that the team wins fewer than 6 matches in a certain season, find the probability that the team is awarded a bonus in that season. (7 marks)</p>",
    "file": "M1_2019_P1_EN.md"
   },
   {
@@ -22505,7 +22714,8 @@ window.QB = {
    "html": "<p>圖中，第 1 個圖案包含 6 粒點子。對任意正整數 $n$ ，第 $(n+1)$ 個圖案是由第 $n$ 個圖案加上 4 粒點子所組成。求第 9 個圖案的點子數目。</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2019P2_zh_figs/Q14.png\" /></p>\n<ul>\n<li>A. 30</li>\n<li>B. 34</li>\n<li>C. 38</li>\n<li>D. 42</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 91
+   "answer_pct": 91,
+   "fig_desc": "三個圓點圖案的規律序列（第 1 → 第 2 → 第 3 → ...）：由一水平行組成，左起第 2 點上方及右起第 2 點下方各延伸一垂直列。第 1 個：水平 4 點 + 上 1 + 下 1 = 6 點；第 2 個：水平 6 點 + 上 2 + 下 2 = 10 點；第 3 個：水平 8 點 + 上 3 + 下 3 = 14 點。"
   },
   {
    "subject": "數學",
@@ -22522,7 +22732,8 @@ window.QB = {
    "html": "<p>In the figure, the 1st pattern consists of 6 dots. For any positive integer $n$, the $(n+1)$th pattern is formed by adding 4 dots to the $n$th pattern. Find the number of dots in the 9th pattern.\n<img alt=\"Figure Q14 (as printed)\" src=\"2019P2_figs/Q14.png\" />\n<em>[FIGURE Q14: The figure shows a grid of dots with three rightward arrows. No point labels, numbers, angles, shaded regions, arcs, or dashed lines are printed. The arrows are solid and point right.]</em></p>\n<ul>\n<li>A. 30</li>\n<li>B. 34</li>\n<li>C. 38</li>\n<li>D. 42</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 91
+   "answer_pct": 91,
+   "fig_desc": "Sequence of three dot patterns (1st → 2nd → 3rd → ...). Each has a horizontal row plus one vertical column going up from the 2nd dot from the left and one going down from the 2nd dot from the right. 1st: 4 horizontal + 1 up + 1 down = 6 dots; 2nd: 6 horizontal + 2 up + 2 down = 10 dots; 3rd: 8 horizontal + 3 up + 3 down = 14 dots. Image also prints options A. 30, B. 34, C. 38, D. 42."
   },
   {
    "subject": "數學",
@@ -22577,7 +22788,8 @@ window.QB = {
    "file": "2019_P2_題目中文卷.md",
    "answer": "D",
    "report": "3 在第 16 題中，很多考生求四邊形 EFYX 的面積而非四邊形 CDYF 的面積，因此錯誤地選 B 為答案。",
-   "answer_pct": 25
+   "answer_pct": 25,
+   "fig_desc": "平行四邊形 ABCD（C 左上、B 右上、D 左下、A 右下）。內含正方形 AEFG，其中 F、E 位於頂邊 BC 上（順序 C–F–E–B），G 位於底邊 DA 上（FG 及 AE 垂直）。對角線 BD 分別與 AE 交於 X、與 FG 交於 Y。"
   },
   {
    "subject": "數學",
@@ -22596,7 +22808,8 @@ window.QB = {
    "file": "2019_P2_題目英文卷.md",
    "answer": "D",
    "report": "In Item 16, many candidates found the area of the quadrilateral EFYX instead of the area of the quadrilateral CDYF, and hence wrongly gave Option B as the answer",
-   "answer_pct": 25
+   "answer_pct": 25,
+   "fig_desc": "Parallelogram ABCD (C top-left, B top-right, D bottom-left, A bottom-right). Inside lies square AEFG with F, E on top edge BC (order C–F–E–B) and G on bottom edge DA (FG and AE vertical). Diagonal BD intersects AE at X and FG at Y."
   },
   {
    "subject": "數學",
@@ -22613,7 +22826,8 @@ window.QB = {
    "html": "<p>圖中，$ABC$ 及 $ADE$ 均為直線。已知 $AB=BD$ 及 $BC=CD$。若 $\\angle CDE=66^\\circ$，則 $\\angle ACD=$</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2019P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $28^\\circ$</li>\n<li>B. $33^\\circ$</li>\n<li>C. $36^\\circ$</li>\n<li>D. $38^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 58
+   "answer_pct": 58,
+   "fig_desc": "三角形 ACD，底邊 AC 水平（A 左、C 右），頂點 D 在上方。邊 AD 過 D 延長至 E，點 B 位於 AC 上並連接 BD。∠BCD 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -22630,7 +22844,8 @@ window.QB = {
    "html": "<p>In the figure, $ABC$ and $ADE$ are straight lines. It is given that $AB=BD$ and $BC=CD$. If $\\angle CDE=66^\\circ$, then $\\angle ACD=$\n<img alt=\"Figure Q17 (as printed)\" src=\"2019P2_figs/Q17.png\" />\n<em>[FIGURE Q17: A triangle ABC with points D and E. Solid lines: AB, BC, AC, BD, CD, DE. Dashed line: AD. No angles, arcs, arrows, shaded regions, or right-angle marks printed.]</em></p>\n<ul>\n<li>A. $28^\\circ$.</li>\n<li>B. $33^\\circ$.</li>\n<li>C. $36^\\circ$.</li>\n<li>D. $38^\\circ$.</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 58
+   "answer_pct": 58,
+   "fig_desc": "Triangle ACD with horizontal base AC (A left, C right) and apex D above. Side AD is extended past D to E. Point B lies on AC between A and C, connected to D by segment BD. Angle ∠BCD is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -22649,7 +22864,8 @@ window.QB = {
    "file": "2019_P2_題目中文卷.md",
    "answer": "D",
    "report": "在第18題中，很多考生誤以為 $EF:CE=DF:AD$ 或 $\\Delta EFC\\sim\\Delta ADF$，因此錯誤地選B或C為答案。",
-   "answer_pct": 26
+   "answer_pct": 26,
+   "fig_desc": "三角形 ABC（頂點 A 在上，底邊 BC 水平）。點 D、E 依次位於邊 AB 上（A–D–E–B），點 F 位於邊 AC 上。繪有折線段 DF、FE 及 EC。"
   },
   {
    "subject": "數學",
@@ -22668,7 +22884,8 @@ window.QB = {
    "file": "2019_P2_題目英文卷.md",
    "answer": "D",
    "report": "In Item 18, many candidates wrongly thought that $EF:CE = DF:AD$ or $\\Delta EFC \\sim \\Delta ADF$, and hence wrongly gave Option B or Option C as the answer",
-   "answer_pct": 26
+   "answer_pct": 26,
+   "fig_desc": "Triangle ABC (apex A at top, horizontal base BC). Points D and E lie on side AB (order A–D–E–B), and point F lies on side AC. Zigzag segments DF, FE, and EC are drawn."
   },
   {
    "subject": "數學",
@@ -22685,7 +22902,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一梯形且 $AB//DC$ 及 $\\angle ABD=90^\\circ$ 。若 $AB=18\\text{ cm}$ 、 $BC=26\\text{ cm}$ 及 $AD=30\\text{ cm}$ ，求梯形 $ABCD$ 的面積。</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2019P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. $336\\text{ cm}^2$</li>\n<li>B. $400\\text{ cm}^2$</li>\n<li>C. $504\\text{ cm}^2$</li>\n<li>D. $552\\text{ cm}^2$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 85
+   "answer_pct": 85,
+   "fig_desc": "梯形 ABCD，對角線 BD 水平。線段 AB 由 B 向上垂直，線段 CD 由 D 向下垂直（與 AB 平行），並連接斜邊 AD 及 BC。"
   },
   {
    "subject": "數學",
@@ -22702,7 +22920,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a trapezium with $AB \\parallel DC$ and $\\angle ABD = 90^\\circ$. If $AB = 18 \\text{ cm}$, $BC = 26 \\text{ cm}$ and $AD = 30 \\text{ cm}$, find the area of the trapezium $ABCD$.\n<img alt=\"Figure Q19 (as printed)\" src=\"2019P2_figs/Q19.png\" />\n<em>[FIGURE Q19: A quadrilateral ABCD with right angles at B and D. Diagonal AC is dashed. Lines AB, BC, CD, DA are solid. No numbers, angles, arcs, arrows, or shaded regions printed.]</em></p>\n<ul>\n<li>A. $336 \\text{ cm}^2$</li>\n<li>B. $400 \\text{ cm}^2$</li>\n<li>C. $504 \\text{ cm}^2$</li>\n<li>D. $552 \\text{ cm}^2$</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 85
+   "answer_pct": 85,
+   "fig_desc": "Quadrilateral (trapezium) ABCD with horizontal diagonal BD. Vertical segment AB goes upward from B; vertical segment CD goes downward from D (parallel to AB). Slanted edges AD and BC complete the figure."
   },
   {
    "subject": "數學",
@@ -22753,7 +22972,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一菱形。$ABE$ 及 $BCF$ 均為直線使得 $BE=EF$ 。若 $\\angle BEF=56^\\circ$ ，則 $\\angle BDC=$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2019P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $48^\\circ$</li>\n<li>B. $56^\\circ$</li>\n<li>C. $59^\\circ$</li>\n<li>D. $62^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 51
+   "answer_pct": 51,
+   "fig_desc": "菱形 ABCD（D 左上、C 右上、A 左下、B 右下），繪有對角線 BD（∠BDC 標有角弧）。底邊 AB 向右延長至 E，邊 BC 向上延長至 F，並連接 EF 構成 △BEF。"
   },
   {
    "subject": "數學",
@@ -22770,7 +22990,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a rhombus. $ABE$ and $BCF$ are straight lines such that $BE = EF$. If $\\angle BEF = 56^\\circ$, then $\\angle BDC =$\n<img alt=\"Figure Q20 (as printed)\" src=\"2019P2_figs/Q20.png\" />\n<em>[FIGURE Q20: A trapezium ABCD with points E, F, G. Solid lines AB, BC, CD, DA, DE, DF, DG, EF, FG. No angles, arcs, arrows, shaded regions, or right-angle marks. No numbers.]</em></p>\n<ul>\n<li>A. $48^\\circ$</li>\n<li>B. $56^\\circ$</li>\n<li>C. $59^\\circ$</li>\n<li>D. $62^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 51
+   "answer_pct": 51,
+   "fig_desc": "Rhombus ABCD (D top-left, C top-right, A bottom-left, B bottom-right) with diagonal BD drawn; ∠BDC is marked with an angle arc. Bottom side AB is extended right to E and side BC is extended up-right to F, forming triangle BEF (segment EF drawn)."
   },
   {
    "subject": "數學",
@@ -22788,7 +23009,8 @@ window.QB = {
    "html": "<p>圖中，$O$ 為半圓 $ABCD$ 的圓心。若 $AC=BD$ 及 $\\angle COD=48^\\circ$ ，則 $\\angle ABD=$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2019P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $31^\\circ$</li>\n<li>B. $33^\\circ$</li>\n<li>C. $42^\\circ$</li>\n<li>D. $48^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "以 AOB 為水平直徑、O 為圓心的半圓（A 左、B 右），圓弧上有 D（左上）及 C（右上）兩點。繪有半徑 OD、OC 及弦 AC、BD（於內部相交）；∠DBO 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -22806,7 +23028,8 @@ window.QB = {
    "html": "<p>In the figure, $O$ is the centre of the semi-circle $ABCD$. If $AC = BD$ and $\\angle COD = 48^\\circ$, then $\\angle ABD =$\n<img alt=\"Figure Q21 (as printed)\" src=\"2019P2_figs/Q21.png\" />\n<em>[FIGURE Q21: A circle with center O, points A, B, C, D on circumference. Solid lines connect A–B, B–C, C–D, D–A, and O–A, O–B, O–C, O–D. Arcs show minor arcs AC, BD, CD. No angles, right-angle marks, or shaded regions.]</em></p>\n<ul>\n<li>A. $31^\\circ$</li>\n<li>B. $33^\\circ$</li>\n<li>C. $42^\\circ$</li>\n<li>D. $48^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 53
+   "answer_pct": 53,
+   "fig_desc": "Semicircle with horizontal diameter AOB (centre O, A left, B right) and points D (upper-left) and C (upper-right) on the arc. Radii OD, OC and chords AC, BD are drawn (AC and BD intersect inside); ∠DBO is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -22823,7 +23046,8 @@ window.QB = {
    "html": "<p>圖中，$ABCD$ 為一長方形。$E$ 為 $AD$ 上的一點。求 $\\frac{CE}{AC}$。</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2019P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $\\frac{\\sin \\alpha}{\\sin \\beta}$</li>\n<li>B. $\\frac{\\cos \\alpha}{\\cos \\beta}$</li>\n<li>C. $\\sin \\alpha \\sin \\beta$</li>\n<li>D. $\\cos \\alpha \\cos \\beta$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "矩形 ABCD（D 左上、C 右上、A 左下、B 右下），繪有對角線 AC。點 E 位於左邊 AD 上，連接 CE。標示角：∠CAB = α、∠DCE = β。"
   },
   {
    "subject": "數學",
@@ -22840,7 +23064,8 @@ window.QB = {
    "html": "<p>In the figure, $ABCD$ is a rectangle. $E$ is a point lying on $AD$. Find $\\dfrac{CE}{AC}$.\n<img alt=\"Figure Q22 (as printed)\" src=\"2019P2_figs/Q22.png\" />\n<em>[FIGURE Q22: Rectangular ABCD with point E on AD. Diagonals AC and BD. Angles α at A and β at C marked with arcs. No dashed lines. No shaded regions. No right-angle marks.]</em></p>\n<ul>\n<li>A. $\\dfrac{\\sin \\alpha}{\\sin \\beta}$</li>\n<li>B. $\\dfrac{\\cos \\alpha}{\\cos \\beta}$</li>\n<li>C. $\\sin \\alpha \\sin \\beta$</li>\n<li>D. $\\cos \\alpha \\cos \\beta$</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 59
+   "answer_pct": 59,
+   "fig_desc": "Rectangle ABCD (D top-left, C top-right, A bottom-left, B bottom-right) with diagonal AC drawn. Point E lies on left side AD, connected to C by segment CE. Marked angles: ∠CAB = α, ∠DCE = β."
   },
   {
    "subject": "數學",
@@ -22859,7 +23084,8 @@ window.QB = {
    "file": "2019_P2_題目中文卷.md",
    "answer": "A",
    "report": "在第 23 题中，很多考生忽略了 b 為一負數且誤以為 b > -5 ，因此選了錯誤的答案。 Q23 圖中，直線 L 的方程為 ax + by + 15 = 0 。下列何者正確？ I. a > b II. a > -3 III. b > -5",
-   "answer_pct": 32
+   "answer_pct": 32,
+   "fig_desc": "直角坐標系（原點 O）中的向下傾斜直線 L。正 y 軸標有刻度 3（L 的 y 截距小於 3）；正 x 軸標有刻度 5（L 的 x 截距大於 5）。"
   },
   {
    "subject": "數學",
@@ -22878,7 +23104,8 @@ window.QB = {
    "file": "2019_P2_題目英文卷.md",
    "answer": "A",
    "report": "In Item 23, many candidates overlooked that b is a negative number and wrongly thought that b > -5, and hence gave wrong answers",
-   "answer_pct": 32
+   "answer_pct": 32,
+   "fig_desc": "Straight line L in the xy-plane (origin O), sloping downward. Tick mark 3 on the positive y-axis (L's y-intercept is below 3); tick mark 5 on the positive x-axis (L's x-intercept is beyond 5)."
   },
   {
    "subject": "數學",
@@ -23422,7 +23649,8 @@ window.QB = {
    "html": "<p>圖中，$ O $ 為扇形 $ OABC $ 的圓心。已知 $ \\Delta OAB $ 為一等邊三角形。$ AC $ 與 $ OB $ 相交於點 $ D $。若 $ OA = 12 \\, \\text{cm} $ 及 $ \\angle AOC = 90^\\circ $，求陰影區域 $ BCD $ 的面積準確至最接近的 $ \\text{cm}^2 $。</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2019P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $11 \\, \\text{cm}^2$</li>\n<li>B. $16 \\, \\text{cm}^2$</li>\n<li>C. $26 \\, \\text{cm}^2$</li>\n<li>D. $38 \\, \\text{cm}^2$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 35
+   "answer_pct": 35,
+   "fig_desc": "扇形 OABC（圓心 O 在左下，水平半徑 OA，垂直半徑 OC，點 B 在圓弧上）。繪有半徑 OB、弦 AB 及弦 AC，其中 AC 與 OB 相交於 D。由弧 BC、線段 CD 及線段 DB 圍成的區域 BCD 塗有陰影。"
   },
   {
    "subject": "數學",
@@ -23440,7 +23668,8 @@ window.QB = {
    "html": "<p>In the figure, $O$ is the centre of the sector $OABC$. It is given that $\\triangle OAB$ is an equilateral triangle. $AC$ and $OB$ intersect at the point $D$. If $OA = 12 \\text{ cm}$ and $\\angle AOC = 90^\\circ$, find the area of the shaded region $BCD$ correct to the nearest $\\text{cm}^2$.\n<img alt=\"Figure Q38 (as printed)\" src=\"2019P2_figs/Q38.png\" />\n<em>[FIGURE Q38: A right triangle OAC with points B, D on OA and OC respectively. Shaded triangle ABC. Solid lines; no dashed lines. No angles, numbers, or right-angle marks printed.]</em></p>\n<ul>\n<li>A. $11 \\text{ cm}^2$</li>\n<li>B. $16 \\text{ cm}^2$</li>\n<li>C. $26 \\text{ cm}^2$</li>\n<li>D. $38 \\text{ cm}^2$</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "A",
-   "answer_pct": 35
+   "answer_pct": 35,
+   "fig_desc": "Quarter-circle sector OABC (centre O at bottom-left, horizontal radius OA, vertical radius OC, point B on the arc). Segments OB, AB, and chord AC are drawn; AC intersects OB at D. The curved region BCD bounded by arc BC, segment CD, and segment DB is shaded."
   },
   {
    "subject": "數學",
@@ -23458,7 +23687,8 @@ window.QB = {
    "html": "<p>圖中，$ TA $ 為圓 $ ABCDE $ 在點 $ A $ 的切線。若 $ \\angle BAD = 64^\\circ $、$ \\angle EAT = 38^\\circ $ 及 $ \\angle DCE = 22^\\circ $，則 $ \\angle ADB = $</p>\n<p><img alt=\"Figure Q39 (as printed)\" src=\"2019P2_zh_figs/Q39.png\" /></p>\n<ul>\n<li>A. $52^\\circ$</li>\n<li>B. $56^\\circ$</li>\n<li>C. $60^\\circ$</li>\n<li>D. $68^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "B",
-   "answer_pct": 49
+   "answer_pct": 49,
+   "fig_desc": "圓周上有 A（右下）、B（左下）、C（左）、D（頂）及 E（右上）五點。繪有弦 AB、CD、BD、DA、CE 及 EA（CE 與 BD、DA 相交）。切線 AT 由 A 向右上方伸出。∠BDA 處標有角弧。"
   },
   {
    "subject": "數學",
@@ -23476,7 +23706,8 @@ window.QB = {
    "html": "<p>In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. If $\\angle BAD = 64^\\circ$, $\\angle EAT = 38^\\circ$ and $\\angle DCE = 22^\\circ$, then $\\angle ADB =$\n<img alt=\"Figure Q39 (as printed)\" src=\"2019P2_figs/Q39.png\" />\n<em>[FIGURE Q39: A circle with points A, B, C, D, E, T. Solid lines connect A-B, B-C, C-D, D-E, E-A, A-T, B-T, C-T, D-T. No angles, arcs, arrows, shaded regions, or right-angle marks. No dashed lines.]</em></p>\n<ul>\n<li>A. $52^\\circ$</li>\n<li>B. $56^\\circ$</li>\n<li>C. $60^\\circ$</li>\n<li>D. $68^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "B",
-   "answer_pct": 49
+   "answer_pct": 49,
+   "fig_desc": "Circle through A (lower-right), B (bottom-left), C (left), D (top), and E (upper-right). Chords AB, CD, BD, DA, CE, and EA are drawn (CE crosses BD and DA). Tangent AT rises up-right from A. Angle ∠BDA is marked with an angle arc."
   },
   {
    "subject": "數學",
@@ -23527,7 +23758,8 @@ window.QB = {
    "html": "<p>圖中所示為四面體 $PQRS$ ，其底 $QRS$ 在水平地面上。已知 $Q$ 鉛垂於 $P$ 之下。若 $\\angle PRQ = 47^\\circ$ 、$\\angle PSQ = 53^\\circ$ 及 $\\angle RQS = 120^\\circ$ ，求 $\\angle RPS$ 準確至最接近的度。</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2019P2_zh_figs/Q40.png\" /></p>\n<ul>\n<li>A. $52^\\circ$</li>\n<li>B. $60^\\circ$</li>\n<li>C. $68^\\circ$</li>\n<li>D. $76^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目中文卷.md",
    "answer": "C",
-   "answer_pct": 38
+   "answer_pct": 38,
+   "fig_desc": "四面體 PQRS，頂點 P 位於三角形底面 QRS 上方（R 左下、S 右下、Q 後方內部）。外邊 PR、PS、RS 為實線；後方隱藏棱 PQ、QR、QS 為虛線。"
   },
   {
    "subject": "數學",
@@ -23544,7 +23776,8 @@ window.QB = {
    "html": "<p>The figure shows a tetrahedron $PQRS$ with the base $QRS$ lying on the horizontal ground. It is given that $Q$ is vertically below $P$. If $\\angle PRQ = 47^\\circ$, $\\angle PSQ = 53^\\circ$ and $\\angle RQS = 120^\\circ$, find $\\angle RPS$ correct to the nearest degree.\n<img alt=\"Figure Q40 (as printed)\" src=\"2019P2_figs/Q40.png\" />\n<em>[FIGURE Q40: A quadrilateral PRSQ with solid lines PR, RS, and PS; dashed line QS. Points P, Q, R, S labeled. Right-angle marks at P and R. Dashed line from Q to S. No numbers or angles printed.]</em></p>\n<ul>\n<li>A. $52^\\circ$</li>\n<li>B. $60^\\circ$</li>\n<li>C. $68^\\circ$</li>\n<li>D. $76^\\circ$</li>\n</ul>",
    "file": "2019_P2_題目英文卷.md",
    "answer": "C",
-   "answer_pct": 38
+   "answer_pct": 38,
+   "fig_desc": "Tetrahedron PQRS with apex P above triangular base QRS (R bottom-left, S bottom-right, Q rear inside). Solid outer edges are PR, PS, RS; hidden interior edges PQ, QR, QS are dashed."
   },
   {
    "subject": "數學",
@@ -26174,8 +26407,8 @@ window.QB = {
     "正態分佈",
     "概率"
    ],
-   "text": "9. Every morning Tom leaves home at 7:10 and walks to a certain bus stop to catch bus. He catches the earliest departing bus when he arrives at the bus stop. The time taken for Tom's walk follows a normal distribution with a mean of 15 minutes and a standard deviation of 2 minutes. There are two buses each morning, departing at 7:23 and 7:30 respectively.\n(a) Find the probability that Tom catches the bus departing at 7:23 on a certain morning. (2 marks)\n(b) Find the probability that Tom catches the bus departing at 7:30 on a certain morning. (1 mark)\n(c) Every morning Mary, Tom's student, walks to the same bus stop to catch bus. She catches the earliest departing bus when she arrives at the bus stop. It is given that the probability that Mary catches the bus departing at 7:23 on a certain morning is 0.3015, while the probability that she catches the bus departing at 7:30 on a certain morning is 0.6328. If Mary and Tom catch the same bus, Mary will greet Tom.\n(i) Find the probability that the 4th day in a week is the 2nd time Mary greets Tom. (5 marks)\n(ii) Given that Mary greets Tom on 2 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:30 on these 2 mornings. (5 marks)\n(iii) Given that Mary greets Tom on 4 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:23 on at least 1 of these 4 mornings. (5 marks)\n(iv) If Tom wants to have a higher chance of catching the bus departing at 7:23 than that of Mary, what is the latest time for him to leave home? Give your answer correct to the nearest minute. (10 marks)",
-   "html": "<p>9. Every morning Tom leaves home at 7:10 and walks to a certain bus stop to catch bus. He catches the earliest departing bus when he arrives at the bus stop. The time taken for Tom's walk follows a normal distribution with a mean of 15 minutes and a standard deviation of 2 minutes. There are two buses each morning, departing at 7:23 and 7:30 respectively.</p>\n<p>(a) Find the probability that Tom catches the bus departing at 7:23 on a certain morning. (2 marks)</p>\n<p>(b) Find the probability that Tom catches the bus departing at 7:30 on a certain morning. (1 mark)</p>\n<p>(c) Every morning Mary, Tom's student, walks to the same bus stop to catch bus. She catches the earliest departing bus when she arrives at the bus stop. It is given that the probability that Mary catches the bus departing at 7:23 on a certain morning is 0.3015, while the probability that she catches the bus departing at 7:30 on a certain morning is 0.6328. If Mary and Tom catch the same bus, Mary will greet Tom.</p>\n<p>(i) Find the probability that the 4th day in a week is the 2nd time Mary greets Tom. (5 marks)</p>\n<p>(ii) Given that Mary greets Tom on 2 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:30 on these 2 mornings. (5 marks)</p>\n<p>(iii) Given that Mary greets Tom on 4 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:23 on at least 1 of these 4 mornings. (5 marks)</p>\n<p>(iv) If Tom wants to have a higher chance of catching the bus departing at 7:23 than that of Mary, what is the latest time for him to leave home? Give your answer correct to the nearest minute. (10 marks)</p>",
+   "text": "9. Every morning Tom leaves home at 7:10 and walks to a certain bus stop to catch bus. He catches the earliest departing bus when he arrives at the bus stop. The time taken for Tom's walk follows a normal distribution with a mean of 15 minutes and a standard deviation of 2 minutes. There are two buses each morning, departing at 7:23 and 7:30 respectively.\n(a) Find the probability that Tom catches the bus departing at 7:23 on a certain morning. (2 marks)\n(b) Find the probability that Tom catches the bus departing at 7:30 on a certain morning. (1 mark)\n(c) Every morning Mary, Tom's student, walks to the same bus stop to catch bus. She catches the earliest departing bus when she arrives at the bus stop. It is given that the probability that Mary catches the bus departing at 7:23 on a certain morning is 0.3015, while the probability that she catches the bus departing at 7:30 on a certain morning is 0.6328. If Mary and Tom catch the same bus, Mary will greet Tom.\n(i) Find the probability that the 4th day in a week is the 2nd time Mary greets Tom.\n(ii) Given that Mary greets Tom on 2 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:30 on these 2 mornings.\n(iii) Given that Mary greets Tom on 4 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:23 on at least 1 of these 4 mornings.\n(iv) If Tom wants to have a higher chance of catching the bus departing at 7:23 than that of Mary, what is the latest time for him to leave home? Give your answer correct to the nearest minute. (10 marks)",
+   "html": "<p>9. Every morning Tom leaves home at 7:10 and walks to a certain bus stop to catch bus. He catches the earliest departing bus when he arrives at the bus stop. The time taken for Tom's walk follows a normal distribution with a mean of 15 minutes and a standard deviation of 2 minutes. There are two buses each morning, departing at 7:23 and 7:30 respectively.</p>\n<p>(a) Find the probability that Tom catches the bus departing at 7:23 on a certain morning. (2 marks)</p>\n<p>(b) Find the probability that Tom catches the bus departing at 7:30 on a certain morning. (1 mark)</p>\n<p>(c) Every morning Mary, Tom's student, walks to the same bus stop to catch bus. She catches the earliest departing bus when she arrives at the bus stop. It is given that the probability that Mary catches the bus departing at 7:23 on a certain morning is 0.3015, while the probability that she catches the bus departing at 7:30 on a certain morning is 0.6328. If Mary and Tom catch the same bus, Mary will greet Tom.</p>\n<p>(i) Find the probability that the 4th day in a week is the 2nd time Mary greets Tom.</p>\n<p>(ii) Given that Mary greets Tom on 2 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:30 on these 2 mornings.</p>\n<p>(iii) Given that Mary greets Tom on 4 certain mornings, find the probability that Mary and Tom catch the bus departing at 7:23 on at least 1 of these 4 mornings.</p>\n<p>(iv) If Tom wants to have a higher chance of catching the bus departing at 7:23 than that of Mary, what is the latest time for him to leave home? Give your answer correct to the nearest minute. (10 marks)</p>",
    "file": "M1_2020_P1_EN.md"
   },
   {
@@ -32321,8 +32554,8 @@ window.QB = {
     "概率分佈",
     "中央極限定理"
    ],
-   "text": "1. The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants. | $x$ | 0 | 4 | 6 | |---|---|---|---| | $\\mathrm{P}(X=x)$ | 0.1 | $a$ | $b$ | It is given that $\\operatorname{E}(X)=4.6$. (a) Find $a$, $b$ and $\\operatorname{Var}(X)$. (b) Let $\\overline{X}$ be the mean of 225 independent random observations of $X$. Using central limit theorem, estimate $\\mathrm{P}(\\overline{X}>4.75)$.",
-   "html": "<p>1. The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants.</p>\n<table class=\"m1-table\"><thead><tr><th>$x$</th><th>0</th><th>4</th><th>6</th></tr></thead><tbody><tr><td>$\\mathrm{P}(X=x)$</td><td>0.1</td><td>$a$</td><td>$b$</td></tr></tbody></table>\n<p>It is given that $\\operatorname{E}(X)=4.6$.</p>\n<p>(a) Find $a$, $b$ and $\\operatorname{Var}(X)$.</p>\n<p>(b) Let $\\overline{X}$ be the mean of 225 independent random observations of $X$. Using central limit theorem, estimate $\\mathrm{P}(\\overline{X}>4.75)$.</p>",
+   "text": "1. The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants. | $x$ | 0 | 4 | 6 | |---|---|---|---| | $\\mathrm{P}(X=x)$ | 0.1 | $a$ | $b$ | It is given that $\\operatorname{E}(X)=4.6$. (a) Find $a$, $b$ and $\\operatorname{Var}(X)$. (b) Let $\\overline{X}$ be the mean of 225 independent random observations of $X$. Using central limit theorem, estimate $\\mathrm{P}(\\overline{X}>4.75)$. (7 marks)",
+   "html": "<p>1. The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants.</p>\n<table class=\"m1-table\"><thead><tr><th>$x$</th><th>0</th><th>4</th><th>6</th></tr></thead><tbody><tr><td>$\\mathrm{P}(X=x)$</td><td>0.1</td><td>$a$</td><td>$b$</td></tr></tbody></table>\n<p>It is given that $\\operatorname{E}(X)=4.6$.</p>\n<p>(a) Find $a$, $b$ and $\\operatorname{Var}(X)$.</p>\n<p>(b) Let $\\overline{X}$ be the mean of 225 independent random observations of $X$. Using central limit theorem, estimate $\\mathrm{P}(\\overline{X}>4.75)$. (7 marks)</p>",
    "file": "M1_2022_P1_EN.md"
   },
   {
@@ -32353,8 +32586,8 @@ window.QB = {
     "梯形法",
     "積分法"
    ],
-   "text": "11. (a) Using the trapezoidal rule with 5 sub-intervals, estimate $\\displaystyle\\int_{1}^{2} e^x \\ln x\\, dx$. (b) By considering $\\dfrac{d}{dx}(xe^x \\ln x)$, find $\\displaystyle\\int \\left((x+1)e^x \\ln x + \\frac{1}{x}\\right) dx$. (c) Let $\\alpha$ be the area of the region bounded by the curve $y = xe^x \\ln x + \\dfrac{1}{x}$, the $x$-axis and the straight lines $x = 1$ and $x = 2$. (i) Using the results of (a) and (b), estimate $\\alpha$. (ii) Someone claims that $\\alpha > 4$. Do you agree? Explain your answer.",
-   "html": "<p>11. (a) Using the trapezoidal rule with 5 sub-intervals, estimate $\\displaystyle\\int_{1}^{2} e^x \\ln x\\, dx$.</p>\n<p>(b) By considering $\\dfrac{d}{dx}(xe^x \\ln x)$, find $\\displaystyle\\int \\left((x+1)e^x \\ln x + \\frac{1}{x}\\right) dx$.</p>\n<p>(c) Let $\\alpha$ be the area of the region bounded by the curve $y = xe^x \\ln x + \\dfrac{1}{x}$, the $x$-axis and the straight lines $x = 1$ and $x = 2$.</p>\n<p>(i) Using the results of (a) and (b), estimate $\\alpha$.</p>\n<p>(ii) Someone claims that $\\alpha > 4$. Do you agree? Explain your answer.</p>",
+   "text": "11. (a) Using the trapezoidal rule with 5 sub-intervals, estimate $\\displaystyle\\int_{1}^{2} e^x \\ln x\\, dx$. (2 marks) (b) By considering $\\dfrac{d}{dx}(xe^x \\ln x)$, find $\\displaystyle\\int \\left((x+1)e^x \\ln x + \\frac{1}{x}\\right) dx$. (3 marks) (c) Let $\\alpha$ be the area of the region bounded by the curve $y = xe^x \\ln x + \\dfrac{1}{x}$, the $x$-axis and the straight lines $x = 1$ and $x = 2$. (i) Using the results of (a) and (b), estimate $\\alpha$. (ii) Someone claims that $\\alpha > 4$. Do you agree? Explain your answer. (8 marks)",
+   "html": "<p>11. (a) Using the trapezoidal rule with 5 sub-intervals, estimate $\\displaystyle\\int_{1}^{2} e^x \\ln x\\, dx$. (2 marks)</p>\n<p>(b) By considering $\\dfrac{d}{dx}(xe^x \\ln x)$, find $\\displaystyle\\int \\left((x+1)e^x \\ln x + \\frac{1}{x}\\right) dx$. (3 marks)</p>\n<p>(c) Let $\\alpha$ be the area of the region bounded by the curve $y = xe^x \\ln x + \\dfrac{1}{x}$, the $x$-axis and the straight lines $x = 1$ and $x = 2$.</p>\n<p>(i) Using the results of (a) and (b), estimate $\\alpha$.</p>\n<p>(ii) Someone claims that $\\alpha > 4$. Do you agree? Explain your answer. (8 marks)</p>",
    "file": "M1_2022_P1_EN.md"
   },
   {
@@ -32369,8 +32602,8 @@ window.QB = {
     "微分方程",
     "微分法"
    ],
-   "text": "12. An engineer develops a software. Define $u = e^{6-2t}$, where $t$ ($t \\ge 0$) is the number of months elapsed since the start of the development of the software. The engineer models the total number of bugs found $N$ in the software by $N = Ae^{-u}$, where $A$ is a positive constant. (a) Find $\\dfrac{du}{dt}$. Hence, express $\\dfrac{dN}{dt}$ in terms of $u$. (b) Find a polynomial $p(u)$ in $u$ such that $\\dfrac{d^2N}{dt^2} = Np(u)$. (c) It is given that $\\dfrac{dN}{dt}$ attains its extreme value when $t = t_0$. (i) Find $t_0$. (ii) Determine whether the extreme value of $\\dfrac{dN}{dt}$ is a maximum value or a minimum value. Explain your answer. (d) Estimate the total number of bugs found, in terms of $A$, after a very long time.",
-   "html": "<p>12. An engineer develops a software. Define $u = e^{6-2t}$, where $t$ ($t \\ge 0$) is the number of months elapsed since the start of the development of the software. The engineer models the total number of bugs found $N$ in the software by $N = Ae^{-u}$, where $A$ is a positive constant.</p>\n<p>(a) Find $\\dfrac{du}{dt}$. Hence, express $\\dfrac{dN}{dt}$ in terms of $u$.</p>\n<p>(b) Find a polynomial $p(u)$ in $u$ such that $\\dfrac{d^2N}{dt^2} = Np(u)$.</p>\n<p>(c) It is given that $\\dfrac{dN}{dt}$ attains its extreme value when $t = t_0$.</p>\n<p>(i) Find $t_0$.</p>\n<p>(ii) Determine whether the extreme value of $\\dfrac{dN}{dt}$ is a maximum value or a minimum value. Explain your answer.</p>\n<p>(d) Estimate the total number of bugs found, in terms of $A$, after a very long time.</p>",
+   "text": "12. An engineer develops a software. Define $u = e^{6-2t}$, where $t$ ($t \\ge 0$) is the number of months elapsed since the start of the development of the software. The engineer models the total number of bugs found $N$ in the software by $N = Ae^{-u}$, where $A$ is a positive constant. (a) Find $\\dfrac{du}{dt}$. Hence, express $\\dfrac{dN}{dt}$ in terms of $u$. (3 marks) (b) Find a polynomial $p(u)$ in $u$ such that $\\dfrac{d^2N}{dt^2} = Np(u)$. (2 marks) (c) It is given that $\\dfrac{dN}{dt}$ attains its extreme value when $t = t_0$. (i) Find $t_0$. (ii) Determine whether the extreme value of $\\dfrac{dN}{dt}$ is a maximum value or a minimum value. Explain your answer. (4 marks) (d) Estimate the total number of bugs found, in terms of $A$, after a very long time. (2 marks)",
+   "html": "<p>12. An engineer develops a software. Define $u = e^{6-2t}$, where $t$ ($t \\ge 0$) is the number of months elapsed since the start of the development of the software. The engineer models the total number of bugs found $N$ in the software by $N = Ae^{-u}$, where $A$ is a positive constant.</p>\n<p>(a) Find $\\dfrac{du}{dt}$. Hence, express $\\dfrac{dN}{dt}$ in terms of $u$. (3 marks)</p>\n<p>(b) Find a polynomial $p(u)$ in $u$ such that $\\dfrac{d^2N}{dt^2} = Np(u)$. (2 marks)</p>\n<p>(c) It is given that $\\dfrac{dN}{dt}$ attains its extreme value when $t = t_0$.</p>\n<p>(i) Find $t_0$.</p>\n<p>(ii) Determine whether the extreme value of $\\dfrac{dN}{dt}$ is a maximum value or a minimum value. Explain your answer. (4 marks)</p>\n<p>(d) Estimate the total number of bugs found, in terms of $A$, after a very long time. (2 marks)</p>",
    "file": "M1_2022_P1_EN.md"
   },
   {
@@ -32462,8 +32695,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "7. Let $g(x)$ be a function such that $g'(x) = x^{\\beta}3^{\\sqrt{x}}$ for all $x > 0$, where $\\beta$ is a constant. It is given that $g'(9) = 2g'(4)$. (a) Prove that $\\beta = -\\dfrac{1}{2}$. (b) If $g(4) = 0$, find the exact value of $g(9)$.",
-   "html": "<p>7. Let $g(x)$ be a function such that $g'(x) = x^{\\beta}3^{\\sqrt{x}}$ for all $x > 0$, where $\\beta$ is a constant. It is given that $g'(9) = 2g'(4)$.</p>\n<p>(a) Prove that $\\beta = -\\dfrac{1}{2}$.</p>\n<p>(b) If $g(4) = 0$, find the exact value of $g(9)$.</p>",
+   "text": "7. Let $g(x)$ be a function such that $g'(x) = x^{\\beta}3^{\\sqrt{x}}$ for all $x > 0$, where $\\beta$ is a constant. It is given that $g'(9) = 2g'(4)$. (a) Prove that $\\beta = -\\dfrac{1}{2}$. (b) If $g(4) = 0$, find the exact value of $g(9)$. (6 marks)",
+   "html": "<p>7. Let $g(x)$ be a function such that $g'(x) = x^{\\beta}3^{\\sqrt{x}}$ for all $x > 0$, where $\\beta$ is a constant. It is given that $g'(9) = 2g'(4)$.</p>\n<p>(a) Prove that $\\beta = -\\dfrac{1}{2}$.</p>\n<p>(b) If $g(4) = 0$, find the exact value of $g(9)$. (6 marks)</p>",
    "file": "M1_2022_P1_EN.md"
   },
   {
@@ -34623,8 +34856,8 @@ window.QB = {
    "tags": [
     "概率分佈"
    ],
-   "text": "1. The table below shows the probability distribution of a discrete random variable $X$, where $k$ is a constant and $n$ is an integer. | $x$ | $-1$ | $n$ | 3 | 6 | |---|---|---|---|---| | $\\mathrm{P}(X=x)$ | 0.1 | 0.3 | $k$ | 0.2 | (a) Find $k$. Hence express $\\operatorname{Var}(X)$ in terms of $n$. (b) It is given that $\\operatorname{Var}(X)=3.69$. Find $\\operatorname{Var}(10X^2-9)$.",
-   "html": "<p>1. The table below shows the probability distribution of a discrete random variable $X$, where $k$ is a constant and $n$ is an integer.</p>\n<table class=\"m1-table\"><thead><tr><th>$x$</th><th>$-1$</th><th>$n$</th><th>3</th><th>6</th></tr></thead><tbody><tr><td>$\\mathrm{P}(X=x)$</td><td>0.1</td><td>0.3</td><td>$k$</td><td>0.2</td></tr></tbody></table>\n<p>(a) Find $k$. Hence express $\\operatorname{Var}(X)$ in terms of $n$.</p>\n<p>(b) It is given that $\\operatorname{Var}(X)=3.69$. Find $\\operatorname{Var}(10X^2-9)$.</p>",
+   "text": "1. The table below shows the probability distribution of a discrete random variable $X$, where $k$ is a constant and $n$ is an integer. | $x$ | $-1$ | $n$ | 3 | 6 | |---|---|---|---|---| | $\\mathrm{P}(X=x)$ | 0.1 | 0.3 | $k$ | 0.2 | (a) Find $k$. Hence express $\\operatorname{Var}(X)$ in terms of $n$. (b) It is given that $\\operatorname{Var}(X)=3.69$. Find $\\operatorname{Var}(10X^2-9)$. (6 marks)",
+   "html": "<p>1. The table below shows the probability distribution of a discrete random variable $X$, where $k$ is a constant and $n$ is an integer.</p>\n<table class=\"m1-table\"><thead><tr><th>$x$</th><th>$-1$</th><th>$n$</th><th>3</th><th>6</th></tr></thead><tbody><tr><td>$\\mathrm{P}(X=x)$</td><td>0.1</td><td>0.3</td><td>$k$</td><td>0.2</td></tr></tbody></table>\n<p>(a) Find $k$. Hence express $\\operatorname{Var}(X)$ in terms of $n$.</p>\n<p>(b) It is given that $\\operatorname{Var}(X)=3.69$. Find $\\operatorname{Var}(10X^2-9)$. (6 marks)</p>",
    "file": "M1_2023_P1_EN.md"
   },
   {
@@ -34671,8 +34904,8 @@ window.QB = {
     "積分法",
     "微分方程"
    ],
-   "text": "12. (a) Let $u = \\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}$. Find a polynomial $p(t)$ such that $\\dfrac{du}{dt} = \\dfrac{p(t)}{(t^2+\\sqrt{2}t+1)^2}$. (b) Using integration by substitution and the identity $t^4+1 = (t^2+\\sqrt{2}t+1)(t^2-\\sqrt{2}t+1)$, find $\\displaystyle\\int \\frac{t^2-1}{t^4+1}\\,dt$. (c) A researcher studies the weight of a substance in an experiment. Let $W(t)$ (in g) be the weight of the substance at time $t$, where $t \\ge 0$ is the number of hours elapsed since the study begins. The researcher models the rate of change of the weight of the substance by $$W'(t) = \\frac{t^2-1}{t^4+1} + \\left(\\frac{1}{3}\\right)^t$$ (i) Find the change in the weight of the substance from $t = 0$ to $t = 2$. (ii) It is given that $W(0) = 5$. Estimate the weight of the substance after a very long time.",
-   "html": "<p>12. (a) Let $u = \\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}$. Find a polynomial $p(t)$ such that $\\dfrac{du}{dt} = \\dfrac{p(t)}{(t^2+\\sqrt{2}t+1)^2}$.</p>\n<p>(b) Using integration by substitution and the identity $t^4+1 = (t^2+\\sqrt{2}t+1)(t^2-\\sqrt{2}t+1)$, find $\\displaystyle\\int \\frac{t^2-1}{t^4+1}\\,dt$.</p>\n<p>(c) A researcher studies the weight of a substance in an experiment. Let $W(t)$ (in g) be the weight of the substance at time $t$, where $t \\ge 0$ is the number of hours elapsed since the study begins. The researcher models the rate of change of the weight of the substance by</p>\n<p>$$W'(t) = \\frac{t^2-1}{t^4+1} + \\left(\\frac{1}{3}\\right)^t$$</p>\n<p>(i) Find the change in the weight of the substance from $t = 0$ to $t = 2$.</p>\n<p>(ii) It is given that $W(0) = 5$. Estimate the weight of the substance after a very long time.</p>",
+   "text": "12. (a) Let $u = \\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}$. Find a polynomial $p(t)$ such that $\\dfrac{du}{dt} = \\dfrac{p(t)}{(t^2+\\sqrt{2}t+1)^2}$. (2 marks) (b) Using integration by substitution and the identity $t^4+1 = (t^2+\\sqrt{2}t+1)(t^2-\\sqrt{2}t+1)$, find $\\displaystyle\\int \\frac{t^2-1}{t^4+1}\\,dt$. (4 marks) (c) A researcher studies the weight of a substance in an experiment. Let $W(t)$ (in g) be the weight of the substance at time $t$, where $t \\ge 0$ is the number of hours elapsed since the study begins. The researcher models the rate of change of the weight of the substance by $$W'(t) = \\frac{t^2-1}{t^4+1} + \\left(\\frac{1}{3}\\right)^t$$ (i) Find the change in the weight of the substance from $t = 0$ to $t = 2$. (ii) It is given that $W(0) = 5$. Estimate the weight of the substance after a very long time. (7 marks)",
+   "html": "<p>12. (a) Let $u = \\dfrac{t^2-\\sqrt{2}t+1}{t^2+\\sqrt{2}t+1}$. Find a polynomial $p(t)$ such that $\\dfrac{du}{dt} = \\dfrac{p(t)}{(t^2+\\sqrt{2}t+1)^2}$. (2 marks)</p>\n<p>(b) Using integration by substitution and the identity $t^4+1 = (t^2+\\sqrt{2}t+1)(t^2-\\sqrt{2}t+1)$, find $\\displaystyle\\int \\frac{t^2-1}{t^4+1}\\,dt$. (4 marks)</p>\n<p>(c) A researcher studies the weight of a substance in an experiment. Let $W(t)$ (in g) be the weight of the substance at time $t$, where $t \\ge 0$ is the number of hours elapsed since the study begins. The researcher models the rate of change of the weight of the substance by</p>\n<p>$$W'(t) = \\frac{t^2-1}{t^4+1} + \\left(\\frac{1}{3}\\right)^t$$</p>\n<p>(i) Find the change in the weight of the substance from $t = 0$ to $t = 2$.</p>\n<p>(ii) It is given that $W(0) = 5$. Estimate the weight of the substance after a very long time. (7 marks)</p>",
    "file": "M1_2023_P1_EN.md"
   },
   {
@@ -37839,8 +38072,8 @@ window.QB = {
     "泊松分佈",
     "條件概率"
    ],
-   "text": "10. A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as smooth if there are fewer than 3 delays on that day. (a) Find the probability that a certain day is smooth. (b) Find the probability that all the 7 days in a certain week are smooth. (c) Given that all the 7 days in a certain week are smooth, find the probability that there are exactly 10 delays in that week. (d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are smooth.",
-   "html": "<p>10. A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as smooth if there are fewer than 3 delays on that day.</p>\n<p>(a) Find the probability that a certain day is smooth.</p>\n<p>(b) Find the probability that all the 7 days in a certain week are smooth.</p>\n<p>(c) Given that all the 7 days in a certain week are smooth, find the probability that there are exactly 10 delays in that week.</p>\n<p>(d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are smooth.</p>",
+   "text": "10. A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as smooth if there are fewer than 3 delays on that day. (a) Find the probability that a certain day is smooth. (2 marks) (b) Find the probability that all the 7 days in a certain week are smooth. (2 marks) (c) Given that all the 7 days in a certain week are smooth, find the probability that there are exactly 10 delays in that week. (4 marks) (d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are smooth. (4 marks)",
+   "html": "<p>10. A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as smooth if there are fewer than 3 delays on that day.</p>\n<p>(a) Find the probability that a certain day is smooth. (2 marks)</p>\n<p>(b) Find the probability that all the 7 days in a certain week are smooth. (2 marks)</p>\n<p>(c) Given that all the 7 days in a certain week are smooth, find the probability that there are exactly 10 delays in that week. (4 marks)</p>\n<p>(d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are smooth. (4 marks)</p>",
    "file": "M1_2024_P1_EN.md"
   },
   {
@@ -37887,8 +38120,8 @@ window.QB = {
     "概率",
     "條件概率"
    ],
-   "text": "2. In an orchestra, $\\dfrac{3}{5}$ of the members wear glasses. Among the male members, $\\dfrac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\dfrac{3}{20}$. (a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female. (b) Find the probability that a randomly selected member is a female wearing glasses.",
-   "html": "<p>2. In an orchestra, $\\dfrac{3}{5}$ of the members wear glasses. Among the male members, $\\dfrac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\dfrac{3}{20}$.</p>\n<p>(a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female.</p>\n<p>(b) Find the probability that a randomly selected member is a female wearing glasses.</p>",
+   "text": "2. In an orchestra, $\\dfrac{3}{5}$ of the members wear glasses. Among the male members, $\\dfrac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\dfrac{3}{20}$. (a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female. (b) Find the probability that a randomly selected member is a female wearing glasses. (6 marks)",
+   "html": "<p>2. In an orchestra, $\\dfrac{3}{5}$ of the members wear glasses. Among the male members, $\\dfrac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\dfrac{3}{20}$.</p>\n<p>(a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female.</p>\n<p>(b) Find the probability that a randomly selected member is a female wearing glasses. (6 marks)</p>",
    "file": "M1_2024_P1_EN.md"
   },
   {
@@ -37918,8 +38151,8 @@ window.QB = {
     "置信區間",
     "標準差"
    ],
-   "text": "4. The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively. (a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$. (b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample. [Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$.]",
-   "html": "<p>4. The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively.</p>\n<p>(a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$.</p>\n<p>(b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample.</p>\n<p>[Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$.]</p>",
+   "text": "4. The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively. (a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$. (b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample. [Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$.] (6 marks)",
+   "html": "<p>4. The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively.</p>\n<p>(a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$.</p>\n<p>(b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample.</p>\n<p>[Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$.] (6 marks)</p>",
    "file": "M1_2024_P1_EN.md"
   },
   {
@@ -40805,8 +41038,8 @@ window.QB = {
    "tags": [
     "二項分佈"
    ],
-   "text": "2. Let $Y$ be a discrete random variable with its probability function $\\mathrm{P}(Y=y)$, where $y = 0, 1, 2, 3$. It is given that $Y$ follows a binomial distribution with a probability of success $p$ in each trial and $\\mathrm{P}(Y=0) = 0.027$. (a) Find $p$. (b) Find $\\operatorname{Var}(3Y-1)$.",
-   "html": "<p>2. Let $Y$ be a discrete random variable with its probability function $\\mathrm{P}(Y=y)$, where $y = 0, 1, 2, 3$. It is given that $Y$ follows a binomial distribution with a probability of success $p$ in each trial and $\\mathrm{P}(Y=0) = 0.027$.</p>\n<p>(a) Find $p$.</p>\n<p>(b) Find $\\operatorname{Var}(3Y-1)$.</p>",
+   "text": "2. Let $Y$ be a discrete random variable with its probability function $\\mathrm{P}(Y=y)$, where $y = 0, 1, 2, 3$. It is given that $Y$ follows a binomial distribution with a probability of success $p$ in each trial and $\\mathrm{P}(Y=0) = 0.027$. (a) Find $p$. (b) Find $\\operatorname{Var}(3Y-1)$. (5 marks)",
+   "html": "<p>2. Let $Y$ be a discrete random variable with its probability function $\\mathrm{P}(Y=y)$, where $y = 0, 1, 2, 3$. It is given that $Y$ follows a binomial distribution with a probability of success $p$ in each trial and $\\mathrm{P}(Y=0) = 0.027$.</p>\n<p>(a) Find $p$.</p>\n<p>(b) Find $\\operatorname{Var}(3Y-1)$. (5 marks)</p>",
    "file": "M1_2025_P1_EN.md"
   },
   {
@@ -64549,6 +64782,931 @@ window.QB = {
    "html": "<p>設  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。將  $2 \\times 2$  單位矩陣記為  $I$  。</p>\n<p>(a) 利用數學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$  。(4分)</p>\n<p>(b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。</p>\n<p>(i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。</p>\n<p>(ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$</p>\n<p>(iii)是否存在正整數  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。</p>\n<p>(8分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "((a)) 甚佳。大部分考生能利用數學歸納法來完成證明，但少數考生誤將A*+1寫為A*+A而非A*A。\n良好。很少考生能計算P-1BP。\n平平。只有部分考生能利用(b)(i)的結果求數學歸納法來完成證明。很多考生嘗試利用數學歸納法證明時，未能明確地寫出(2-4)-2=0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\n甚麼。大部分考生未能求得|A&quot;-&quot;B&quot;|的正確數式，因此他們未能完成論證。"
+  },
+  {
+   "subject": "數學",
+   "year": "2023",
+   "paper": "Paper 1",
+   "type": "解答",
+   "qno": "6",
+   "title": "2023 卷一 第 6 題 評卷參考",
+   "section": "",
+   "tags": [],
+   "text": "(a) a : b = 6 : 7. From (4a - 3c)/(2b - c) = 9, we get (24/7)b - 3c = 18b - 9c, c = (17/7)b, b : c = 7 : 17. Hence a : b : c = 6 : 7 : 17. (b) (5a + 8b)/(7b + 3c) = (5(6k) + 8(7k))/(7(7k) + 3(17k)) = 86/100 = 43/50.",
+   "html": "<table class=\"ms-table\"><tr><th>Solution</th><th>Marks</th><th>Remarks</th></tr><tr><td>(a) Since $7a = 6b$, we have $a : b = 6 : 7$.<br>$\\dfrac{4a - 3c}{2b - c} = 9 \\Rightarrow \\dfrac{24}{7}b - 3c = 18b - 9c \\Rightarrow c = \\dfrac{17}{7}b$, so $b : c = 7 : 17$.<br>Hence $a : b : c = 6 : 7 : 17$.</td><td>1M+1A</td><td>from 2023_MS.md p.4 (OCR mark cells absent)</td></tr><tr><td>(b) Let $a = 6k$, $b = 7k$, $c = 17k$ ($k \\neq 0$).<br>$\\dfrac{5a + 8b}{7b + 3c} = \\dfrac{5(6k) + 8(7k)}{7(7k) + 3(17k)} = \\dfrac{86}{100} = \\dfrac{43}{50}$.</td><td></td><td></td></tr></table>",
+   "file": "2023_MS.md"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 1,
+   "title": "第 1 題詳解　指數定律",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "指數定律"
+   ],
+   "lang": "中文",
+   "text": "化簡 $(27\\cdot 9^{\\,n+1})^3$。\n\n$$27\\cdot 9^{\\,n+1} = 3^3\\cdot 3^{2(n+1)} = 3^{2n+5}$$\n\n$$(3^{2n+5})^3 = 3^{6n+15}$$\n\n答案：B　$3^{6n+15}$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<p>化簡 $(27\\cdot 9^{\\,n+1})^3$。</p>\n<p>$$27\\cdot 9^{\\,n+1} = 3^3\\cdot 3^{2(n+1)} = 3^{2n+5}$$</p>\n<p>$$(3^{2n+5})^3 = 3^{6n+15}$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 2,
+   "title": "第 2 題詳解　分式方程",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "主項變換"
+   ],
+   "lang": "中文",
+   "text": "若 $\\dfrac{y-1}{c}=\\dfrac{y+1}{d}$，求 $y$。\n\n$$d(y-1)=c(y+1) \\;\\Rightarrow\\; dy-d=cy+c \\;\\Rightarrow\\; y(d-c)=c+d$$\n\n$$y=\\frac{c+d}{d-c}$$\n\n答案：D　$\\dfrac{c+d}{d-c}$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<p>若 $\\dfrac{y-1}{c}=\\dfrac{y+1}{d}$，求 $y$。</p>\n<p>$$d(y-1)=c(y+1) \\;\\Rightarrow\\; dy-d=cy+c \\;\\Rightarrow\\; y(d-c)=c+d$$</p>\n<p>$$y=\\frac{c+d}{d-c}$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 3,
+   "title": "第 3 題詳解　因式分解",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "因式分解"
+   ],
+   "lang": "中文",
+   "text": "化簡 $h\\ell-k\\ell+hm-km-hn+kn$。\n\n$$=(h-k)\\ell+(h-k)m-(h-k)n=(h-k)(\\ell+m-n)$$\n\n答案：D　$(h-k)(\\ell+m-n)$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<p>化簡 $h\\ell-k\\ell+hm-km-hn+kn$。</p>\n<p>$$=(h-k)\\ell+(h-k)m-(h-k)n=(h-k)(\\ell+m-n)$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 4,
+   "title": "第 4 題詳解　近似值",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "近似與誤差"
+   ],
+   "lang": "中文",
+   "text": "下列哪一項正確表示 $0.0504545$？\n\n- A：準確至二位有效數字為 $0.050$（非 $0.051$）✗\n- B：準確至三位小數為 $0.050$（非 $0.0505$）✗\n- C：準確至四位有效數字 → 第五位有效數字為 $4$（<5），得 $0.05045$ ✓\n- D：準確至五位小數 → 第六位小數為 $4$（<5），得 $0.05045$（非 $0.05046$）✗\n\n答案：C　$0.05045$（準確至四位有效數字）",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>下列哪一項正確表示 $0.0504545$？</p>\n<ul><li>A：準確至二位有效數字為 $0.050$（非 $0.051$）✗</li>\n<li>B：準確至三位小數為 $0.050$（非 $0.0505$）✗</li>\n<li>C：準確至四位有效數字 → 第五位有效數字為 $4$（<5），得 $0.05045$ ✓</li>\n<li>D：準確至五位小數 → 第六位小數為 $4$（<5），得 $0.05045$（非 $0.05046$）✗</li></ul>\n</div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 5,
+   "title": "第 5 題詳解　不等式",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "一元一次不等式"
+   ],
+   "lang": "中文",
+   "text": "解 $x-\\dfrac{x-1}{2}>5$ 或 $1<x-11$。\n\n第一式：$2x-(x-1)>10 \\Rightarrow x+1>10 \\Rightarrow x>9$\n\n第二式：$x>12$\n\n取聯集（「或」）：$x>9\\;\\cup\\;x>12 = x>9$\n\n答案：A　$x>9$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>解 $x-\\dfrac{x-1}{2}>5$ 或 $1<x-11$。</p>\n<p>第一式：$2x-(x-1)>10 \\Rightarrow x+1>10 \\Rightarrow x>9$</p>\n<p>第二式：$x>12$</p>\n<p>取聯集（「或」）：$x>9\\;\\cup\\;x>12 = x>9$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 6,
+   "title": "第 6 題詳解　解方程",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "一元二次方程"
+   ],
+   "lang": "中文",
+   "text": "設 $k$ 為常數，解 $(x-k)^2=4k^2$。\n\n$$x-k=\\pm 2k \\;\\Rightarrow\\; x=3k \\text{ 或 } x=-k$$\n\n答案：C　$x=-k$ 或 $x=3k$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>設 $k$ 為常數，解 $(x-k)^2=4k^2$。</p>\n<p>$$x-k=\\pm 2k \\;\\Rightarrow\\; x=3k \\text{ 或 } x=-k$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 7,
+   "title": "第 7 題詳解　二次函數圖像",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "二次函數",
+    "對稱軸"
+   ],
+   "lang": "中文",
+   "text": "圖中為 $y=-2x^2+ax+b$ 的拋物線（向下開口），與 $x$ 軸交於 $(1,0)$，與 $y$ 軸交於 $(0,-10)$。\n\n由 $y$ 截距：$b=-10$。代入 $(1,0)$：\n\n$$-2+a-10=0 \\;\\Rightarrow\\; a=12$$\n\n對稱軸：$x=-\\dfrac{a}{2(-2)}=\\dfrac{a}{4}=\\dfrac{12}{4}=3$\n\n答案：B　$x=3$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<blockquote>圖中為 $y=-2x^2+ax+b$ 的拋物線（向下開口），與 $x$ 軸交於 $(1,0)$，與 $y$ 軸交於 $(0,-10)$。</blockquote>\n<p>由 $y$ 截距：$b=-10$。代入 $(1,0)$：</p>\n<p>$$-2+a-10=0 \\;\\Rightarrow\\; a=12$$</p>\n<p>對稱軸：$x=-\\dfrac{a}{2(-2)}=\\dfrac{a}{4}=\\dfrac{12}{4}=3$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 8,
+   "title": "第 8 題詳解　恆等式與比例",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "恆等式",
+    "比較係數"
+   ],
+   "lang": "中文",
+   "text": "若 $x(x+3a)+a \\equiv x^2+2(bx+c)$，求 $a:b:c$。\n\n$$x^2+3ax+a \\equiv x^2+2bx+2c$$\n\n比較係數：$3a=2b$，$a=2c$。\n\n取 $c=1$ → $a=2$，$b=3$。\n\n答案：A　$2:3:1$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>若 $x(x+3a)+a \\equiv x^2+2(bx+c)$，求 $a:b:c$。</p>\n<p>$$x^2+3ax+a \\equiv x^2+2bx+2c$$</p>\n<p>比較係數：$3a=2b$，$a=2c$。</p>\n<p>取 $c=1$ → $a=2$，$b=3$。</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 9,
+   "title": "第 9 題詳解　多項式因式",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "餘式定理"
+   ],
+   "lang": "中文",
+   "text": "設 $f(x)=x^{13}-2x+k$。若 $f(x)$ 可被 $x+1$ 整除，求 $f(x)$ 除以 $x-1$ 的餘數。\n\n$$f(-1)=(-1)^{13}-2(-1)+k=-1+2+k=0 \\;\\Rightarrow\\; k=-1$$\n\n餘數 $=f(1)=1-2-1=-2$\n\n答案：D　$-2$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<p>設 $f(x)=x^{13}-2x+k$。若 $f(x)$ 可被 $x+1$ 整除，求 $f(x)$ 除以 $x-1$ 的餘數。</p>\n<p>$$f(-1)=(-1)^{13}-2(-1)+k=-1+2+k=0 \\;\\Rightarrow\\; k=-1$$</p>\n<p>餘數 $=f(1)=1-2-1=-2$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 10,
+   "title": "第 10 題詳解　百分虧損",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "百分數"
+   ],
+   "lang": "中文",
+   "text": "素珊以每輛 $\\$80\\,080$ 售出兩輛汽車，一輛獲利 $30\\%$，另一輛虧蝕 $30\\%$。\n\n$$\\text{成本}_1=\\frac{80080}{1.3}=61600,\\qquad \\text{成本}_2=\\frac{80080}{0.7}=114400$$\n\n$$\\text{總成本}=176000,\\qquad \\text{總收入}=160160 \\;\\Rightarrow\\; \\text{虧蝕}=15840$$\n\n答案：A　虧蝕 $\\$15\\,840$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>素珊以每輛 $\\$80\\,080$ 售出兩輛汽車，一輛獲利 $30\\%$，另一輛虧蝕 $30\\%$。</p>\n<p>$$\\text{成本}_1=\\frac{80080}{1.3}=61600,\\qquad \\text{成本}_2=\\frac{80080}{0.7}=114400$$</p>\n<p>$$\\text{總成本}=176000,\\qquad \\text{總收入}=160160 \\;\\Rightarrow\\; \\text{虧蝕}=15840$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 11,
+   "title": "第 11 題詳解　複利",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "複利息"
+   ],
+   "lang": "中文",
+   "text": "存款 $\\$50\\,000$，年利率 $8\\%$，年期 $1$ 年，每月複利結算。求利息（準確至最接近的元）。\n\n$$A=50000\\left(1+\\frac{0.08}{12}\\right)^{12}=50000(1.0066667)^{12}\\approx 54149.98$$\n\n$$\\text{利息}\\approx 4149.98 \\approx \\$4150$$\n\n答案：D　$\\$4150$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<p>存款 $\\$50\\,000$，年利率 $8\\%$，年期 $1$ 年，每月複利結算。求利息（準確至最接近的元）。</p>\n<p>$$A=50000\\left(1+\\frac{0.08}{12}\\right)^{12}=50000(1.0066667)^{12}\\approx 54149.98$$</p>\n<p>$$\\text{利息}\\approx 4149.98 \\approx \\$4150$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 12,
+   "title": "第 12 題詳解　比例尺",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "比例與相似"
+   ],
+   "lang": "中文",
+   "text": "某遊樂場實際面積 $900\\ \\mathrm{m}^2$，地圖上面積 $36\\ \\mathrm{cm}^2$。\n\n$$900\\ \\mathrm{m}^2 = 9\\times10^{6}\\ \\mathrm{cm}^2,\\qquad \\text{面積比}=\\frac{36}{9\\times10^{6}}=4\\times10^{-6}$$\n\n$$\\text{長度比}=\\sqrt{4\\times10^{-6}}=2\\times10^{-3}=\\frac{1}{500}$$\n\n答案：C　$1:500$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>某遊樂場實際面積 $900\\ \\mathrm{m}^2$，地圖上面積 $36\\ \\mathrm{cm}^2$。</p>\n<p>$$900\\ \\mathrm{m}^2 = 9\\times10^{6}\\ \\mathrm{cm}^2,\\qquad \\text{面積比}=\\frac{36}{9\\times10^{6}}=4\\times10^{-6}$$</p>\n<p>$$\\text{長度比}=\\sqrt{4\\times10^{-6}}=2\\times10^{-3}=\\frac{1}{500}$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 13,
+   "title": "第 13 題詳解　正變反變",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "變分"
+   ],
+   "lang": "中文",
+   "text": "$z$ 隨 $x$ 正變且隨 $\\sqrt{y}$ 反變，即 $z=\\dfrac{kx}{\\sqrt{y}}$。若 $y$ 減少 $64\\%$、$z$ 增加 $25\\%$，求 $x$ 的變化。\n\n$$y \\to 0.36y \\;\\Rightarrow\\; \\sqrt{y}\\to 0.6\\sqrt{y};\\qquad z\\to 1.25z$$\n\n$$1.25z=\\frac{k\\,x_{\\text{new}}}{0.6\\sqrt{y}}=\\frac{x_{\\text{new}}}{x}\\cdot\\frac{1}{0.6}\\,z \\;\\Rightarrow\\; \\frac{x_{\\text{new}}}{x}=1.25\\times0.6=0.75$$\n\n答案：C　減少 $25\\%$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>$z$ 隨 $x$ 正變且隨 $\\sqrt{y}$ 反變，即 $z=\\dfrac{kx}{\\sqrt{y}}$。若 $y$ 減少 $64\\%$、$z$ 增加 $25\\%$，求 $x$ 的變化。</p>\n<p>$$y \\to 0.36y \\;\\Rightarrow\\; \\sqrt{y}\\to 0.6\\sqrt{y};\\qquad z\\to 1.25z$$</p>\n<p>$$1.25z=\\frac{k\\,x_{\\text{new}}}{0.6\\sqrt{y}}=\\frac{x_{\\text{new}}}{x}\\cdot\\frac{1}{0.6}\\,z \\;\\Rightarrow\\; \\frac{x_{\\text{new}}}{x}=1.25\\times0.6=0.75$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 14,
+   "title": "第 14 題詳解　直線圖像",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "直線方程"
+   ],
+   "lang": "中文",
+   "text": "圖中直線 $x+ay+b=0$ 斜率為正，與 $x$ 軸交於正方向，與 $y$ 軸交於 $-1$ 與原點之間（即 $-1 < y\\text{-截距} < 0$）。\n\n- 斜率 $=-\\dfrac{1}{a}>0 \\Rightarrow a<0$ ✅ I 正確\n- $y$ 截距 $=-\\dfrac{b}{a}<0$；因 $a<0$，故 $b<0$ ✅ II 正確\n- 由圖知 $-\\dfrac{b}{a}>-1$，兩邊乘負數 $a$ 得 $-b<-a \\Rightarrow a<b$ ✅ III 正確\n\n答案：D　I、II 及 III",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<blockquote>圖中直線 $x+ay+b=0$ 斜率為正，與 $x$ 軸交於正方向，與 $y$ 軸交於 $-1$ 與原點之間（即 $-1 < y\\text{-截距} < 0$）。</blockquote>\n<ul><li>斜率 $=-\\dfrac{1}{a}>0 \\Rightarrow a<0$ ✅ <b>I 正確</b></li>\n<li>$y$ 截距 $=-\\dfrac{b}{a}<0$；因 $a<0$，故 $b<0$ ✅ <b>II 正確</b></li>\n<li>由圖知 $-\\dfrac{b}{a}>-1$，兩邊乘負數 $a$ 得 $-b<-a \\Rightarrow a<b$ ✅ <b>III 正確</b></li></ul>\n</div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 15,
+   "title": "第 15 題詳解　反射對稱",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "多邊形",
+    "對稱"
+   ],
+   "lang": "中文",
+   "text": "圖中正八邊形由中心連向各頂點分成八個全等等腰三角形，其中四個相間塗上陰影（上下左右四個為陰影，四個對角位為白色）。\n\n- 經「對邊中點」的 4 條軸：映射把第 $i$ 個三角形送到第 $(2k-i)$ 個，奇偶性不變，陰影仍對應陰影 → 是對稱軸\n- 經「相對頂點」的 4 條軸：映射把第 $i$ 個送到第 $(2k+1-i)$ 個，奇偶性互換，陰影變白色 → 不是對稱軸\n\n共 $4$ 條反射對稱軸。\n\n答案：B　$4$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<blockquote>圖中正八邊形由中心連向各頂點分成八個全等等腰三角形，其中四個相間塗上陰影（上下左右四個為陰影，四個對角位為白色）。</blockquote>\n<ul><li>經「對邊中點」的 4 條軸：映射把第 $i$ 個三角形送到第 $(2k-i)$ 個，奇偶性不變，陰影仍對應陰影 → <b>是</b>對稱軸</li>\n<li>經「相對頂點」的 4 條軸：映射把第 $i$ 個送到第 $(2k+1-i)$ 個，奇偶性互換，陰影變白色 → <b>不是</b>對稱軸</li>\n</ul>\n<p>共 $4$ 條反射對稱軸。</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 16,
+   "title": "第 16 題詳解　圓弓形面積",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "圓形",
+    "扇形面積"
+   ],
+   "lang": "中文",
+   "text": "圖中半圓 $ABC$ 直徑 $AB=3\\ \\mathrm{cm}$，$C$ 在圓弧上，$AC=2\\ \\mathrm{cm}$；陰影為弦 $AC$ 與其所對圓弧之間的弓形。\n\n半徑 $r=1.5$。設圓心為 $O$，圓心角 $\\theta$：\n\n$$2=2r\\sin\\frac{\\theta}{2}=3\\sin\\frac{\\theta}{2}\\;\\Rightarrow\\;\\sin\\frac{\\theta}{2}=\\frac{2}{3}\\;\\Rightarrow\\;\\theta=83.62^\\circ=1.4595\\ \\mathrm{rad}$$\n\n$$\\text{扇形}=\\tfrac12 r^2\\theta=1.6419,\\qquad \\triangle OAC=\\tfrac12 r^2\\sin\\theta=1.1183$$\n\n$$\\text{弓形}=1.6419-1.1183=0.5236\\approx0.52\\ \\mathrm{cm}^2$$\n\n答案：B　$0.52\\ \\mathrm{cm}^2$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<blockquote>圖中半圓 $ABC$ 直徑 $AB=3\\ \\mathrm{cm}$，$C$ 在圓弧上，$AC=2\\ \\mathrm{cm}$；陰影為弦 $AC$ 與其所對圓弧之間的弓形。</blockquote>\n<p>半徑 $r=1.5$。設圓心為 $O$，圓心角 $\\theta$：</p>\n<p>$$2=2r\\sin\\frac{\\theta}{2}=3\\sin\\frac{\\theta}{2}\\;\\Rightarrow\\;\\sin\\frac{\\theta}{2}=\\frac{2}{3}\\;\\Rightarrow\\;\\theta=83.62^\\circ=1.4595\\ \\mathrm{rad}$$</p>\n<p>$$\\text{扇形}=\\tfrac12 r^2\\theta=1.6419,\\qquad \\triangle OAC=\\tfrac12 r^2\\sin\\theta=1.1183$$</p>\n<p>$$\\text{弓形}=1.6419-1.1183=0.5236\\approx0.52\\ \\mathrm{cm}^2$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 17,
+   "title": "第 17 題詳解　錐體與半球",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "立體圖形",
+    "圓錐",
+    "半球"
+   ],
+   "lang": "中文",
+   "text": "圖中固體由直立圓錐與半球組成，兩者底相同；圓錐底半徑 $3\\ \\mathrm{cm}$、高 $4\\ \\mathrm{cm}$（連接底心與錐頂）。\n\n斜高 $l=\\sqrt{3^2+4^2}=5\\ \\mathrm{cm}$。\n\n$$\\text{錐側面}=\\pi r l=15\\pi,\\qquad \\text{半球曲面}=2\\pi r^2=18\\pi$$\n\n（底圓為內部接合面，不計入表面面積）\n\n$$\\text{總表面面積}=15\\pi+18\\pi=33\\pi\\ \\mathrm{cm}^2$$\n\n答案：B　$33\\pi\\ \\mathrm{cm}^2$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<blockquote>圖中固體由直立圓錐與半球組成，兩者底相同；圓錐底半徑 $3\\ \\mathrm{cm}$、高 $4\\ \\mathrm{cm}$（連接底心與錐頂）。</blockquote>\n<p>斜高 $l=\\sqrt{3^2+4^2}=5\\ \\mathrm{cm}$。</p>\n<p>$$\\text{錐側面}=\\pi r l=15\\pi,\\qquad \\text{半球曲面}=2\\pi r^2=18\\pi$$</p>\n<p>（底圓為內部接合面，不計入表面面積）</p>\n<p>$$\\text{總表面面積}=15\\pi+18\\pi=33\\pi\\ \\mathrm{cm}^2$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 18,
+   "title": "第 18 題詳解　梯形面積",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "相似三角形",
+    "梯形面積"
+   ],
+   "lang": "中文",
+   "text": "圖中 $ABCD$ 為梯形，$AD\\parallel BC$，$AD:BC=2:3$，$E$ 為 $BC$ 中點，$AC$ 與 $DE$ 相交於 $F$。已知 $\\triangle CEF$ 面積 $=36\\ \\mathrm{cm}^2$。\n\n設 $AD=2a$，則 $BC=3a$，$EC=\\dfrac{3a}{2}=1.5a$。\n\n由 $AD\\parallel EC$：$\\triangle ADF\\sim\\triangle CEF$，相似比 $=2a:1.5a=4:3$，故高 $h_1=\\dfrac43 h_2$。\n\n$$\\text{面積}_{CEF}=\\tfrac12(1.5a)h_2=36 \\;\\Rightarrow\\; ah_2=48$$\n\n$$\\text{面積}_{ADF}=\\tfrac12(2a)\\left(\\tfrac43 h_2\\right)=\\tfrac43(48)=64$$\n\n全高 $h=h_1+h_2=\\dfrac73 h_2$：\n\n$$\\text{面積}_{ABCD}=\\tfrac12(2a+3a)\\cdot\\tfrac73 h_2=\\frac{35}{6}ah_2=\\frac{35}{6}\\times48=280$$\n\n答案：C　$280\\ \\mathrm{cm}^2$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<blockquote>圖中 $ABCD$ 為梯形，$AD\\parallel BC$，$AD:BC=2:3$，$E$ 為 $BC$ 中點，$AC$ 與 $DE$ 相交於 $F$。已知 $\\triangle CEF$ 面積 $=36\\ \\mathrm{cm}^2$。</blockquote>\n<p>設 $AD=2a$，則 $BC=3a$，$EC=\\dfrac{3a}{2}=1.5a$。</p>\n<p>由 $AD\\parallel EC$：$\\triangle ADF\\sim\\triangle CEF$，相似比 $=2a:1.5a=4:3$，故高 $h_1=\\dfrac43 h_2$。</p>\n<p>$$\\text{面積}_{CEF}=\\tfrac12(1.5a)h_2=36 \\;\\Rightarrow\\; ah_2=48$$</p>\n<p>$$\\text{面積}_{ADF}=\\tfrac12(2a)\\left(\\tfrac43 h_2\\right)=\\tfrac43(48)=64$$</p>\n<p>全高 $h=h_1+h_2=\\dfrac73 h_2$：</p>\n<p>$$\\text{面積}_{ABCD}=\\tfrac12(2a+3a)\\cdot\\tfrac73 h_2=\\frac{35}{6}ah_2=\\frac{35}{6}\\times48=280$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 19,
+   "title": "第 19 題詳解　圓內角",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "圓的性質",
+    "圓周角"
+   ],
+   "lang": "中文",
+   "text": "圖中 $ABCD$ 內接於圓，$AC$ 與 $BD$ 相交於 $E$，圖中 $E$ 右側（$\\angle DEC$ 位置）標示 $74^\\circ$。已知 $AB=AD$ 及 $AD\\parallel BC$。\n\n設弧 $AB=$ 弧 $AD=$ 弧 $DC=x$（$AB=AD$ 得弧相等；$AD\\parallel BC$ 得所夾弧 $AB=DC$），弧 $BC=y$，則 $3x+y=360^\\circ$。\n\n兩弦交角：$\\angle DEC=\\dfrac{\\text{弧 }DC+\\text{弧 }AB}{2}=\\dfrac{x+x}{2}=x=74^\\circ$\n\n$$y=360^\\circ-3(74^\\circ)=138^\\circ$$\n\n$$\\angle BAE=\\angle BAC=\\frac{1}{2}\\text{弧 }BC=\\frac{138^\\circ}{2}=69^\\circ$$\n\n答案：C　$69^\\circ$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<blockquote>圖中 $ABCD$ 內接於圓，$AC$ 與 $BD$ 相交於 $E$，圖中 $E$ 右側（$\\angle DEC$ 位置）標示 $74^\\circ$。已知 $AB=AD$ 及 $AD\\parallel BC$。</blockquote>\n<p>設弧 $AB=$ 弧 $AD=$ 弧 $DC=x$（$AB=AD$ 得弧相等；$AD\\parallel BC$ 得所夾弧 $AB=DC$），弧 $BC=y$，則 $3x+y=360^\\circ$。</p>\n<p>兩弦交角：$\\angle DEC=\\dfrac{\\text{弧 }DC+\\text{弧 }AB}{2}=\\dfrac{x+x}{2}=x=74^\\circ$</p>\n<p>$$y=360^\\circ-3(74^\\circ)=138^\\circ$$</p>\n<p>$$\\angle BAE=\\angle BAC=\\frac{1}{2}\\text{弧 }BC=\\frac{138^\\circ}{2}=69^\\circ$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 20,
+   "title": "第 20 題詳解　方位",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "方位角"
+   ],
+   "lang": "中文",
+   "text": "圖中由 $O$ 測 $P$ 為 $\\mathrm{S}86^\\circ\\mathrm{E}$，由 $O$ 測 $Q$ 為 $\\mathrm{N}32^\\circ\\mathrm{E}$，$OP=OQ$。\n\n以正北為 $90^\\circ$（數學角），取 $OP=OQ=1$：\n\n$$P=(\\sin 86^\\circ,\\,-\\cos 86^\\circ)=(0.9976,\\,-0.0698)$$\n$$Q=(\\sin 32^\\circ,\\,\\cos 32^\\circ)=(0.5299,\\,0.8480)$$\n\n$$\\overrightarrow{QP}=P-Q=(0.4677,\\,-0.9178)$$\n\n向南偏東角度 $=\\tan^{-1}\\dfrac{0.4677}{0.9178}=27.0^\\circ$\n\n答案：D　$\\mathrm{S}27^\\circ\\mathrm{E}$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<blockquote>圖中由 $O$ 測 $P$ 為 $\\mathrm{S}86^\\circ\\mathrm{E}$，由 $O$ 測 $Q$ 為 $\\mathrm{N}32^\\circ\\mathrm{E}$，$OP=OQ$。</blockquote>\n<p>以正北為 $90^\\circ$（數學角），取 $OP=OQ=1$：</p>\n<p>$$P=(\\sin 86^\\circ,\\,-\\cos 86^\\circ)=(0.9976,\\,-0.0698)$$</p>\n<p>$$Q=(\\sin 32^\\circ,\\,\\cos 32^\\circ)=(0.5299,\\,0.8480)$$</p>\n<p>$$\\overrightarrow{QP}=P-Q=(0.4677,\\,-0.9178)$$</p>\n<p>向南偏東角度 $=\\tan^{-1}\\dfrac{0.4677}{0.9178}=27.0^\\circ$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 21,
+   "title": "第 21 題詳解　正多邊形",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "多邊形"
+   ],
+   "lang": "中文",
+   "text": "正 $n$ 邊形一內角為一外角的 $4$ 倍：\n\n$$\\frac{(n-2)180}{n}=4\\times\\frac{360}{n}\\;\\Rightarrow\\;(n-2)180=1440\\;\\Rightarrow\\;n=10$$\n\n- I：$n=10$ ✅\n- II：對角線數 $=\\dfrac{n(n-3)}{2}=\\dfrac{10\\times7}{2}=35\\neq10$ ❌\n- III：旋轉對稱的階（折式數目）$=10$ ✅\n\n答案：C　只有 I 及 III",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>正 $n$ 邊形一內角為一外角的 $4$ 倍：</p>\n<p>$$\\frac{(n-2)180}{n}=4\\times\\frac{360}{n}\\;\\Rightarrow\\;(n-2)180=1440\\;\\Rightarrow\\;n=10$$</p>\n<ul><li>I：$n=10$ ✅</li>\n<li>II：對角線數 $=\\dfrac{n(n-3)}{2}=\\dfrac{10\\times7}{2}=35\\neq10$ ❌</li>\n<li>III：旋轉對稱的階（折式數目）$=10$ ✅</li></ul>\n</div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 22,
+   "title": "第 22 題詳解　餘弦比",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "餘弦定理",
+    "三角比"
+   ],
+   "lang": "中文",
+   "text": "$\\triangle ABC$ 中 $AB:BC:AC=8:15:17$。因 $8^2+15^2=64+225=289=17^2$，故 $\\angle B=90^\\circ$（直角三角形）。\n\n$$\\cos A=\\frac{AB}{AC}=\\frac{8}{17},\\qquad \\cos C=\\frac{BC}{AC}=\\frac{15}{17}$$\n\n$$\\cos A:\\cos C=8:15$$\n\n答案：A　$8:15$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>$\\triangle ABC$ 中 $AB:BC:AC=8:15:17$。因 $8^2+15^2=64+225=289=17^2$，故 $\\angle B=90^\\circ$（直角三角形）。</p>\n<p>$$\\cos A=\\frac{AB}{AC}=\\frac{8}{17},\\qquad \\cos C=\\frac{BC}{AC}=\\frac{15}{17}$$</p>\n<p>$$\\cos A:\\cos C=8:15$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 23,
+   "title": "第 23 題詳解　三角恆等式",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "三角恆等式"
+   ],
+   "lang": "中文",
+   "text": "設 $0^\\circ<x<90^\\circ$。\n\n- I：$\\tan x\\tan(90^\\circ-x)=\\tan x\\cot x=1$ ✅\n- II：$\\sin x-\\sin(90^\\circ-x)=\\sin x-\\cos x$；當 $x=60^\\circ$ 時 $=0.866-0.5>0$，不恒 $<0$ ❌\n- III：$\\cos x+\\cos(90^\\circ-x)=\\cos x+\\sin x>0$（兩者在第一象限皆正）✅\n\n答案：B　只有 I 及 III",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<p>設 $0^\\circ<x<90^\\circ$。</p>\n<ul><li>I：$\\tan x\\tan(90^\\circ-x)=\\tan x\\cot x=1$ ✅</li>\n<li>II：$\\sin x-\\sin(90^\\circ-x)=\\sin x-\\cos x$；當 $x=60^\\circ$ 時 $=0.866-0.5>0$，不恒 $<0$ ❌</li>\n<li>III：$\\cos x+\\cos(90^\\circ-x)=\\cos x+\\sin x>0$（兩者在第一象限皆正）✅</li></ul>\n</div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 24,
+   "title": "第 24 題詳解　垂直平分線",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "軌跡",
+    "直線方程"
+   ],
+   "lang": "中文",
+   "text": "$A(2,5)$，$B(4,-1)$，$P$ 滿足 $AP=BP$ → $P$ 的軌跡為 $AB$ 的垂直平分線。\n\n中點 $=\\left(\\dfrac{2+4}{2},\\dfrac{5-1}{2}\\right)=(3,2)$；$AB$ 斜率 $=\\dfrac{-1-5}{4-2}=-3$，垂線斜率 $=\\dfrac13$。\n\n$$y-2=\\frac13(x-3)\\;\\Rightarrow\\;3y-6=x-3\\;\\Rightarrow\\;x-3y+3=0$$\n\n答案：A　$x-3y+3=0$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>$A(2,5)$，$B(4,-1)$，$P$ 滿足 $AP=BP$ → $P$ 的軌跡為 $AB$ 的垂直平分線。</p>\n<p>中點 $=\\left(\\dfrac{2+4}{2},\\dfrac{5-1}{2}\\right)=(3,2)$；$AB$ 斜率 $=\\dfrac{-1-5}{4-2}=-3$，垂線斜率 $=\\dfrac13$。</p>\n<p>$$y-2=\\frac13(x-3)\\;\\Rightarrow\\;3y-6=x-3\\;\\Rightarrow\\;x-3y+3=0$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 25,
+   "title": "第 25 題詳解　圓的性質",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "圓的方程"
+   ],
+   "lang": "中文",
+   "text": "圓 $C$：$2x^2+2y^2-4x+8y-5=0$，即 $x^2+y^2-2x+4y-\\dfrac52=0$：\n\n$$(x-1)^2+(y+2)^2=1+4+\\frac52=\\frac{13}{2}=6.5$$\n\n圓心 $G(1,-2)$，半徑 $=\\sqrt{6.5}\\approx2.55$。\n\n- I：半徑為 $5$ ❌（實為 $\\sqrt{6.5}$）\n- II：$PQ$ 中點 $=\\left(\\dfrac{-1+4}{2},\\dfrac{2+0}{2}\\right)=(1.5,1)$；與圓心距離 $=\\sqrt{0.5^2+3^2}=\\sqrt{9.25}\\approx3.04>2.55$ → 在圓外 ✅\n- III：$\\overrightarrow{GP}=(-2,4)$，$\\overrightarrow{GQ}=(3,2)$；$\\overrightarrow{GP}\\cdot\\overrightarrow{GQ}=-6+8=2>0$ → 夾角銳角 ✅\n\n答案：D　只有 II 及 III",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<p>圓 $C$：$2x^2+2y^2-4x+8y-5=0$，即 $x^2+y^2-2x+4y-\\dfrac52=0$：</p>\n<p>$$(x-1)^2+(y+2)^2=1+4+\\frac52=\\frac{13}{2}=6.5$$</p>\n<p>圓心 $G(1,-2)$，半徑 $=\\sqrt{6.5}\\approx2.55$。</p>\n<ul><li>I：半徑為 $5$ ❌（實為 $\\sqrt{6.5}$）</li>\n<li>II：$PQ$ 中點 $=\\left(\\dfrac{-1+4}{2},\\dfrac{2+0}{2}\\right)=(1.5,1)$；與圓心距離 $=\\sqrt{0.5^2+3^2}=\\sqrt{9.25}\\approx3.04>2.55$ → 在圓外 ✅</li>\n<li>III：$\\overrightarrow{GP}=(-2,4)$，$\\overrightarrow{GQ}=(3,2)$；$\\overrightarrow{GP}\\cdot\\overrightarrow{GQ}=-6+8=2>0$ → 夾角銳角 ✅</li></ul>\n</div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 26,
+   "title": "第 26 題詳解　概率",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "概率"
+   ],
+   "lang": "中文",
+   "text": "七張卡記有 $1,2,3,4,5,6,7$，隨機同時抽出兩個。積為奇數 ⟺ 兩數皆奇數。\n\n$$P=\\frac{\\binom{4}{2}}{\\binom{7}{2}}=\\frac{6}{21}=\\frac{2}{7}$$\n\n答案：A　$\\dfrac{2}{7}$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>七張卡記有 $1,2,3,4,5,6,7$，隨機同時抽出兩個。積為奇數 ⟺ 兩數皆奇數。</p>\n<p>$$P=\\frac{\\binom{4}{2}}{\\binom{7}{2}}=\\frac{6}{21}=\\frac{2}{7}$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 27,
+   "title": "第 27 題詳解　平均數、眾數與中位數",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "統計",
+    "平均數",
+    "眾數",
+    "中位數"
+   ],
+   "lang": "中文",
+   "text": "九個數 $14,6,4,5,7,5,x,y,z$ 的平均值為 $8$、眾數為 $14$。\n\n$$\\text{總和}=9\\times8=72,\\qquad 14+6+4+5+7+5=41 \\;\\Rightarrow\\; x+y+z=31$$\n\n眾數為 $14$ 表 $14$ 出現次數須多於 $5$（已出現 2 次），故 $14$ 至少出現 3 次，即 $x,y,z$ 中至少兩個為 $14$。\n\n若三個皆為 $14$：總和 $42>31$ ✗。故恰兩個為 $14$，第三個 $=31-28=3$。\n\n九數為 $3,4,5,5,6,7,14,14,14$（總和 $72$ ✓，眾數 $14$ ✓）。\n\n中位數（第 5 項）$=6$\n\n答案：B　$6$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<p>九個數 $14,6,4,5,7,5,x,y,z$ 的平均值為 $8$、眾數為 $14$。</p>\n<p>$$\\text{總和}=9\\times8=72,\\qquad 14+6+4+5+7+5=41 \\;\\Rightarrow\\; x+y+z=31$$</p>\n<p>眾數為 $14$ 表 $14$ 出現次數須多於 $5$（已出現 2 次），故 $14$ 至少出現 3 次，即 $x,y,z$ 中至少兩個為 $14$。</p>\n<p>若三個皆為 $14$：總和 $42>31$ ✗。故恰兩個為 $14$，第三個 $=31-28=3$。</p>\n<p>九數為 $3,4,5,5,6,7,14,14,14$（總和 $72$ ✓，眾數 $14$ ✓）。</p>\n<p>中位數（第 5 項）$=6$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 28,
+   "title": "第 28 題詳解　散點圖",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "統計",
+    "散點圖"
+   ],
+   "lang": "中文",
+   "text": "圖中散點由左下向右上升，呈近似直線的正相關分布。\n\n答案：A　當 $x$ 增加時，$y$ 增加",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<blockquote>圖中散點由左下向右上升，呈近似直線的正相關分布。</blockquote></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 29,
+   "title": "第 29 題詳解　幹葉圖與框線圖",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "統計",
+    "幹葉圖",
+    "框線圖"
+   ],
+   "lang": "中文",
+   "text": "幹葉圖（時薪／元）：\n乾 4 ｜ 葉 0 2 2 2 4 4 4 7\n乾 5 ｜ 葉 0 0 1 2 2 6 8 9\n乾 6 ｜ 葉 3 5 5 7\n乾 7 ｜ 葉 0\n乾 8 ｜ 葉 2 6\n乾 9 ｜ 葉 5\n\n排序後（共 24 個）：$40,42,42,42,44,44,44,47,50,50,51,52,52,56,58,59,63,65,65,67,70,82,86,95$\n\n- 最小 $=40$，最大 $=95$\n- 中位數 $=$ 第 12、13 項平均 $=\\dfrac{52+52}{2}=52$\n- $Q_1=$ 前半 12 項的中位數 $=\\dfrac{44+44}{2}=44$\n- $Q_3=$ 後半 12 項的中位數 $=\\dfrac{65+65}{2}=65$\n\n五數概括 $40,\\,44,\\,52,\\,65,\\,95$：左須極短（$40\\to44$）、右須極長（$65\\to95$），箱體內中線略偏左。選項 D 的框線圖正是「左須短（$40\\to 44$）、中線偏左（$52$）、右須極長（$65\\to 95$）」者（對照原卷 `Q29D.png`）。\n\n答案：D",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<blockquote>幹葉圖（時薪／元）：</blockquote>\n<blockquote>乾 4 ｜ 葉 0 2 2 2 4 4 4 7</blockquote>\n<blockquote>乾 5 ｜ 葉 0 0 1 2 2 6 8 9</blockquote>\n<blockquote>乾 6 ｜ 葉 3 5 5 7</blockquote>\n<blockquote>乾 7 ｜ 葉 0</blockquote>\n<blockquote>乾 8 ｜ 葉 2 6</blockquote>\n<blockquote>乾 9 ｜ 葉 5</blockquote>\n<p>排序後（共 24 個）：$40,42,42,42,44,44,44,47,50,50,51,52,52,56,58,59,63,65,65,67,70,82,86,95$</p>\n<ul><li>最小 $=40$，最大 $=95$</li>\n<li>中位數 $=$ 第 12、13 項平均 $=\\dfrac{52+52}{2}=52$</li>\n<li>$Q_1=$ 前半 12 項的中位數 $=\\dfrac{44+44}{2}=44$</li>\n<li>$Q_3=$ 後半 12 項的中位數 $=\\dfrac{65+65}{2}=65$</li>\n</ul>\n<blockquote>五數概括 $40,\\,44,\\,52,\\,65,\\,95$：左須極短（$40\\to44$）、右須極長（$65\\to95$），箱體內中線略偏左。選項 D 的框線圖正是「左須短（$40\\to 44$）、中線偏左（$52$）、右須極長（$65\\to 95$）」者（對照原卷 `Q29D.png`）。</blockquote></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 30,
+   "title": "第 30 題詳解　圓形圖",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "統計",
+    "圓形圖"
+   ],
+   "lang": "中文",
+   "text": "$X$ 文具店圓形圖（以圓心角標示）：原子筆 $60^\\circ$、筆記簿 $\\theta$、間尺 $68^\\circ$、鉛筆 $36^\\circ$、其他 $162^\\circ$。\n$Y$ 文具店圓形圖（以百分比標示）：原子筆 $16\\%$、筆記簿 $k\\%$、間尺 $12\\%$、鉛筆 $10\\%$、其他 $46\\%$。\n\n$$\\theta=360^\\circ-(60+68+36+162)^\\circ=34^\\circ,\\qquad k=100-(16+12+10+46)=16$$\n\n- A：兩店總盈利未知，無法比較鉛筆盈利 ❌\n- B：$X$ 店原子筆＋筆記簿 $=60^\\circ+34^\\circ=94^\\circ$；間尺＋鉛筆 $=68^\\circ+36^\\circ=104^\\circ$；$94<104$ ✅\n- C：$k=16\\neq14$ ❌\n- D：$\\theta=34^\\circ\\neq36^\\circ$ ❌\n\n答案：B\n\n---\n\n# Section B（第 31–45 題）",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<blockquote>$X$ 文具店圓形圖（以圓心角標示）：原子筆 $60^\\circ$、筆記簿 $\\theta$、間尺 $68^\\circ$、鉛筆 $36^\\circ$、其他 $162^\\circ$。</blockquote>\n<blockquote>$Y$ 文具店圓形圖（以百分比標示）：原子筆 $16\\%$、筆記簿 $k\\%$、間尺 $12\\%$、鉛筆 $10\\%$、其他 $46\\%$。</blockquote>\n<p>$$\\theta=360^\\circ-(60+68+36+162)^\\circ=34^\\circ,\\qquad k=100-(16+12+10+46)=16$$</p>\n<ul><li>A：兩店總盈利未知，無法比較鉛筆盈利 ❌</li>\n<li>B：$X$ 店原子筆＋筆記簿 $=60^\\circ+34^\\circ=94^\\circ$；間尺＋鉛筆 $=68^\\circ+36^\\circ=104^\\circ$；$94<104$ ✅</li>\n<li>C：$k=16\\neq14$ ❌</li>\n<li>D：$\\theta=34^\\circ\\neq36^\\circ$ ❌</li>\n</ul>\n<p># Section B（第 31–45 題）</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 31,
+   "title": "第 31 題詳解　L.C.M.",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "L.C.M.",
+    "因式分解"
+   ],
+   "lang": "中文",
+   "text": "求 $a^2+4a+4$、$a^2-4$、$a^3+8$ 的 L.C.M.\n\n$$(a+2)^2,\\qquad (a-2)(a+2),\\qquad (a+2)(a^2-2a+4)$$\n\n$$\\text{L.C.M.}=(a+2)^2(a-2)(a^2-2a+4)$$\n\n答案：B　$(a-2)(a+2)^2(a^2-2a+4)$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<p>求 $a^2+4a+4$、$a^2-4$、$a^3+8$ 的 L.C.M.</p>\n<p>$$(a+2)^2,\\qquad (a-2)(a+2),\\qquad (a+2)(a^2-2a+4)$$</p>\n<p>$$\\text{L.C.M.}=(a+2)^2(a-2)(a^2-2a+4)$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 32,
+   "title": "第 32 題詳解　指數與對數圖像",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "對數",
+    "圖像變換"
+   ],
+   "lang": "中文",
+   "text": "圖中 $y=ab^x$ 為遞減指數曲線，$y$ 截距為 $3$（故 $a=3$，$0<b<1$）。\n\n$$\\log_7 y=\\log_7 a+x\\log_7 b=\\log_7 3+x\\log_7 b$$\n\n$\\log_7 b<0$（因 $0<b<1$）→ 斜率為負；截距 $\\log_7 3>0$（因 $3>1$）→ 與縱軸交於原點之上。\n\n即「負斜率、縱截距為正」的直線。\n\n答案：B",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<blockquote>圖中 $y=ab^x$ 為遞減指數曲線，$y$ 截距為 $3$（故 $a=3$，$0<b<1$）。</blockquote>\n<p>$$\\log_7 y=\\log_7 a+x\\log_7 b=\\log_7 3+x\\log_7 b$$</p>\n<p>$\\log_7 b<0$（因 $0<b<1$）→ 斜率為負；截距 $\\log_7 3>0$（因 $3>1$）→ 與縱軸交於原點之上。</p>\n<p>即「負斜率、縱截距為正」的直線。</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 33,
+   "title": "第 33 題詳解　十六進制",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "數制",
+    "十六進位"
+   ],
+   "lang": "中文",
+   "text": "$A00000E00011_{16}$，由左至右位值為 $16^{11},16^{10},\\dots,16^0$：\n\n- 最左 $A=10$ → $10\\times16^{11}$\n- 第 6 位（$16^5$）為 $E=14$ → $14\\times16^5$\n- 最末兩位 $1,1$ → $1\\times16+1=17$\n\n答案：A　$10\\times16^{11}+14\\times16^5+17$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>$A00000E00011_{16}$，由左至右位值為 $16^{11},16^{10},\\dots,16^0$：</p>\n<ul><li>最左 $A=10$ → $10\\times16^{11}$</li>\n<li>第 6 位（$16^5$）為 $E=14$ → $14\\times16^5$</li>\n<li>最末兩位 $1,1$ → $1\\times16+1=17$</li></ul>\n</div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 34,
+   "title": "第 34 題詳解　對數方程",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "對數方程"
+   ],
+   "lang": "中文",
+   "text": "若 $x-\\log y=2$ 且 $x^2-\\log y^2-10=2$，求 $y$。\n\n由第一式：$x=2+\\log y$。代入第二式（$\\log y^2=2\\log y$）：\n\n$$(2+\\log y)^2-2\\log y=12$$\n\n$$(\\log y)^2+2\\log y+4-2\\log y=12\\;\\Rightarrow\\;(\\log y)^2+2\\log y-8=0$$\n\n$$\\log y=\\frac{-2\\pm\\sqrt{4+32}}{2}=\\frac{-2\\pm6}{2}=2 \\text{ 或 } -4$$\n\n$$y=10^2=100 \\quad\\text{或}\\quad y=10^{-4}=\\frac{1}{10000}$$\n\n答案：D　$\\dfrac{1}{10000}$ 或 $100$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<p>若 $x-\\log y=2$ 且 $x^2-\\log y^2-10=2$，求 $y$。</p>\n<p>由第一式：$x=2+\\log y$。代入第二式（$\\log y^2=2\\log y$）：</p>\n<p>$$(2+\\log y)^2-2\\log y=12$$</p>\n<p>$$(\\log y)^2+2\\log y+4-2\\log y=12\\;\\Rightarrow\\;(\\log y)^2+2\\log y-8=0$$</p>\n<p>$$\\log y=\\frac{-2\\pm\\sqrt{4+32}}{2}=\\frac{-2\\pm6}{2}=2 \\text{ 或 } -4$$</p>\n<p>$$y=10^2=100 \\quad\\text{或}\\quad y=10^{-4}=\\frac{1}{10000}$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 35,
+   "title": "第 35 題詳解　方程的根",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "二次方程",
+    "根與係數"
+   ],
+   "lang": "中文",
+   "text": "$\\alpha\\neq\\beta$ 且 $\\begin{cases}3\\alpha=\\alpha^2-5\\\\3\\beta=\\beta^2-5\\end{cases}$\n\n故 $\\alpha,\\beta$ 皆為 $t^2-3t-5=0$ 的根。由韋達定理：\n\n$$\\alpha\\beta=\\frac{c}{a}=\\frac{-5}{1}=-5$$\n\n答案：D　$-5$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<p>$\\alpha\\neq\\beta$ 且 $\\begin{cases}3\\alpha=\\alpha^2-5\\\\3\\beta=\\beta^2-5\\end{cases}$</p>\n<p>故 $\\alpha,\\beta$ 皆為 $t^2-3t-5=0$ 的根。由韋達定理：</p>\n<p>$$\\alpha\\beta=\\frac{c}{a}=\\frac{-5}{1}=-5$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 36,
+   "title": "第 36 題詳解　虛數",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "複數"
+   ],
+   "lang": "中文",
+   "text": "求 $i+2i^2+3i^3+4i^4$ 的實部。\n\n$$=i+2(-1)+3(-i)+4(1)=i-2-3i+4=2-2i$$\n\n實部 $=2$\n\n答案：A　$2$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>求 $i+2i^2+3i^3+4i^4$ 的實部。</p>\n<p>$$=i+2(-1)+3(-i)+4(1)=i-2-3i+4=2-2i$$</p>\n<p>實部 $=2$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 37,
+   "title": "第 37 題詳解　線性規畫",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "線性規劃"
+   ],
+   "lang": "中文",
+   "text": "$$\\begin{cases}x\\ge2\\\\y\\ge0\\\\x+4y\\le22\\\\4x-y\\le20\\end{cases}$$\n\n求 $3y-4x+15$ 的最大值。可行域頂點：\n\n| 頂點 | $3y-4x+15$ |\n|---|---|\n| $(2,0)$（$x=2,y=0$） | $0-8+15=7$ |\n| $(2,5)$（$x=2$ 與 $x+4y=22$） | $15-8+15=22$ |\n| $(6,4)$（$x+4y=22$ 與 $4x-y=20$） | $12-24+15=3$ |\n| $(5,0)$（$4x-y=20$ 與 $y=0$） | $0-20+15=-5$ |\n\n最大值 $=22$（於 $(2,5)$）。\n\n答案：C　$22$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>$$\\begin{cases}x\\ge2\\\\y\\ge0\\\\x+4y\\le22\\\\4x-y\\le20\\end{cases}$$</p>\n<p>求 $3y-4x+15$ 的最大值。可行域頂點：</p>\n<p>| 頂點 | $3y-4x+15$ |<br>|---|---|<br>| $(2,0)$（$x=2,y=0$） | $0-8+15=7$ |<br>| $(2,5)$（$x=2$ 與 $x+4y=22$） | $15-8+15=22$ |<br>| $(6,4)$（$x+4y=22$ 與 $4x-y=20$） | $12-24+15=3$ |<br>| $(5,0)$（$4x-y=20$ 與 $y=0$） | $0-20+15=-5$ |</p>\n<p>最大值 $=22$（於 $(2,5)$）。</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 38,
+   "title": "第 38 題詳解　數列",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "數列"
+   ],
+   "lang": "中文",
+   "text": "某數列第 $n$ 項為 $2n-19$。\n\n- I：$2n-19=25\\Rightarrow n=22$（正整數）→ $25$ 是其中一項 ✅\n- II：$2n-19<0\\Rightarrow n<9.5$，即 $n=1,2,\\dots,9$，共 9 個負值項（非 10）❌\n- III：$S_n=\\dfrac{n}{2}(a_1+a_n)=\\dfrac{n}{2}(-17+2n-19)=\\dfrac{n(n-18)}{2}\\cdot 2$ 需小心：\n\n$$S_n=\\frac{n}{2}\\big[(-17)+(2n-19)\\big]=\\frac{n}{2}(2n-36)=n(n-18)=n^2-18n \\;\\checkmark$$\n\n答案：C　只有 I 及 III",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>某數列第 $n$ 項為 $2n-19$。</p>\n<ul><li>I：$2n-19=25\\Rightarrow n=22$（正整數）→ $25$ 是其中一項 ✅</li>\n<li>II：$2n-19<0\\Rightarrow n<9.5$，即 $n=1,2,\\dots,9$，共 <b>9</b> 個負值項（非 10）❌</li>\n<li>III：$S_n=\\dfrac{n}{2}(a_1+a_n)=\\dfrac{n}{2}(-17+2n-19)=\\dfrac{n(n-18)}{2}\\cdot 2$ 需小心：</li>\n</ul>\n<p>$$S_n=\\frac{n}{2}\\big[(-17)+(2n-19)\\big]=\\frac{n}{2}(2n-36)=n(n-18)=n^2-18n \\;\\checkmark$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 39,
+   "title": "第 39 題詳解　三角函數圖像",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "三角函數",
+    "圖像"
+   ],
+   "lang": "中文",
+   "text": "圖中 $y=h+k\\tan 2x^\\circ$（$0\\le x\\le\\alpha$），曲線自縱軸上的刻度 $2$ 下降，至橫軸 $x=\\alpha$ 處穿過 $x$ 軸。\n\n- $x=0$ 時 $y=h+0=h=2$ → $h=2>0$ ✅ I 正確\n- $\\tan 2x^\\circ$ 隨 $x$ 增加而增加，而曲線下降 → $k<0$ ✅ II 正確\n- $x=\\alpha$ 時 $0=2+k\\tan2\\alpha^\\circ \\Rightarrow \\tan2\\alpha^\\circ=-\\dfrac{2}{k}>0$。但 III 稱 $\\tan\\alpha^\\circ=\\dfrac1k$：因 $k<0$，右端為負數，而 $0<\\alpha<45^\\circ$ 使 $\\tan\\alpha^\\circ>0$，正數不可能等於負數 ❌ III 錯誤\n\n答案：A　只有 I 及 II",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<blockquote>圖中 $y=h+k\\tan 2x^\\circ$（$0\\le x\\le\\alpha$），曲線自縱軸上的刻度 $2$ 下降，至橫軸 $x=\\alpha$ 處穿過 $x$ 軸。</blockquote>\n<ul><li>$x=0$ 時 $y=h+0=h=2$ → $h=2>0$ ✅ <b>I 正確</b></li>\n<li>$\\tan 2x^\\circ$ 隨 $x$ 增加而增加，而曲線下降 → $k<0$ ✅ <b>II 正確</b></li>\n<li>$x=\\alpha$ 時 $0=2+k\\tan2\\alpha^\\circ \\Rightarrow \\tan2\\alpha^\\circ=-\\dfrac{2}{k}>0$。但 III 稱 $\\tan\\alpha^\\circ=\\dfrac1k$：因 $k<0$，右端為負數，而 $0<\\alpha<45^\\circ$ 使 $\\tan\\alpha^\\circ>0$，正數不可能等於負數 ❌ <b>III 錯誤</b></li></ul>\n</div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 40,
+   "title": "第 40 題詳解　正四面體",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "立體幾何",
+    "四面體"
+   ],
+   "lang": "中文",
+   "text": "正四面體高 $h=2\\ \\mathrm{cm}$，求體積。\n\n$$h=a\\sqrt{\\frac{2}{3}}\\;\\Rightarrow\\;a=2\\sqrt{\\frac{3}{2}}=\\sqrt{6}$$\n\n$$V=\\frac{a^3}{6\\sqrt{2}}=\\frac{(\\sqrt6)^3}{6\\sqrt2}=\\frac{6\\sqrt6}{6\\sqrt2}=\\frac{\\sqrt6}{\\sqrt2}=\\sqrt3\\ \\mathrm{cm}^3$$\n\n答案：B　$\\sqrt3\\ \\mathrm{cm}^3$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<p>正四面體高 $h=2\\ \\mathrm{cm}$，求體積。</p>\n<p>$$h=a\\sqrt{\\frac{2}{3}}\\;\\Rightarrow\\;a=2\\sqrt{\\frac{3}{2}}=\\sqrt{6}$$</p>\n<p>$$V=\\frac{a^3}{6\\sqrt{2}}=\\frac{(\\sqrt6)^3}{6\\sqrt2}=\\frac{6\\sqrt6}{6\\sqrt2}=\\frac{\\sqrt6}{\\sqrt2}=\\sqrt3\\ \\mathrm{cm}^3$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 41,
+   "title": "第 41 題詳解　圓心角與切線",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "圓的性質",
+    "切線"
+   ],
+   "lang": "中文",
+   "text": "圖中 $O$ 為圓 $ABC$ 的圓心，$DE$ 為圓在 $A$ 的切線，$AB$ 平分 $\\angle CAE$；圓心 $O$ 處標示 $124^\\circ$（$\\angle COB$）。\n\n設 $\\angle CAB=\\angle BAE=\\theta$。由弦切角定理，切線 $AE$ 與弦 $AB$ 的夾角 $=$ 所對圓周角 $\\angle ACB$：\n\n$$\\angle ACB=\\theta$$\n\n故 $\\triangle ABC$ 中 $\\angle A=\\angle C=\\theta$，為等腰三角形（$AB=BC$）。\n\n圓心角 $\\angle COB=2\\angle CAB=2\\theta=124^\\circ\\Rightarrow\\theta=62^\\circ$。\n\n$$\\angle ABC=180^\\circ-2\\theta=56^\\circ\\;\\Rightarrow\\;\\text{弧 }AC=2\\times56^\\circ=112^\\circ$$\n\n在 $\\triangle AOC$（$OA=OC$）中，頂角 $\\angle AOC=112^\\circ$：\n\n$$\\angle ACO=\\frac{180^\\circ-112^\\circ}{2}=34^\\circ$$\n\n答案：D　$34^\\circ$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：D</b></p>\n<blockquote>圖中 $O$ 為圓 $ABC$ 的圓心，$DE$ 為圓在 $A$ 的切線，$AB$ 平分 $\\angle CAE$；圓心 $O$ 處標示 $124^\\circ$（$\\angle COB$）。</blockquote>\n<p>設 $\\angle CAB=\\angle BAE=\\theta$。由弦切角定理，切線 $AE$ 與弦 $AB$ 的夾角 $=$ 所對圓周角 $\\angle ACB$：</p>\n<p>$$\\angle ACB=\\theta$$</p>\n<p>故 $\\triangle ABC$ 中 $\\angle A=\\angle C=\\theta$，為等腰三角形（$AB=BC$）。</p>\n<p>圓心角 $\\angle COB=2\\angle CAB=2\\theta=124^\\circ\\Rightarrow\\theta=62^\\circ$。</p>\n<p>$$\\angle ABC=180^\\circ-2\\theta=56^\\circ\\;\\Rightarrow\\;\\text{弧 }AC=2\\times56^\\circ=112^\\circ$$</p>\n<p>在 $\\triangle AOC$（$OA=OC$）中，頂角 $\\angle AOC=112^\\circ$：</p>\n<p>$$\\angle ACO=\\frac{180^\\circ-112^\\circ}{2}=34^\\circ$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 42,
+   "title": "第 42 題詳解　直線與圓相交",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "圓的方程",
+    "判別式"
+   ],
+   "lang": "中文",
+   "text": "圓 $x^2+y^2+2x-2y-7=0$：\n\n$$(x+1)^2+(y-1)^2=1+1+7=9$$\n\n圓心 $(-1,1)$，半徑 $3$。直線 $3x-4y+k=0$ 與圓相交（包含相切） ⟺ 圓心到直線距離 $\\leq r$：\n\n$$\\frac{|3(-1)-4(1)+k|}{\\sqrt{3^2+4^2}}=\\frac{|k-7|}{5}\\leq 3$$\n\n$$|k-7|\\leq 15\\;\\Rightarrow\\;-15\\leq k-7\\leq 15\\;\\Rightarrow\\;-8\\leq k\\leq 22$$\n\n答案：B　$-8\\leq k\\leq 22$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：B</b></p>\n<p>圓 $x^2+y^2+2x-2y-7=0$：</p>\n<p>$$(x+1)^2+(y-1)^2=1+1+7=9$$</p>\n<p>圓心 $(-1,1)$，半徑 $3$。直線 $3x-4y+k=0$ 與圓相交（包含相切） ⟺ 圓心到直線距離 $\\leq r$：</p>\n<p>$$\\frac{|3(-1)-4(1)+k|}{\\sqrt{3^2+4^2}}=\\frac{|k-7|}{5}\\leq 3$$</p>\n<p>$$|k-7|\\leq 15\\;\\Rightarrow\\;-15\\leq k-7\\leq 15\\;\\Rightarrow\\;-8\\leq k\\leq 22$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 43,
+   "title": "第 43 題詳解　外心",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "坐標幾何",
+    "外心"
+   ],
+   "lang": "中文",
+   "text": "$O(0,0)$，$A(0,12)$，$B(30,12)$。設外心 $(u,v)$，與 $O$、$A$ 等距：\n\n$$u^2+v^2=u^2+(v-12)^2\\;\\Rightarrow\\;v^2=v^2-24v+144\\;\\Rightarrow\\;v=6$$\n\n（與 $O$、$B$ 等距可得 $u=15$，外心為 $(15,6)$。）\n\n答案：A　$6$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：A</b></p>\n<p>$O(0,0)$，$A(0,12)$，$B(30,12)$。設外心 $(u,v)$，與 $O$、$A$ 等距：</p>\n<p>$$u^2+v^2=u^2+(v-12)^2\\;\\Rightarrow\\;v^2=v^2-24v+144\\;\\Rightarrow\\;v=6$$</p>\n<p>（與 $O$、$B$ 等距可得 $u=15$，外心為 $(15,6)$。）</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 44,
+   "title": "第 44 題詳解　排列",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "排列與組合"
+   ],
+   "lang": "中文",
+   "text": "八位電話號碼：首三位由 $5,6,9$ 的排列組成，尾五位由 $2,3,4,7,8$ 的排列組成。\n\n$$3!\\times5!=6\\times120=720$$\n\n答案：C　$720$",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>八位電話號碼：首三位由 $5,6,9$ 的排列組成，尾五位由 $2,3,4,7,8$ 的排列組成。</p>\n<p>$$3!\\times5!=6\\times120=720$$</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": 2013,
+   "paper": "Paper 2",
+   "type": "解答",
+   "qno": 45,
+   "title": "第 45 題詳解　方差",
+   "section": "Paper 2 MC 詳解",
+   "tags": [
+    "統計",
+    "方差"
+   ],
+   "lang": "中文",
+   "text": "五個數 $x_1,\\dots,x_5$ 的方差為 $13$。對 $3x_i+4$：\n\n- 變異數乘以 $3^2=9$（平移 $+4$ 不影響方差）\n\n$$\\text{新方差}=9\\times13=117$$\n\n答案：C　$117$\n\n---\n\n*（本卷完）*",
+   "html": "<div class=\"mc-sol\"><p><b>答案：C</b></p>\n<p>五個數 $x_1,\\dots,x_5$ 的方差為 $13$。對 $3x_i+4$：</p>\n<ul><li>變異數乘以 $3^2=9$（平移 $+4$ 不影響方差）</li>\n</ul>\n<p>$$\\text{新方差}=9\\times13=117$$</p>\n<p>*（本卷完）*</p></div>",
+   "file": "2013_II_解答.md",
+   "ms_source": "第三方詳解（已與官方 answers.js 45/45 核對）"
+  },
+  {
+   "subject": "數學",
+   "year": "2018",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 9,
+   "title": "第 9 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "(a) $P(W > 260) = 0.1056$\n$P(\\mu < W \\leq 260) = 0.5 - 0.1056$\n$P\\left(0 < Z \\leq \\frac{260 - \\mu}{16}\\right) = 0.3944$\n$\\frac{260 - \\mu}{16} = 1.25$\n$\\mu = 240$\nMarks: 1M\nRemarks: for either one\n$P(a < W \\leq 240) = 0.7357 - 0.3944$\n$P\\left(\\frac{a - 240}{16} < Z \\leq 0\\right) = 0.3413$\nMarks: 1A\n$\\frac{a - 240}{16} = -1$\n$a = 224$\nMarks: 1A\nRemarks: (3)\n(b) The required probability\n$= C_6^8(0.7357)^6(1 - 0.7357)^2 + C_7^8(0.7357)^7(1 - 0.7357) + C_8^8(0.7357)^8$\nMarks: 1M\n$\\approx 0.64261926$\n$\\approx 0.6426$\nMarks: 1A\nRemarks: r.t. 0.6426\nRemarks: (2)\n(c) (i) The required probability\n$= (C_7^8(0.7357)^7(0.1587))^3 + 6(C_6^8(0.7357)^6(0.1587)^2)(C_7^8(0.7357)^7(0.1587))(0.7357)^8$\nMarks: 1M\n$= 1856(0.7357)^{21}(0.1587)^3$\n$\\approx 0.011776727$\nMarks: 1A\nRemarks: r.t. 0.0118\n$\\approx 0.0118$\n(ii) The required probability\n$\\approx \\frac{1856(0.7357)^{21}(0.1587)^3}{(0.642619261)^3}$\nMarks: 1M+1M\n$\\approx 0.044377559$\n$\\approx 0.0444$\nMarks: 1A\nRemarks: r.t. 0.0444\n(iii) The required probability\n$= \\frac{1856(0.7357)^{21}(0.1587)^3}{c_{21}^8(0.7357)^{21}(0.1587)^3}$\nMarks: 1M\n$= \\frac{232}{253}$\n$\\approx 0.916996047$\nMarks: 1A\nRemarks: r.t. 0.9170\n$\\approx 0.9170$\nRemarks: (7)",
+   "html": "<p>(a) $P(W &gt; 260) = 0.1056$<br>\n$P(\\mu &lt; W \\leq 260) = 0.5 - 0.1056$<br>\n$P\\left(0 &lt; Z \\leq \\frac{260 - \\mu}{16}\\right) = 0.3944$<br>\n$\\frac{260 - \\mu}{16} = 1.25$<br>\n$\\mu = 240$<br>\nMarks: 1M<br>\nRemarks: for either one<br>\n$P(a &lt; W \\leq 240) = 0.7357 - 0.3944$<br>\n$P\\left(\\frac{a - 240}{16} &lt; Z \\leq 0\\right) = 0.3413$<br>\nMarks: 1A<br>\n$\\frac{a - 240}{16} = -1$<br>\n$a = 224$<br>\nMarks: 1A<br>\nRemarks: (3)<br>\n(b) The required probability<br>\n$= C_6^8(0.7357)^6(1 - 0.7357)^2 + C_7^8(0.7357)^7(1 - 0.7357) + C_8^8(0.7357)^8$<br>\nMarks: 1M<br>\n$\\approx 0.64261926$<br>\n$\\approx 0.6426$<br>\nMarks: 1A<br>\nRemarks: r.t. 0.6426<br>\nRemarks: (2)<br>\n(c) (i) The required probability<br>\n$= (C_7^8(0.7357)^7(0.1587))^3 + 6(C_6^8(0.7357)^6(0.1587)^2)(C_7^8(0.7357)^7(0.1587))(0.7357)^8$<br>\nMarks: 1M<br>\n$= 1856(0.7357)^{21}(0.1587)^3$<br>\n$\\approx 0.011776727$<br>\nMarks: 1A<br>\nRemarks: r.t. 0.0118<br>\n$\\approx 0.0118$<br>\n(ii) The required probability<br>\n$\\approx \\frac{1856(0.7357)^{21}(0.1587)^3}{(0.642619261)^3}$<br>\nMarks: 1M+1M<br>\n$\\approx 0.044377559$<br>\n$\\approx 0.0444$<br>\nMarks: 1A<br>\nRemarks: r.t. 0.0444<br>\n(iii) The required probability<br>\n$= \\frac{1856(0.7357)^{21}(0.1587)^3}{c_{21}^8(0.7357)^{21}(0.1587)^3}$<br>\nMarks: 1M<br>\n$= \\frac{232}{253}$<br>\n$\\approx 0.916996047$<br>\nMarks: 1A<br>\nRemarks: r.t. 0.9170<br>\n$\\approx 0.9170$<br>\nRemarks: (7)</p>",
+   "file": "2018_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2018",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 11,
+   "title": "第 11 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "$$D_1 = \\frac{1}{2} \\left( \\frac{0.5 - 0.1}{4} \\right) (A(0.1) + A(0.5) + 2(A(0.2) + A(0.3) + A(0.4))) \\approx 50.2513$$\nMarks: 1M\n$$\\frac{dA}{dt} = 60(e^{-2t}(10) + (1+10t)e^{-2t}(-2)) = 480e^{-2t} - 1200te^{-2t}$$\nFor all $t \\in [0.1, 0.5]$,\n$$\\frac{d^2A}{dt^2} = 480e^{-2t}(-2) - 1200e^{-2t} - 1200te^{-2t}(-2) = 2400te^{-2t} - 2160e^{-2t} = 240e^{-2t}(10t - 9) < 0$$\nMarks: 1A\nThus, $D_1$ is an under-estimate of $D$.\nMarks: 1A\nRemarks: f.t.\n(b) (i) Let $u = 1 + 2t$. Then, we have $\\frac{du}{dt} = 2$.\n$$D_2 = \\int_{0.1}^{0.5} B(t) dt = 25 \\int_{1.2}^{2} \\frac{5u - 4}{u} du = 25 [5u - 4 \\ln u]_{1.2}^2 = 100 - 100 \\ln \\frac{5}{3} \\approx 48.91743762 \\approx 48.9174$$\nMarks: 1M\nNote that $\\frac{1+10t}{1+2t} = \\frac{-4}{1+2t} + 5$.\n$$D_2 = \\int_{0.1}^{0.5} B(t) dt = 50 [-2 \\ln(1+2t) + 5t]_{0.1}^{0.5} = 100 - 100 \\ln \\frac{5}{3} \\approx 48.91743762 \\approx 48.9174$$\nMarks: 1M\n(ii) By (a)(ii), $D_1$ is an under-estimate of $D$. Since $D_2 < D_1$, we have $D_2 < D_1 < D$. Thus, the claim is disagreed.\nRemarks: 1M, 1A f.t.",
+   "html": "<p>$$D_1 = \\frac{1}{2} \\left( \\frac{0.5 - 0.1}{4} \\right) (A(0.1) + A(0.5) + 2(A(0.2) + A(0.3) + A(0.4))) \\approx 50.2513$$<br>\nMarks: 1M<br>\n$$\\frac{dA}{dt} = 60(e^{-2t}(10) + (1+10t)e^{-2t}(-2)) = 480e^{-2t} - 1200te^{-2t}$$<br>\nFor all $t \\in [0.1, 0.5]$,<br>\n$$\\frac{d^2A}{dt^2} = 480e^{-2t}(-2) - 1200e^{-2t} - 1200te^{-2t}(-2) = 2400te^{-2t} - 2160e^{-2t} = 240e^{-2t}(10t - 9) &lt; 0$$<br>\nMarks: 1A<br>\nThus, $D_1$ is an under-estimate of $D$.<br>\nMarks: 1A<br>\nRemarks: f.t.<br>\n(b) (i) Let $u = 1 + 2t$. Then, we have $\\frac{du}{dt} = 2$.<br>\n$$D_2 = \\int_{0.1}^{0.5} B(t) dt = 25 \\int_{1.2}^{2} \\frac{5u - 4}{u} du = 25 [5u - 4 \\ln u]_{1.2}^2 = 100 - 100 \\ln \\frac{5}{3} \\approx 48.91743762 \\approx 48.9174$$<br>\nMarks: 1M<br>\nNote that $\\frac{1+10t}{1+2t} = \\frac{-4}{1+2t} + 5$.<br>\n$$D_2 = \\int_{0.1}^{0.5} B(t) dt = 50 [-2 \\ln(1+2t) + 5t]_{0.1}^{0.5} = 100 - 100 \\ln \\frac{5}{3} \\approx 48.91743762 \\approx 48.9174$$<br>\nMarks: 1M<br>\n(ii) By (a)(ii), $D_1$ is an under-estimate of $D$. Since $D_2 &lt; D_1$, we have $D_2 &lt; D_1 &lt; D$. Thus, the claim is disagreed.<br>\nRemarks: 1M, 1A f.t.</p>",
+   "file": "2018_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2019",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 8,
+   "title": "第 8 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "(a) $\\ln 7^{\\frac{-1}{\\ln 7}} = \\frac{-1}{\\ln 7}(\\ln 7) = -1$\nMarks: 1A\n$\\frac{-1}{7^{\\ln 7}} = e^{-1} = \\frac{1}{e}$\n(b) $\\frac{d}{dx}(x7^{-x}) = 7^{-x} - x(7^{-x}\\ln 7)$\nMarks: 1M\nRemarks: for $\\frac{d}{dx}(7^{-x}) = -7^{-x}\\ln 7$\nSo, we have $x7^{-x} = \\frac{1}{\\ln 7}\\left(7^{-x} - \\frac{d}{dx}(x7^{-x})\\right)$.\n$\\int x7^{-x}dx = \\frac{1}{\\ln 7}\\left(\\int 7^{-x}dx - x7^{-x}\\right)$\nMarks: 1M\n$= \\frac{1}{\\ln 7}\\left(\\frac{-7^{-x}}{\\ln 7} - x7^{-x}\\right) + \\text{constant}$\nMarks: 1A\n$= \\frac{-1}{\\ln 7}\\left(\\frac{1}{\\ln 7} + x\\right)7^{-x} + \\text{constant}$\n(c) For $h'(x) = 0$, we have $7^{-x}(1 - x\\ln 7) = 0$.\nMarks: 1A\nRemarks: r.t. 0.5139\nSo, we have $\\alpha = \\frac{1}{\\ln 7}$.\n$\\int_{0}^{\\alpha} h(x)dx = \\left[ \\frac{-1}{\\ln 7}\\left(\\frac{1}{\\ln 7} + x\\right)7^{-x} \\right]_{0}^{\\frac{1}{\\ln 7}}$\nMarks: 1M\n$= \\frac{-1}{\\ln 7}\\left(\\frac{2\\left(7^{\\frac{-1}{\\ln 7}}\\right)}{\\ln 7} - \\frac{1}{\\ln 7}\\right)$\n$= \\frac{1}{(\\ln 7)^{2}}\\left(1 - \\frac{2}{e}\\right)$ (by (a))\nMarks: 1A\n$= \\frac{e-2}{e(\\ln 7)^{2}}$",
+   "html": "<p>(a) $\\ln 7^{\\frac{-1}{\\ln 7}} = \\frac{-1}{\\ln 7}(\\ln 7) = -1$<br>\nMarks: 1A<br>\n$\\frac{-1}{7^{\\ln 7}} = e^{-1} = \\frac{1}{e}$<br>\n(b) $\\frac{d}{dx}(x7^{-x}) = 7^{-x} - x(7^{-x}\\ln 7)$<br>\nMarks: 1M<br>\nRemarks: for $\\frac{d}{dx}(7^{-x}) = -7^{-x}\\ln 7$<br>\nSo, we have $x7^{-x} = \\frac{1}{\\ln 7}\\left(7^{-x} - \\frac{d}{dx}(x7^{-x})\\right)$.<br>\n$\\int x7^{-x}dx = \\frac{1}{\\ln 7}\\left(\\int 7^{-x}dx - x7^{-x}\\right)$<br>\nMarks: 1M<br>\n$= \\frac{1}{\\ln 7}\\left(\\frac{-7^{-x}}{\\ln 7} - x7^{-x}\\right) + \\text{constant}$<br>\nMarks: 1A<br>\n$= \\frac{-1}{\\ln 7}\\left(\\frac{1}{\\ln 7} + x\\right)7^{-x} + \\text{constant}$<br>\n(c) For $h'(x) = 0$, we have $7^{-x}(1 - x\\ln 7) = 0$.<br>\nMarks: 1A<br>\nRemarks: r.t. 0.5139<br>\nSo, we have $\\alpha = \\frac{1}{\\ln 7}$.<br>\n$\\int_{0}^{\\alpha} h(x)dx = \\left[ \\frac{-1}{\\ln 7}\\left(\\frac{1}{\\ln 7} + x\\right)7^{-x} \\right]_{0}^{\\frac{1}{\\ln 7}}$<br>\nMarks: 1M<br>\n$= \\frac{-1}{\\ln 7}\\left(\\frac{2\\left(7^{\\frac{-1}{\\ln 7}}\\right)}{\\ln 7} - \\frac{1}{\\ln 7}\\right)$<br>\n$= \\frac{1}{(\\ln 7)^{2}}\\left(1 - \\frac{2}{e}\\right)$ (by (a))<br>\nMarks: 1A<br>\n$= \\frac{e-2}{e(\\ln 7)^{2}}$</p>",
+   "file": "2019_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2019",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 9,
+   "title": "第 9 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "Remarks: Marks Remarks\n$(a)$ The required probability\n$$= \\frac{3^0 e^{-3}}{0!} + \\frac{3^1 e^{-3}}{1!} + \\frac{3^2 e^{-3}}{2!} + \\frac{3^3 e^{-3}}{3!} + \\frac{3^4 e^{-3}}{4!} + \\frac{3^5 e^{-3}}{5!}$$\nMarks: 1M+1M\nRemarks: 1M for the 6 cases + 1M for Polsson probability\n$(b)$ The required probability\n$$= P\\left(Z > \\frac{70-66}{10}\\right)$$\nMarks: 1A\nRemarks: r.t. 0.9161\n$(c)$ (i) The required probability\n$$= \\left(0.3446\\right)^3 \\left(\\frac{3^3 e^{-3}}{3!}\\right)$$\nMarks: 1M\n$(ii) The required probability\n$$= C_3^4 (0.3446)^3 (1-0.3446) + (0.3446)^4$$\nMarks: 1M\n$(iii) The probability that the team is awarded a bonus in a certain season if the team wins exactly 5 matches in that season\n$$= C_3^5 (0.3446)^3 (1-0.3446)^2 + C_4^5 (0.3446)^4 (1-0.3446) + (0.3446)^5$$\nMarks: 1M\nRemarks: r.t. 0.0092\nThe required probability\n$$\\frac{0.009168006 + (0.121379753) \\left(\\frac{3^4 e^{-3}}{4!}\\right) + (0.226845138) \\left(\\frac{3^5 e^{-3}}{5!}\\right)}{18.4 e^{-3}}$$\nMarks: 1M+1M\nRemarks: 1M for numerator + 1M for denominator\n$(c)$ (i) The required probability\n$$= \\frac{0.057237086}{0.0572}$$\nMarks: 1A\nRemarks: r.t. 0.0572",
+   "html": "<p>Remarks: Marks Remarks<br>\n$(a)$ The required probability<br>\n$$= \\frac{3^0 e^{-3}}{0!} + \\frac{3^1 e^{-3}}{1!} + \\frac{3^2 e^{-3}}{2!} + \\frac{3^3 e^{-3}}{3!} + \\frac{3^4 e^{-3}}{4!} + \\frac{3^5 e^{-3}}{5!}$$<br>\nMarks: 1M+1M<br>\nRemarks: 1M for the 6 cases + 1M for Polsson probability<br>\n$(b)$ The required probability<br>\n$$= P\\left(Z &gt; \\frac{70-66}{10}\\right)$$<br>\nMarks: 1A<br>\nRemarks: r.t. 0.9161<br>\n$(c)$ (i) The required probability<br>\n$$= \\left(0.3446\\right)^3 \\left(\\frac{3^3 e^{-3}}{3!}\\right)$$<br>\nMarks: 1M<br>\n$(ii) The required probability<br>\n$$= C_3^4 (0.3446)^3 (1-0.3446) + (0.3446)^4$$<br>\nMarks: 1M<br>\n$(iii) The probability that the team is awarded a bonus in a certain season if the team wins exactly 5 matches in that season<br>\n$$= C_3^5 (0.3446)^3 (1-0.3446)^2 + C_4^5 (0.3446)^4 (1-0.3446) + (0.3446)^5$$<br>\nMarks: 1M<br>\nRemarks: r.t. 0.0092<br>\nThe required probability<br>\n$$\\frac{0.009168006 + (0.121379753) \\left(\\frac{3^4 e^{-3}}{4!}\\right) + (0.226845138) \\left(\\frac{3^5 e^{-3}}{5!}\\right)}{18.4 e^{-3}}$$<br>\nMarks: 1M+1M<br>\nRemarks: 1M for numerator + 1M for denominator<br>\n$(c)$ (i) The required probability<br>\n$$= \\frac{0.057237086}{0.0572}$$<br>\nMarks: 1A<br>\nRemarks: r.t. 0.0572</p>",
+   "file": "2019_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2019",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 10,
+   "title": "第 10 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "(a) (i) The sample mean $= \\frac{17+17+18+19+19+20+20+21+21+21+22+23+23+24+24}{16}$ $= 20.75\\text{ m}^3$ (ii) Let $n$ be the sample size. $2(2.81)\\left(\\frac{4}{\\sqrt{n}}\\right)<3$ $n>56.15004444$ Thus, the least sample size is 57.\nMarks: 1A\nRemarks: 1A for 1.961A for 2.81\n1M+1A1A\nMarks: 1A\n(b) (i) The required percentage $= P\\left(\\frac{18-20}{4}<Z<\\frac{23-20}{4}\\right)\\times100\\%$ $= P(-0.5<Z<0.75)\\times100\\%$ $= (0.1915+0.2734)\\times100\\%$ $= 0.4649\\times100\\%$ $= 46.49\\%$ (ii) Take $p=0.4649$ . The required probability $= \\frac{C_{2}^{5}(1-p)^{6}p^{3}}{1-p^{3}-C_{1}^{3}(1-p)p^{3}-C_{2}^{4}(1-p)^{2}p^{3}-C_{3}^{5}(1-p)^{3}p^{3}}$ $=0.160443919≈0.1604$\nMarks: 1M\nRemarks: 1M for using (b)(i)+1M for numerator+1M for denominatorr.t. 0.1604\nMarks: 1A\nMarks: 1A\nThe required probability $= \\frac{C_{2}^{5}(1-0.4649)^{6}(0.4649)^{3}}{(1-0.4649)^{6}+C_{1}^{6}(1-0.4649)^{5}(0.4649)+C_{2}^{4}(1-0.4649)^{4}(0.4649)^{2}}$ $=0.160443919≈0.1604$\nRemarks: 1M+1M+1M1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1\nRemarks: (6)\nRemarks: Marks Remarks\n(i) (a) (i) $\\alpha_1 = \\frac{1}{2}\\left(\\frac{4-0}{4}\\right)(p(0) + p(4) + 2(p(1) + p(2) + p(3)))$\n$= 2\\ln 281216000$\nMarks: 1M\n$\\approx 38.90926723$\nMarks: 1A\nRemarks: r.t. 38.9093\n$\\approx 38.9093$\n(ii) $\\frac{dp(t)}{dt}$\n$= \\frac{4t^2}{t^2+4} + 2\\ln(t^2+4)$\nMarks: 1A\n$\\frac{d^2p(t)}{dt^2}$\n$= 4\\left(\\frac{(t^2+4)(2t) - (t^2)(2t)}{(t^2+4)^2}\\right) + \\frac{4t}{t^2+4}$\nMarks: 1M\n$= \\frac{32t}{(t^2+4)^2} + \\frac{4t}{t^2+4}$\nMarks: 1A\n$= \\frac{4t(t^2+12)}{(t^2+4)^2}$\n$\\frac{d^2p(t)}{dt^2} = 0$ when $t = 0$ and $\\frac{d^2p(t)}{dt^2} > 0$ for $0 < t \\leq 4$.\nMarks: 1A\nRemarks: f.t.\nThus, $\\alpha_1$ is an over-estimate.\n(b) (i) Let $u = \\ln(2e^t + 1)$.\nSo, we have $\\frac{du}{dt} = \\frac{2e^t}{2e^t + 1}$.\nMarks: 1A\n$\\beta = \\int_0^4 q(t) dt$\nMarks: 1M\n$= \\int_0^4 \\frac{4e^t \\ln(2e^t + 1)}{(2 + e^{-t})e^t} dt$\n$= \\int_0^4 \\frac{4e^t \\ln(2e^t + 1)}{2e^t + 1} dt$\nMarks: 1M\n$= 2 \\int_{\\ln 3}^{\\ln(2e^4+1)} u du$\nMarks: 1M\n$= \\left[ u^2 \\right]_{\\ln 3}^{\\ln(2e^4+1)}$\nMarks: 1A\nRemarks: r.t. 20.9043\n$= (\\ln(2e^4+1))^2 - (\\ln 3)^2$\n$\\approx 20.9043$",
+   "html": "<p>(a) (i) The sample mean $= \\frac{17+17+18+19+19+20+20+21+21+21+22+23+23+24+24}{16}$ $= 20.75\\text{ m}^3$ (ii) Let $n$ be the sample size. $2(2.81)\\left(\\frac{4}{\\sqrt{n}}\\right)&lt;3$ $n&gt;56.15004444$ Thus, the least sample size is 57.<br>\nMarks: 1A<br>\nRemarks: 1A for 1.961A for 2.81<br>\n1M+1A1A<br>\nMarks: 1A<br>\n(b) (i) The required percentage $= P\\left(\\frac{18-20}{4}&lt;Z&lt;\\frac{23-20}{4}\\right)\\times100\\%$ $= P(-0.5&lt;Z&lt;0.75)\\times100\\%$ $= (0.1915+0.2734)\\times100\\%$ $= 0.4649\\times100\\%$ $= 46.49\\%$ (ii) Take $p=0.4649$ . The required probability $= \\frac{C_{2}^{5}(1-p)^{6}p^{3}}{1-p^{3}-C_{1}^{3}(1-p)p^{3}-C_{2}^{4}(1-p)^{2}p^{3}-C_{3}^{5}(1-p)^{3}p^{3}}$ $=0.160443919≈0.1604$<br>\nMarks: 1M<br>\nRemarks: 1M for using (b)(i)+1M for numerator+1M for denominatorr.t. 0.1604<br>\nMarks: 1A<br>\nMarks: 1A<br>\nThe required probability $= \\frac{C_{2}^{5}(1-0.4649)^{6}(0.4649)^{3}}{(1-0.4649)^{6}+C_{1}^{6}(1-0.4649)^{5}(0.4649)+C_{2}^{4}(1-0.4649)^{4}(0.4649)^{2}}$ $=0.160443919≈0.1604$<br>\nRemarks: 1M+1M+1M1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1<br>\nRemarks: (6)<br>\nRemarks: Marks Remarks<br>\n(i) (a) (i) $\\alpha_1 = \\frac{1}{2}\\left(\\frac{4-0}{4}\\right)(p(0) + p(4) + 2(p(1) + p(2) + p(3)))$<br>\n$= 2\\ln 281216000$<br>\nMarks: 1M<br>\n$\\approx 38.90926723$<br>\nMarks: 1A<br>\nRemarks: r.t. 38.9093<br>\n$\\approx 38.9093$<br>\n(ii) $\\frac{dp(t)}{dt}$<br>\n$= \\frac{4t^2}{t^2+4} + 2\\ln(t^2+4)$<br>\nMarks: 1A<br>\n$\\frac{d^2p(t)}{dt^2}$<br>\n$= 4\\left(\\frac{(t^2+4)(2t) - (t^2)(2t)}{(t^2+4)^2}\\right) + \\frac{4t}{t^2+4}$<br>\nMarks: 1M<br>\n$= \\frac{32t}{(t^2+4)^2} + \\frac{4t}{t^2+4}$<br>\nMarks: 1A<br>\n$= \\frac{4t(t^2+12)}{(t^2+4)^2}$<br>\n$\\frac{d^2p(t)}{dt^2} = 0$ when $t = 0$ and $\\frac{d^2p(t)}{dt^2} &gt; 0$ for $0 &lt; t \\leq 4$.<br>\nMarks: 1A<br>\nRemarks: f.t.<br>\nThus, $\\alpha_1$ is an over-estimate.<br>\n(b) (i) Let $u = \\ln(2e^t + 1)$.<br>\nSo, we have $\\frac{du}{dt} = \\frac{2e^t}{2e^t + 1}$.<br>\nMarks: 1A<br>\n$\\beta = \\int_0^4 q(t) dt$<br>\nMarks: 1M<br>\n$= \\int_0^4 \\frac{4e^t \\ln(2e^t + 1)}{(2 + e^{-t})e^t} dt$<br>\n$= \\int_0^4 \\frac{4e^t \\ln(2e^t + 1)}{2e^t + 1} dt$<br>\nMarks: 1M<br>\n$= 2 \\int_{\\ln 3}^{\\ln(2e^4+1)} u du$<br>\nMarks: 1M<br>\n$= \\left[ u^2 \\right]_{\\ln 3}^{\\ln(2e^4+1)}$<br>\nMarks: 1A<br>\nRemarks: r.t. 20.9043<br>\n$= (\\ln(2e^4+1))^2 - (\\ln 3)^2$<br>\n$\\approx 20.9043$</p>",
+   "file": "2019_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2019",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 11,
+   "title": "第 11 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "(ii) By(a)(ii), $a_{1}$ is an over-estimate of $\\alpha$.\nMarks: 1M\n$\\alpha_{1} > \\alpha$ $a_{1}+\\beta > \\alpha+\\beta$ $\\frac{\\beta}{\\alpha+\\beta} > \\frac{\\beta}{a_{1}+\\beta}$ $\\frac{\\beta}{a_{1}+\\beta}$ $= \\frac{(\\ln(2e^{4}+1))^{2}-(\\ln3)^{2}}{2\\ln281216000+(\\ln(2e^{4}+1))^{2}-(\\ln3)^{2}}$ $= 0.349491284$ $> 0.3$\nMarks: 1A\nRemarks: f.t.\nSo, we have $\\frac{\\beta}{\\alpha+\\beta} > \\frac{\\beta}{a_{1}+\\beta} > 30\\%$ Thus, the claim is agreed.\nMarks: 1A\nRemarks: f.t.\nBy(a)(ii), $a_{1}$ is an over-estimate of $\\alpha$.\nMarks: 1M\n$\\alpha_{1} > \\alpha$ $0.3(a_{1}+\\beta) > 0.3(\\alpha+\\beta)$ $0.3(a_{1}+\\beta)$ $= 0.3\\left(2\\ln281216000+(\\ln(2e^{4}+1))^{2}-(\\ln3)^{2}\\right)$ $= 17.94407958$ $<\\beta$\nMarks: 1M\nSo, we have $\\beta > 0.3(a_{1}+\\beta) > 0.3(\\alpha+\\beta)$ Thus, the claim is agreed.\nMarks: 1A\nRemarks: f.t.\nRemarks: (6)",
+   "html": "<p>(ii) By(a)(ii), $a_{1}$ is an over-estimate of $\\alpha$.<br>\nMarks: 1M<br>\n$\\alpha_{1} &gt; \\alpha$ $a_{1}+\\beta &gt; \\alpha+\\beta$ $\\frac{\\beta}{\\alpha+\\beta} &gt; \\frac{\\beta}{a_{1}+\\beta}$ $\\frac{\\beta}{a_{1}+\\beta}$ $= \\frac{(\\ln(2e^{4}+1))^{2}-(\\ln3)^{2}}{2\\ln281216000+(\\ln(2e^{4}+1))^{2}-(\\ln3)^{2}}$ $= 0.349491284$ $&gt; 0.3$<br>\nMarks: 1A<br>\nRemarks: f.t.<br>\nSo, we have $\\frac{\\beta}{\\alpha+\\beta} &gt; \\frac{\\beta}{a_{1}+\\beta} &gt; 30\\%$ Thus, the claim is agreed.<br>\nMarks: 1A<br>\nRemarks: f.t.<br>\nBy(a)(ii), $a_{1}$ is an over-estimate of $\\alpha$.<br>\nMarks: 1M<br>\n$\\alpha_{1} &gt; \\alpha$ $0.3(a_{1}+\\beta) &gt; 0.3(\\alpha+\\beta)$ $0.3(a_{1}+\\beta)$ $= 0.3\\left(2\\ln281216000+(\\ln(2e^{4}+1))^{2}-(\\ln3)^{2}\\right)$ $= 17.94407958$ $&lt;\\beta$<br>\nMarks: 1M<br>\nSo, we have $\\beta &gt; 0.3(a_{1}+\\beta) &gt; 0.3(\\alpha+\\beta)$ Thus, the claim is agreed.<br>\nMarks: 1A<br>\nRemarks: f.t.<br>\nRemarks: (6)</p>",
+   "file": "2019_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2019",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 12,
+   "title": "第 12 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "t\nRemarks: 0≤t<4ln2 t=4ln2 t>4ln2\n$\\frac{d}{dt}(\\frac{dV}{dt})$\nRemarks: - 0 +\n(c)(i) $$\\frac{dS}{dt}=\\frac{2}{3}v^{-\\frac{1}{3}}\\frac{dV}{dt}$$\nMarks: 1M\nWhen $t=4\\ln2$， $\\frac{dS}{dt}$ $=\\frac{2}{3}(8)^{-\\frac{1}{3}}\\left(\\frac{-32(4)}{(4+4)^2}\\right)$ $=\\frac{-2}{3}$\nMarks: 1A\n$$S=16(e^{0.5t}+4)^{-\\frac{2}{3}}$$ $\\frac{dS}{dt}$ $=16\\left(\\frac{-2}{3}(e^{0.5t}+4)^{-\\frac{5}{3}}(0.5e^{0.5t})\\right)$ $=\\frac{-16e^{0.5t}}{3(e^{0.5t}+4)^{\\frac{5}{3}}}$ When $t=4\\ln2$，we have $\\frac{dS}{dt}=\\frac{-2}{3}$.\nMarks: 1M\n(ii) $$\\frac{dS}{dt}=\\frac{2}{3}v^{-\\frac{1}{3}}\\frac{dV}{dt}$$ $\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)=\\frac{2}{3}v^{-\\frac{1}{3}}\\frac{d}{dt}\\left(\\frac{dV}{dt}\\right)-\\frac{2}{9}v^{-\\frac{4}{3}}\\left(\\frac{dV}{dt}\\right)^2$\nMarks: 1M\nWhen $t=4\\ln2$， $\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)$ $=\\frac{2}{3}(8)^{-\\frac{1}{3}}(0)-\\frac{2}{9}(8)^{-\\frac{4}{3}}(-2)^2$ $=\\frac{-1}{18}$ $\\neq0$\nMarks: 1M\nThus，the claim is not correct.\nMarks: 1A\n$$\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)=\\frac{16e^{0.5t}(e^{0.5t}-6)}{9(e^{0.5t}+4)^{\\frac{8}{3}}}$$ For $\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)=0$，we have $t=2\\ln6\\neq4\\ln2$。 Thus，the claim is not correct.\nMarks: 1M",
+   "html": "<p>t<br>\nRemarks: 0≤t&lt;4ln2 t=4ln2 t&gt;4ln2<br>\n$\\frac{d}{dt}(\\frac{dV}{dt})$<br>\nRemarks: - 0 +<br>\n(c)(i) $$\\frac{dS}{dt}=\\frac{2}{3}v^{-\\frac{1}{3}}\\frac{dV}{dt}$$<br>\nMarks: 1M<br>\nWhen $t=4\\ln2$， $\\frac{dS}{dt}$ $=\\frac{2}{3}(8)^{-\\frac{1}{3}}\\left(\\frac{-32(4)}{(4+4)^2}\\right)$ $=\\frac{-2}{3}$<br>\nMarks: 1A<br>\n$$S=16(e^{0.5t}+4)^{-\\frac{2}{3}}$$ $\\frac{dS}{dt}$ $=16\\left(\\frac{-2}{3}(e^{0.5t}+4)^{-\\frac{5}{3}}(0.5e^{0.5t})\\right)$ $=\\frac{-16e^{0.5t}}{3(e^{0.5t}+4)^{\\frac{5}{3}}}$ When $t=4\\ln2$，we have $\\frac{dS}{dt}=\\frac{-2}{3}$.<br>\nMarks: 1M<br>\n(ii) $$\\frac{dS}{dt}=\\frac{2}{3}v^{-\\frac{1}{3}}\\frac{dV}{dt}$$ $\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)=\\frac{2}{3}v^{-\\frac{1}{3}}\\frac{d}{dt}\\left(\\frac{dV}{dt}\\right)-\\frac{2}{9}v^{-\\frac{4}{3}}\\left(\\frac{dV}{dt}\\right)^2$<br>\nMarks: 1M<br>\nWhen $t=4\\ln2$， $\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)$ $=\\frac{2}{3}(8)^{-\\frac{1}{3}}(0)-\\frac{2}{9}(8)^{-\\frac{4}{3}}(-2)^2$ $=\\frac{-1}{18}$ $\\neq0$<br>\nMarks: 1M<br>\nThus，the claim is not correct.<br>\nMarks: 1A<br>\n$$\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)=\\frac{16e^{0.5t}(e^{0.5t}-6)}{9(e^{0.5t}+4)^{\\frac{8}{3}}}$$ For $\\frac{d}{dt}\\left(\\frac{dS}{dt}\\right)=0$，we have $t=2\\ln6\\neq4\\ln2$。 Thus，the claim is not correct.<br>\nMarks: 1M</p>",
+   "file": "2019_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "解答",
+   "qno": 8,
+   "title": "第 8 題 評卷參考",
+   "section": "M1",
+   "tags": [
+    "評卷參考"
+   ],
+   "text": "8. (a)\n$$\\int_{0}^{0.5} e^{-x^2/2} \\, dx$$\n$$= \\sqrt{2\\pi} \\int_{0}^{0.5} \\frac{1}{\\sqrt{2\\pi}} e^{-x^2/2} \\, dx$$\n$$= 0.1915\\sqrt{2\\pi}$$\n1M+1A  r.t. 0.4800\n(b)\nConsider $$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx.$$\nLet $u = \\frac{-x^2}{2}$.\n$$\\frac{du}{dx} = -x$$\n$$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx$$\n$$= -\\int_{0}^{-\\frac{1}{8}} e^u \\, du$$\n$$= -[e^u]_{0}^{-\\frac{1}{8}}$$\n$$= 1 - e^{-\\frac{1}{8}}$$\n$y = 0$ when $x = 0.5$.\n1M\nThe required area\n$$= -\\int_{0}^{0.5} (2x - 1)e^{-x^2/2} \\, dx$$\n$$= -2 \\int_{0}^{0.5} xe^{-x^2/2} \\, dx + \\int_{0}^{0.5} e^{-x^2/2} \\, dx$$\n$$= 2(e^{-\\frac{1}{8}} - 1) + 0.1915\\sqrt{2\\pi}$$\n1M+1A 1M for using the result of (a) r.t. 0.2450\n---(7)",
+   "html": "<p>8. (a)<br>\n$$\\int_{0}^{0.5} e^{-x^2/2} \\, dx$$<br>\n$$= \\sqrt{2\\pi} \\int_{0}^{0.5} \\frac{1}{\\sqrt{2\\pi}} e^{-x^2/2} \\, dx$$<br>\n$$= 0.1915\\sqrt{2\\pi}$$<br>\n1M+1A  r.t. 0.4800<br>\n(b)<br>\nConsider $$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx.$$<br>\nLet $u = \\frac{-x^2}{2}$.<br>\n$$\\frac{du}{dx} = -x$$<br>\n$$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx$$<br>\n$$= -\\int_{0}^{-\\frac{1}{8}} e^u \\, du$$<br>\n$$= -[e^u]_{0}^{-\\frac{1}{8}}$$<br>\n$$= 1 - e^{-\\frac{1}{8}}$$<br>\n$y = 0$ when $x = 0.5$.<br>\n1M<br>\nThe required area<br>\n$$= -\\int_{0}^{0.5} (2x - 1)e^{-x^2/2} \\, dx$$<br>\n$$= -2 \\int_{0}^{0.5} xe^{-x^2/2} \\, dx + \\int_{0}^{0.5} e^{-x^2/2} \\, dx$$<br>\n$$= 2(e^{-\\frac{1}{8}} - 1) + 0.1915\\sqrt{2\\pi}$$<br>\n1M+1A 1M for using the result of (a) r.t. 0.2450<br>\n---(7)</p>",
+   "file": "2024_MS_split.md"
   }
  ]
 };

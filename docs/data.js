@@ -36480,7 +36480,8 @@ window.QB = {
    ],
    "text": "Let $a$ be a constant. If the coefficient of $x$ in the expansion of $(2 - 3x)^5\\left(x + \\frac{a}{x}\\right)^2$ is $\\frac{160}{3}$, find $a$ and the coefficient of $x^2$ in the expansion.\n(5 marks)",
    "html": "<p>Let $a$ be a constant. If the coefficient of $x$ in the expansion of $(2 - 3x)^5\\left(x + \\frac{a}{x}\\right)^2$ is $\\frac{160}{3}$, find $a$ and the coefficient of $x^2$ in the expansion. (5 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "Very good. About 70% of the candidates were able to express the coefficient of x in terms of a and then find the answers."
   },
   {
    "subject": "數學",
@@ -36495,7 +36496,8 @@ window.QB = {
    ],
    "text": "Let $O$ be the origin. The position vectors of $P$ and $Q$ are $-2i - k$ and $2i - j + k$ respectively. Denote the circle passing through $O$, $P$ and $Q$ by $C$. Let $R$ be a point lying on $PQ$ such that $OR$ is perpendicular to $OQ$.\n(a) By considering the ratio of $PR$ to $RQ$, find $\\overrightarrow{OR}$. (3 marks)\n(b) $OR$ produced meets $C$ at another point $S$. Find $\\overrightarrow{OS}$. (3 marks)\n(c) Let $\\Pi$ be the plane which contains $C$.\n(i) Find a non-zero vector which is perpendicular to $\\Pi$.\n(ii) Let $G$ be the centre of $C$. Denote the projection of point $A(-6, -22, 2)$ on $\\Pi$ by $B$. Describe the geometric relationship between $O$, $B$ and $G$. Explain your answer. (6 marks)",
    "html": "<p>Let $O$ be the origin. The position vectors of $P$ and $Q$ are $-2i - k$ and $2i - j + k$ respectively. Denote the circle passing through $O$, $P$ and $Q$ by $C$. Let $R$ be a point lying on $PQ$ such that $OR$ is perpendicular to $OQ$. (a) By considering the ratio of $PR$ to $RQ$, find $\\overrightarrow{OR}$. (3 marks) (b) $OR$ produced meets $C$ at another point $S$. Find $\\overrightarrow{OS}$. (3 marks) (c) Let $\\Pi$ be the plane which contains $C$. (i) Find a non-zero vector which is perpendicular to $\\Pi$. (ii) Let $G$ be the centre of $C$. Denote the projection of point $A(-6, -22, 2)$ on $\\Pi$ by $B$. Describe the geometric relationship between $O$, $B$ and $G$. Explain your answer. (6 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Fair. Many candidates were able to apply the section formula to express OR with a suitable parameter. However, some candidates wrongly thought that OR·PQ=0. Some candidates wrongly wrote PR: RQ = 1: 1 or other ratios without any justification.\nPoor. Only a small number of candidates were able to find OS by using the condition PQ·PQ = 0. Some candidates attempted to use trigonometry to find the length of OS. However, they failed to find all the numerical values in the intermediate steps in exact values and thus could not arrive at the correct answer.\nFair. Some candidates were able to point out that OP×OQ is a possible vector.\nPoor. Only a small number of candidates were able to find OG and OB."
   },
   {
    "subject": "數學",
@@ -36511,7 +36513,8 @@ window.QB = {
    ],
    "text": "(a) Consider the system of linear equations in real variables $x, y, z$\n$$E: \\begin{cases} x + ay + (a+1)z = 2 \\\\ x + (a+4)y + (2a+4)z = b+1, \\text{ where } a, b \\in \\mathbb{R}. \\\\ 2x + 3y + 5z = b \\end{cases}$$\n(i) Assume that $(E)$ has a unique solution. Find the range of values of $a$.\n(ii) Assume that $a=1$. If $(E)$ is consistent, find $b$.\n(iii) Assume that $a \\neq 1$ and $(E)$ is inconsistent. Find the range of values of $b$.\n(7 marks)\n(b) Consider the system of linear equations in real variables $x, y, z$\n$$F: \\begin{cases} x + 2y + 3z = 2 \\\\ x + 6y + 8z = s+1, \\text{ where } s \\in \\mathbb{R}. \\\\ 2x + 3y + 5z = s \\end{cases}$$\nDoes there exist a pair of real constants $m$ and $n$ (independent of $s$) such that for every $s \\in \\mathbb{R}$, $(F)$ has a real solution $(x, y, z)$ satisfying $mx + ny + z = -2$? Explain your answer.\n(6 marks)",
    "html": "<p>(a) Consider the system of linear equations in real variables $x, y, z$ $$E: \\begin{cases} x + ay + (a+1)z = 2 \\\\ x + (a+4)y + (2a+4)z = b+1, \\text{ where } a, b \\in \\mathbb{R}. \\\\ 2x + 3y + 5z = b \\end{cases}$$ (i) Assume that $(E)$ has a unique solution. Find the range of values of $a$. (ii) Assume that $a=1$. If $(E)$ is consistent, find $b$. (iii) Assume that $a \\neq 1$ and $(E)$ is inconsistent. Find the range of values of $b$. (7 marks) (b) Consider the system of linear equations in real variables $x, y, z$ $$F: \\begin{cases} x + 2y + 3z = 2 \\\\ x + 6y + 8z = s+1, \\text{ where } s \\in \\mathbb{R}. \\\\ 2x + 3y + 5z = s \\end{cases}$$ Does there exist a pair of real constants $m$ and $n$ (independent of $s$) such that for every $s \\in \\mathbb{R}$, $(F)$ has a real solution $(x, y, z)$ satisfying $mx + ny + z = -2$? Explain your answer. (6 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a) (i)) Very good. Many candidates were able to find the range of values of a by considering 1 a + 1 1 a + 4 2a + 4 ≠ 0. However, some candidates wrongly wrote ‘a ≠ 3/2 or a ≠ 1’ 2 3 5 instead of ‘a ≠ 3/2 and a ≠ 1’ as their answers.\nVery good. About 70% of the candidates were able to use Gaussian elimination to find b\nFair. Some candidates wrongly deduced from (a)(i) that b ≠ 5.\nFair. Some candidates wrongly assumed that (F) has infinitely many solutions and expressed (x,y,z) in terms of s and t.\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -36528,7 +36531,8 @@ window.QB = {
    ],
    "text": "(a) Let $a$ be a non-zero constant. Prove that $\\int_{0}^{1} x^{2} e^{ax} \\, dx = \\frac{(a^{2}-2a+2)e^{a}-2}{a^{3}}$. (3 marks)\n(b) Using (a) and integration by substitution, evaluate $\\int_{0}^{e-1} x(\\ln(1+x))^{2} \\, dx$. (4 marks)\n(c) Evaluate $\\int_{0}^{\\frac{\\pi}{2}} (\\ln(1+(e-1)\\cos x))^{2} \\sin 2x \\, dx$. (3 marks)\n(d) Evaluate $\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} (\\ln(1+(e-1)\\sin x))^{2} \\sin 2x \\, dx$. (3 marks)",
    "html": "<p>(a) Let $a$ be a non-zero constant. Prove that $\\int_{0}^{1} x^{2} e^{ax} \\, dx = \\frac{(a^{2}-2a+2)e^{a}-2}{a^{3}}$. (3 marks) (b) Using (a) and integration by substitution, evaluate $\\int_{0}^{e-1} x(\\ln(1+x))^{2} \\, dx$. (4 marks) (c) Evaluate $\\int_{0}^{\\frac{\\pi}{2}} (\\ln(1+(e-1)\\cos x))^{2} \\sin 2x \\, dx$. (3 marks) (d) Evaluate $\\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} (\\ln(1+(e-1)\\sin x))^{2} \\sin 2x \\, dx$. (3 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Good. Many candidates were able to apply integration by parts twice to complete the proof.\nFair. Some candidates attempted to use integration by substitution, but they did not use (a) and made lengthy manipulation.\nPoor. Only a small number of candidates were able to use a suitable substitution to evaluate the required integral.\nPoor. Only a small number of candidates were able to use a suitable substitution to evaluate the required integral. Although some candidates successfully changed the integration interval from (π/2,π) to (0,π/2) by using substitution, they used wrong trigonometric identities to simply sin(π/2+u) or sin(π+2u)."
   },
   {
    "subject": "數學",
@@ -36543,7 +36547,8 @@ window.QB = {
    ],
    "text": "Let $f(x) = -x \\sin x$.\n(a) Prove that $f\\left(\\frac{\\pi}{2} + h\\right) - f\\left(\\frac{\\pi}{2}\\right) = \\pi \\sin^2\\left(\\frac{h}{2}\\right) - h \\cos h$.\n(b) Using (a), find $f'\\left(\\frac{\\pi}{2}\\right)$ from first principles.\n(5 marks)",
    "html": "<p>Let $f(x) = -x \\sin x$. (a) Prove that $f\\left(\\frac{\\pi}{2} + h\\right) - f\\left(\\frac{\\pi}{2}\\right) = \\pi \\sin^2\\left(\\frac{h}{2}\\right) - h \\cos h$. (b) Using (a), find $f'\\left(\\frac{\\pi}{2}\\right)$ from first principles. (5 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 70% of the candidates were able to use suitable trigonometric identities to complete the proof.\nVery good. Many candidates were able to write f&#x27; (π/2) = lim f (π/2) - f (π/2) / h. However, some candidates did not indicate clearly the use of the important limit lim h→0 h/h/2 = 1 in their calculations."
   },
   {
    "subject": "數學",
@@ -36559,7 +36564,8 @@ window.QB = {
    ],
    "text": "(a) Find a pair of constants $p$ and $q$ such that $11\\sin x + 7\\cos x = p(3\\sin x + \\cos x) + q(3\\cos x - \\sin x)$.\n(b) Evaluate $\\int_{0}^{\\frac{\\pi}{4}} \\frac{11\\sin x + 7\\cos x}{3\\sin x + \\cos x} \\, dx$.\n(6 marks)",
    "html": "<p>(a) Find a pair of constants $p$ and $q$ such that $11\\sin x + 7\\cos x = p(3\\sin x + \\cos x) + q(3\\cos x - \\sin x)$. (b) Evaluate $\\int_{0}^{\\frac{\\pi}{4}} \\frac{11\\sin x + 7\\cos x}{3\\sin x + \\cos x} \\, dx$. (6 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 90% of the candidates were able to compare the coefficients of sin x and cos x in the given identity to find the constants p and q.\nGood. Many candidates were able to use the result of (a) to split the required integral into two parts. However, some candidates were unable to evaluate the definite integral ∫4π/3cos x - sin x/3sin x + cos x dx."
   },
   {
    "subject": "數學",
@@ -36574,7 +36580,8 @@ window.QB = {
    ],
    "text": "(a) Prove that $\\cos 3x = 4\\cos^3 x - 3\\cos x$.\n(b) Using (a), solve the equation $\\sec^3 x - 6\\sec^2 x + 8 = 0$, where $\\frac{\\pi}{2} < x < \\frac{3\\pi}{2}$.\n(5 marks)",
    "html": "<p>(a) Prove that $\\cos 3x = 4\\cos^3 x - 3\\cos x$. (b) Using (a), solve the equation $\\sec^3 x - 6\\sec^2 x + 8 = 0$, where $\\frac{\\pi}{2} < x < \\frac{3\\pi}{2}$. (5 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 85% of the candidates were able to use suitable trigonometric identities to complete the proof.\nGood. Many candidates were able to use (a) to obtain the equation cos 3x = -1/2. However, some candidates failed to find all the solutions in the range 1/2 &lt; x &amp;lt; 3π/2 or did not reject the solutions out of the range."
   },
   {
    "subject": "數學",
@@ -36589,7 +36596,8 @@ window.QB = {
    ],
    "text": "Let $A$ be a $2 \\times 2$ real matrix such that $A^2 + A + I = 0$, where $I$ is the $2 \\times 2$ identity matrix.\n(a) Prove that $A^3 = I$.\n(b) Prove that $A$ is non-singular.\n(c) Someone claims that $\\left(A^{1000} + (A^{-1})^{2000}\\right)^{-1}$ can be expressed in the form of $\\alpha I + \\beta A$, where $\\alpha$ and $\\beta$ are real numbers. Is the claim correct? Explain your answer.\n(7 marks)",
    "html": "<p>Let $A$ be a $2 \\times 2$ real matrix such that $A^2 + A + I = 0$, where $I$ is the $2 \\times 2$ identity matrix. (a) Prove that $A^3 = I$. (b) Prove that $A$ is non-singular. (c) Someone claims that $\\left(A^{1000} + (A^{-1})^{2000}\\right)^{-1}$ can be expressed in the form of $\\alpha I + \\beta A$, where $\\alpha$ and $\\beta$ are real numbers. Is the claim correct? Explain your answer. (7 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 70% of the candidates were able to multiply both sides of A² + A + I = 0 by a suitable matrix to complete the proof.\nFair. Some candidates wrongly assumed that A⁻¹ already exists in the beginning of the proof. Besides, some candidates attempted to calculate det(A) but did not show the related properties of matrices, such as det(A³) = (den(A))³, in the proof.\nFair. Some candidates attempted to use (a) and other properties of matrices to simplify the given expression. Also, some candidates wrongly thought that (X + Y)⁻¹ = X⁻¹ + Y⁻¹.\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -36604,7 +36612,8 @@ window.QB = {
    ],
    "text": "(a) Let $r$ be a positive constant. Figure 1 shows the shaded region which is inside the circle $x^2 + (y-r)^2 = r^2$ and below the horizontal line $y = h$, where $0 \\leq h \\leq 2r$. Prove that the volume of the solid of revolution generated by revolving the shaded region about the $y$-axis is $\\frac{\\pi}{3} h^2 (3r - h)$.\n![Figure 1](image1)\n(b) A solid metal sphere of radius 10 cm is put into an empty right cylindrical container of radius 11 cm and height 20 cm, with longitudinal section as shown in Figure 2. Starting from time $t = 0$, water is added to the container at a constant rate of $1\\text{ cm}^3$ per second. Let $h\\text{ cm}$ be the depth of water after $t$ seconds. By expressing $\\frac{dh}{dt}$ in terms of $h$, find the greatest value of $\\frac{dh}{dt}$.\n![Figure 2](image2)\n(7 marks)",
    "html": "<p>(a) Let $r$ be a positive constant. Figure 1 shows the shaded region which is inside the circle $x^2 + (y-r)^2 = r^2$ and below the horizontal line $y = h$, where $0 \\leq h \\leq 2r$. Prove that the volume of the solid of revolution generated by revolving the shaded region about the $y$-axis is $\\frac{\\pi}{3} h^2 (3r - h)$. ![Figure 1](image1) (b) A solid metal sphere of radius 10 cm is put into an empty right cylindrical container of radius 11 cm and height 20 cm, with longitudinal section as shown in Figure 2. Starting from time $t = 0$, water is added to the container at a constant rate of $1\\text{ cm}^3$ per second. Let $h\\text{ cm}$ be the depth of water after $t$ seconds. By expressing $\\frac{dh}{dt}$ in terms of $h$, find the greatest value of $\\frac{dh}{dt}$. ![Figure 2](image2) (7 marks)</p>\n<figure><img src=\"/M2_figs/2023_Q6_fig1.png\" alt=\"2023 M2 Q6 Figure 1\" loading=\"lazy\"><figcaption>Figure 1（原卷）</figcaption></figure>\n<figure><img src=\"/M2_figs/2023_Q6_fig2.png\" alt=\"2023 M2 Q6 Figure 2\" loading=\"lazy\"><figcaption>Figure 2（原卷）</figcaption></figure>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Good. Many candidates were able to use definite integration to complete the proof.\nFair. Many candidates were able to apply chain rule in their calculations. Some candidates attempted to find the greatest value of dh/dt by using differentiation. However, when they calculated dh(dh/dt), they wrongly wrote it as d²h/dt²."
   },
   {
    "subject": "數學",
@@ -36621,7 +36630,8 @@ window.QB = {
    ],
    "text": "Let $f(x)$ be a function defined on the interval $(-2, 2)$. Denote the curve $y = f(x)$ by $\\Gamma$. At any point $(x, y)$ on $\\Gamma$, the slope of the tangent to $\\Gamma$ is $\\frac{k - 3x}{\\sqrt{4 - x^2}}$, where $k$ is a constant. It is given that $\\Gamma$ passes through the origin.\n(a) Find the equation of $\\Gamma$ in terms of $k$.\n(b) Suppose that $\\Gamma$ has a turning point.\n(i) Find the range of values of $k$.\n(ii) Does $\\Gamma$ have a point of inflexion? Explain your answer.\n(7 marks)",
    "html": "<p>Let $f(x)$ be a function defined on the interval $(-2, 2)$. Denote the curve $y = f(x)$ by $\\Gamma$. At any point $(x, y)$ on $\\Gamma$, the slope of the tangent to $\\Gamma$ is $\\frac{k - 3x}{\\sqrt{4 - x^2}}$, where $k$ is a constant. It is given that $\\Gamma$ passes through the origin. (a) Find the equation of $\\Gamma$ in terms of $k$. (b) Suppose that $\\Gamma$ has a turning point. (i) Find the range of values of $k$. (ii) Does $\\Gamma$ have a point of inflexion? Explain your answer. (7 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Good. Many candidates attempted to find the equation by using indefinite integration with a suitable substitution. However, when finding the integration constant, some candidates wrongly thought that Γ passes through the point (-2,2).\nGood. Many candidates were able to set dy/dx=0 to find the x-coordinate of the turning point. However, many candidates failed to use the domain of the function to find the range of values of k.\nFair. Many candidates knew that they need to find d²y/dx² in this part. Some candidates solved the equation d²y/dx²=0 and preformed the sign test and then concluded that Γ has a point of inflexion. But they overlooked that the x-coordinate of the point of inflexion should lie in the interval (-2,2)."
   },
   {
    "subject": "數學",
@@ -36636,7 +36646,8 @@ window.QB = {
    ],
    "text": "(a) Let $\\theta \\in \\mathbb{R}$. Using mathematical induction, prove that $\\sin \\theta \\sum_{k=1}^{n} \\sin 2k\\theta = \\sin n\\theta \\sin(n+1)\\theta$ for all positive integers $n$.\n(b) Using (a), find a pair of rational numbers $a$ and $b$ such that $\\sum_{k=1}^{111} \\sin \\frac{k\\pi}{11} \\cos \\frac{k\\pi}{11} = a \\sin b\\pi$, where $0 < b < \\frac{1}{2}$.\n(8 marks)",
    "html": "<p>(a) Let $\\theta \\in \\mathbb{R}$. Using mathematical induction, prove that $\\sin \\theta \\sum_{k=1}^{n} \\sin 2k\\theta = \\sin n\\theta \\sin(n+1)\\theta$ for all positive integers $n$. (b) Using (a), find a pair of rational numbers $a$ and $b$ such that $\\sum_{k=1}^{111} \\sin \\frac{k\\pi}{11} \\cos \\frac{k\\pi}{11} = a \\sin b\\pi$, where $0 < b < \\frac{1}{2}$. (8 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Very good. Many candidates attempted to prove the identity by using appropriate approach of mathematical induction. However, some candidates wrongly wrote that sinθ ∑k=1sin 2kθ = sinθsin mθsin(m+1)θ and thus failed to complete the proof.\nGood. Many candidates were able to use the identity sin 2θ = 2sinθcosθ and (a) to evaluate the required sum. But some candidates were not able to simplify the expression sin 111π/11sin 112π/11 to get the correct values of a and b.\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -36651,7 +36662,8 @@ window.QB = {
    ],
    "text": "Define $f(x) = xe^{-x^2}$ for all $x \\in \\mathbb{R}$. Denote the graph of $y = f(x)$ by $G$.\n(a) Find $f'(x)$ and $f''(x)$. (3 marks)\n(b) Find the maximum point(s) and the minimum point(s) of $G$. (3 marks)\n(c) Let $L$ be the tangent to $G$ at the point $\\left(1, \\frac{1}{e}\\right)$.\n(i) Find the equation of $L$.\n(ii) By considering $f''(x)$, explain why $G$ lies below $L$ in the interval $(0, 1)$.\n(iii) Find the area of the region bounded by $G, L$ and the $y$-axis. (6 marks)",
    "html": "<p>Define $f(x) = xe^{-x^2}$ for all $x \\in \\mathbb{R}$. Denote the graph of $y = f(x)$ by $G$. (a) Find $f'(x)$ and $f''(x)$. (3 marks) (b) Find the maximum point(s) and the minimum point(s) of $G$. (3 marks) (c) Let $L$ be the tangent to $G$ at the point $\\left(1, \\frac{1}{e}\\right)$. (i) Find the equation of $L$. (ii) By considering $f''(x)$, explain why $G$ lies below $L$ in the interval $(0, 1)$. (iii) Find the area of the region bounded by $G, L$ and the $y$-axis. (6 marks)</p>",
-   "file": "2023_P1_題目英文卷.md"
+   "file": "2023_P1_題目英文卷.md",
+   "report": "((a)) Very good. Many candidates were able to use the product rule to find the answers.\nVery good. Many candidates were able to apply first or second derivative test to find the answers. A small number of candidates did not label clearly what the positive and negative signs were referring to in the working.\nGood. Many candidates were able to find the slope and the equation of L.\nPoor. Some candidates could point out that f&quot;(x) &amp;lt; 0 in the interval (0,1), but then they made wrong conclusions such as f&quot;(x) is decreasing or f&#x27;(x) &amp;lt; 0. Besides, some candidates wrongly thought that they need to find the points of inflexion.\nFair. Some candidates were able to evaluate ∫01xe x2 dx to get the correct area."
   },
   {
    "subject": "數學",
@@ -39575,7 +39587,8 @@ window.QB = {
    ],
    "text": "Let $O, A$ and $B$ be three distinct points in a rectangular coordinate plane such that $|\\overrightarrow{OB}| = |\\overrightarrow{OA}| + |\\overrightarrow{AB}|$, where $O$ is the origin.\n(a) Describe the geometric relationship between $O, A$ and $B$.\n(b) Suppose that $\\overrightarrow{OA} = 3\\mathbf{i} + 4\\mathbf{j}$ and $|\\overrightarrow{OB}| = 20$. Find $\\overrightarrow{AB}$.\n(3 marks)",
    "html": "<p>Let $O, A$ and $B$ be three distinct points in a rectangular coordinate plane such that $|\\overrightarrow{OB}| = |\\overrightarrow{OA}| + |\\overrightarrow{AB}|$, where $O$ is the origin. (a) Describe the geometric relationship between $O, A$ and $B$. (b) Suppose that $\\overrightarrow{OA} = 3\\mathbf{i} + 4\\mathbf{j}$ and $|\\overrightarrow{OB}| = 20$. Find $\\overrightarrow{AB}$. (3 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 70% of the candidates were able to point out that O, A and B are collinear. Some mistakenly thought that O, A and B form a triangle.\nGood. About 55% of the candidates managed to use |A\\overline{A} | = 3 |O\\overline{A} | and AB//OA to find \\(\\overline{A\\overline{B}}\\). Some candidates mistakenly thought that \\(\\overline{A\\overline{B}} = 4\\overline{O\\overline{A}}\\) or \\(\\overline{A\\overline{B}} = -3\\overline{O\\overline{A}}\\)."
   },
   {
    "subject": "數學",
@@ -39591,7 +39604,8 @@ window.QB = {
    ],
    "text": "Define $f(x) = \\frac{2(x+2)^2}{2x^2 + 6x + 5}$ for all $x \\in \\mathbb{R}$. Denote the graph of $y = f(x)$ by $G$.\n(a) Find the asymptote(s) of $G$. (2 marks)\n(b) Find $f'(x)$. (2 marks)\n(c) Find the maximum point(s) and the minimum point(s) of $G$. (3 marks)\n(d) Sketch $G$. (3 marks)\n(e) Find the area of the region bounded by $G$, the $x$-axis and the $y$-axis. (3 marks)",
    "html": "<p>Define $f(x) = \\frac{2(x+2)^2}{2x^2 + 6x + 5}$ for all $x \\in \\mathbb{R}$. Denote the graph of $y = f(x)$ by $G$. (a) Find the asymptote(s) of $G$. (2 marks) (b) Find $f'(x)$. (2 marks) (c) Find the maximum point(s) and the minimum point(s) of $G$. (3 marks) (d) Sketch $G$. (3 marks) (e) Find the area of the region bounded by $G$, the $x$-axis and the $y$-axis. (3 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 60% of the candidates were able to find the horizontal asymptote by considering lim x→+∞f(x) or by expressing f(x) in the form 1+2x+3/2x²+6x+5. Some candidates mistakenly thought that x = -3/2 is a vertical asymptote.\nVery good. Over 75% of the candidates were able to apply the quotient rule or product rule to find the answer. Candidates who did not express f(x) in the form 1+2x+3/2x²+6x+5 generally found it harder to simplify the answer.\nVery good. Over 60% of the candidates were able to apply suitable tests to find the maximum point and the minimum point.\nFair. Some candidates wrongly drew two separate curves above and below the asymptote respectively. Many candidates did not label the asymptote, the graph and/or the important points on the graph such as the y-intercept.\nGood. About half of the candidates realised that the area could be found by evaluating the integral ∫0f(x)dx. Among them the majority were able to use integration by substitution or other suitable techniques of integration to find the answer."
   },
   {
    "subject": "數學",
@@ -39608,7 +39622,8 @@ window.QB = {
    ],
    "text": "(a) Let $a$ be a non-zero constant. Using integration by substitution, find $\\int \\frac{1}{x^2 + a^2} \\, dx$ in terms of $a$.\n(3 marks)\n(b) Let $g(x)$ and $h(x)$ be continuous functions defined on $\\mathbf{R}$. It is given that $g(x)$ is an even function and $h(x)$ is an odd function. Prove that $\\int_{-c}^{c} \\frac{g(x)}{1 + e^{h(x)}} \\, dx = \\int_{0}^{c} g(x) \\, dx$, where $c$ is a constant.\n(4 marks)\n(c) Evaluate $\\int_{-1}^{1} \\frac{3^x + 3^{-x}}{(1 + e^{\\sin^3 x})(9^x + 9^{-x} + 7)} \\, dx$.\n(5 marks)",
    "html": "<p>(a) Let $a$ be a non-zero constant. Using integration by substitution, find $\\int \\frac{1}{x^2 + a^2} \\, dx$ in terms of $a$. (3 marks) (b) Let $g(x)$ and $h(x)$ be continuous functions defined on $\\mathbf{R}$. It is given that $g(x)$ is an even function and $h(x)$ is an odd function. Prove that $\\int_{-c}^{c} \\frac{g(x)}{1 + e^{h(x)}} \\, dx = \\int_{0}^{c} g(x) \\, dx$, where $c$ is a constant. (4 marks) (c) Evaluate $\\int_{-1}^{1} \\frac{3^x + 3^{-x}}{(1 + e^{\\sin^3 x})(9^x + 9^{-x} + 7)} \\, dx$. (5 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. Most candidates were able to apply the substitution x = atanu to find the integral. However, some candidates missed the constant of integration in their answer. Some candidates mistakenly wrote ∫1a du = ln|u| + C, and some did not turn u back to x in the final answer.\nFair. Less than half of the candidates were able to apply suitable substitutions and the properties of odd and even functions to prove the equality.\nPoor. Some candidates were able to identify the even function 3x+3-x/9x+9-x+7 as g(x) and the odd function sin³x as h(x) (although some made wrong choices such as g(x)=3x+3-x and h(x)=e sin³x), which enabled them to turn the required integral into ∫13x+3-x/9x+9-x+7 dx using the result of (b). However, very few candidates could use the correct substitution u=3x-3-x in evaluating the integral. Many tried u=3x+3-x without success.\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -39623,7 +39638,8 @@ window.QB = {
    ],
    "text": "(a) Consider the system of linear equations in real variables $x, y, z$\n$$E: \\begin{cases} 2x + z = -2 \\\\ -(2\\lambda+5)x + \\lambda y = -1, \\text{ where } \\lambda \\in \\mathbb{R}. \\\\ (\\lambda+2)x + y - z = 0 \\end{cases}$$\nAssume that $(E)$ has a unique solution.\n(i) Find the range of values of $\\lambda$.\n(ii) Solve $(E)$.\n(6 marks)\n(b) Let $u = hi + (2h+5)j - 2hk$ for any $h > 0$. Suppose that the vector $v$ is perpendicular to $(h+2)i + j - k$ and $u \\times v = \\mu i + 2hj - k$, where $\\mu$ is a real number.\n(i) Express $v$ and $\\mu$ in terms of $h$.\n(ii) Does there exist a value of $h$ such that the area of the parallelogram with adjacent sides $u$ and $v$ is 9? Explain your answer.\n(7 marks)",
    "html": "<p>(a) Consider the system of linear equations in real variables $x, y, z$ $$E: \\begin{cases} 2x + z = -2 \\\\ -(2\\lambda+5)x + \\lambda y = -1, \\text{ where } \\lambda \\in \\mathbb{R}. \\\\ (\\lambda+2)x + y - z = 0 \\end{cases}$$ Assume that $(E)$ has a unique solution. (i) Find the range of values of $\\lambda$. (ii) Solve $(E)$. (6 marks) (b) Let $u = hi + (2h+5)j - 2hk$ for any $h > 0$. Suppose that the vector $v$ is perpendicular to $(h+2)i + j - k$ and $u \\times v = \\mu i + 2hj - k$, where $\\mu$ is a real number. (i) Express $v$ and $\\mu$ in terms of $h$. (ii) Does there exist a value of $h$ such that the area of the parallelogram with adjacent sides $u$ and $v$ is 9? Explain your answer. (7 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a) (i)) Very good. Over 65% of the candidates were able to find the range of values of λ by considering | 2 0 1 | - (2λ+5) λ 0 | ≠ 0 . However, some candidates mistakenly wrote λ+2 1 -1 |\n&#x27;λ ≠ -5 or λ ≠ -1&#x27; instead of &#x27;λ ≠ -5 and λ ≠ -1&#x27; as the answer.\nGood. Many candidates were able to use Cramer&#x27;s rule to express x, y and z in terms of λ . However some made mistakes in computing Δx, Δy and Δz, and some also mistakenly took Δ = λ²+6λ+5 instead of Δ = -λ²-6λ-5 . This mistake often originated from (a)(i), when candidates turned an inequality of the form -λ²-6λ-5 ≠ 0 to λ²+6λ+5 ≠ 0 .\nFair. Some candidates were able to set up equations using the given information, namely, that v is perpendicular to (h+2)i+j-k, and that u×v=μi+2hj-k . However, very few candidates were able to recognise the connections with (a) and make use of its result; some candidates just did everything from scratch again."
   },
   {
    "subject": "數學",
@@ -39638,7 +39654,8 @@ window.QB = {
    ],
    "text": "Let $A = \\begin{pmatrix} -2 & 2 \\\\ 1 & 2 \\end{pmatrix}$ and $B = \\begin{pmatrix} 4 & 2 \\\\ 1 & 5 \\end{pmatrix}$.\n(a) Evaluate $A - 6A^{-1}$ and $ABA^{-1}$. (4 marks)\n(b) Find $B^n$, where $n$ is a positive integer. (3 marks)\n(c) Does there exist a positive integer $k$ such that $A^{2k}B^{2k}(A^{-1})^{2k} = (ABA^{-1})^{2k}$? Explain your answer. (3 marks)\n(d) Evaluate $A^{999}B^{999}(A^{-1})^{999}$. (2 marks)",
    "html": "<p>Let $A = \\begin{pmatrix} -2 & 2 \\\\ 1 & 2 \\end{pmatrix}$ and $B = \\begin{pmatrix} 4 & 2 \\\\ 1 & 5 \\end{pmatrix}$. (a) Evaluate $A - 6A^{-1}$ and $ABA^{-1}$. (4 marks) (b) Find $B^n$, where $n$ is a positive integer. (3 marks) (c) Does there exist a positive integer $k$ such that $A^{2k}B^{2k}(A^{-1})^{2k} = (ABA^{-1})^{2k}$? Explain your answer. (3 marks) (d) Evaluate $A^{999}B^{999}(A^{-1})^{999}$. (2 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Poor. Only very few candidates attempted this part as few could finish (b)(i). Of those who attempted, most were able to write down an equation involving the area of the parallelogram and some managed to obtain the correct conclusion by solving the equation. Some arrived at the quadratic equation 5h²+24h+16=0 and wrongly concluded that the answer is &#x27;ycs&#x27; since the discriminant of this equation is positive.\nVery good. Over 55% of the candidates were able to find the inverse of A and carry out matrix multiplication to find the correct answers.\nGood. Many candidates were able to apply the properties of matrices to deduce the relation B&quot; = A-1D&quot;A, where D is the answer of ABA-1 found in (a). However, not many candidates were able to arrive at the correct answer.\nPoor. Many candidates directly quoted the equality A999B999(A-1)999 = (ABA-1)999 without proof. Although this equality holds in the present case, it does not hold in general, and therefore one must provide sufficient steps to justify its correctness."
   },
   {
    "subject": "數學",
@@ -39655,7 +39672,8 @@ window.QB = {
    ],
    "text": "Let $x > 0$.\n(a) Find $\\lim_{h \\to 0} \\frac{\\sqrt{x+h} - \\sqrt{x}}{h}$.\n(b) Find $\\frac{d}{dx} e^{\\sqrt{x}}$ from first principles.\n(5 marks)",
    "html": "<p>Let $x > 0$. (a) Find $\\lim_{h \\to 0} \\frac{\\sqrt{x+h} - \\sqrt{x}}{h}$. (b) Find $\\frac{d}{dx} e^{\\sqrt{x}}$ from first principles. (5 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 80% of the candidates were able to find the limit by multiplying both the numerator and denominator by √x+h+√x.\nFair. Most candidates were able to write f&#x27;(x) = lim e√x+h- e√x/h. However, from here many candidates multiplied both the numerator and denominator by e√x+h+e√x/h and mistakenly thought that (e√x+h- e√x)(e√x+h+e√x) = e^{x+h} - e^x."
   },
   {
    "subject": "數學",
@@ -39670,7 +39688,8 @@ window.QB = {
    ],
    "text": "Let $m$ be a positive integer. Consider the expansion of $\\left(x^m - \\frac{2}{x}\\right)^{24}$ in descending powers of $x$.\n(a) Find the first 3 terms of the expansion.\n(b) If the 19th term of the expansion is a constant, find $m$ and the coefficient of $x^{60}$ in the expansion. (5 marks)",
    "html": "<p>Let $m$ be a positive integer. Consider the expansion of $\\left(x^m - \\frac{2}{x}\\right)^{24}$ in descending powers of $x$. (a) Find the first 3 terms of the expansion. (b) If the 19th term of the expansion is a constant, find $m$ and the coefficient of $x^{60}$ in the expansion. (5 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 70% of the candidates were able to use binomial theorem to expand the expression.\nVery good. Most candidates were able to find the value of m and the coefficient of x^6. However, some candidates wrote down the general term C^24(x^3)^(2-r) × (-2/√x) but mistakenly thought that the 19th term corresponds to r = 19. Some candidates missed the negative sign in finding the coefficient of x^6."
   },
   {
    "subject": "數學",
@@ -39685,7 +39704,8 @@ window.QB = {
    ],
    "text": "(a) Let $0 < x < \\frac{\\pi}{2}$. Prove that $\\csc 2x - \\cot 2x = \\tan x$.\n(b) Solve the equation $(\\csc 3\\theta - \\cot 3\\theta)(\\csc \\theta - \\cot \\theta) = 1$, where $\\frac{\\pi}{6} < \\theta < \\frac{\\pi}{3}$.\n(5 marks)",
    "html": "<p>(a) Let $0 < x < \\frac{\\pi}{2}$. Prove that $\\csc 2x - \\cot 2x = \\tan x$. (b) Solve the equation $(\\csc 3\\theta - \\cot 3\\theta)(\\csc \\theta - \\cot \\theta) = 1$, where $\\frac{\\pi}{6} < \\theta < \\frac{\\pi}{3}$. (5 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 85% of the candidates were able to use suitable trigonometric identities to complete the proof.\nGood. Most candidates were able to use the result of (a) to obtain tan 3θ/2tanθ/2 = 1, but some candidates mistakenly thought that this would imply tan 3θ/2 = 1 or tan θ/2 = 1."
   },
   {
    "subject": "數學",
@@ -39702,7 +39722,8 @@ window.QB = {
    ],
    "text": "(a) Let $k$ be a constant.\nUsing integration by parts, prove that $\\int \\cos(k \\ln x) \\mathrm{d}x = \\frac{x}{1+k^2} \\left( \\cos(k \\ln x) + k \\sin(k \\ln x) \\right) + \\text{constant}.$\n(b) Using (a), or otherwise, evaluate $\\int_1^e \\sin^2(\\pi \\ln x) \\mathrm{d}x$.\n(6 marks)",
    "html": "<p>(a) Let $k$ be a constant. Using integration by parts, prove that $\\int \\cos(k \\ln x) \\mathrm{d}x = \\frac{x}{1+k^2} \\left( \\cos(k \\ln x) + k \\sin(k \\ln x) \\right) + \\text{constant}.$ (b) Using (a), or otherwise, evaluate $\\int_1^e \\sin^2(\\pi \\ln x) \\mathrm{d}x$. (6 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Good. About half of the candidates were able to use integration by parts twice to obtain the result. However, some candidates forgot about the constant of integration.\nGood. Most candidates were able to make use of the identity sin²x = 1-cos2x/2 and the result of (a) to evaluate the integral. However, many candidates failed to simplify the answer. Some mistakenly wrote 1+2π² in place of 1+(2π)² in applying the result of (a).\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -39717,7 +39738,8 @@ window.QB = {
    ],
    "text": "Consider the system of linear equations in real variables $x, y, z$\n$$E: \\begin{cases} 3x + y - 9z = 0 \\\\ 2x + y - 7z = 0 \\end{cases}$$\n(a) Solve $(E)$.\n(b) Someone claims that $(E)$ has a unique solution $(x, y, z)$ satisfying $\\sin x + \\cos y - \\cos z = 0$, where $0 < z < \\frac{\\pi}{2}$. Do you agree? Explain your answer.\n(6 marks)",
    "html": "<p>Consider the system of linear equations in real variables $x, y, z$ $$E: \\begin{cases} 3x + y - 9z = 0 \\\\ 2x + y - 7z = 0 \\end{cases}$$ (a) Solve $(E)$. (b) Someone claims that $(E)$ has a unique solution $(x, y, z)$ satisfying $\\sin x + \\cos y - \\cos z = 0$, where $0 < z < \\frac{\\pi}{2}$. Do you agree? Explain your answer. (6 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 60% of the candidates were able to find the general solution using Gaussian elimination. However, some candidates did not mention that the parameter t in the general solutions is a real number.\nGood. Many candidates were able to use the result of (a) and suitable trigonometric identities to arrive at an equation that could be easily solved. However, some candidates were unable to carefully deal with all possibilities and reject the solutions that are out of range in order to arrive at the correct conclusion."
   },
   {
    "subject": "數學",
@@ -39732,7 +39754,8 @@ window.QB = {
    ],
    "text": "Let $C$ be the curve $x^2y + 2xy^2 + 8 = 0$.\n(a) Find $\\frac{dy}{dx}$ in terms of $x$ and $y$.\n(b) Someone claims that two of the tangents to $C$ are parallel to the straight line $x + 2y + 1 = 0$. Do you agree? Explain your answer.\n(6 marks)",
    "html": "<p>Let $C$ be the curve $x^2y + 2xy^2 + 8 = 0$. (a) Find $\\frac{dy}{dx}$ in terms of $x$ and $y$. (b) Someone claims that two of the tangents to $C$ are parallel to the straight line $x + 2y + 1 = 0$. Do you agree? Explain your answer. (6 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 65% of the candidates were able to use implicit differentiation to find the answer.\nFair. Many candidates were able to set dy/dx|x(k,k)| = -1/2, where (h,k) are the coordinates of the point(s) of contact of the required tangent(s). However, some missed one of the two cases in trying to express k in terms of h. Some incorrectly tried to look for h, k satisfying both x+2y+1=0 and x²y+2xy²+8=0."
   },
   {
    "subject": "數學",
@@ -39747,7 +39770,8 @@ window.QB = {
    ],
    "text": "(a) Using mathematical induction, prove that $\\sum_{r=1}^{n} r(2^{-r}) = 2 - (n+2)(2^{-n})$ for all positive integers $n$.\n(b) Evaluate\n(i) $\\sum_{r=1}^{1999} r(2^{-r})$,\n(ii) $\\sum_{r=1}^{1000} (2000-r)2^{r}$.\n(7 marks)",
    "html": "<p>(a) Using mathematical induction, prove that $\\sum_{r=1}^{n} r(2^{-r}) = 2 - (n+2)(2^{-n})$ for all positive integers $n$. (b) Evaluate (i) $\\sum_{r=1}^{1999} r(2^{-r})$, (ii) $\\sum_{r=1}^{1000} (2000-r)2^{r}$. (7 marks)</p>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 65% candidates were able to complete the proof by mathematical induction. Some candidates used notations like P(n) but without definition or with improper definition, such as defining P(n) to be ∑r(2-r²) (which is not a statement). In the induction hypothesis, some candidates mistakenly assumed P(k) to be true for all positive integers k.\nGood. Over 60% of the candidates were able to use the result of (a) to find the answer. However, some candidates incorrectly simplified the answer as 1001(2-999) + 2001(2-1999) while some candidates obtained the incorrect conclusion 1001(2-999) - 2001(2-1999) = 0.\nPoor. Very few candidates were able to use (b)(i) to find the answer."
   },
   {
    "subject": "數學",
@@ -39763,7 +39787,8 @@ window.QB = {
    ],
    "text": "Two toy cars, $A$ and $B$, move along a straight line towards east with constant speeds 4 metres per second and 1 metre per second respectively. They start at the point $O$ at the same time. The fixed point $C$ is 10 metres due north of $O$. The following figure shows the positions of $A$ and $B$ after $t$ seconds. Let $\\angle ACB = \\theta$ radians.\n(a) Prove that $\\tan \\theta = \\frac{15t}{2(t^2 + 25)}$.\n(b) It is given that $\\angle BAC = \\angle ACB$ when $t = T$. Find\n(i) $T$,\n(ii) the rate of change of $\\theta$ when $t = T$.\n(7 marks)",
    "html": "<p>Two toy cars, $A$ and $B$, move along a straight line towards east with constant speeds 4 metres per second and 1 metre per second respectively. They start at the point $O$ at the same time. The fixed point $C$ is 10 metres due north of $O$. The following figure shows the positions of $A$ and $B$ after $t$ seconds. Let $\\angle ACB = \\theta$ radians. (a) Prove that $\\tan \\theta = \\frac{15t}{2(t^2 + 25)}$. (b) It is given that $\\angle BAC = \\angle ACB$ when $t = T$. Find (i) $T$, (ii) the rate of change of $\\theta$ when $t = T$. (7 marks)</p>\n<figure><img src=\"/M2_figs/2024_Q9.png\" alt=\"2024 M2 Q9 兩車與 C 點示意圖\" loading=\"lazy\"><figcaption>原卷圖</figcaption></figure>",
-   "file": "2024_P1_題目英文卷.md"
+   "file": "2024_P1_題目英文卷.md",
+   "report": "((a)) Good. Many candidates completed the proof using the formula tan(A-B) = tanA-tanB/1+tanAtanB. A small number of candidates successfully completed the proof using the sine formula and/or the cosine formula.\nGood. About half of the candidates were able to set up an equation to solve for T. However, some of them did not simplify the answer, leaving expressions like √12.5 or √50/2 as the final answer.\nFair. Most candidates who attempted this part differentiated both sides of the equality in (a) with respect to t. However, various computational mistakes were made and hence some of them were not able to arrive at the correct answer.\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -43426,7 +43451,8 @@ window.QB = {
    ],
    "text": "Let $(1 + mx)(1 + 5x)^n = \\sum_{k=0}^{n+1} a_k x^k$, where $m$ is a constant and $n$ is a positive integer. If $a_1 = 27$ and $a_2 = 285$, find $m$ and $n$.\n(4 marks)",
    "html": "<p>Let $(1 + mx)(1 + 5x)^n = \\sum_{k=0}^{n+1} a_k x^k$, where $m$ is a constant and $n$ is a positive integer. If $a_1 = 27$ and $a_2 = 285$, find $m$ and $n$. (4 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "Very good. Most candidates could make use of the binomial theorem to set up equations in m and n, and over 60% of the candidates arrived at the correct answer. However, some candidates did not show the steps in solving the equations."
   },
   {
    "subject": "數學",
@@ -43442,7 +43468,8 @@ window.QB = {
    ],
    "text": "Define $f(x) = \\frac{x^3 + 25x}{x^2 + 3}$ for all $x \\in \\mathbb{R}$. Denote the graph of $y = f(x)$ by $G$.\n(a) Find the asymptote(s) of $G$. (2 marks)\n(b) Is $f(x)$ an increasing function? Explain your answer. (2 marks)\n(c) Explain why $G$ has rotational symmetry about the origin. (1 mark)\n(d) Find the point(s) of inflexion of $G$. (4 marks)\n(e) Let $L$ be the straight line which passes through all the points of inflexion of $G$. Find the area of the region bounded by $G$ and $L$. (3 marks)",
    "html": "<p>Define $f(x) = \\frac{x^3 + 25x}{x^2 + 3}$ for all $x \\in \\mathbb{R}$. Denote the graph of $y = f(x)$ by $G$. (a) Find the asymptote(s) of $G$. (2 marks) (b) Is $f(x)$ an increasing function? Explain your answer. (2 marks) (c) Explain why $G$ has rotational symmetry about the origin. (1 mark) (d) Find the point(s) of inflexion of $G$. (4 marks) (e) Let $L$ be the straight line which passes through all the points of inflexion of $G$. Find the area of the region bounded by $G$ and $L$. (3 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a)) Very good. About 70% of the candidates were able to find the oblique asymptote by expressing f(x) in the form x+22x x²+3. Some candidates mistakenly thought that x=±√3 are vertical asymptotes.\nGood. Many candidates correctly considered f&#x27;(x). However some failed to show that f(x) is always positive. After arriving at f&#x27;(x)=(x²-8)²+11 (x²+3)², some candidates wrongly concluded that f&#x27;(x)≥11. Some considered the discriminant of the numerator (as a quadratic function of x²), but did not mention that the coefficient of (x²)² is positive.\nGood. About half of the candidates managed to show that f(x) is an odd function.\nGood. Most candidates correctly considered f&quot;(x), although some made computational mistakes in finding f&quot;(x). Some also mistakenly thought that they only had to look for points where f&quot;(x)=0 and did not check whether f&quot;(x) changes sign across those points.\nFair. About half of the candidates realised that the required area could be found by integrals of forms like ∫b a (x) - mx)dx, where y = mx is the straight line passing through the points of inflexion, although very few of them were able to make use of the rotational symmetry to find the area in a simpler way. Other candidates made mistakes in either the lower/upper limits and/or the sign of the integrand, with common mistakes including ∫3 (x³+25x x²+3 - 17 6)dx, ∫3 (x³+25x x²+3 - 17 6)dx and ∫3 (x³+25x x²+3 - 17 6)dx."
   },
   {
    "subject": "數學",
@@ -43459,7 +43486,8 @@ window.QB = {
    ],
    "text": "(a) Let $m$ be a positive integer. Express $\\int_{0}^{\\pi} e^{-x} \\sin 2mx \\, dx$ in terms of $m$. (3 marks)\n(b) (i) Evaluate $\\int_{0}^{\\pi} e^{-x} \\sin 5x \\cos 3x \\, dx$.\n(ii) Evaluate $\\int_{0}^{2\\pi} e^{-x} \\sin 5x \\cos 3x \\, dx$.\n(6 marks)\n(c) Evaluate $\\int_{e}^{\\frac{\\pi}{2}} \\cos(\\ln x^5) \\sin(\\ln x^3) \\, dx$. (4 marks)",
    "html": "<p>(a) Let $m$ be a positive integer. Express $\\int_{0}^{\\pi} e^{-x} \\sin 2mx \\, dx$ in terms of $m$. (3 marks) (b) (i) Evaluate $\\int_{0}^{\\pi} e^{-x} \\sin 5x \\cos 3x \\, dx$. (ii) Evaluate $\\int_{0}^{2\\pi} e^{-x} \\sin 5x \\cos 3x \\, dx$. (6 marks) (c) Evaluate $\\int_{e}^{\\frac{\\pi}{2}} \\cos(\\ln x^5) \\sin(\\ln x^3) \\, dx$. (4 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a)) Good. Most candidates knew that they should apply integration by parts twice. However, some candidates failed to apply integration by parts on definite integrals, resulting in erroneous expressions such as ∫π 0 e -x sin 2mx dx = -e -x sin 2mx + 2m ∫π 0 e -x cos 2mx dx and ∫π 0 e -x sin 2mx dx = -e -x sin 2mx - 2me -x cos 2mx 1+4m² + C. Also, some candidates were not aware that sin 2mπ = 0 and cos 2mπ = 1 for positive integer m, thus failing to simplify their final answer.\nGood. Most candidates applied the product-to-sum formula to change the integrand into sin 8x + sin 2x and then made use of the result of (a). However some candidates 2 mistakenly substituted m = 8 and m = 2 (instead of m = 4 and m = 1) into the result of (a).\nPerformance in General\n((b) (ii)) Fair. Some candidates correctly split the integral into ∫0e-x-sin5x cos3x dx+∫πe-x-sin5x cos3x dx and used the result of (b)(i) to deal with the first one, but failed to deal with the second one. Some tried the substitution x=2π-u without success. Some also tried the substitution u=x/2 at the very beginning without splitting the integral into two, which did not work. On the other hand, some tried to use the result of (a) simply by changing π into 2π without proof, i.e. ∫0e-x-sin2mx dx = (2m(1-e-2π))/(1+4m²).\nPoor. Most candidates correctly tried the substitution u=lnx, but was unable to find a further substitution that would turn the integral into a form which allows the previous results to be applied."
   },
   {
    "subject": "數學",
@@ -43475,7 +43503,8 @@ window.QB = {
    ],
    "text": "Consider the system of linear equations in real variables $x, y, z$\n$$(E): \\begin{cases} x - (a+1)y + 2z = 1 \\\\ 2x + ay + 7z = 2 \\\\ 4x + (a+6)y + (3a+14)z = b \\end{cases}$$\n(a) Assume that $(E)$ has a unique solution.\n(i) Find the range of values of $a$.\n(ii) Express $y$ in terms of $a$ and $b$.\n(5 marks)\n(b) Assume that $(E)$ has infinitely many solutions and $a > 0$.\n(i) Solve $(E)$.\n(ii) Let $k$ be a real constant. If all the solutions of $(E)$ satisfy $kx + y + 4kz^2 > 0$, find the range of values of $k$.\n(7 marks)",
    "html": "<p>Consider the system of linear equations in real variables $x, y, z$ $$(E): \\begin{cases} x - (a+1)y + 2z = 1 \\\\ 2x + ay + 7z = 2 \\\\ 4x + (a+6)y + (3a+14)z = b \\end{cases}$$ (a) Assume that $(E)$ has a unique solution. (i) Find the range of values of $a$. (ii) Express $y$ in terms of $a$ and $b$. (5 marks) (b) Assume that $(E)$ has infinitely many solutions and $a > 0$. (i) Solve $(E)$. (ii) Let $k$ be a real constant. If all the solutions of $(E)$ satisfy $kx + y + 4kz^2 > 0$, find the range of values of $k$. (7 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a) (i)) Very good. Over 65% of the candidates were able to find the range of values of a by considering |1-(a+1) 2 |2 a 7 | ≠ 0. However, some candidates mistakenly wrote ‘a≠-2 or a≠1’ instead of ‘a≠-2 and a≠1’ as the answer.\nGood. Most candidates made use of Cramer&#x27;s rule to express y in terms of a and b. However some made mistakes in computing Δy, and some also mistakenly took Δ=a²+a-2 instead of Δ=9a²+9a-18. This mistake often originated from (a)(i), when candidates turned an inequality of the form 9a²+9a-18≠0 to a²+a-2≠0.\nVery good. Most candidates were able to pick a=1 and then applied Gaussian elimination to solve the system. However, some failed to state that the parameter is a real number, while some made computational mistakes, resulting in wrong answers such as {(-16/5t, -3/5t, t): t∈R} and {(1-4/5t, 3/5t, t): t∈R}.\nFair. Most candidates were able to substitute the results of (b)(i) into kx+y+4kz²&amp;gt;0 to get a quadratic inequality in t. Many candidates then considered the discriminant, but most failed to consider also the coefficient of t² (which must be positive for the inequality to hold for all t) in addition to the discriminant being negative. Some candidates also wrongly claimed that the discriminant should be positive."
   },
   {
    "subject": "數學",
@@ -43490,7 +43519,8 @@ window.QB = {
    ],
    "text": "The position vectors of the points $A, B$ and $C$ are $\\mathbf{i}-2\\mathbf{j}+3\\mathbf{k}$, $-2\\mathbf{i}+5\\mathbf{j}+2\\mathbf{k}$ and $2\\mathbf{i}-\\mathbf{k}$ respectively. Denote the plane containing $A, B$ and $C$ by $\\Pi$. Let $E$ be the projection of the point $D(-2,-6,2)$ on $\\Pi$. It is given that $EA$ produced meets $BC$ at the point $F$.\n(a) Find $\\overrightarrow{AB} \\times \\overrightarrow{AC}$. (3 marks)\n(b) Find $\\overrightarrow{ED}$ and $\\overrightarrow{EA}$. (4 marks)\n(c) If $BF:FC=1:t$, find $t$. (3 marks)\n(d) Find the volume of the pyramid $ABDF$. (3 marks)",
    "html": "<p>The position vectors of the points $A, B$ and $C$ are $\\mathbf{i}-2\\mathbf{j}+3\\mathbf{k}$, $-2\\mathbf{i}+5\\mathbf{j}+2\\mathbf{k}$ and $2\\mathbf{i}-\\mathbf{k}$ respectively. Denote the plane containing $A, B$ and $C$ by $\\Pi$. Let $E$ be the projection of the point $D(-2,-6,2)$ on $\\Pi$. It is given that $EA$ produced meets $BC$ at the point $F$. (a) Find $\\overrightarrow{AB} \\times \\overrightarrow{AC}$. (3 marks) (b) Find $\\overrightarrow{ED}$ and $\\overrightarrow{EA}$. (4 marks) (c) If $BF:FC=1:t$, find $t$. (3 marks) (d) Find the volume of the pyramid $ABDF$. (3 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 70% of the candidates were able to find AB and AC correctly and i j k then compute the cross product using the determinant -3 7 -1 1 2 -4 mistake in the coefficient of j by taking the wrong sign, resulting in the incorrect answer -26i+13j-13k.\nPerformance in General\nFair. Many candidates made mistakes in applying the concept of vector projection to find ED For instance some mistakenly thought that ED = OD·(AB×AC)/(AB×AC) or OE = OD·(AB×AC)/(AB×AC)·(AB×AC). Some also made an error in the sign when computing the projection, thus getting an answer for ED which is the negative of the correct one.\nFair. Most candidates were able to apply the section formula AF = 1/(1+t) to express AF in terms of t. Some went on to use the fact that EA∥AF to find the value of t, but in many cases the final answer was wrong due to computational mistakes either in this part or in the previous parts.\nPoor. Some candidates wrongly found the volume of pyramid ABCD instead of pyramid ABDF."
   },
   {
    "subject": "數學",
@@ -43505,7 +43535,8 @@ window.QB = {
    ],
    "text": "Let $f(x) = \\frac{2x}{\\tan x}$, where $0 < x < \\frac{\\pi}{2}$.\n(a) Prove that $f\\left(\\frac{\\pi}{4} + h\\right) - f\\left(\\frac{\\pi}{4}\\right) = \\frac{2h - 2h \\tan h - \\pi \\tan h}{1 + \\tan h}$.\n(b) Find $f'\\left(\\frac{\\pi}{4}\\right)$ from first principles.\n(5 marks)",
    "html": "<p>Let $f(x) = \\frac{2x}{\\tan x}$, where $0 < x < \\frac{\\pi}{2}$. (a) Prove that $f\\left(\\frac{\\pi}{4} + h\\right) - f\\left(\\frac{\\pi}{4}\\right) = \\frac{2h - 2h \\tan h - \\pi \\tan h}{1 + \\tan h}$. (b) Find $f'\\left(\\frac{\\pi}{4}\\right)$ from first principles. (5 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a) (b)) Very good. Over 75% of the candidates managed to make use of the compound angle formula to arrive at a correct proof. Good. Most candidates were able to write down the definition of f&#x27; (π/4) . However, in evaluating the limit, some candidates could not make use of limsinh/h=1 to find the correct answer."
   },
   {
    "subject": "數學",
@@ -43521,7 +43552,8 @@ window.QB = {
    ],
    "text": "(a) Find the constant $k$ such that $\\frac{d}{dx} \\ln \\left( \\sqrt{x^4+9} - x^2 \\right) = \\frac{kx}{\\sqrt{x^4+9}}$.\n(b) At any point $(x, y)$ on the curve $\\Gamma$, the slope of the tangent to $\\Gamma$ is $\\frac{4x^3 - x}{\\sqrt{x^4+9}}$. It is given that $\\Gamma$ passes through the point $(2, 5)$. Does $\\Gamma$ pass through the point $(-2, 5)$? Explain your answer.\n(6 marks)",
    "html": "<p>(a) Find the constant $k$ such that $\\frac{d}{dx} \\ln \\left( \\sqrt{x^4+9} - x^2 \\right) = \\frac{kx}{\\sqrt{x^4+9}}$. (b) At any point $(x, y)$ on the curve $\\Gamma$, the slope of the tangent to $\\Gamma$ is $\\frac{4x^3 - x}{\\sqrt{x^4+9}}$. It is given that $\\Gamma$ passes through the point $(2, 5)$. Does $\\Gamma$ pass through the point $(-2, 5)$? Explain your answer. (6 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a) (b)) Good. Most candidates managed to use the chain rule and about half found the correct value of k. Fair. Most candidates proceeded in the right direction, i.e. performed an integration and made use of the result of (a) and integration by substitution in the process, and then found the value of the constant of integration C using the given information. However various computational mistakes were often made, such as mistaking ln(√x4+9-x2) as (ln√x4+9)-x2. Also, very few candidates noted and made use of the property of even functions in their solution."
   },
   {
    "subject": "數學",
@@ -43536,7 +43568,8 @@ window.QB = {
    ],
    "text": "Let $C = \\begin{pmatrix} k & 1 \\\\ -1 & 2 \\end{pmatrix}$ and $D = \\begin{pmatrix} 2 & k-3 \\\\ k+3 & -4 \\end{pmatrix}$, where $k$ is a real number. Find $k$ such that $CD = DC$.\n(3 marks)",
    "html": "<p>Let $C = \\begin{pmatrix} k & 1 \\\\ -1 & 2 \\end{pmatrix}$ and $D = \\begin{pmatrix} 2 & k-3 \\\\ k+3 & -4 \\end{pmatrix}$, where $k$ is a real number. Find $k$ such that $CD = DC$. (3 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "Good. Most candidates were able to compute CD and DC and then equated the corresponding entries to set up equations. However, many candidates just solved one equation to obtain k=0, without showing that this indeed satisfies the other equations."
   },
   {
    "subject": "數學",
@@ -43551,7 +43584,8 @@ window.QB = {
    ],
    "text": "(a) Using mathematical induction, prove that $\\sum_{k=1}^{n} (-1)^k k^2(k^2 - 1) = \\frac{(-1)^n(n-1)n(n+1)(n+2)}{2}$ for all positive integers $n$.\n(b) Using (a), evaluate $\\sum_{k=10}^{60} (-1)^k k^2(k^2 - 1)$.\n(6 marks)",
    "html": "<p>(a) Using mathematical induction, prove that $\\sum_{k=1}^{n} (-1)^k k^2(k^2 - 1) = \\frac{(-1)^n(n-1)n(n+1)(n+2)}{2}$ for all positive integers $n$. (b) Using (a), evaluate $\\sum_{k=10}^{60} (-1)^k k^2(k^2 - 1)$. (6 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a) (b)) Very good. Most candidates were able to correctly apply mathematical induction in proving the statement. Some common errors include using the symbol S(n) to denote a statement without definition or with a wrong definition, and jumping to the desired conclusion directly without reasonably sufficient steps in showing that the statement is true when n = m + 1. Very good. Over 80% of the candidates managed to make use of (a) to find the correct answer. A small number of candidates mistakenly used ∑60 k=1(-1)k2(k2-1)- ∑10 k=1(-1)k2(k2-1) to find the answer. There was also a small number of candidates who wrongly substituted ∑9 k=1(-1)k2(k2-1) = (-1)99(92-1) as opposed to the correct one ∑9 k=1(-1)k2(k2-1) = (−1)9(9−1)(9)(9+1)(9+2) / 2.\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -43566,7 +43600,8 @@ window.QB = {
    ],
    "text": "Let $\\frac{\\pi}{2} < x < \\frac{3\\pi}{4}$.\n(a) Find a pair of constants $h$ and $k$ such that $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} = h \\sec x \\csc x + k$.\n(b) Solve the equation $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} + 6 = 0$.\n(5 marks)",
    "html": "<p>Let $\\frac{\\pi}{2} < x < \\frac{3\\pi}{4}$. (a) Find a pair of constants $h$ and $k$ such that $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} = h \\sec x \\csc x + k$. (b) Solve the equation $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} + 6 = 0$. (5 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 70% of the candidates managed to make use of trigonometric identities to find the correct answers.\nGood. About half of the candidates managed to make use of the result of (a) to find the correct answer. However, some candidates made mistakes in the use of double angle formula and/or were not being aware of the range of x."
   },
   {
    "subject": "數學",
@@ -43581,7 +43616,8 @@ window.QB = {
    ],
    "text": "Let $B = \\begin{pmatrix} 4 & 3 \\\\ 0 & 1 \\end{pmatrix}$ and $n$ be a positive integer. Define $A = B - I$, where $I$ is the $2 \\times 2$ identity matrix.\n(a) (i) Find $A^3$.\n(ii) Write down $A^n$ in terms of $n$.\n(b) Using the fact that $(I + A)^n = I + \\sum_{k=1}^{n} C_k^n A^k$, express $B^n$ in terms of $n$.\n(c) Does there exist a positive integer $m$ such that $A^m - B^m$ is singular? Explain your answer.\n(6 marks)",
    "html": "<p>Let $B = \\begin{pmatrix} 4 & 3 \\\\ 0 & 1 \\end{pmatrix}$ and $n$ be a positive integer. Define $A = B - I$, where $I$ is the $2 \\times 2$ identity matrix. (a) (i) Find $A^3$. (ii) Write down $A^n$ in terms of $n$. (b) Using the fact that $(I + A)^n = I + \\sum_{k=1}^{n} C_k^n A^k$, express $B^n$ in terms of $n$. (c) Does there exist a positive integer $m$ such that $A^m - B^m$ is singular? Explain your answer. (6 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a)) Very good. Over 85% of the candidates obtained the correct answers.\nPoor. Few candidates managed to make use of the given equality and the result of (a) to find the correct answer. Some candidates did not use the given equality and skipped steps, and seemed to obtain the answer by observation, which is not acceptable.\nPoor. Few candidates managed to complete this part as most candidates got stuck in (b)."
   },
   {
    "subject": "數學",
@@ -43597,7 +43633,8 @@ window.QB = {
    ],
    "text": "Consider the parabola $C: y = x^2 + 4$. $C$ cuts the $y$-axis at the point $P$. $Q$ is a moving point on $C$ with $h$ as its $x$-coordinate, where $h > 0$. The vertical line which passes through $Q$ cuts the $x$-axis at the point $R$. Denote the origin by $O$. Let $A$ be the area of the quadrilateral $OPQR$.\n(a) By expressing $A$ in terms of $h$, find $\\frac{dA}{dh}$.\n(b) Suppose that $h = 3 - 2e^{-t}$, where $t (t > 0)$ is the time measured in seconds. Someone claims that the rate of change of $A$ has only one maximum value. Do you agree? Explain your answer.\n(7 marks)",
    "html": "<p>Consider the parabola $C: y = x^2 + 4$. $C$ cuts the $y$-axis at the point $P$. $Q$ is a moving point on $C$ with $h$ as its $x$-coordinate, where $h > 0$. The vertical line which passes through $Q$ cuts the $x$-axis at the point $R$. Denote the origin by $O$. Let $A$ be the area of the quadrilateral $OPQR$. (a) By expressing $A$ in terms of $h$, find $\\frac{dA}{dh}$. (b) Suppose that $h = 3 - 2e^{-t}$, where $t (t > 0)$ is the time measured in seconds. Someone claims that the rate of change of $A$ has only one maximum value. Do you agree? Explain your answer. (7 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a)) Good. Over 60% of the candidates managed to express the area A in terms of h and then find the correct answer. In finding A, quite a number of candidates mistakenly thought that A = ∫h(x²+4)dx.\nPoor. The question is about maximum values of dA/dt, but most candidates wrongly considered maximum values of A and tried to solve dA/dt=0. Some candidates also failed to properly handle the two variables h and t in their analyses."
   },
   {
    "subject": "數學",
@@ -43613,7 +43650,8 @@ window.QB = {
    ],
    "text": "(a) Using integration by substitution, prove that $\\int \\frac{1}{(1+x^2)^2} \\, dx = \\frac{1}{2} \\tan^{-1} x + \\frac{x}{2(1+x^2)} + \\text{constant}$.\n(b) Consider the curve $C: y = \\frac{1}{1+3x^2}$. Let $R$ be the region bounded by $C$, the straight line $x = 1$ and the two axes. Find the volume of the solid of revolution generated by revolving $R$ about the $x$-axis.\n(8 marks)",
    "html": "<p>(a) Using integration by substitution, prove that $\\int \\frac{1}{(1+x^2)^2} \\, dx = \\frac{1}{2} \\tan^{-1} x + \\frac{x}{2(1+x^2)} + \\text{constant}$. (b) Consider the curve $C: y = \\frac{1}{1+3x^2}$. Let $R$ be the region bounded by $C$, the straight line $x = 1$ and the two axes. Find the volume of the solid of revolution generated by revolving $R$ about the $x$-axis. (8 marks)</p>",
-   "file": "2025_P1_題目英文卷.md"
+   "file": "2025_P1_題目英文卷.md",
+   "report": "((a)) Very good. Most candidates managed to use the substitution x=tanθ to arrive at a correct proof, though a small number of candidates wrongly took ‘x=tanx’. Some candidates did not show the steps of expressing sin2θ in terms of x.\nGood. Most candidates were able to write down the correct integral that gives the required volume, although a small number of them missed the factor π or forgot the square. However some made mistakes in the subsequent work, such as using a wrong substitution u=3x instead of u=√3x. Some also used (a) in the wrong way, they wrongly wrote ∫1 ∫1 (1+3x²)²dx = [1/2tan-1√3x+√3x/(1+3x²)]¹.\nPerformance in General"
   },
   {
    "subject": "數學",
@@ -63123,7 +63161,8 @@ window.QB = {
    ],
    "text": "設 $\\mathbf{f}(x) = e^{2x}$ 。從基本原理求 $\\mathbf{f}^{\\prime}(0)$ 。 (3分)",
    "html": "<p>設 $\\mathbf{f}(x) = e^{2x}$ 。從基本原理求 $\\mathbf{f}^{\\prime}(0)$ 。 (3分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "令人滿意。大部分考生值得從首先的原理求得導數的基本公式,但很多考生沒有把lime2h-1 h→0 h 的分母轉換為2h,因而未能正確地應用lime x-1 x = 1 法则。"
   },
   {
    "subject": "數學",
@@ -63138,7 +63177,8 @@ window.QB = {
    ],
    "text": "已知 $(1 + a x)^{n} = 1 + 6x + 16x^{2}+$ 包含 $\\mathbf{x}$ 較高冪的項, 其中 $\\mathbf{n}$ 為正整數, $\\mathbf{a}$ 為常數。求 $\\mathbf{a}$ 和 $\\mathbf{n}$ 的值。 (5分)",
    "html": "<p>已知</p>\n<p>$(1 + a x)^{n} = 1 + 6x + 16x^{2}+$  包含  $\\mathbf{x}$  較高冪的項,</p>\n<p>其中  $\\mathbf{n}$  為正整數,  $\\mathbf{a}$  為常數。求  $\\mathbf{a}$  和  $\\mathbf{n}$  的值。</p>\n<p>(5分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "優良。然而,部分考生沒有寫出求得n和a的步驟。少數考生未能正確地表達Cn= n和Cn2= n(n-1)。"
   },
   {
    "subject": "數學",
@@ -63153,7 +63193,8 @@ window.QB = {
    ],
    "text": "以數學歸納法證明對任意正整數  $n$ , $$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\dots + n(3n - 1) = n^2 (n + 1) $$ (5分)",
    "html": "<p>以數學歸納法證明對任意正整數  $n$ ,</p>\n<p>$$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\dots + n(3n - 1) = n^2 (n + 1) $$</p>\n<p>(5分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "優良。部分常見的錯誤包括: ●設P(n)為命題但在後輩的作業把P(1)和P(k)當作函數; ●說明「k是實數」或「k是常數」; ●在第二個步驟,「假設陳述對所有正整數是真的」; ●在完成第一及/或第二個步驟之後,沒有說明「陳述對n=1是真的」及/或「陳述對n=+1亦是真的」。"
   },
   {
    "subject": "數學",
@@ -63168,7 +63209,8 @@ window.QB = {
    ],
    "text": "(a) 求 $\\int \\frac{x + 1}{x} \\mathrm{d}x$ 。 (b) 利用代換 $u = x^2 - 1$ , 求 $\\int \\frac{x^3}{x^2 - 1} \\mathrm{d}x$ 。 (5分)",
    "html": "<p>(a) 求  $\\int \\frac{x + 1}{x} \\mathrm{d}x$  。</p>\n<p>(b) 利用代換  $u = x^2 - 1$ , 求  $\\int \\frac{x^3}{x^2 - 1} \\mathrm{d}x$  。</p>\n<p>(5分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "((a) (b)) 優良。然而,部分考生在最終答案不是邁漏了絕對值符號,便是邁漏了任意常數。 良好。部分考生錯誤運用代換,寫出1/2 1/2 u+1 u du=1 2x+1 2 ln|x|+C 為最終答案。少數考生不小心出錯,例如1/2 1/2 u+1 u du=1 2x+1 2 ln|x|+C。"
   },
   {
    "subject": "數學",
@@ -63183,7 +63225,8 @@ window.QB = {
    ],
    "text": "求  $y = \\frac{x^{2} + x + 1}{x + 1}$  的圖像上的極小點及漸近線。 (6分)",
    "html": "<p>求  $y = \\frac{x^{2} + x + 1}{x + 1}$  的圖像上的極小點及漸近線。</p>\n<p>(6分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "良好。一些考生在求最小值時沒有把數式轉變為x+1 x+1 2 。在這些考生之中,部分在處理商法則時出錯。少數考生在求解x²+2x=0時邁漏了x=0為其中一個根,因而未能求得正確答案。部分考生在求漸近線時出現的常見錯誤包括: ●不為意它必須是一條直線的方程式; ●把數式轉變為1+1/2 x+1 2 ,因而未能引出斜漸近線; ●在陳述水平與鉛垂漸近線兩者之間出現混淆。"
   },
   {
    "subject": "數學",
@@ -63198,7 +63241,8 @@ window.QB = {
    ],
    "text": "  一個底半徑為  $R$  的直立圓錐體切去一個底半徑為  $r$  的直立圓錐體,從而得到一個高度為  $H$  的平截頭體(見圖1)。已知該平截頭體的體積為  $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。 有一隻空的玻璃杯,其形狀為上述的倒置平截頭體,高度為  $10\\mathrm{cm}$ ,杯的邊緣和底的半徑分別為  $4\\mathrm{cm}$  和  $3\\mathrm{cm}$ 。現把水倒入杯中。設  $h\\mathrm{cm}$ $(0 \\leq h \\leq 10)$  為於時間  $t\\mathrm{s}$  時杯中水的深度(見圖2)。 (a) 證明於時間  $t\\mathrm{s}$  時杯中水的體積  $V\\mathrm{cm}^{3}$  可用下式算出: $$ V = \\frac{\\pi}{300} (h^{3} + 90h^{2} + 2700h) $$ (b) 若杯中水的體積以速率  $7\\pi \\mathrm{cm}^{3}\\mathrm{s}^{-1}$  遞增,求在  $h = 5$  時水深的遞增速率。 (6分)",
    "html": "<img src=\"M2_figs/2012zh/q6_1.jpg\" alt=\"DSE 2012 M2 第 6 題附圖\">\n<img src=\"M2_figs/2012zh/q6_2.jpg\" alt=\"DSE 2012 M2 第 6 題附圖\">\n<p>一個底半徑為  $R$  的直立圓錐體切去一個底半徑為  $r$  的直立圓錐體,從而得到一個高度為  $H$  的平截頭體(見圖1)。已知該平截頭體的體積為  $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。</p>\n<p>有一隻空的玻璃杯,其形狀為上述的倒置平截頭體,高度為  $10\\mathrm{cm}$ ,杯的邊緣和底的半徑分別為  $4\\mathrm{cm}$  和  $3\\mathrm{cm}$ 。現把水倒入杯中。設  $h\\mathrm{cm}$ $(0 \\leq h \\leq 10)$  為於時間  $t\\mathrm{s}$  時杯中水的深度(見圖2)。</p>\n<p>(a) 證明於時間  $t\\mathrm{s}$  時杯中水的體積  $V\\mathrm{cm}^{3}$  可用下式算出:</p>\n<p>$$ V = \\frac{\\pi}{300} (h^{3} + 90h^{2} + 2700h) $$</p>\n<p>(b) 若杯中水的體積以速率  $7\\pi \\mathrm{cm}^{3}\\mathrm{s}^{-1}$  遞增,求在  $h = 5$  時水深的遞增速率。</p>\n<p>(6分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "((a) (b)) 欠佳。很多考生未能求到應的相似三角形。在求得的考生之中,一些把h和a代入已知的公式後,只寫出已知的答案正確而沒有顯示適當的步驟。 良好。一些考生錯誤地把2700h當作微分法內的常數。部分考生在代入時不小心把已知的7π秒寫為7。"
   },
   {
    "subject": "數學",
@@ -63213,7 +63257,8 @@ window.QB = {
    ],
    "text": " 圖3顯示平行六面體 OADBECFG。設  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$  ,  $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  及  $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  。 (a) 求平行四邊形 OADB 的面積。 (b) 求點  $C$  與平面OADB之間的距離。 (5分)",
    "html": "<img src=\"M2_figs/2012zh/q7_1.jpg\" alt=\"DSE 2012 M2 第 7 題附圖\">\n<p>圖3顯示平行六面體OADBECFG。設  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$  ,  $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  及  $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  。</p>\n<p>(a) 求平行四邊形 OADB 的面積。</p>\n<p>(b) 求點  $C$  與平面OADB之間的距離。</p>\n<p>(5分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "((a)) 良好。部分常見的錯誤包括: ● 不小心出錯,例如√2+2²+2²=√5; ● 混淆了範疇與向量積的符號; ● 混淆了面積與體積的公式。 (b)  向可。很多考生錯誤地把 1.OC的長度:或 2.C點與OA之間的距離 當作為C點與平面OADB之間的距離。"
   },
   {
    "subject": "數學",
@@ -63229,7 +63274,8 @@ window.QB = {
    ],
    "text": "(a) 解以下線性方程組: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}. $$ (b) 利用(a),或用其他方法,解以下線性方程組: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\quad \\text{其中 } \\lambda \\text{ 為常數。} $$ (5分)",
    "html": "<p>(a) 解以下線性方程組:</p>\n<p>$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}. $$</p>\n<p>(b) 利用(a),或用其他方法,解以下線性方程組:</p>\n<p>$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\quad \\text{其中 } \\lambda \\text{ 為常數。} $$</p>\n<p>(5分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "((a)) 良好。考生不小心出錯是取不正确分的主要原因,例如在增廣矩陣的右邊 股為0,並寫出(1 1 1 1 0) (2 -1 5 0)。 (b)  向可。多於半數考生能夠以代入法或矩陣運算開始作業,但在這兩個情況 下,大部分考生沒有公開處理,λ=3,和λ≠3,兩個情況。"
   },
   {
    "subject": "數學",
@@ -63245,7 +63291,8 @@ window.QB = {
    ],
    "text": "(a) 利用分部積分法, 求  $\\int x \\sin x \\mathrm{~d} x$  。 (b)  圖4顯示由曲線  $y = \\sqrt{x \\sin x}$  (其中  $0 \\leq x \\leq \\pi$  ) 和  $x$  軸圍成的陰影區域。求把該區域繞  $x$  軸旋轉所成立體的體積。 (4分)",
    "html": "<p>(a) 利用分部積分法, 求  $\\int x \\sin x \\mathrm{~d} x$  。</p>\n<p>(b)</p>\n<img src=\"M2_figs/2012zh/q9_1.jpg\" alt=\"DSE 2012 M2 第 9 題附圖\">\n<p>圖4顯示由線  $y = \\sqrt{x \\sin x}$  (其中  $0 \\leq x \\leq \\pi$  ) 和  $x$  軸圍成的陰影區域。求把該區域繞  $x$  軸旋轉所成立體的體積。</p>\n<p>(4分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "((a)) 優良。然而,部分考生沒有在答案中加上任意常數。 優良。然而,部分考生在求體積的公式內邁漏了π。"
   },
   {
    "subject": "數學",
@@ -63260,7 +63307,8 @@ window.QB = {
    ],
    "text": "在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。\n(a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$\n(b)求  $y$  值的範圍\n[提示: 考生可利用恆等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。]\n(6分)",
    "html": "<img src=\"M2_figs/2012zh/q10_1.jpg\" alt=\"DSE 2012 M2 第 10 題附圖\">\n<p>在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。</p>\n<p>(a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$</p>\n<p>(b)求  $y$  值的範圍</p>\n<p>[提示: 考生可利用恆等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。]</p>\n<p>(6分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "((a)) 令人滿意。大部分考生能夠運用正弦公式得出一個正確方程式,但在這些 考生之中,多數都未能求另一正確的方程式,以得出題目所要求的結果。 此外,部分考生在證明時省卻了適當的步驟,因而未能獲得满分。 (b)  差劣。大部分考生運用-1≤cosθ≤1而不是考慮題目蘊涵的θ值域來開 始作業。\n一般表現"
   },
   {
    "subject": "數學",
@@ -63275,7 +63323,8 @@ window.QB = {
    ],
    "text": "(a) 解方程 $$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad (*) $$ (2分) (b)設  $x_{1},x_{2}$ $\\left(x_{1}< x_{2}\\right)$  為  $(^{*})$  的根。設  $P = \\left( \\begin{array}{cc}a & c \\\\ b & 1 \\end{array} \\right)$  。已知 $$ \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right) = x_{1}\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right), \\quad \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) = x_{2}\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) \\quad \\text{及} \\quad \\left|P\\right| = 1 $$ 其中  $a、b$  及  $c$  為常數。 (i) 求  $P$  。 (ii)計算  $P^{-1}\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}P$ (iii) 利用(b)(ii),計算  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$ 。 (11分)",
    "html": "<p>(a) 解方程</p>\n<p>$$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad (*) $$</p>\n<p>(2分)</p>\n<p>(b)設  $x_{1},x_{2}$ $\\left(x_{1}< x_{2}\\right)$  為  $(^{*})$  的根。設  $P = \\left( \\begin{array}{cc}a & c \\\\ b & 1 \\end{array} \\right)$  。已知</p>\n<p>$$ \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right) = x_{1}\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right), \\quad \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) = x_{2}\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) \\quad \\text{及} \\quad \\left|P\\right| = 1 $$</p>\n<p>其中  $a、b$  及  $c$  為常數。</p>\n<p>(i) 求  $P$  。</p>\n<p>(ii)計算  $P^{-1}\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}P$</p>\n<p>(iii) 利用(b)(ii),計算  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$ 。 (11分)</p>",
-   "file": "2012_P2M_題目中文卷.md"
+   "file": "2012_P2M_題目中文卷.md",
+   "report": "((a) (i) (ii) (iii)) 優異。超過百分之九十考生獲得满分。 優良。部分考生沒有運用|P|=1,另外部分考生在求得a·b和c 之後沒有清楚寫出P為答案。 令人滿意。部分考生邁漏了|P|=1,然後在求P-1時再次計算P 的行列式。部分考生寫出P-1(1 4 2 3)P=P-1(1 4 2 3)P=1 2 3)。 令人滿意。部分常見的錯誤包括: ●(1 4)12= (P-1(1 4 2 3)P)12; ●(1 4)12= (112 412 212 312)12; ●(1 4)12= (112 412 212 312)12; ●(-1 0)12= (-1 0 512)12。"
   },
   {
    "subject": "數學",
@@ -63337,7 +63386,8 @@ window.QB = {
    ],
    "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。(4分)",
    "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。(4分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "令人滿意。大部分考生從基本原理求導數時懂得基礎公式，並且運用「和化積公式」處理三角數式，但很多考生卻因沒有明確顯示limsinh/h→h=1而失分。"
   },
   {
    "subject": "數學",
@@ -63352,7 +63402,8 @@ window.QB = {
    ],
    "text": "假設在  $(1 + ax)^n$  的展式中  $x$  和  $x^2$  項的係數分別為 -20 和 180, 求  $a$  和  $n$  的值。(4分)",
    "html": "<p>假設在  $(1 + ax)^n$  的展式中  $x$  和  $x^2$  項的係數分別為 -20 和 180, 求  $a$  和  $n$  的值。(4分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "優良。然而，部分考生因沒有顯示求出n和a的步驟而失分。少數考生沒有正確地表示C²= n(n-1)/2。"
   },
   {
    "subject": "數學",
@@ -63367,7 +63418,8 @@ window.QB = {
    ],
    "text": "以數學歸納法,證明對所有正整數  $n$ , $$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1} $$ (5分)",
    "html": "<p>以數學歸納法,證明對所有正整數  $n$ ,</p>\n<p>$$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1} $$</p>\n<p>(5分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "優良。部分考生把命題轉化為 1 1×4 4×7 7×10 (3n-2)(3n+1) 4n+1 3n+1 1 然後作出正確的證明 一些普遍的錯誤包括： ■ 對n=1， L.H.S. = 1/1×4 = 1/4 及R.H.S. = (1)+(1+5)/4 L.H.S. = 1 及R.H.S. = 4(0)+(1+5)/4 然指推出命題是不正確的。 ■ 在第二個步驟，「假設到所查正整數而言，陳述是真實的」。 ■ 在因式分解數式分子時略過了必要的步驟 (3k+1)(3k+4) = (3k+1)(3k+5) = (3k+1)(3k+4) = ..."
   },
   {
    "subject": "數學",
@@ -63383,7 +63435,8 @@ window.QB = {
    ],
    "text": "某曲線於任意點  $(x,y)$  的斜率為  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$  。已知該曲線通過點  $(1,e)$  。 (a) 求該曲線的方程。 (b) 求該曲線於曲線與  $y$ 軸交點的切線方程。 (5分)",
    "html": "<p>某曲線於任意點  $(x,y)$  的斜率為  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$  。已知該曲線通過點  $(1,e)$  。</p>\n<p>(a) 求該曲線的方程。</p>\n<p>(b) 求該曲線於曲線與  $y$ 軸交點的切線方程。</p>\n<p>(5分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "優良。然而，部分考生在答案中遭漏了不定積分的任意常數，因而未能藉着代入(1,e)點求得逼任意常數的值。 令人滿意。部分考生未能正確地求得y輪截距。很多考生在求於該點的斜率時，卻錯誤地計算e^0-1=-1。部分考生在求得曲線於(0,2)切y輪時，便隨即說明切線的方程是y=2，但沒有說明理由。"
   },
   {
    "subject": "數學",
@@ -63398,7 +63451,8 @@ window.QB = {
    ],
    "text": "考慮一連續函數  $f(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$  。已知 <table><tr><td>x</td><td>x &lt; -1</td><td>-1</td><td>-1 &lt; x &lt; 0</td><td>0</td><td>0 &lt; x &lt; 1</td><td>1</td><td>x &gt; 1</td></tr><tr><td>f'(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f\"(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table> (「+」與「−」分別標示「正值」與「負值」。) (a) 求所有極大及/或極小點和拐點。 (b) 求  $y = f(x)$  的圖像的漸近線。 (c) 在第 7 頁中描繪  $y = f(x)$  的圖像。 (6分)",
    "html": "<p>考慮一連續函數  $f(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$  。已知</p>\n<p><table><tr><td>x</td><td>x &lt; -1</td><td>-1</td><td>-1 &lt; x &lt; 0</td><td>0</td><td>0 &lt; x &lt; 1</td><td>1</td><td>x &gt; 1</td></tr><tr><td>f'(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f\"(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table></p>\n<p>(「+」與「−」分別標示「正值」與「負值」。)</p>\n<p>(a) 求所有極大及/或極小點和拐點。</p>\n<p>(b) 求  $y = f(x)$  的圖像的漸近線。</p>\n<p>(c) 在第 7 頁中描繪  $y = f(x)$  的圖像。</p>\n<p>(6分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "優良。然而，部分考生沒有察覺可從表中直接找到答案。因而花時兩条「(x)和f&#x27;(x)。少數考生錯識混淆了「極大點」、「極小點」和「拐點」等術語。 良好。然而，部分考生混淆了「水平」與「垂直」，並為出「y=-3是垂直漸近線」。部分考生在得出正確數式f(x)=1/3+12/x²+3後，卻錯識地說出「x=-√3和x=√3是垂直漸近線」。x=±√3i是垂直漸近線」等等。"
   },
   {
    "subject": "數學",
@@ -63413,7 +63467,8 @@ window.QB = {
    ],
    "text": "圖1顯示由 $C\\colon y = \\frac{- x^{2}}{2} +2x + 4$、$L_{1}\\colon y = 4$ 和 $L_{2}:x = 5$ 圍成的陰影區域。已知 $C$ 與 $L_{1}$ 相交於(0,4)和(4,4)。 (a) 求陰影區域的面積。 (b) 求把陰影區域繞 $L_{1}$ 旋轉所得旋轉體的體積。 (6分)",
    "html": "<img src=\"M2_figs/2013zh/q6_2.jpg\" alt=\"DSE 2013 M2 第 6 題附圖\">\n<p>圖1顯示由  $C\\colon y = \\frac{- x^{2}}{2} +2x + 4$、$L_{1}\\colon y = 4$  和  $L_{2}:x = 5$  圍成的陰影區域。已知  $C$  與  $L_{1}$  相交於(0,4)和(4,4)。</p>\n<p>(a) 求陰影區域的面積。</p>\n<p>(b) 求把陰影區域繞  $L_{1}$  旋轉所得旋轉體的體積。</p>\n<p>(6分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "令人滿意。雖然在每個拐點的一階數數都如已知的表所顯示為非零，但不少考生錯識地把兩個拐點會為平穩點。少數考生在圖像中遺漏了所有標示。\n((a)) 優良。大部分考生在求得多项式的被積函数方面具備基本技巧，並且以積方法求出面積。考生普遍的錯誤是 面積 = ∫4 [(-x²/2 + 2x + 4) - 4] dx + ∫5 [5 - (-x²/2 + 2x + 4)] dx。\n尚可。百分之四十考生在這部分取得零分，頗多考生錯誤以外般法求體積。很多考生運用 ∫4 [(-x²/2 + 2x + 4 - 4)] dx + ∫5 [5 - (-x²/2 + 2x + 4 - 4)] dx 而不是簡單直接的方法 ∫5 [5 - (-x²/2 + 2x + 4 - 4)] dx 求體積。"
   },
   {
    "subject": "數學",
@@ -63428,7 +63483,8 @@ window.QB = {
    ],
    "text": "(a)證明等式  $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$ (b)利用(a),證明等式  $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ (5分)",
    "html": "<p>(a)證明等式  $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$</p>\n<p>(b)利用(a),證明等式  $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$</p>\n<p>(5分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "((a)) 優異。超過百分之九十考生取得滿分，但在這些考生中，頗多考生沒有運用直接步骤作出錯明。舉例如：部分考生沒有直接導換cos2x=2cos²x-1，而是寫出cos2x=cos²x-sin²x，然後運用cos²x=1-sin²x 來簡化分母。\n尚可。很多考生沒有適當運用(a)的恆等式，並且犯了以下的錯誤： sin8y 1+cos8y 1+cos4y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1-1 √x²+4x²+3=√(x+2)²-1。"
   },
   {
    "subject": "數學",
@@ -63443,7 +63499,8 @@ window.QB = {
    ],
    "text": "設 $M$ 為矩陣 $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中 $k \\neq 0$ 。 (a) 求 $M^{-1}$ 。 (b) 若 $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求 $k$ 的值。 (5分)",
    "html": "<p>設  $M$  為矩陣  $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中  $k \\neq 0$  。</p>\n<p>(a) 求  $M^{-1}$  。</p>\n<p>(b) 若  $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求  $k$  的值。</p>\n<p>(5分)</p>\n<p>0</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "((a)) 良好。約有半數考生能正確地求得逆矩陣。部分考生在求M的逆矩陣時，運用了餘因子矩陣，而不是伴隨矩陣。部分考生遺漏了所有負號，而使用了 [1 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 1 √x²+4x²+3=√(x+2)²-1。\n令人滿意。部分考生利用了一些與(a)部分無謂的方法。 一些普遍的錯誤包括： - 些略了矩陣乘法的非交換性質，然後得出： [1 1 1 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 1 √x²+4x²+3=√(x+2)²-1。"
   },
   {
    "subject": "數學",
@@ -63458,7 +63515,8 @@ window.QB = {
    ],
    "text": "考慮下列 $x$、$y$ 和 $z$ 的線性方程組 $$(E): \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\end{cases},$$ 其中 $a$ 和 $b$ 為實數。 已知 $(E)$ 有無窮多個解。 (a) 求 $a$ 和 $b$ 的值。 (b) 解 $(E)$。 (5分)",
    "html": "<p>考慮下列 $x$、$y$ 和 $z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\end{cases},$$</p>\n<p>其中 $a$ 和 $b$ 為實數。已知 $(E)$ 有無窮多個解。</p>\n<p>(a) 求 $a$ 和 $b$ 的值。</p>\n<p>(b) 解 $(E)$。</p>\n<p>(5分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "((a)) 令人滿意。大部分考生利用高斯消去法或考慮像數矩陣的行列式來開始作業。在利用高斯消去法的考生之中，部分考生得出(ab-b)z=a+2，但未能推論ab-b和a+2兩者均為零。在考慮像數矩陣的行列式的考生之中，部分只設△=0，但沒有留意△=0。\n尚可。在(a)部分取得滿分的考生中，大多數在這部分都取得滿分。"
   },
   {
    "subject": "數學",
@@ -63473,7 +63531,8 @@ window.QB = {
    ],
    "text": "設 $\\overrightarrow{OA} = 2\\mathbf{i}$ 和 $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ 。 $M$ 為 $OA$ 的中點,而 $N$ 則在 $AB$ 上使得 $BN:NA = k:1 \\circ BM$ 與 $ON$ 相交於 $P$ (見圖2)。 (a) 以 $k$ 表 $\\overrightarrow{ON}$ 。 (b) 若 $A$、$N$、$P$ 與 $M$ 共圓,求 $k$ 的值。 (5分)",
    "html": "<img src=\"M2_figs/2013zh/q10_1.jpg\" alt=\"DSE 2013 M2 第 10 題附圖\">\n<p>設  $\\overrightarrow{OA} = 2\\mathbf{i}$  和  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$  。  $M$  為  $OA$  的中點,而  $N$  則在  $AB$  上使得  $BN:NA = k:1 \\circ BM$  與  $ON$  相交於  $P$  (見圖2)。</p>\n<p>(a) 以  $k$  表  $\\overrightarrow{ON}$  。</p>\n<p>(b) 若  $A$、$N$、$P$  與  $M$  共圓,求  $k$  的值。</p>\n<p>(5分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "((a)) 優良。少數考生因為錯誤背記截點公式而失分。\n欠佳。部分考生在邏輯推理方面出錯。他們以為若A、N、P、M是共圓點時，AP一定是直徑，因而指出△ANP=△AMP×90°。另一個常見的錯誤是點積公式中錯誤的向量方向，例如cos△OB=△AMP/△A|AB|。"
   },
   {
    "subject": "數學",
@@ -63490,7 +63549,8 @@ window.QB = {
    ],
    "text": "(a)設  $0< \\theta < \\frac{\\pi}{2}$  。通過求  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  ,或用其他方法,證明  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  其中  $C$  為任意常數。 (2分) (b)(i)利用(a)和適當的代換,證明  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln (u + \\sqrt{u^{2} - 1}) + C$  ,其中  $u > 1$  。 (ii)利用(b)(i),證明  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ 。 (5分) (c)設  $t = \\tan \\phi$  。證明  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$  。 由此計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\mathrm{d}\\phi$  。 (5分)",
    "html": "<p>(a)設  $0< \\theta < \\frac{\\pi}{2}$  。通過求  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  ,或用其他方法,證明  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  其中  $C$  為任意常數。 (2分)</p>\n<p>(b)(i)利用(a)和適當的代換,證明  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln (u + \\sqrt{u^{2} - 1}) + C$  ,其中  $u > 1$  。</p>\n<p>(ii)利用(b)(i),證明  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ 。 (5分)</p>\n<p>(c)設  $t = \\tan \\phi$  。證明  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$  。</p>\n<p>由此計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\mathrm{d}\\phi$  。 (5分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "((a)) 優良。超過四分之三考生取得滿分。\n良好。部分考生運用了錯誤的代入法u=tanθ，因而失分。\n欠佳。半數考生在這部分取不到得分。很多考生沒有改變積分的上、下限。部分考生在得出已知的答案時忽略了有理化，因而失分。另一個普遍的錯誤是√x²+4x²+3=√(x+2)²-1。"
   },
   {
    "subject": "數學",
@@ -63521,7 +63581,8 @@ window.QB = {
    ],
    "text": "對於任意矩陣 $M = \\left( \\begin{array}{cc}a & b \\\\ c & d \\end{array} \\right)$ , 定義 $\\operatorname{tr}(M) = a + d$ 。 設 $A$ 和 $B$ 為 $2 \\times 2$ 矩陣, 使得 $BAB^{- 1} = \\left( \\begin{array}{cc}1 & 0 \\\\ 0 & 3 \\end{array} \\right)$ 。 (a) (i) 對於任意矩陣 $N = \\left( \\begin{array}{cc}e & f \\\\ g & h \\end{array} \\right)$ , 證明 $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$ 。 (ii) 證明 $\\operatorname{tr}(A) = 4$ 。 (iii) 求 $\\left|A\\right|$ 的值。 (6分) (b)設 $C = \\left( \\begin{array}{c c}{p} & {q}\\\\ {r} & {s} \\end{array} \\right)$ 。已知對於某些非零矩陣 $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和相異純量 $\\lambda_{1}$ 和 $\\lambda_{2}$ , $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{1}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和 $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{2}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ (i) 證明 $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$ 和 $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ 。 (ii) 證明 $\\lambda_{1}$ 和 $\\lambda_{2}$ 為方程 $A^{2} - \\operatorname{tr}(C) \\cdot \\lambda + \\left|C\\right| = 0$ 的根。 (5分) (c) 求 $\\lambda$ 的兩值使得對於某些非零矩陣 $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right), A \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ 。 (2分)",
    "html": "<p>對於任意矩陣  $M = \\left( \\begin{array}{cc}a & b \\\\ c & d \\end{array} \\right)$ , 定義  $\\operatorname{tr}(M) = a + d$ 。</p>\n<p>設  $A$  和  $B$  為  $2 \\times 2$  矩陣, 使得  $BAB^{- 1} = \\left( \\begin{array}{cc}1 & 0 \\\\ 0 & 3 \\end{array} \\right)$ 。</p>\n<p>(a) (i) 對於任意矩陣  $N = \\left( \\begin{array}{cc}e & f \\\\ g & h \\end{array} \\right)$ , 證明  $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$ 。</p>\n<p>(ii) 證明  $\\operatorname{tr}(A) = 4$ 。</p>\n<p>(iii) 求  $\\left|A\\right|$  的值。</p>\n<p>(6分)</p>\n<p>(b)設  $C = \\left( \\begin{array}{c c}{p} & {q}\\\\ {r} & {s} \\end{array} \\right)$  。已知對於某些非零矩陣  $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$  和相異純量  $\\lambda_{1}$  和  $\\lambda_{2}$  ,  $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{1}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$  和 $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{2}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$</p>\n<p>(i) 證明  $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$  和  $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ 。</p>\n<p>(ii) 證明  $\\lambda_{1}$  和  $\\lambda_{2}$  為方程  $A^{2} - \\operatorname{tr}(C) \\cdot \\lambda + \\left|C\\right| = 0$  的根。</p>\n<p>(5分)</p>\n<p>(c) 求  $\\lambda$  的兩值使得對於某些非零矩陣  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right), A \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ 。</p>\n<p>(2分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "((a) (i)) 令人滿意。部分考生混淆了謝與轉置。部分考生正確地計算MN和NM,但沒有求tr(MN)和tr(NM)。其他錯誤包括tr(MN)=(a+d)tr(e f)和tr(MN)=tr(M)tr(N)。\n差劣。很多考生作出如tr(BAB-1)=tr(BB-1A)般的錯誤。部分考生錯誤地利用(a)(i)來指出A=AB-1B=BAB-1(1 0)。雖然部分考生可以使用這不正確的結果來推算出答案,但不能獲得準確分。\n差劣。很多考生在(a)(i)錯誤指出A=(1 0 3),沒有列出步驟便寫下答案。部分考生寫出1 0 3=4。部分考生指出|A=tr(A)。部分考生只背記以往試卷的解法,然後寫出如(BAB-1)n=BA#B-1等的東西,並用來推論|A|=3。頗多考生累數地展開(a b)1 0 (a b) c d)來解答(a)(ii)和(ii)部分。部分考生最後都得出正確答案。\n差劣。很多考生錯誤地從(p-λ1q(x)=0推論出(p-λ1q(x)=0,因而p=s=λ1及q=r=0。部分考生寫出錯誤的東西,例如|p-λ1q(x)=0和(p q(x) x) y) = λ(x) x) y)。\n差劣。很多考生未能證明有關的結果,因為在之前的部分出錯,例如利用λ1=λ2或p=s=λ1、q=r=0等。部分考生嘗試考慮根的和與積末證明結果,但大部分考生都不能完成論證。\n差劣。超過百分之九十考生在這部分取不到分數。有些在較前部分犯了錯誤的考生宣稱(1 0 (x) y) = λ(x),然後推論λ=1或3。"
   },
   {
    "subject": "數學",
@@ -63536,7 +63597,8 @@ window.QB = {
    ],
    "text": "圖5顯示一個固定四面體OABC,其中 $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$ 。 $P$ 是一個可變點,使得 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$ ,設 $D$ 為固定點,使得 $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$ 。設 $\\overrightarrow{OA} = \\mathbf{a}$ , $\\overrightarrow{OB} = \\mathbf{b}$ , $\\overrightarrow{OC} = \\mathbf{c}$ , $\\overrightarrow{OP} = \\mathbf{p}$ 和 $\\overrightarrow{OD} = \\mathbf{d}$ 。 (a)(i)證明 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$ 。 (ii)利用(a)(i),證明 $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$ 。 (iii)證明 $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$ 。 由此證明 $P$ 位於以 $D$ 為球心且有固定半徑的球體上。 (8分) (b)(i)思聲稱 $O$ 位於(a)(ii)提到的球體上。你是否同意?解釋你的答案。 (ii)假設 $P_{1}$、$P_{2}$ 和 $P_{3}$ 為(a)(iii)所指球體上的三個相異點,使得 $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$ 。思聲稱通過 $P_{1}$、$P_{2}$ 和 $P_{3}$ 的圓的半徑為 $OD$ 。你是否同意?解釋你的答案。 (4分)",
    "html": "<img src=\"M2_figs/2013zh/q14_1.jpg\" alt=\"DSE 2013 M2 第 14 題附圖\">\n<p>圖5顯示一個固定四面體OABC,其中  $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$  。  $P$  是一個可變點,使得  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$  ,設  $D$  為固定點,使得  $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$  。設  $\\overrightarrow{OA} = \\mathbf{a}$  ,  $\\overrightarrow{OB} = \\mathbf{b}$  ,  $\\overrightarrow{OC} = \\mathbf{c}$  ,  $\\overrightarrow{OP} = \\mathbf{p}$  和  $\\overrightarrow{OD} = \\mathbf{d}$  。</p>\n<p>(a)(i)證明  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$  。</p>\n<p>(ii)利用(a)(i),證明  $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$  。</p>\n<p>(iii)證明  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$  。</p>\n<p>由此證明  $P$  位於以  $D$  為球心且有固定半徑的球體上。</p>\n<p>(8分)</p>\n<p>(b)(i)思聲稱  $O$  位於(a)(ii)提到的球體上。你是否同意?解釋你的答案。</p>\n<p>(ii)假設  $P_{1}$、$P_{2}$  和  $P_{3}$  為(a)(iii)所指球體上的三個相異點,使得  $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$  。思聲稱通過  $P_{1}$、$P_{2}$  和  $P_{3}$  的圓的半徑為  $OD$  。你是否同意?解釋你的答案。</p>\n<p>(4分)</p>",
-   "file": "2013_P2M_題目中文卷.md"
+   "file": "2013_P2M_題目中文卷.md",
+   "report": "((a) (i)) 令人滿意。部分考生在推算(p-a)(p-b)=p-p-(a+b)·p 時沒有提及a·b=0,因而失分。\n欠佳。很多考生未能把在(a)(i)部分得出的結果接上AP·BP+BP·CP+CP·AP=0。部分考生考慮AP·BP+BP·CP+CP·AP=(p-a)-(p-b)+(p-b)-(p-c)+(p-c)-(p-a)。並重複他們在(a)(i)部分的計算。\n差劣。頗多考生作出下列錯誤的論證: p·p=2p·d p·p-p·d = p·d p·(p-d)=p·d p-d = d ∴|p-d|=|d| 大部分考生在最後一部分的解釋中,不明白固定半徑的意思,也未能察覺|DP|=D與P之間的距離。\n差劣。由於大部分考生在較前部分未能充分理解幾何意義,因此他們未能運用PD=OD來作出結論。\n差劣。很少考生嘗試作答這部分。在這些考生中,大部分均未能運用又積的幾何意義或平面的法線向量的概念。"
   },
   {
    "subject": "數學",
@@ -63551,7 +63613,8 @@ window.QB = {
    ],
    "text": "在 $(1 - 4x)^2 (1 + x)^n$ 的展式中, $x$ 的係數是1。 (a) 求 $n$ 的值。 (b) 求 $x^2$ 的係數。 (4分)",
    "html": "<p>在  $(1 - 4x)^2 (1 + x)^n$  的展式中, $x$  的係數是1。</p>\n<p>(a) 求  $n$  的值。</p>\n<p>(b) 求  $x^2$  的係數。</p>\n<p>(4分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b)) 優異。 優良。少數考生忽略了積數式中的x²項必須包括兩個乘數式中各自的x項的積。"
   },
   {
    "subject": "數學",
@@ -63566,7 +63629,8 @@ window.QB = {
    ],
    "text": "考慮曲線  $C: y = x^{3} - 3x$  。 (a) 從基本原理求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  。 (b) 求當  $C$  遞減時  $x$  的取值範圍。 (5分)",
    "html": "<p>考慮曲線  $C: y = x^{3} - 3x$  。</p>\n<p>(a) 從基本原理求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  。</p>\n<p>(b) 求當  $C$  遞減時  $x$  的取值範圍。</p>\n<p>(5分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b)) 優異。部分考生不能夠取得滿分,因為他們略過了從分母和分子消去變量的步驟。 令人滿意。不少考生不必要地求出二級導數。"
   },
   {
    "subject": "數學",
@@ -63581,7 +63645,8 @@ window.QB = {
    ],
    "text": "求曲線  $x \\ln y + y = 2$  於該曲線與  $y$ 軸交點的切線方程。 (5分)",
    "html": "<p>求曲線  $x \\ln y + y = 2$  於該曲線與  $y$ 軸交點的切線方程。</p>\n<p>(5分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "優良。不少考生拙劣地表達答案為y=-ln2x+2。"
   },
   {
    "subject": "數學",
@@ -63597,7 +63662,8 @@ window.QB = {
    ],
    "text": "設 $x = 2y + \\sin y$ 。求 $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$，答案以 $y$ 表示。 (3分)",
    "html": "<p>設 $x = 2y + \\sin y$ 。求 $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$，答案以 $y$ 表示。 (3分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "令人滿意。考生有以下錯誤概念: d²y/dx²=1/d²x; dy² d²y/dx²=(dy/dx)²。"
   },
   {
    "subject": "數學",
@@ -63612,7 +63678,8 @@ window.QB = {
    ],
    "text": "(a) 求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , 其中 $x< 9$ 。 (b) 利用代換積分法, 求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , 其中 $-3< x< 3$ 。 (6分)",
    "html": "<p>(a) 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , 其中  $x< 9$  。</p>\n<p>(b) 利用代換積分法, 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , 其中  $-3< x< 3$  。</p>\n<p>(6分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b)) 優良。然而,少數考生利用三角代入,例如x=9sin²θ,並作出拙劣的運算。 良好。不少考生嘗試把這部分與在(a)部分得出的結果連結,但卻沒有進一步得出結果。少數考生使用定義域的±3為積分法的極限,錯誤地把不定積分改變為定積分。"
   },
   {
    "subject": "數學",
@@ -63628,7 +63695,8 @@ window.QB = {
    ],
    "text": "(a) 求 $\\int x e^{-x} \\mathrm{~d} x$ 。 (b) 圖1顯示由曲線 $y = x e^{- x}$ 和直線 $y = \\frac{x}{e}$ 圍成的陰影區域。求陰影區域的面積。 (6分)",
    "html": "<p>(a) 求  $\\int x e^{-x} \\mathrm{~d} x$  。</p>\n<p>(b)</p>\n<img src=\"M2_figs/2014zh/q6_1.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">\n<p>圖1顯示由線  $y = x e^{- x}$  和直線  $y = \\frac{x}{e}$  圍成的陰影區域。求陰影區域的面積。</p>\n<p>(6分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b)) 優異。 良好。一些考生錯誤把∫xe-1dx當作為必須透過分部積分法而得的積分。"
   },
   {
    "subject": "數學",
@@ -63643,7 +63711,8 @@ window.QB = {
    ],
    "text": "設  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ . (a) 以數學歸納法證明對所有正整數  $n$ ,  $A^{n + 1} = 2^n A$ 。 (b) 僅儀利用(a)的結果進行以下推導: $$ \\boxed{ \\begin{array}{l}A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$ 解釋為何僅儀得出錯誤的結論。 (7分)",
    "html": "<p>設  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ .</p>\n<p>(a) 以數學歸納法證明對所有正整數  $n$ ,  $A^{n + 1} = 2^n A$ 。</p>\n<p>(b) 僅儀利用(a)的結果進行以下推導:</p>\n<p>$$ \\boxed{ \\begin{array}{l}A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$</p>\n<p>解釋為何僅儀得出錯誤的結論。 (7分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b)) 優良。當n=1時,部分考生沒有清楚顯示如何得出A²=2A。 部分考生開始時錯誤地證明當n=k+1時的命題,方法是考慮A^{k+1}+A^{k+2}或2kA+A^{k+2}。 尚可。部分考生錯誤地指出在矩陣乘法之中,指數定律並不成立。部分考生說明det(A)=0,但其後他們沒有指出A-1不存在。"
   },
   {
    "subject": "數學",
@@ -63658,7 +63727,8 @@ window.QB = {
    ],
    "text": "設 $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$ 、 $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ 和 $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$ 。 (a) 求 $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$ 。 由此求四面體 OPQR 的體積。 (b) 求平面 $OPQ$ 與直線 $OR$ 之間的銳角,準確至最接近的 $0.1^{\\circ}$ 。 (8分)",
    "html": "<p>設  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  和  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$  。</p>\n<p>(a) 求  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$  。</p>\n<p>由此求四面體 OPQR 的體積。</p>\n<p>(b) 求平面  $OPQ$  與直線  $OR$  之間的銳角,準確至最接近的  $0.1^{\\circ}$  。</p>\n<p>(8分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b)) 尚可。部分考生把四面體當作為平行六面體。很多考生誤把體積當作為1/3(OP×OQ)·OR。 欠佳。部分考生嘗試透過考慮(a)部分的四面體高度來求有關的角,但卻因為誤解四面體與對應平行六面體的關係而未能求有關的角。部分考生開始時求OP×OQ與OR兩個向量之間的角,但在求得96.8°之後卻未能繼續完成答題。部分考生利用PQ的中點或在PQ上的高度OA錯誤定出角的位置。"
   },
   {
    "subject": "數學",
@@ -63674,7 +63744,8 @@ window.QB = {
    ],
    "text": "(a) 解線性方程組 $\\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}$ 。 (b) 在某店鋪內,小、中、大三款彈珠每顆的價錢分別為 \\$0.5、\\$3 和 \\$5。夢華計劃用盡 \\$100 購買恰好 100 顆彈珠,當中包括 $m$ 顆小彈珠、 $n$ 顆中彈珠和 $k$ 顆大彈珠。夢華聲稱只有一套 $m$、$n$ 和 $k$ 的組合。你是否同意?解釋你的答案。 (6分)",
    "html": "<p>(a) 解線性方程組  $\\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}$ 。</p>\n<p>(b) 在某店鋪內,小、中、大三款彈珠每顆的價錢分別為  \\$0.5、\\$3 和 \\$5。夢華計劃用盡 \\$100  購買恰好 100 顆彈珠,當中包括  $m$  顆小彈珠、 $n$  顆中彈珠和  $k$  顆大彈珠。夢華聲稱只有一套  $m$、$n$  和  $k$  的組合。你是否同意?解釋你的答案。</p>\n<p>(6分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b)) 良好。少數考生錯誤寫出&quot;↑是個常數&quot;或&quot;↑是個整數&quot;。 欠佳。很多考生沒有考慮實際情況,並且錯誤陳述系統應有無窮解。"
   },
   {
    "subject": "數學",
@@ -63689,7 +63760,8 @@ window.QB = {
    ],
    "text": " 智朗房間某角落有一個書架,其尺寸為  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$ 。他想在書架上方的牆壁上掛一個裝飾品,因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形  $ABCD$  為書架的側面,  $HK$  為梯子的側邊,並且  $AB = 24\\mathrm{cm}$  和  $BC = 192\\mathrm{cm}$  (見圖2)。設  $\\angle HKD = \\theta$ 。 (a) 求  $HK$  的長度,答案以  $\\theta$  表示。 (b) 證明梯子的最短長度為  $120\\sqrt{5}\\mathrm{cm}$ 。 (c)  假設梯子的長度為  $270\\mathrm{cm}$ 。梯子突然滑下,導致梯子的一端  $K$  移向  $E$  (見圖3)。梯子同時與書架的頂邊和地板接觸。設  $x\\mathrm{cm}$  和  $y\\mathrm{cm}$  分別為  $H$  和  $K$  與牆壁的水平距離。 (i) 當  $CK = 160\\mathrm{cm}$  時, $\\theta$  的變率為  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ 。求  $x$  於此刻的變率,準確至4位有效數字。 (ii) 智朗聲稱  $K$  移向  $E$  的速率較  $H$  離開牆壁的水平速率快。你是否同意?解釋你的答案。(6分)",
    "html": "<img src=\"M2_figs/2014zh/q10_1.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>智朗房間某角落有一個書架,其尺寸為  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$ 。他想在書架上方的牆壁上掛一個裝飾品,因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形  $ABCD$  為書架的側面,  $HK$  為梯子的側邊,並且  $AB = 24\\mathrm{cm}$  和  $BC = 192\\mathrm{cm}$  (見圖2)。設  $\\angle HKD = \\theta$ 。</p>\n<p>(a) 求  $HK$  的長度,答案以  $\\theta$  表示。</p>\n<p>(b) 證明梯子的最短長度為  $120\\sqrt{5}\\mathrm{cm}$ 。</p>\n<p>(c)</p>\n<img src=\"M2_figs/2014zh/q10_2.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>假設梯子的長度為  $270\\mathrm{cm}$ 。梯子突然滑下,導致梯子的一端  $K$  移向  $E$  (見圖3)。梯子同時與書架的頂邊和地板接觸。設  $x\\mathrm{cm}$  和  $y\\mathrm{cm}$  分別為  $H$  和  $K$  與牆壁的水平距離。</p>\n<p>(i) 當  $CK = 160\\mathrm{cm}$  時, $\\theta$  的變率為  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ 。求  $x$  於此刻的變率,準確至4位有效數字。</p>\n<p>(ii) 智朗聲稱  $K$  移向  $E$  的速率較  $H$  離開牆壁的水平速率快。你是否同意?解釋你的答案。(6分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b) (c) (i)) 良好。少數考生沒有化簡答案。 欠佳。很多考生沒有檢驗HK的極小值。 差劣。很多考生太早利用CK=160厘米來建立x與θ之間的關係。\n差劣。大部分考生在這部分取不到得分。很多考生在(ii)部分錯誤利用dθ/dt=-0.1及CK=160cm來比較dy/dt與dx/dt。"
   },
   {
    "subject": "數學",
@@ -63704,7 +63776,8 @@ window.QB = {
    ],
    "text": "4 在圖4中, $C$ 和 $D$ 分別為 $OB$ 和 $OA$ 上的點,使得 $A D:D O = O C:C B = t:(1 - t)$ ,其中 $0< t< 1$ · $B D$ 和 $A C$ 相交於 $E$ ,使得 $A E:E C = m:1$ 和 $B E:E D = n:1$ ,其中 $m$ 和 $n$ 為正數。設 $\\overrightarrow{OA} = \\mathbf{a}$ 和 $\\overrightarrow{OB} = \\mathbf{b}$ 。 (a)(i) 通過考慮 $\\Delta OAC$ ,以 $m, t, \\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$ 。 (ii) 通過考慮 $\\Delta OBD$ ,以 $n, t, \\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$ 。 (iii)證明 $m = \\frac{t}{(1 - t)^2}$ 和 $n = \\frac{1 - t}{t^2}$ 。 (iv) 基斯聲稱: 「若 $m = n$ ,則 $E$ 是 $\\Delta O A B$ 的形心」。 你是否同意?解釋你的答案。 (b)已知 $O A = 1$ 和 $O B = 2$ 。少君聲稱：「若 $AC$ 與 $OB$ 垂直,則 $BD$ 總與 $OA$ 垂直」。 你是否同意?解釋你的答案。 (9分) (4分)",
    "html": "<img src=\"M2_figs/2014zh/q11_3.jpg\" alt=\"DSE 2014 M2 第 11 題附圖\">\n<p>在圖4中,  $C$ 和 $D$ 分別為 $OB$ 和 $OA$ 上的點,使得  $A D:D O = O C:C B = t:(1 - t)$  ,其中  $0< t< 1$  · $B D$  和  $A C$  相交於  $E$  ,使得  $A E:E C = m:1$  和  $B E:E D = n:1$  ,其中  $m$  和  $n$  為正數。設  $\\overrightarrow{OA} = \\mathbf{a}$  和 $\\overrightarrow{OB} = \\mathbf{b}$  。</p>\n<p>(a)(i) 通過考慮  $\\Delta OAC$ ,以  $m, t, \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。</p>\n<p>(ii) 通過考慮  $\\Delta OBD$ ,以  $n, t, \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。</p>\n<p>(iii)證明  $m = \\frac{t}{(1 - t)^2}$  和  $n = \\frac{1 - t}{t^2}$ 。</p>\n<p>(iv) 基斯聲稱:</p>\n<p>「若  $m = n$  ,則  $E$  是  $\\Delta O A B$  的形心」。</p>\n<p>你是否同意?解釋你的答案。</p>\n<p>(b)已知  $O A = 1$  和  $O B = 2$  。少君聲稱：</p>\n<p>「若  $AC$  與  $OB$  垂直,則  $BD$  總與  $OA$  垂直」。</p>\n<p>你是否同意?解釋你的答案。</p>\n<p>(9分)</p>\n<p>(4分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (i) (ii) (iii) (iv) (b)) 優良。大部分考生懂得運用截點公式。 令人滿意。少數考生沒有化簡答案。 欠佳。大部分考生能求得題目要求的方程,但其後出現複雜的運算,而未能正確證明兩個數式。 尚可。很多考生能夠證明t=1/2,但部分考生其後證明AE:EC=2:1及BE:ED=2:1,然後推論E為形心。他們沒有察覺這是E為形心的必要條件而不是充分條件。另一個邏輯錯誤是,部分考生開始時假設E為形心,然後證明C和D分別為OB和OA的中點。 差劣。部分考生能夠利用條件AC·OB=0,但他們當中有些錯誤假設t=1/2。部分考生嘗試以畢氏定理求解這部分,但他們因作出非常複雜的運算而未能完成答題。"
   },
   {
    "subject": "數學",
@@ -63719,7 +63792,8 @@ window.QB = {
    ],
    "text": "設 $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$ 和 $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , 其中 $k$ 和 $p$ 為實數, 且 $p \\neq -1$ 。 (a) (i) 求 $A^{-1}$ , 答案以 $p$ 表示。 (ii) 證明 $A^{-1} M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$ 。 (iii) 假設 $p = k$ 。利用(ii)求 $M^{n}$ , 答案以 $k$ 和 $n$ 表示, 其中 $n$ 為正整數。 (8分) (b) 定義一數列為 $x_{1} = 0, x_{2} = 1$ 和 $x_{n} = x_{n - 1} + 2 x_{n - 2}$ 對 $n = 3, 4, 5, \\ldots$ 。 已知此數列可以表示為矩陣形式 $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$ 。 利用(a)(iii)的結果, 以 $n$ 表 $x_{n}$ 。 (3分)",
    "html": "<p>設  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  和  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , 其中  $k$  和  $p$  為實數, 且  $p \\neq -1$  。</p>\n<p>(a) (i) 求  $A^{-1}$ , 答案以  $p$  表示。</p>\n<p>(ii) 證明  $A^{-1} M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$  。</p>\n<p>(iii) 假設  $p = k$  。利用(ii)求  $M^{n}$ , 答案以  $k$  和  $n$  表示, 其中  $n$  為正整數。</p>\n<p>(8分)</p>\n<p>(b) 定義一數列為</p>\n<p>$x_{1} = 0, x_{2} = 1$  和  $x_{n} = x_{n - 1} + 2 x_{n - 2}$  對  $n = 3, 4, 5, \\ldots$  。</p>\n<p>已知此數列可以表示為矩陣形式  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$  。</p>\n<p>利用(a)(iii)的結果, 以  $n$  表  $x_{n}$  。</p>\n<p>(3分)</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (i) (ii) (iii) (b)) 優異。少數考生錯誤背記公式,例如 A-1=adjA、A-1=A [A] 。 良好。大部分在(a)(i)能夠證明已知的恆等式的考生,都能夠求得正確的逆矩陣,但大部分考生沒有清楚顯示最後的步驟,而只是寫下已知的結果 1/(k-p-1)k 1/(k-k-p)k 1/(k-p-1)k 1/(k-p-1)k 令人滿意。考生經常出現計算上的錯誤。部分考生沒有代入所有&#x27;p&#x27;為&#x27;k&#x27;。部分錯誤概念包括 (-1)k-p 0 k n =((-1)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1) =Mn-1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1"
   },
   {
    "subject": "數學",
@@ -63735,7 +63809,8 @@ window.QB = {
    ],
    "text": "(a)證明 $1 - \\cos 4\\theta -2\\cos 2\\theta \\sin^{2}2\\theta = 16\\cos^{2}\\theta \\sin^{4}\\theta$ 。 (2分) (b)證明 $\\int_{0}^{n\\pi}\\cos^{2}x\\sin^{4}x\\mathrm{d}x = \\frac{n\\pi}{16}$ ,其中 $n$ 為正整數。 (4分) (c)設 $\\mathbf{f}(x)$ 為連續函數,使得 $\\mathbf{f}(k - x) = \\mathbf{f}(x)$ ,其中 $k$ 為常數。 證明 $\\int_{0}^{k}x\\mathbf{f}(x)\\mathrm{d}x = \\frac{k}{2}\\int_{0}^{k}\\mathbf{f}(x)\\mathrm{d}x$ 。 (4分) (d) 圖5顯示由曲線 $y = \\cos^{2}x\\sin^{4}x$ 和 $x$ 軸圍成的陰影區域,其中 $\\pi \\leq x\\leq 2\\pi$ 。求把陰影區域繞 $y$ 軸旋轉所得旋轉體的體積。",
    "html": "<p>(a)證明  $1 - \\cos 4\\theta -2\\cos 2\\theta \\sin^{2}2\\theta = 16\\cos^{2}\\theta \\sin^{4}\\theta$  。</p>\n<p>(2分)</p>\n<p>(b)證明  $\\int_{0}^{n\\pi}\\cos^{2}x\\sin^{4}x\\mathrm{d}x = \\frac{n\\pi}{16}$  ,其中  $n$  為正整數。</p>\n<p>(4分)</p>\n<p>(c)設  $\\mathbf{f}(x)$  為連續函數,使得  $\\mathbf{f}(k - x) = \\mathbf{f}(x)$  ,其中  $k$  為常數。</p>\n<p>證明  $\\int_{0}^{k}x\\mathbf{f}(x)\\mathrm{d}x = \\frac{k}{2}\\int_{0}^{k}\\mathbf{f}(x)\\mathrm{d}x$  。</p>\n<p>(4分)</p>\n<p>(d)</p>\n<img src=\"M2_figs/2014zh/q13_1.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<p>圖5顯示由曲線  $y = \\cos^{2}x\\sin^{4}x$  和  $x$  軸圍成的陰影區域,其中  $\\pi \\leq x\\leq 2\\pi$  。求把陰影區域繞  $y$  軸旋轉所得旋轉體的體積。</p>",
-   "file": "2014_P2M_題目中文卷.md"
+   "file": "2014_P2M_題目中文卷.md",
+   "report": "((a) (b) (c) (d)) 令人滿意。很多考生能夠運用不同方法來證明恆等式。部分考生出現的一個錯誤是:2sin²2θ-2cos2θsin²2θ=2sin²2θ(1-2cos2θ)。 尚可。生在求∫nnsin²2x·2cos2xdx時出現很多錯誤,例如 ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ;  對x(x)dx=x k 0 f(x)dx。 欠佳。只有很少考生嘗試答這部分,當中大部分考生在應用(c)部分得出的結果時忘記核對前提條件,即f(π-x)=f(x)及f(2π-x)=f(x)。很多考生錯誤應用(c)部分為 ∫2π π xf(x)dx=2π 2 ∫2π π xf(x)dx 或 2π 2 ∫2π π xf(x)dx。"
   },
   {
    "subject": "數學",
@@ -63750,7 +63825,8 @@ window.QB = {
    ],
    "text": "從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (x^{5} + 4)$  。 (4分)",
    "html": "<p>從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (x^{5} + 4)$  。 (4分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "甚佳。大部分考生能利用基本原理求得導數。"
   },
   {
    "subject": "數學",
@@ -63765,7 +63841,8 @@ window.QB = {
    ],
    "text": "設  $y = x \\sin x + \\cos x$  。 (a) 求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  及  $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$  。 (b)設k為一常數使得對所有x的實數值,  $x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} +k\\frac{\\mathrm{d}y}{\\mathrm{d}x} +x y = 0$  。求  $k$  的值。 (5分)",
    "html": "<p>設  $y = x \\sin x + \\cos x$  。</p>\n<p>(a) 求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  及  $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$  。</p>\n<p>(b)設k為一常數使得對所有x的實數值,  $x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} +k\\frac{\\mathrm{d}y}{\\mathrm{d}x} +x y = 0$  。求  $k$  的值。</p>\n<p>(5分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能求得一階導數及二階導數。 甚佳。少數考生未有以 x 表 y，因此未能求得 k 的值。"
   },
   {
    "subject": "數學",
@@ -63781,7 +63858,8 @@ window.QB = {
    ],
    "text": "(a) 求  $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$  。 (b) 利用代換積分法,計算  $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$  。 (7分)",
    "html": "<p>(a) 求  $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$  。</p>\n<p>(b) 利用代換積分法,計算  $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$  。</p>\n<p>(7分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能求得不定積分。 甚佳。大部分考生能利用代換法求得定積分。"
   },
   {
    "subject": "數學",
@@ -63798,7 +63876,8 @@ window.QB = {
    ],
    "text": "(a) 利用分部積分法,求  $\\int x^{2} \\ln x \\mathrm{~d} x$  。 (b)在曲線  $\\Gamma$  上的任意點  $(x,y)$  ,  $\\Gamma$  的切線的斜率為  $9x^{2}\\ln x$  。已知  $\\Gamma$  通過點(1,4)。求  $\\Gamma$  的方程。 (7分)",
    "html": "<p>(a) 利用分部積分法,求  $\\int x^{2} \\ln x \\mathrm{~d} x$  。</p>\n<p>(b)在曲線  $\\Gamma$  上的任意點  $(x,y)$  ,  $\\Gamma$  的切線的斜率為  $9x^{2}\\ln x$  。已知  $\\Gamma$  通過點(1,4)。求  $\\Gamma$  的方程。</p>\n<p>(7分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能求得不定積分，而少數考生誤以為∫ln x dx 等於 1/x。 甚佳。大部分考生能求得 A&#x27; 的方程，但少數考生在不定積分的答案中遭漏了任意常數，因此未能求得 I&#x27; 的方程。"
   },
   {
    "subject": "數學",
@@ -63814,7 +63893,8 @@ window.QB = {
    ],
    "text": "解下列實變數 $x, y, z$ 的線性方程組: (a) $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases}$ ; (b) $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases}$ , 其中 $k$ 為一實常數。 (6分)",
    "html": "<p>解下列實變數  $x, y, z$  的線性方程組:</p>\n<p>(a)  $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases}$ ;</p>\n<p>(b)  $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases}$ , 其中  $k$  為一實常數。</p>\n<p>(6分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能解線性方程組。 良好。很多考生能利用 (a) 未解線性方程組，而部分考生未能考慮。「k = 8」及「k ≠ 8」這兩個情況。"
   },
   {
    "subject": "數學",
@@ -63829,7 +63909,8 @@ window.QB = {
    ],
    "text": "(a)設 $M$ 為一 $3\\times 3$ 實矩陣使得 $M^{T} = -M$ ,其中 $M^{T}$ 為 $M$ 的轉置矩陣。證明 $|M| = 0$ 。 (b)設 $A = \\left( \\begin{array}{ccc} - 1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{array} \\right)$ ,其中 $a$ 及 $b$ 均為實數。將 $3\\times 3$ 單位矩陣記為 $I$ 。 (i) 利用(a),或其他方法,證明 $\\left|A + I\\right| = 0$ 。 (ii) 某人宣稱 $A^{3} + I$ 為一奇異矩陣。你是否同意?解釋你的答案。 (6分)",
    "html": "<p>(a)設  $M$  為一  $3\\times 3$  實矩陣使得  $M^{T} = -M$  ,其中  $M^{T}$  為  $M$  的轉置矩陣。證明  $|M| = 0$  。</p>\n<p>(b)設  $A = \\left( \\begin{array}{ccc} - 1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{array} \\right)$ ,其中  $a$  及  $b$  均為實數。將  $3\\times 3$  單位矩陣記為  $I$  。</p>\n<p>(i) 利用(a),或其他方法,證明  $\\left|A + I\\right| = 0$  。</p>\n<p>(ii) 某人宣稱  $A^{3} + I$  為一奇異矩陣。你是否同意?解釋你的答案。</p>\n<p>(6分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (b) (i) (ii)) 良好。部分考生未能利用對任意 3×3 實短陣 M，|M|²= |M| 及 |-M| = -|M| 的性質，因此未能求成證明。 甚佳。大部分考生能利用 (a) 完成證明。 平平。很多考生誤以為 |A+I|= |A| + |I|。"
   },
   {
    "subject": "數學",
@@ -63844,7 +63925,8 @@ window.QB = {
    ],
    "text": "(a)證明  $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos4x}{8}$ (b)設  $\\mathbf{f}(x) = \\sin^{4}x + \\cos^{4}x$  。 (i)將  $\\mathbf{f}(x)$  表為  $A\\cos B x + C$  的形式,其中  $A$、$B$ 及 $C$  均為常數。 (ii) 解方程  $8\\mathbf{f}(x) = 7$  ,其中  $0\\leq x\\leq \\frac{\\pi}{2}$  。 (7分)",
    "html": "<p>(a)證明  $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos4x}{8}$</p>\n<p>(b)設  $\\mathbf{f}(x) = \\sin^{4}x + \\cos^{4}x$  。</p>\n<p>(i)將  $\\mathbf{f}(x)$  表為  $A\\cos B x + C$  的形式,其中  $A$、$B$ 及 $C$  均為常數。</p>\n<p>(ii) 解方程  $8\\mathbf{f}(x) = 7$  ,其中  $0\\leq x\\leq \\frac{\\pi}{2}$  。</p>\n<p>(7分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (b) (i) (ii)) 甚佳。大部分考生能完成證明。 甚佳。大部分考生能求得正確的表示式。 良好。很多考生能解方程，但部分考生未有察覺可以利用 (b)(i) 的結果來解方程。"
   },
   {
    "subject": "數學",
@@ -63859,7 +63941,8 @@ window.QB = {
    ],
    "text": "(a) 利用數學歸納法,證明對所有正整數 $n$ , $\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$ 。 (b) 利用 (a)，計算 $\\sum_{k=1}^{567} \\cos \\frac{k\\pi}{7}$。 (8分)",
    "html": "<p>(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$ 。</p>\n<p>567 27 (b) 利用(a),計算 cos kπ</p>\n<p>(8分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (b)) 良好。部分考生不熟悉三角公式，因此未能利用數學歸納法完成證明。 平平。很多考生錯誤地代入 x = π 而非 x = π/7。\n一般表現"
   },
   {
    "subject": "數學",
@@ -63875,7 +63958,8 @@ window.QB = {
    ],
    "text": "對所有 $x \\neq 2$ ,定義 $\\mathbf{f}(x) = \\frac{x^{2} + 12}{x - 2}$ 。 (a) 求 $\\mathbf{f}'(x)$ 。 (2分) (b) 證明 $\\mathbf{f}(x)$ 的極大值及極小值分別為 -4 及 12 。 (4分) (c) 求 $y = \\mathbf{f}(x)$ 的圖像的漸近線 。 (3分) (d) 求 $y = \\mathbf{f}(x)$ 的圖像與水平線 $y = 14$ 圍成的區域的面積 。 (4分)",
    "html": "<p>對所有  $x \\neq 2$  ,定義  $\\mathbf{f}(x) = \\frac{x^{2} + 12}{x - 2}$  。</p>\n<p>(a) 求  $\\mathbf{f}'(x)$  。 (2分)</p>\n<p>(b) 證明  $\\mathbf{f}(x)$  的極大值及極小值分別為 -4 及 12 。 (4分)</p>\n<p>(c) 求  $y = \\mathbf{f}(x)$  的圖像的漸近線 。 (3分)</p>\n<p>(d) 求  $y = \\mathbf{f}(x)$  的圖像與水平線  $y = 14$  圍成的區域的面積 。 (4分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a)) 甚佳。大部分考生能求得 f&#x27;(x)。\n甚佳。大部分考生能完成證明,但少数考生誤以為 f(x) 的極小值為 -4 及 f(x) 的極大值為 12。\n甚佳。大部分考生能寫出 y = f(x) 的圖像的垂直漸近線,而少數考生未能把 f(x) 篇為 x+2+16/ x-2,因此未能求得圖像的斜漸近線。\n良好。部分考生忽略了水平線 y = 14。"
   },
   {
    "subject": "數學",
@@ -63890,7 +63974,8 @@ window.QB = {
    ],
    "text": "OAB為三角形。 $P$ 為 $O A$ 的中點。 $Q$ 為AB上的一點使得 $A Q:Q B = 1:2$ ,而 $R$ 為OB上的一點使得 $OR:RB = 3:1$ 。 $P R$ 與 $O Q$ 相交於 $C$ 。 (a) (i)設 $t$ 為一常數使得 $P C:C R = t:(1 - t)$ 。 藉以 $\\overrightarrow{O A}$ 及 $\\overrightarrow{O B}$ 表 $\\overrightarrow{O Q}$ ,求 $t$ 的值。 (ii)求 $C Q:O Q$ 。 (7分) (b)假定 $\\overrightarrow{O A} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$ 、 $\\overrightarrow{O B} = 16\\mathbf{i} - 16\\mathbf{j}$ 及 $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$ 、其中 $O$ 為原點。求 (i) $\\Delta O A B$ 的面積, (ii) 四面體 $A B C D$ 的體積。 (5分)",
    "html": "<p>OAB為三角形。  $P$  為  $O A$  的中點。  $Q$  為AB上的一點使得  $A Q:Q B = 1:2$  ,而  $R$  為OB上的一點使得  $OR:RB = 3:1$  。  $P R$  與  $O Q$  相交於  $C$  。</p>\n<p>(a) (i)設  $t$  為一常數使得  $P C:C R = t:(1 - t)$  。</p>\n<p>藉以  $\\overrightarrow{O A}$  及  $\\overrightarrow{O B}$  表  $\\overrightarrow{O Q}$  ,求  $t$  的值。</p>\n<p>(ii)求  $C Q:O Q$  。</p>\n<p>(7分)</p>\n<p>(b)假定  $\\overrightarrow{O A} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$  、  $\\overrightarrow{O B} = 16\\mathbf{i} - 16\\mathbf{j}$  及  $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$  、其中  $O$  為原點。求</p>\n<p>(i)  $\\Delta O A B$  的面積,</p>\n<p>(ii) 四面體  $A B C D$  的體積。</p>\n<p>(5分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (i)) 良好。很多考生能求得 c 的值。\n平平。只有部分考生能求得 CQ:OQ。\n良好。很多考生能求得 ΔOAB 的面積,但部分考生誤以為 ΔOAB 的面積等於 |OA×OB|。\n甚善。大部分考生誤以為四面體 ABCD 的體積為 |1/6| |O|D·(OA×OB)|。只有少數考生能利用 (a)(ii) 的結果求得正確答案。"
   },
   {
    "subject": "數學",
@@ -63905,7 +63990,8 @@ window.QB = {
    ],
    "text": "(a)設 $\\lambda$ 及 $\\mu$ 均為實數使得 $\\mu -\\lambda \\neq 2$ 。將 $2\\times 2$ 單位矩陣記為 $I$ 。 定義 $A = \\frac{1}{\\lambda - \\mu + 2} (I - \\mu I + M)$ 及 $B = \\frac{1}{\\lambda - \\mu + 2} (I + \\lambda I - M)$ ,其中 $$ M = \\left( \\begin{array}{cc}\\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{array} \\right) \\circ $$ (i)計算 $AB$、$BA$ 及 $A + B$ 。 (ii)證明 $A^{2} = A$ 及 $B^{2} = B$ 。 (iii)證明對所有正整數 $n$ , $M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$ 。 (8分) (b)利用(a),或其他方法,計算 $\\left( \\begin{array}{cc}4 & 2 \\\\ 0 & 6 \\end{array} \\right)^{315}$ 。 (4分)",
    "html": "<p>(a)設  $\\lambda$  及  $\\mu$  均為實數使得  $\\mu -\\lambda \\neq 2$  。將  $2\\times 2$  單位矩陣記為  $I$  。</p>\n<p>定義  $A = \\frac{1}{\\lambda - \\mu + 2} (I - \\mu I + M)$  及  $B = \\frac{1}{\\lambda - \\mu + 2} (I + \\lambda I - M)$  ,其中</p>\n<p>$$ M = \\left( \\begin{array}{cc}\\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{array} \\right) \\circ $$</p>\n<p>(i)計算  $AB$、$BA$  及  $A + B$  。</p>\n<p>(ii)證明  $A^{2} = A$  及  $B^{2} = B$  。</p>\n<p>(iii)證明對所有正整數  $n$ , $M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$  。</p>\n<p>(8分)</p>\n<p>(b)利用(a),或其他方法,計算  $\\left( \\begin{array}{cc}4 & 2 \\\\ 0 & 6 \\end{array} \\right)^{315}$  。 (4分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (i)) 良好。很多考生能求得 d+B。\n平平。很多考生未能利用 (a)(i) 的結果完成證明。\n甚善。大部分考生未能求得 (a)(i) 的正確答案,因此未能完成證明。\n平平。部分考生能利用 (a)(iii) 的結果求得 (4/0)2315,而很多考生在應用 (a) 的結果前,未有檢驗前提條件是否已滿足。"
   },
   {
    "subject": "數學",
@@ -63920,7 +64006,8 @@ window.QB = {
    ],
    "text": "(a) 圖中,曲線 $\\Gamma$ 包含曲線AB、線段BC及線段CO,其中 $O$ 為原點, $B$ 在第一象限內且 $C$ 在 $x$ 軸上。AB及BC的方程分別為 $x^{2} - 4y + 8 = 0$ 及 $3x + y - 9 = 0$ 。 (i) 求 $B$ 的坐標。 (ii)設 $h$ 為 $\\mathbf{A}$ 的 $y$ 坐標,其中 $h > 3$ 。將 $\\Gamma$ 繞 $y$ 軸旋轉成一杯。證明該杯的容量為 $\\pi (2h^{2} - 8h + 25)$ 。 (7分) (b) 將(a)(ii)所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為 $3 \\mathrm{~cm}$ 及 $6 \\mathrm{~cm}$ 。 (i) 求該杯的容量。 (ii) 將水以恆速率 $24\\pi \\mathrm{~cm}^{3} / \\mathrm{s}$ 注入該杯內,求當在該杯內的水的體積為 $35\\pi \\mathrm{~cm}^{3}$ 時水深的變率。 (6分)",
    "html": "<p>(a) 圖中,曲線  $\\Gamma$  包含曲線AB、線段BC及線段CO,其中  $O$  為原點,  $B$  在第一象限內且  $C$ 在 $x$ 軸上。AB及BC的方程分別為  $x^{2} - 4y + 8 = 0$  及  $3x + y - 9 = 0$  。</p>\n<img src=\"M2_figs/2015zh/q12_1.jpg\" alt=\"DSE 2015 M2 第 12 題附圖\">\n<p>(i) 求  $B$  的坐標。</p>\n<p>(ii)設  $h$  為  $\\mathbf{A}$  的  $y$  坐標,其中  $h > 3$  。將  $\\Gamma$  繞  $y$  軸旋轉成一杯。證明該杯的容量為  $\\pi (2h^{2} - 8h + 25)$ 。 (7分)</p>\n<p>(b) 將(a)(ii)所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為  $3 \\mathrm{~cm}$  及  $6 \\mathrm{~cm}$  。</p>\n<p>(i) 求該杯的容量。</p>\n<p>(ii) 將水以恆速率  $24\\pi \\mathrm{~cm}^{3} / \\mathrm{s}$  注入該杯內,求當在該杯內的水的體積為  $35\\pi \\mathrm{~cm}^{3}$  時水深的變率。</p>\n<p> (6分)</p>",
-   "file": "2015_P2M_題目中文卷.md"
+   "file": "2015_P2M_題目中文卷.md",
+   "report": "((a) (i)) 甚佳。大部分考生能求得 B 的坐標。\n良好。很多考生能證明杯的容量為 π(2h²-8h+25)。\n良好。很多考生能求得杯的容量。\n良好。很多考生能求得水深的變率,但部分考生在應用 (a)(ii) 的結果前,未有檢驗水深是否超過 3 cm。"
   },
   {
    "subject": "數學",
@@ -63935,7 +64022,8 @@ window.QB = {
    ],
    "text": "展開  $(5 + x)^{4}$  。由此,求  $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$  的展開式中的常數項。(5分)",
    "html": "<p>展開  $(5 + x)^{4}$  。由此,求  $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$  的展開式中的常數項。(5分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "甚佳。大部分考生能應用二項式定理展開 (5+x)4，且只有少數考生未能求得常數項。"
   },
   {
    "subject": "數學",
@@ -63950,7 +64038,8 @@ window.QB = {
    ],
    "text": "證明  $\\frac{1}{\\sqrt{x}} -\\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x} + x\\sqrt{x + h}}$  。由此, 從基本原理求  $\\frac{d}{dx}\\sqrt{\\frac{3}{x}}$  。 (5分)",
    "html": "<p>證明  $\\frac{1}{\\sqrt{x}} -\\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x} + x\\sqrt{x + h}}$  。由此, 從基本原理求  $\\frac{d}{dx}\\sqrt{\\frac{3}{x}}$  。 (5分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "甚佳。大部分考生能同時在分子及分母乘以√x+h/√x來完成證明，且他們能從基本原理求得轉數。"
   },
   {
    "subject": "數學",
@@ -63966,7 +64055,8 @@ window.QB = {
    ],
    "text": "考慮曲線  $C: y = 2e^{x}$ ,其中  $x > 0$ 。已知  $P$  為  $C$  上的一點。通過  $P$  的水平線與  $y$ 軸相交於點 $Q$ 。設  $O$  為原點。將  $P$  的  $x$  坐標記為  $u$ 。 (a) 以  $u$  表  $\\Delta OPQ$  的面積。 (b) 若  $P$  沿  $C$  移動使得  $OQ$  以每秒 6 單位的恆速率增加,求當  $u = 4$  時  $\\Delta OPQ$  的面積的變率。 (5分)",
    "html": "<p>考慮曲線  $C: y = 2e^{x}$ ,其中  $x > 0$ 。已知  $P$  為  $C$  上的一點。通過  $P$  的水平線與  $y$ 軸相交於點 $Q$ 。設  $O$  為原點。將  $P$  的  $x$  坐標記為  $u$ 。</p>\n<p>(a) 以  $u$  表  $\\Delta OPQ$  的面積。</p>\n<p>(b) 若  $P$  沿  $C$  移動使得  $OQ$  以每秒 6 單位的恆速率增加,求當  $u = 4$  時  $\\Delta OPQ$  的面積的變率。</p>\n<p>(5分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大約 75% 考生能以 u 表 ΔOPQ 的面積。 良好。部分考生不熟悉變率，因而未能得出當 u = 4時 ΔOPQ 的面積的變率。部分考生誤以為 d u/d r = 6。"
   },
   {
    "subject": "數學",
@@ -63981,7 +64071,8 @@ window.QB = {
    ],
    "text": "對所有  $x \\neq 1$  ,定義  $\\mathbf{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $\\mathbf{G}$  。求 (a)  $G$  的漸近線, (b)  $G$  在點(2,11)的法線的斜率。 (7分)",
    "html": "<p>對所有  $x \\neq 1$  ,定義  $\\mathbf{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $\\mathbf{G}$  。求</p>\n<p>(a)  $G$  的漸近線,</p>\n<p>(b)  $G$  在點(2,11)的法線的斜率。</p>\n<p>(7分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能寫出 y = f(x) 的圖像的垂直漸近線，並能把 f(x) 寫為 2x+3+4/ x-1，從而得出圖像的斜漸近線。 甚佳。大部分考生能應用商法则得出 f&#x27;(x)，因而能得出 G 在點 (2,11)的法線的斜率。"
   },
   {
    "subject": "數學",
@@ -63996,7 +64087,8 @@ window.QB = {
    ],
    "text": "(a) 利用數學歸納法,證明對所有正整數 $n$ , $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ 。 (b) 利用 (a)，計算 $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$。 (6分)",
    "html": "<p>(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ 。</p>\n<p>(b) 利用 (a)，計算 $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$。 (6分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能利用數學歸納法來完成證明。 良好。很多考生能利用 (a) 步骤 ∑333k=3 (-1)k*1k2。"
   },
   {
    "subject": "數學",
@@ -64011,7 +64103,8 @@ window.QB = {
    ],
    "text": "(a)證明 $x + 1$ 為 $4x^{3} + 2x^{2} - 3x - 1$ 的因式。 (b)以 $\\cos \\theta$ 表 $\\cos 3\\theta$ 。 (c)利用(a)及(b)的結果,證明 $\\cos {\\frac{3\\pi}{5}} = \\frac{1 - \\sqrt{5}}{4}$ 。 (6分)",
    "html": "<p>(a)證明  $x + 1$  為  $4x^{3} + 2x^{2} - 3x - 1$  的因式。</p>\n<p>(b)以  $\\cos \\theta$  表  $\\cos 3\\theta$  。</p>\n<p>(c)利用(a)及(b)的結果,證明  $\\cos {\\frac{3\\pi}{5}} = \\frac{1 - \\sqrt{5}}{4}$  。</p>\n<p>(6分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大約 98% 考生能利用因式定理完成證明。 甚佳。大部分考生能利用三角公式以 cosθ 表 cos3θ°。 甚善。大部分考生未能證明 cos3x/5 或 cosπ/5 是方程 4x3+2x2-3x-1=0的根，因而未能利用 (a) 及 (b) 的結果完成證明。"
   },
   {
    "subject": "數學",
@@ -64026,7 +64119,8 @@ window.QB = {
    ],
    "text": "(a) 利用代換積分法,求 $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$ 。 (b) 考慮曲線 $\\Gamma : y = 4x^{2} - 4x$ ,其中 $1 \\leq x \\leq 4$ 。設 $R$ 為 $\\Gamma$、直線 $y = 48$ 與兩軸圍成的區域。求 $R$ 繞 $y$ 軸旋轉所得的旋轉體的體積。(8分)",
    "html": "<p>(a) 利用代換積分法,求  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$  。</p>\n<p>(b) 考慮曲線  $\\Gamma : y = 4x^{2} - 4x$  ,其中  $1 \\leq x \\leq 4$  。設  $R$  為  $\\Gamma$、直線 $y = 48$  與兩軸圍成的區域。求  $R$  繞  $y$  軸旋轉所得的旋轉體的體積。(8分)</p>\n<p>(8分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能利用適當的代換來得出 ∫(1+√t+1)2dt。 平平。很多考生未能以 y 表 x，且部分考生未能求得定積分的下限及上限。因此，很多考生未能求得 R 購 y 輪旋轉所得的旋轉體的體積。\n一般表現"
   },
   {
    "subject": "數學",
@@ -64042,7 +64136,8 @@ window.QB = {
    ],
    "text": "設 $n$ 為一正整數。 (a) 定義 $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ 。計算 (i) $A^{2}$ (ii) $A^{n}$ (iii) $(A^{-1})^{n}$ (b) 計算 (i) $\\sum_{k = 0}^{n - 1} 2^{k}$ (ii) $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$ (8分)",
    "html": "<p>設  $n$  為一正整數。</p>\n<p>(a) 定義  $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ 。計算</p>\n<p>(i)  $A^{2}$</p>\n<p>(ii)  $A^{n}$</p>\n<p>(iii)  $(A^{-1})^{n}$</p>\n<p>(b) 計算</p>\n<p>(i)  $\\sum_{k = 0}^{n - 1} 2^{k}$</p>\n<p>(ii)  $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$</p>\n<p>(8分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a) (i)) 甚佳。超過 90% 考生能得出矩陣 A²。\n甚佳。大部分考生能得出矩陣 A⁷，但少數考生卻遭漏了求 A² 的步驟。\n良好。很多考生能得出 A⁷ 的逆矩陣，但部分考生沒有證明 det(A⁷) = 1。\n平平。只有部分考生能計算 ∑1k=1。\n平平。只有部分考生能得出答案。很多考生未能清楚顯示步驟。\n一般表現"
   },
   {
    "subject": "數學",
@@ -64058,7 +64153,8 @@ window.QB = {
    ],
    "text": "設 $a$ 及 $b$ 均為常數。對所有實數 $x$ ,定義 $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$ 。將曲線 $y = \\mathbf{f}(x)$ 記為 $C$ 。已知 $P(-1,10)$ 為 $C$ 的轉向點。 (a) 求 $a$ 及 $b$ 。 (3分) (b) $P$ 是否 $C$ 的極大點?解釋你的答案。 (2分) (c) 求 $\\mathbf{f}(x)$ 的極小值。 (2分) (d) 求 $C$ 的拐點。 (2分) (e) 設 $L$ 為 $C$ 在 $P$ 的切線。求 $C$ 與 $L$ 圍成的區域的面積。 (4分)",
    "html": "<p>設  $a$  及  $b$  均為常數。對所有實數  $x$  ,定義  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  。將曲線  $y = \\mathbf{f}(x)$  記為  $C$  。已知  $P(-1,10)$  為  $C$  的轉向點。</p>\n<p>(a) 求  $a$  及  $b$  。 (3分)</p>\n<p>(b)  $P$  是否  $C$  的極大點?解釋你的答案。 (2分)</p>\n<p>(c) 求  $\\mathbf{f}(x)$  的極小值。 (2分)</p>\n<p>(d) 求  $C$  的拐點。 (2分)</p>\n<p>(e) 設  $L$  為  $C$  在  $P$  的切線。求  $C$  與  $L$  圍成的區域的面積。 (4分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a)) 甚佳·超過70%考生能建立兩方程來得出a及b的值，但少數考生誤以為f”(-1)=0而非f”(-1)=0。\n良好·很多考生能利用二階導數判別法來完成證明，但部分考生在利用一階導數判別法時列出錯誤的x值範圍。\n良好·很多考生能得出極小值，但少數考生誤以極小點而非極小值作為答案。\n良好·很多考生能得出拐點，但少數考生沒有顯示檢驗的步驟。\n平平·很多考生未能得出定積分的下限及上限，因而未能得出C與L團成的區域的面積。"
   },
   {
    "subject": "數學",
@@ -64075,7 +64171,8 @@ window.QB = {
    ],
    "text": "(a) 設 $f(x)$ 為定義在區間 $[0, a]$ 上的連續函數，其中 $a$ 為正常數。證明 $\\int_{0}^{a}f(x)\\mathrm{d}x = \\int_{0}^{a}f(a - x)\\mathrm{d}x$ 。 (3分) (b) 證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}}\\ln \\left(\\frac{2}{1 + \\tan x}\\right)\\mathrm{d}x$ 。 (3分) (c) 利用 (b)，證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\frac{\\pi\\ln 2}{8}$ 。 (3分) (d) 利用分部積分法,計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{x\\sec^{2}x}{1 + \\tan x}\\mathrm{d}x$ 。 (3分)",
    "html": "<p>(a) 設 $f(x)$ 為定義在區間 $[0, a]$ 上的連續函數，其中 $a$ 為正常數。</p>\n<p>證明  $\\int_{0}^{a}f(x)\\mathrm{d}x = \\int_{0}^{a}f(a - x)\\mathrm{d}x$ 。 (3分)</p>\n<p>(b) 證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}}\\ln \\left(\\frac{2}{1 + \\tan x}\\right)\\mathrm{d}x$  。 (3分)</p>\n<p>(c) 利用 (b)，證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\frac{\\pi\\ln 2}{8}$  。 (3分)</p>\n<p>(d) 利用分部積分法,計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{x\\sec^{2}x}{1 + \\tan x}\\mathrm{d}x$  。 (3分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a)) 良好·很多考生能完成證明，但部分考生在利用代換積分法時未能處理空變量。\n平平·很多考生未能利用(a)的結果完成證明。\n平平·只有部分考生能利用(b)的結果完成證明。\n平平·很多考生未能察覺d/dxln(1+tanx)=sec²x/1+tanx，因而未能利用分部積分法得出正確答案。"
   },
   {
    "subject": "數學",
@@ -64091,7 +64188,8 @@ window.QB = {
    ],
    "text": "(a) 考慮實變數 $x, y, z$ 的線性方程組 $$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\end{cases}$$ (i) 假設 $(E)$ 有唯一解。 (1) 證明 $a \\neq -2$ 及 $a \\neq -12$。 (2) 解 $(E)$。 (ii) 假設 $a = -2$ 且 $(E)$ 有解。 (1) 求 $b$。 (2) 解 $(E)$。 (9分) (b) 線性方程組 $$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$ 是否有實解能滿足 $x^{2} + y^{2} - 6z^{2} > 14$ ？解釋你的答案。 (3分)",
    "html": "<p>(a) 考慮實變數 $x, y, z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\end{cases}$$</p>\n<p>(i) 假設 $(E)$ 有唯一解。</p>\n<p>(1) 證明 $a \\neq -2$ 及 $a \\neq -12$。</p>\n<p>(2) 解 $(E)$。</p>\n<p>(ii) 假設 $a = -2$ 且 $(E)$ 有解。</p>\n<p>(1) 求 $b$。</p>\n<p>(2) 解 $(E)$。</p>\n<p>(9分)</p>\n<p>(b) 線性方程組</p>\n<p>$$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$</p>\n<p>是否有實解能滿足 $x^{2} + y^{2} - 6z^{2} > 14$ ？解釋你的答案。</p>\n<p>(3分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a) (i) (1)) 甚佳·除了一些遲算錯誤外，大部分考生能給出條件△≠0。少數考生錯誤地以「a≠-2或a≠-12」而非「a≠-2及a≠-12」作為答案。\n平平·只有部分考生能利用克萊瑞法則求得答案，而其他部分考生在計算行列式時出現不小心的錯誤。\n良好·很多考生能運用高斯消去法得出b的值。\n良好·很多考生能得出正確的增廣矩陣，因而得出正確的一般解。\n平平·只有部分考生能利用配方法得出正確的錯讀。"
   },
   {
    "subject": "數學",
@@ -64106,7 +64204,8 @@ window.QB = {
    ],
    "text": "設 $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$ 、 $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ 及 $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$ ,其中 $t$ 為一常數及 $O$ 為原點。已知 $P$ 與 $A$ 及 $B$ 等距。 (a) 求 $t$ 。 (3分) (b)設 $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ 及 $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$ 。將包含 $A$、$B$ 及 $C$ 的平面記為 $\\pi$ 。 (i) 求一垂直於 $\\pi$ 的單位向量。 (ii) 求 $CD$ 與 $\\pi$ 之間的交角。 (iii)已知 $E$ 為 $\\pi$ 上的一點使得 $\\overrightarrow{DE}$ 垂直於 $\\pi$ 。設 $F$ 為一點使得 $\\overrightarrow{PF} = \\overrightarrow{PA} +\\overrightarrow{PB} +\\overrightarrow{PC}$ 。描述 $D$、$E$ 與 $F$ 之間的幾何關係。解釋你的答案。 (10分)",
    "html": "<p>設  $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$  及  $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$  ,其中  $t$  為一常數及  $O$  為原點。已知  $P$  與  $A$  及  $B$  等距。</p>\n<p>(a) 求  $t$  。</p>\n<p>(3分)</p>\n<p>(b)設  $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$  及  $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$  。將包含  $A$、$B$ 及 $C$  的平面記為  $\\pi$  。</p>\n<p>(i) 求一垂直於  $\\pi$  的單位向量。</p>\n<p>(ii) 求  $CD$  與  $\\pi$  之間的交角。</p>\n<p>(iii)已知  $E$  為  $\\pi$  上的一點使得  $\\overrightarrow{DE}$  垂直於  $\\pi$  。設  $F$  為一點使得  $\\overrightarrow{PF} = \\overrightarrow{PA} +\\overrightarrow{PB} +\\overrightarrow{PC}$  。描述  $D$、$E$ 與 $F$  之間的幾何關係。解釋你的答案。</p>\n<p>(10分)</p>",
-   "file": "2016_P2M_題目中文卷.md"
+   "file": "2016_P2M_題目中文卷.md",
+   "report": "((a)) 良好·很多考生能藉建立正確的方程得出t的值。\n平平·只有部分考生能利用向量積得出一垂直於II的單位向量。\n甚差·大部分考生錯誤地求得CD與一垂直於II的單位向量間的交角，而非CD與II間的交角。\n甚差·只有少數考生能證明D、E與F共線，但超過90%考生未能留意到DE=DF。因此，他們未能推斷出D為連接E與F的線段的中點。"
   },
   {
    "subject": "數學",
@@ -64122,7 +64221,8 @@ window.QB = {
    ],
    "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ 。 (5分)",
    "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ 。 (5分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "良好。很多考生能從基本原理求得模數，但部分考生略過了展示 lim sin3h h→0 =1的步驟。"
   },
   {
    "subject": "數學",
@@ -64137,7 +64237,8 @@ window.QB = {
    ],
    "text": "設  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  及  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ ,其中  $a$  及  $b$  均為常數。已知  $\\lambda_{2}:\\mu_{7} = 7:4$  及  $\\lambda_{1} + \\mu_{8} + 6 = 0$ 。求  $a$ 。(5分)",
    "html": "<p>設  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  及  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ ,其中  $a$  及  $b$  均為常數。已知  $\\lambda_{2}:\\mu_{7} = 7:4$  及  $\\lambda_{1} + \\mu_{8} + 6 = 0$ 。求  $a$ 。(5分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "良好。很多考生能建立包含a及b的方程組，但部分考生忽略了a有兩個 可取值。"
   },
   {
    "subject": "數學",
@@ -64152,7 +64253,8 @@ window.QB = {
    ],
    "text": "$P$  為  $AB$  上的一點使得  $AP:PB = 3:2$ 。設  $\\overrightarrow{OA} = \\mathbf{a}$  及  $\\overrightarrow{OB} = \\mathbf{b}$ ，其中  $O$  為原點。 (a) 以  $\\mathbf{a}$  及  $\\mathbf{b}$  表  $\\overrightarrow{OP}$ 。 (b) 已知  $|\\mathbf{a}| = 45, |\\mathbf{b}| = 20$  及  $\\cos \\angle AOB = \\frac{1}{4}$ 。求 (i) $\\mathbf{a} \\cdot \\mathbf{b}$, (ii)  $\\left|\\overrightarrow{OP}\\right|$ 。 (5分)",
    "html": "<p>$P$  為  $AB$  上的一點使得  $AP:PB = 3:2$ 。設  $\\overrightarrow{OA} = \\mathbf{a}$  及  $\\overrightarrow{OB} = \\mathbf{b}$ ，其中  $O$  為原點。</p>\n<p>(a) 以  $\\mathbf{a}$  及  $\\mathbf{b}$  表  $\\overrightarrow{OP}$ 。</p>\n<p>(b) 已知  $|\\mathbf{a}| = 45, |\\mathbf{b}| = 20$  及  $\\cos \\angle AOB = \\frac{1}{4}$ 。求</p>\n<p>(i) $\\mathbf{a} \\cdot \\mathbf{b}$,</p>\n<p>(ii)  $\\left|\\overrightarrow{OP}\\right|$ 。</p>\n<p>(5分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a) (b)(i) (ii)) 甚佳。超過90%考生能以a及b表OP。 甚佳。超過90%考生能利用被量積的定義求得a-b的值。 平平。很多考生未能利用徑等式|OP|²=O PO P 及a和(b)(i)的結果求得 答案。"
   },
   {
    "subject": "數學",
@@ -64168,7 +64270,8 @@ window.QB = {
    ],
    "text": "(a) 利用分部積分法,求  $\\int x^{2}e^{-x} \\mathrm{d}x$  。 (b) 求  $y = x^{2}e^{-x}$  的圖像、  $x$ 軸與直線 $x = 6$ 圍成的區域的面積。 (6分)",
    "html": "<p>(a) 利用分部積分法,求  $\\int x^{2}e^{-x} \\mathrm{d}x$  。</p>\n<p>(b) 求  $y = x^{2}e^{-x}$  的圖像、  $x$ 軸與直線 $x = 6$ 圍成的區域的面積。</p>\n<p>(6分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大部分考生能利用分部積分法求得不定積分。 甚佳。大部分考生能利用(a)的結果來得出所求的面積。"
   },
   {
    "subject": "數學",
@@ -64184,7 +64287,8 @@ window.QB = {
    ],
    "text": "考慮下列實變數 $x, y, z$ 的線性方程組 $$(E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases},$$ 其中 $h, k \\in \\mathbf{R}$。 (a) 假設 $(E)$ 有唯一解。 (i) 求 $h$ 值的範圍。 (ii) 以 $h$ 及 $k$ 表 $z$。 (b) 假設 $(E)$ 有無限多個解。解 $(E)$。 (6分)",
    "html": "<p>考慮下列實變數 $x, y, z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases},$$</p>\n<p>其中 $h, k \\in \\mathbf{R}$。</p>\n<p>(a) 假設 $(E)$ 有唯一解。</p>\n<p>(i) 求 $h$ 值的範圍。</p>\n<p>(ii) 以 $h$ 及 $k$ 表 $z$。</p>\n<p>(b) 假設 $(E)$ 有無限多個解。解 $(E)$。</p>\n<p>(6分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a) (i) (ii) (b)) 甚佳。大约80%考生能利用條件△≠0求得h值的範圍。 甚佳。大部分考生能利用克萊瑪法則或高斯消去法以h及k表z。 良好。大约一半考生能解(E)。"
   },
   {
    "subject": "數學",
@@ -64199,7 +64303,8 @@ window.QB = {
    ],
    "text": "將一倒置直立圓錐形的容器鉛垂放置。該容器的高度及底半徑分別為 $20 \\mathrm{~cm}$ 及 $15 \\mathrm{~cm}$ 。現將水注入該容器內。 (a) 設 $A \\mathrm{~cm}^{2}$ 為該容器被浸濕的曲面面積及 $h \\mathrm{~cm}$ 為該容器內的水深。證明 $A = \\frac{15}{16} \\pi h^{2}$ 。 (b) 該容器內的水深以恆速率 $\\frac{3}{\\pi} \\mathrm{~cm} / \\mathrm{s}$ 增加。求當該容器內的水的體積為 $96 \\pi \\mathrm{~cm}^{3}$ 時該容器被浸濕的曲面面積的變率。 (7分)",
    "html": "<p>將一倒置直立圓錐形的容器鉛垂放置。該容器的高度及底半徑分別為  $20 \\mathrm{~cm}$  及  $15 \\mathrm{~cm}$  。現將水注入該容器內。</p>\n<p>(a) 設  $A \\mathrm{~cm}^{2}$  為該容器被浸濕的曲面面積及  $h \\mathrm{~cm}$  為該容器內的水深。證明  $A = \\frac{15}{16} \\pi h^{2}$ 。</p>\n<p>(b) 該容器內的水深以恆速率  $\\frac{3}{\\pi} \\mathrm{~cm} / \\mathrm{s}$  增加。求當該容器內的水的體積為  $96 \\pi \\mathrm{~cm}^{3}$  時該容器被浸濕的曲面面積的變率。</p>\n<p>(7分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a) (b)) 甚佳。大约80%考生能利用相似圖形的性質來完成證明。 甚佳。大部分考生能得出所求的變率。"
   },
   {
    "subject": "數學",
@@ -64214,7 +64319,8 @@ window.QB = {
    ],
    "text": "(a) 證明 $\\sin 3x = 3\\sin x - 4\\sin^3 x$ 。 (b) 設 $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$ 。 (i) 證明 $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$ 。 (ii) 解方程 $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$ 。 (8分)",
    "html": "<p>(a) 證明  $\\sin 3x = 3\\sin x - 4\\sin^3 x$  。</p>\n<p>(b) 設  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$  。</p>\n<p>(i) 證明  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$  。</p>\n<p>(ii) 解方程  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$  。</p>\n<p>(8分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a) (b)(i) (ii)) 甚佳。大约90%考生能利用格角公式來完成證明。 平平。很多考生忽略了sin(3x-3π/4)=sin3xcos(3π/4)-cos3xsin(3π/4) sin(x-π/4)=sinxcos(π/4)-cosxsin(π/4) 因此他們未能完成證明。 良好。很多考生能解方程，但部分考生未有捨去那些不適用的x值。\n一般表現"
   },
   {
    "subject": "數學",
@@ -64229,7 +64335,8 @@ window.QB = {
    ],
    "text": "設 $\\mathbf{f}(x)$ 為一定義在 $\\mathbf{R}^{+}$ 上的連續函數,其中 $\\mathbf{R}^{+}$ 為正實數集。將曲線 $y = \\mathbf{f}(x)$ 記為 $\\mathbf{\\Gamma}$ 。已知 $\\mathbf{\\Gamma}$ 通過點 $P(e^{3},7)$ 且對所有 $x > 0$ , $\\mathbf{f}^{\\prime}(x) = \\frac{1}{x}\\ln x^{2}$ 。求 (a) $\\mathbf{\\Gamma}$ 在 $P$ 的切線的方程, (b) $\\mathbf{\\Gamma}$ 的方程, (c) $\\mathbf{\\Gamma}$ 的拐點。 (8分)",
    "html": "<p>設  $\\mathbf{f}(x)$  為一定義在  $\\mathbf{R}^{+}$  上的連續函數,其中  $\\mathbf{R}^{+}$  為正實數集。將曲線  $y = \\mathbf{f}(x)$  記為  $\\mathbf{\\Gamma}$  。已知  $\\mathbf{\\Gamma}$  通過點  $P(e^{3},7)$  且對所有  $x > 0$ ,  $\\mathbf{f}^{\\prime}(x) = \\frac{1}{x}\\ln x^{2}$  。求</p>\n<p>(a)  $\\mathbf{\\Gamma}$  在  $P$  的切線的方程,</p>\n<p>(b)  $\\mathbf{\\Gamma}$  的方程,</p>\n<p>(c)  $\\mathbf{\\Gamma}$  的拐點。</p>\n<p>(8分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a)) 甚佳。大约 70% 考生能求得 I 在 P 的切線的方程。\n良好。很多考生能求得 I 的方程，但部分考生遗漏了在不定積分的答案加上任意常數。\n平平。只有部分考生能求得拐點。\n一般表現"
   },
   {
    "subject": "數學",
@@ -64245,7 +64352,8 @@ window.QB = {
    ],
    "text": "對所有 $x \\neq -4$ ,定義 $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$ 。將 $y = \\mathbf{f}(x)$ 的圖像記為 $G$ 。 (a) 求 $G$ 的漸近線。 (3分) (b) 求 $\\mathbf{f}'(x)$ 。 (2分) (c) 求 $G$ 的極大點及極小點。 (4分) (d) 設 $R$ 為 $G$ 與 $x$ 軸圍成的區域。求 $R$ 繞 $x$ 軸旋轉所得的旋轉體的體積。 (4分)",
    "html": "<p>對所有  $x \\neq -4$  ,定義  $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $G$  。</p>\n<p>(a) 求  $G$  的漸近線。 (3分)</p>\n<p>(b) 求  $\\mathbf{f}'(x)$  。 (2分)</p>\n<p>(c) 求  $G$  的極大點及極小點。 (4分)</p>\n<p>(d) 設  $R$  為  $G$  與  $x$ 軸圍成的區域。求  $R$  繞  $x$  軸旋轉所得的旋轉體的體積。 (4分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((ⅰ)) 甚佳。大部分考生能求得G的垂直漸近線，但少數考生未能把f(x)寫為x-9+36x+4，因而他們未能得出斜漸近線。\n甚佳。大的90%考生能求得f&#x27;(x)。\n良好。很多考生能求得G的極大點及極小點。但部分考生沒有顯示判別法。\n平平。部分考生能計算定積分得出所求的體積，但很多考生在計算定積分時未能將被積函数寫為Ax²+Bx+C+D/(x+1)²的形式。"
   },
   {
    "subject": "數學",
@@ -64260,7 +64368,8 @@ window.QB = {
    ],
    "text": "ABC為三角形。 $D$ 為AC的中點。 $E$ 為BC上的一點使得 $B E:E C = 1:r$ 。AB的延線與 $D E$ 的延線相交於點 $F$ 。已知 $D E:E F = 1:10$ 。設 $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$ 、 $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$ 及 $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$ ,其中 $O$ 為原點。 (a) 藉以 $r$ 表 $\\overrightarrow{A E}$ 及 $\\overrightarrow{A F}$ ,求 $r$ 。 (4分) (b) (i) 求 $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$ 。 (ii) $B$、$D$、$C$ 與 $F$ 是否共圓?解釋你的答案。 (5分) (c)設 $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$ 。將 $\\Delta B C F$ 的外心記為 $Q$ 。求四面體 $A B P Q$ 的體積。 (3分)",
    "html": "<p>ABC為三角形。  $D$  為AC的中點。  $E$  為BC上的一點使得  $B E:E C = 1:r$  。AB的延線與  $D E$  的延線相交於點  $F$  。已知  $D E:E F = 1:10$  。設  $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$  、  $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$  及  $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$  ,其中  $O$  為原點。</p>\n<p>(a) 藉以  $r$  表  $\\overrightarrow{A E}$  及  $\\overrightarrow{A F}$  ,求  $r$  。 (4分)</p>\n<p>(b) (i) 求  $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$  。</p>\n<p>(ii)  $B$、$D$、$C$  與  $F$  是否共圓?解釋你的答案。</p>\n<p>(5分)</p>\n<p>(c)設  $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$  。將  $\\Delta B C F$  的外心記為  $Q$  。求四面體  $A B P Q$  的體積。</p>\n<p>(3分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a)) 平平。部分考生能以r表AE及DF，但很多考生未能求得正確的r值。\n甚麼。少於10%考生能利用(a)的結果求得AD·DE。\n甚麼。大部分考生未能藉考慮∠CBF及∠CDF來完成論證。\n甚麼。只有少數考生能指出四面體ABPQ的體積為1/6|AQ-(AB×AP)|。"
   },
   {
    "subject": "數學",
@@ -64276,7 +64385,8 @@ window.QB = {
    ],
    "text": "(a) 利用 $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ ,計算 $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\mathrm{d}x$ 。(3分) (b) (i) 設 $0\\leq \\theta \\leq \\frac{\\pi}{4}$ 。證明 $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$ 及 $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$ 。 (ii) 利用代換 $t = \\tan \\theta$ ,計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$ 。 (c)證明 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$ 。(2分) (d)計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$ 。(3分)",
    "html": "<p>(a) 利用  $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ ,計算  $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\mathrm{d}x$  。(3分)</p>\n<p>(b) (i) 設  $0\\leq \\theta \\leq \\frac{\\pi}{4}$  。證明  $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$  及  $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$  。</p>\n<p>(ii) 利用代換  $t = \\tan \\theta$ ,計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。</p>\n<p>(c)證明  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(2分)</p>\n<p>(d)計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(3分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a)) 平平。只有部分考生能利用正確的次換得出定積分。\n甚佳。大部分考生能完成證明。\n良好。很多考生能利用(b)(i)及(a)的結果求得定積分。\n甚麼。大部分考生誤以為(b)(i)的恒零式有助證明。事實上，只有大的15%考生能利用正確的次換完成證明。\n甚麼。只有少數考生能利用(c)正確地求得定積分。"
   },
   {
    "subject": "數學",
@@ -64291,7 +64401,8 @@ window.QB = {
    ],
    "text": "設 $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ 。將 $2 \\times 2$ 單位矩陣記為 $I$ 。 (a) 利用數學歸納法,證明對所有正整數 $n$ , $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$ 。(4分) (b)設 $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$ 。 (i) 定義 $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ 。計算 $P^{-1}BP$ 。 (ii)證明對任意正整數 $n$ , $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$ (iii)是否存在正整數 $m$ 使得 $\\left|A^{m} - B^{m}\\right| = 4m^{2}$ ? 解釋你的答案。 (8分)",
    "html": "<p>設  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。將  $2 \\times 2$  單位矩陣記為  $I$  。</p>\n<p>(a) 利用數學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$  。(4分)</p>\n<p>(b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。</p>\n<p>(i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。</p>\n<p>(ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$</p>\n<p>(iii)是否存在正整數  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。</p>\n<p>(8分)</p>",
-   "file": "2017_P2M_題目中文卷.md"
+   "file": "2017_P2M_題目中文卷.md",
+   "report": "((a)) 甚佳。大部分考生能利用數學歸納法來完成證明，但少數考生誤將A*+1寫為A*+A而非A*A。\n良好。很少考生能計算P-1BP。\n平平。只有部分考生能利用(b)(i)的結果求數學歸納法來完成證明。很多考生嘗試利用數學歸納法證明時，未能明確地寫出(2-4)-2=0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\n甚麼。大部分考生未能求得|A&quot;-&quot;B&quot;|的正確數式，因此他們未能完成論證。"
   }
  ]
 };

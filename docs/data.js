@@ -1,6 +1,6 @@
 window.QB = {
  "generated": "2026-12-24 restore",
- "count": 3967,
+ "count": 3981,
  "questions": [
   {
    "subject": "數學",
@@ -65821,6 +65821,223 @@ window.QB = {
    "text": "8. (a)\n$$\\int_{0}^{0.5} e^{-x^2/2} \\, dx$$\n$$= \\sqrt{2\\pi} \\int_{0}^{0.5} \\frac{1}{\\sqrt{2\\pi}} e^{-x^2/2} \\, dx$$\n$$= 0.1915\\sqrt{2\\pi}$$\n1M+1A  r.t. 0.4800\n(b)\nConsider $$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx.$$\nLet $u = \\frac{-x^2}{2}$.\n$$\\frac{du}{dx} = -x$$\n$$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx$$\n$$= -\\int_{0}^{-\\frac{1}{8}} e^u \\, du$$\n$$= -[e^u]_{0}^{-\\frac{1}{8}}$$\n$$= 1 - e^{-\\frac{1}{8}}$$\n$y = 0$ when $x = 0.5$.\n1M\nThe required area\n$$= -\\int_{0}^{0.5} (2x - 1)e^{-x^2/2} \\, dx$$\n$$= -2 \\int_{0}^{0.5} xe^{-x^2/2} \\, dx + \\int_{0}^{0.5} e^{-x^2/2} \\, dx$$\n$$= 2(e^{-\\frac{1}{8}} - 1) + 0.1915\\sqrt{2\\pi}$$\n1M+1A 1M for using the result of (a) r.t. 0.2450\n---(7)",
    "html": "<p>8. (a)<br>\n$$\\int_{0}^{0.5} e^{-x^2/2} \\, dx$$<br>\n$$= \\sqrt{2\\pi} \\int_{0}^{0.5} \\frac{1}{\\sqrt{2\\pi}} e^{-x^2/2} \\, dx$$<br>\n$$= 0.1915\\sqrt{2\\pi}$$<br>\n1M+1A  r.t. 0.4800<br>\n(b)<br>\nConsider $$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx.$$<br>\nLet $u = \\frac{-x^2}{2}$.<br>\n$$\\frac{du}{dx} = -x$$<br>\n$$\\int_{0}^{0.5} xe^{-x^2/2} \\, dx$$<br>\n$$= -\\int_{0}^{-\\frac{1}{8}} e^u \\, du$$<br>\n$$= -[e^u]_{0}^{-\\frac{1}{8}}$$<br>\n$$= 1 - e^{-\\frac{1}{8}}$$<br>\n$y = 0$ when $x = 0.5$.<br>\n1M<br>\nThe required area<br>\n$$= -\\int_{0}^{0.5} (2x - 1)e^{-x^2/2} \\, dx$$<br>\n$$= -2 \\int_{0}^{0.5} xe^{-x^2/2} \\, dx + \\int_{0}^{0.5} e^{-x^2/2} \\, dx$$<br>\n$$= 2(e^{-\\frac{1}{8}} - 1) + 0.1915\\sqrt{2\\pi}$$<br>\n1M+1A 1M for using the result of (a) r.t. 0.2450<br>\n---(7)</p>",
    "file": "2024_MS_split.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M1　甲部",
+   "tags": [
+    "二項式定理",
+    "對數與指數"
+   ],
+   "text": "1. Expand the following in ascending powers of $x$ as far as the term in $x^2$:\n(a) $e^{-2x}$,\n(b) $\\dfrac{(1+2x)^6}{e^{2x}}$. (4 marks)",
+   "html": "<p>1. Expand the following in ascending powers of $x$ as far as the term in $x^2$:</p>\n<p>(a) $e^{-2x}$,</p>\n<p>(b) $\\dfrac{(1+2x)^6}{e^{2x}}$.</p>\n<p>(4 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M1　甲部",
+   "tags": [
+    "微分法"
+   ],
+   "text": "2. When a hot air balloon is being blown up, its radius $r$ (in m) will increase with time $t$ (in hr). They are related by $r = 3 - \\dfrac{2}{2+t}$, where $t \\ge 0$. It is known that the volume $V$ (in $\\text{m}^3$) of the balloon is given by $V = \\dfrac{4}{3}\\pi r^3$. Find the rate of change, in terms of $\\pi$, of the volume of the balloon when the radius is $2.5$ m. (4 marks)",
+   "html": "<p>2. When a hot air balloon is being blown up, its radius $r$ (in m) will increase with time $t$ (in hr). They are related by $r = 3 - \\dfrac{2}{2+t}$, where $t \\ge 0$. It is known that the volume $V$ (in $\\text{m}^3$) of the balloon is given by $V = \\dfrac{4}{3}\\pi r^3$.</p>\n<p>Find the rate of change, in terms of $\\pi$, of the volume of the balloon when the radius is $2.5$ m.</p>\n<p>(4 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M1　甲部",
+   "tags": [
+    "統計"
+   ],
+   "text": "3. A political party conducted an opinion poll on a certain government policy. A random sample of $150$ people was taken and $57$ of them supported this policy.\n(a) Estimate the population proportion supporting this policy.\n(b) Find an approximate $90\\%$ confidence interval for the population proportion. (4 marks)",
+   "html": "<p>3. A political party conducted an opinion poll on a certain government policy. A random sample of $150$ people was taken and $57$ of them supported this policy.</p>\n<p>(a) Estimate the population proportion supporting this policy.</p>\n<p>(b) Find an approximate $90\\%$ confidence interval for the population proportion.</p>\n<p>(4 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M1　甲部",
+   "tags": [
+    "概率"
+   ],
+   "text": "4. Of all Year One students in a certain university, $90\\%$ are local students, among whom $5\\%$ are enrolled with a scholarship. For non-local Year One students, $35\\%$ of them are enrolled without a scholarship.\n(a) If a Year One student is selected at random, find the probability that the student is enrolled with a scholarship.\n(b) Given that a selected Year One student is enrolled with a scholarship, find the probability that this student is a non-local student. (4 marks)",
+   "html": "<p>4. Of all Year One students in a certain university, $90\\%$ are local students, among whom $5\\%$ are enrolled with a scholarship. For non-local Year One students, $35\\%$ of them are enrolled <b>without</b> a scholarship.</p>\n<p>(a) If a Year One student is selected at random, find the probability that the student is enrolled with a scholarship.</p>\n<p>(b) Given that a selected Year One student is enrolled with a scholarship, find the probability that this student is a non-local student.</p>\n<p>(4 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M1　甲部",
+   "tags": [
+    "統計"
+   ],
+   "text": "5. A manufacturer produces a large batch of light bulbs, with a mean lifetime of $640$ hours and a standard deviation of $40$ hours. A random sample of $25$ bulbs is taken. Find the probability that the sample mean lifetime of the $25$ bulbs is greater than $630$ hours. (5 marks)",
+   "html": "<p>5. A manufacturer produces a large batch of light bulbs, with a mean lifetime of $640$ hours and a standard deviation of $40$ hours. A random sample of $25$ bulbs is taken. Find the probability that the sample mean lifetime of the $25$ bulbs is greater than $630$ hours.</p>\n<p>(5 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M1　甲部",
+   "tags": [
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "6. Let $u = \\sqrt{\\dfrac{2x+3}{(x+1)(x+2)}}$, where $x > -1$.\n(a) Use logarithmic differentiation to express $\\dfrac{\\mathrm{d}u}{\\mathrm{d}x}$ in terms of $u$ and $x$.\n(b) Suppose $u = 3^y$, express $\\dfrac{\\mathrm{d}y}{\\mathrm{d}x}$ in terms of $x$. (5 marks)",
+   "html": "<p>6. Let $u = \\sqrt{\\dfrac{2x+3}{(x+1)(x+2)}}$, where $x &gt; -1$.</p>\n<p>(a) Use logarithmic differentiation to express $\\dfrac{\\mathrm{d}u}{\\mathrm{d}x}$ in terms of $u$ and $x$.</p>\n<p>(b) Suppose $u = 3^y$, express $\\dfrac{\\mathrm{d}y}{\\mathrm{d}x}$ in terms of $x$.</p>\n<p>(5 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M1　甲部",
+   "tags": [
+    "概率"
+   ],
+   "text": "7. The random variable $X$ has probability distribution $\\mathrm{P}(X=x)$ for $x=1, 2$ and $3$ as shown in the following table.\n| $x$ | 1 | 2 | 3 |\n| $\\mathrm{P}(X=x)$ | 0.1 | 0.6 | 0.3 |\nCalculate\n(a) $\\mathrm{E}(X)$,\n(b) $\\mathrm{Var}(3-2X)$. (5 marks)",
+   "html": "<p>7. The random variable $X$ has probability distribution $\\mathrm{P}(X=x)$ for $x=1, 2$ and $3$ as shown in the following table.</p>\n<table><tr><th>$x$</th><td>1</td><td>2</td><td>3</td></tr><tr><th>$\\mathrm{P}(X=x)$</th><td>0.1</td><td>0.6</td><td>0.3</td></tr></table>\n<p>Calculate</p>\n<p>(a) $\\mathrm{E}(X)$,</p>\n<p>(b) $\\mathrm{Var}(3-2X)$.</p>\n<p>(5 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M1　甲部",
+   "tags": [
+    "概率"
+   ],
+   "text": "8. The monthly number of traffic accidents occurred in a certain highway follows a Poisson distribution with mean $1.7$. Assume that the monthly numbers of traffic accidents occurred in this highway are independent.\n(a) Find the probability that at least four traffic accidents will occur in this highway in the first quarter of a certain year.\n(b) Find the probability that there is exactly one quarter with at least four traffic accidents in a certain year. (6 marks)",
+   "html": "<p>8. The monthly number of traffic accidents occurred in a certain highway follows a Poisson distribution with mean $1.7$. Assume that the monthly numbers of traffic accidents occurred in this highway are independent.</p>\n<p>(a) Find the probability that at least four traffic accidents will occur in this highway in the first quarter of a certain year.</p>\n<p>(b) Find the probability that there is exactly one quarter with at least four traffic accidents in a certain year.</p>\n<p>(6 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M1　甲部",
+   "tags": [
+    "微分法",
+    "積分法"
+   ],
+   "text": "9. $L$ is the tangent to the curve $C: y = x^3 + 7$ at $x = 2$.\n(a) Find the equation of the tangent $L$.\n(b) Using the result of (a), find the area bounded by the $y$-axis, the tangent $L$ and the curve $C$. (7 marks)",
+   "html": "<p>9. $L$ is the tangent to the curve $C: y = x^3 + 7$ at $x = 2$.</p>\n<p>(a) Find the equation of the tangent $L$.</p>\n<p>(b) Using the result of (a), find the area bounded by the $y$-axis, the tangent $L$ and the curve $C$.</p>\n<p>(7 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M1　甲部",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "10. The number $N$ of fish, which are infected by a certain disease in a pool, can be modelled by $$N = \\frac{500}{1+ae^{-kt}},$$ where $a, k$ are positive constants and $t$ is the number of days elapsed since the outbreak of the disease.\nThe values of $N$ when $t = 5, 10, 15, 20$ are as follows:\n| $t$ | 5 | 10 | 15 | 20 |\n| $N$ | 13 | 34 | 83 | 175 |\n(a) Express $\\ln\\left(\\dfrac{500}{N} - 1\\right)$ as a linear function of $t$.\n(b) Using the graph paper on page 10, estimate graphically the values of $a$ and $k$ (correct your answers to 1 decimal place).\n(c) How many days after the outbreak of the disease will the number of fish infected by the disease reach $270$? (6 marks)",
+   "html": "<p>10. The number $N$ of fish, which are infected by a certain disease in a pool, can be modelled by</p>\n<p>$$N = \\frac{500}{1+ae^{-kt}},$$</p>\n<p>where $a, k$ are positive constants and $t$ is the number of days elapsed since the outbreak of the disease.</p>\n<p>The values of $N$ when $t = 5, 10, 15, 20$ are as follows:</p>\n<table><tr><th>$t$</th><td>5</td><td>10</td><td>15</td><td>20</td></tr><tr><th>$N$</th><td>13</td><td>34</td><td>83</td><td>175</td></tr></table>\n<p>(a) Express $\\ln\\left(\\dfrac{500}{N} - 1\\right)$ as a linear function of $t$.</p>\n<p>(b) Using the graph paper on page 10, estimate graphically the values of $a$ and $k$ (correct your answers to 1 decimal place).</p>\n<p>(c) How many days after the outbreak of the disease will the number of fish infected by the disease reach $270$?</p>\n<p>(6 marks)</p>",
+   "file": "M1_SP_P1_EN.md",
+   "fig_desc": "Page 10 provides blank rectangular graph paper with horizontal axis t from 0 to 30 (major ticks every 5, minor divisions every 1) and vertical axis ln(500/N(t) - 1) from 0 to 6 (major ticks every 1, minor divisions every 0.2)."
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M1　乙部",
+   "tags": [
+    "微分法",
+    "積分法"
+   ],
+   "text": "11. The manager, Mary, of a theme park starts a promotion plan to increase the daily number of visits to the park. The rate of change of the daily number of visits to the park can be modelled by $$\\frac{\\mathrm{d}N}{\\mathrm{d}t} = \\frac{k(25-t)}{e^{0.04t}+4t} \\qquad (t \\ge 0),$$ where $N$ is the daily number of visits (in hundreds) recorded at the end of a day, $t$ is the number of days elapsed since the start of the plan and $k$ is a positive constant.\nMary finds that at the start of the plan, $N = 10$ and $\\dfrac{\\mathrm{d}N}{\\mathrm{d}t} = 50$.\n(a) (i) Let $v = 1 + 4te^{-0.04t}$, find $\\dfrac{\\mathrm{d}v}{\\mathrm{d}t}$.\n(ii) Find the value of $k$, and hence express $N$ in terms of $t$. (7 marks)\n(b) (i) When will the daily number of visits attain the greatest value?\n(ii) Mary claims that there will be more than $50$ hundred visits on a certain day after the start of the plan. Do you agree? Explain your answer. (3 marks)\n(c) Mary's supervisor believes that the daily number of visits to the park will return to the original one at the start of the plan after a long period of time. Do you agree? Explain your answer. (Hint: $\\lim_{t \\to \\infty} te^{-0.04t} = 0$.) (2 marks)",
+   "html": "<p>11. The manager, Mary, of a theme park starts a promotion plan to increase the <b>daily number of visits</b> to the park. The rate of change of the <b>daily number of visits</b> to the park can be modelled by</p>\n<p>$$\\frac{\\mathrm{d}N}{\\mathrm{d}t} = \\frac{k(25-t)}{e^{0.04t}+4t} \\qquad (t \\ge 0),$$</p>\n<p>where $N$ is the <b>daily number of visits</b> (in hundreds) recorded at the end of a day, $t$ is the number of days elapsed since the start of the plan and $k$ is a positive constant.</p>\n<p>Mary finds that at the start of the plan, $N = 10$ and $\\dfrac{\\mathrm{d}N}{\\mathrm{d}t} = 50$.</p>\n<p>(a) (i) Let $v = 1 + 4te^{-0.04t}$, find $\\dfrac{\\mathrm{d}v}{\\mathrm{d}t}$.</p>\n<p>(ii) Find the value of $k$, and hence express $N$ in terms of $t$.</p>\n<p>(7 marks)</p>\n<p>(b) (i) When will the <b>daily number of visits</b> attain the greatest value?</p>\n<p>(ii) Mary claims that there will be more than $50$ hundred visits on a certain day after the start of the plan. Do you agree? Explain your answer.</p>\n<p>(3 marks)</p>\n<p>(c) Mary's supervisor believes that the <b>daily number of visits</b> to the park will return to the original one at the start of the plan after a long period of time. Do you agree? Explain your answer. (Hint: $\\lim_{t \\to \\infty} te^{-0.04t} = 0$.)</p>\n<p>(2 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M1　乙部",
+   "tags": [
+    "微分法",
+    "積分法"
+   ],
+   "text": "12. (a) Let $\\mathrm{f}(t)$ be a function defined for all $t \\ge 0$. It is given that $$\\mathrm{f}'(t) = e^{2bt} + ae^{bt} + 8,$$ where $a$ and $b$ are negative constants and $\\mathrm{f}(0) = 0$, $\\mathrm{f}'(0) = 3$ and $\\mathrm{f}'(1) = 4.73$.\n(i) Find the values of $a$ and $b$.\n(ii) By taking $b = -0.5$, find $\\mathrm{f}(12)$. (5 marks)\n(b) Let $\\mathrm{g}(t)$ be another function defined for all $t \\ge 0$. It is given that $$\\mathrm{g}'(t) = \\frac{33}{10}te^{-kt},$$ where $k$ is a positive constant. Figure 1 shows a sketch of the graph of $\\mathrm{g}'(t)$ against $t$. It is given that $\\mathrm{g}'(t)$ attains the greatest value at $t = 7.5$ and $\\mathrm{g}(0) = 0$.\n(i) Find the value of $k$.\n(ii) Use the trapezoidal rule with four sub-intervals to estimate $\\mathrm{g}(12)$. (6 marks)\n(c) From the estimated value obtained in (b)(ii) and Figure 1, Jenny claims that $\\mathrm{g}(12) > \\mathrm{f}(12)$. Do you agree? Explain your answer. (2 marks)",
+   "html": "<p>12. (a) Let $\\mathrm{f}(t)$ be a function defined for all $t \\ge 0$. It is given that</p>\n<p>$$\\mathrm{f}'(t) = e^{2bt} + ae^{bt} + 8,$$</p>\n<p>where $a$ and $b$ are negative constants and $\\mathrm{f}(0) = 0$, $\\mathrm{f}'(0) = 3$ and $\\mathrm{f}'(1) = 4.73$.</p>\n<p>(i) Find the values of $a$ and $b$.</p>\n<p>(ii) By taking $b = -0.5$, find $\\mathrm{f}(12)$.</p>\n<p>(5 marks)</p>\n<p>(b) Let $\\mathrm{g}(t)$ be another function defined for all $t \\ge 0$. It is given that</p>\n<p>$$\\mathrm{g}'(t) = \\frac{33}{10}te^{-kt},$$</p>\n<p>where $k$ is a positive constant. Figure 1 shows a sketch of the graph of $\\mathrm{g}'(t)$ against $t$. It is given that $\\mathrm{g}'(t)$ attains the greatest value at $t = 7.5$ and $\\mathrm{g}(0) = 0$.</p>\n<p>(i) Find the value of $k$.</p>\n<p>(ii) Use the trapezoidal rule with four sub-intervals to estimate $\\mathrm{g}(12)$.</p>\n<p>(6 marks)</p>\n<p>(c) From the estimated value obtained in (b)(ii) and Figure 1, Jenny claims that $\\mathrm{g}(12) &gt; \\mathrm{f}(12)$. Do you agree? Explain your answer.</p>\n<p>(2 marks)</p>",
+   "file": "M1_SP_P1_EN.md",
+   "fig_desc": "Figure 1 shows a sketch of the curve g'(t) against t starting at the origin (0, 0), rising steeply and then curving concave downward (reaching a peak around t = 7.5), then gently decreasing past t = 12. Dashed vertical lines are drawn from the t-axis up to the curve at t = 3, 6, 9, and 12, illustrating four equal sub-intervals on [0, 12] for the trapezoidal rule."
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M1　乙部",
+   "tags": [
+    "概率"
+   ],
+   "text": "13. There are $80$ operators in an emergency hotline centre. Assume that the number of incoming calls for the operators are independent and the number of incoming calls for each operator is distributed as Poisson with mean $6.2$ in a ten-minute time interval (TMTI). An operator is said to be idle if the number of incoming calls received is less than three in a certain TMTI.\n(a) Find the probability that a certain operator is idle in a TMTI. (3 marks)\n(b) Find the probability that there are at most two idle operators in a TMTI. (3 marks)\n(c) A manager, Calvin, checks the numbers of incoming calls of the operators one by one in a TMTI. What is the least number of operators to be checked so that the probability of finding an idle operator is greater than $0.9$? (4 marks)",
+   "html": "<p>13. There are $80$ operators in an emergency hotline centre. Assume that the number of incoming calls for the operators are independent and the number of incoming calls for each operator is distributed as Poisson with mean $6.2$ in a ten-minute time interval (TMTI). An operator is said to be <i>idle</i> if the number of incoming calls received is less than three in a certain TMTI.</p>\n<p>(a) Find the probability that a certain operator is <i>idle</i> in a TMTI.</p>\n<p>(3 marks)</p>\n<p>(b) Find the probability that there are at most two <i>idle</i> operators in a TMTI.</p>\n<p>(3 marks)</p>\n<p>(c) A manager, Calvin, checks the numbers of incoming calls of the operators one by one in a TMTI. What is the least number of operators to be checked so that the probability of finding an <i>idle</i> operator is greater than $0.9$?</p>\n<p>(4 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "SP",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "14",
+   "title": "第 14 題",
+   "section": "M1　乙部",
+   "tags": [
+    "統計"
+   ],
+   "text": "14. The Body Mass Index (BMI) value (in $\\text{kg}/\\text{m}^2$) of children aged $12$ in a city are assumed to follow a normal distribution with mean $\\mu\\ \\text{kg}/\\text{m}^2$ and standard deviation $4.5\\ \\text{kg}/\\text{m}^2$.\n(a) A random sample of nine children aged $12$ is drawn and their BMI values (in $\\text{kg}/\\text{m}^2$) are recorded as follows:\n$16.0, 18.3, 15.2, 17.8, 19.5, 15.9, 18.6, 22.5, 23.6$\n(i) Find an unbiased estimate for $\\mu$.\n(ii) Construct a $95\\%$ confidence interval for $\\mu$. (3 marks)\n(b) Assume $\\mu = 18.7$. If a random sample of $25$ children aged $12$ is drawn and their BMI values are recorded, find the probability that the sample mean is less than $17.8\\ \\text{kg}/\\text{m}^2$. (4 marks)\n(c) A child aged $12$ having a BMI value greater than $25\\ \\text{kg}/\\text{m}^2$ is said to be overweight. Children aged $12$ are randomly selected one after another and their BMI values are recorded until two overweight children are found. Assume that $\\mu = 18.7$.\n(i) Find the probability that a selected child is overweight.\n(ii) Find the probability that more than eight children have to be selected in this sampling process.\n(iii) Given that more than eight children will be selected in this sampling process, find the probability that exactly ten children are selected. (8 marks)",
+   "html": "<p>14. The Body Mass Index (BMI) value (in $\\text{kg}/\\text{m}^2$) of children aged $12$ in a city are assumed to follow a normal distribution with mean $\\mu\\ \\text{kg}/\\text{m}^2$ and standard deviation $4.5\\ \\text{kg}/\\text{m}^2$.</p>\n<p>(a) A random sample of nine children aged $12$ is drawn and their BMI values (in $\\text{kg}/\\text{m}^2$) are recorded as follows:</p>\n<p>$16.0, 18.3, 15.2, 17.8, 19.5, 15.9, 18.6, 22.5, 23.6$</p>\n<p>(i) Find an unbiased estimate for $\\mu$.</p>\n<p>(ii) Construct a $95\\%$ confidence interval for $\\mu$.</p>\n<p>(3 marks)</p>\n<p>(b) Assume $\\mu = 18.7$. If a random sample of $25$ children aged $12$ is drawn and their BMI values are recorded, find the probability that the sample mean is less than $17.8\\ \\text{kg}/\\text{m}^2$.</p>\n<p>(4 marks)</p>\n<p>(c) A child aged $12$ having a BMI value greater than $25\\ \\text{kg}/\\text{m}^2$ is said to be <i>overweight</i>. Children aged $12$ are randomly selected one after another and their BMI values are recorded until two <i>overweight</i> children are found. Assume that $\\mu = 18.7$.</p>\n<p>(i) Find the probability that a selected child is <i>overweight</i>.</p>\n<p>(ii) Find the probability that more than eight children have to be selected in this sampling process.</p>\n<p>(iii) Given that more than eight children will be selected in this sampling process, find the probability that exactly ten children are selected.</p>\n<p>(8 marks)</p>",
+   "file": "M1_SP_P1_EN.md"
   }
  ]
 };

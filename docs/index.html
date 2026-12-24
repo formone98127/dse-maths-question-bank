@@ -479,22 +479,40 @@ function hashFor(q, withSol) {
   return withSol ? `${base}A` : base;
 }
 /* 題目底下嵌入對應題解；撳掣展開／收起（唔跳去另一頁） */
-/* 2012 卷一 Q1–Q19 全卷解題影片對應時間點（WhnJGLglfwY） */
-const YT_2012_P1_ID = 'WhnJGLglfwY';
-const YT_2012_P1_TS = {
-  1: [2, '00:02'], 2: [30, '00:31'], 3: [66, '01:07'], 4: [111, '01:52'], 5: [145, '02:26'],
-  6: [187, '03:08'], 7: [233, '03:53'], 8: [276, '04:37'], 9: [318, '05:18'], 10: [358, '05:59'],
-  11: [397, '06:37'], 12: [435, '07:15'], 13: [473, '07:54'], 14: [515, '08:35'],
-  15: [559, '09:19'], 16: [608, '10:08'], 17: [656, '10:57'], 18: [705, '11:45'], 19: [752, '12:33'],
+/* 全卷解題影片對應時間點地圖：key = `${year}|${pno(paper)}`（有影片題解即只保留影片並自動展開） */
+const YT_VIDEO_MAP = {
+  '2012|1': {
+    id: 'WhnJGLglfwY',
+    label: '2012 DSE 數學 卷一',
+    secBFrom: 15,
+    ts: {
+      1: [2, '00:02'], 2: [30, '00:31'], 3: [66, '01:07'], 4: [111, '01:52'], 5: [145, '02:26'],
+      6: [187, '03:08'], 7: [233, '03:53'], 8: [276, '04:37'], 9: [318, '05:18'], 10: [358, '05:59'],
+      11: [397, '06:37'], 12: [435, '07:15'], 13: [473, '07:54'], 14: [515, '08:35'],
+      15: [559, '09:19'], 16: [608, '10:08'], 17: [656, '10:57'], 18: [705, '11:45'], 19: [752, '12:33'],
+    },
+  },
+  '2012|1M': {
+    id: 'ESHAlYKBzyY',
+    label: '2012 DSE 數學 M1',
+    secBFrom: 9,
+    ts: {
+      1: [2, '00:02'], 2: [48, '00:48'], 3: [109, '01:49'], 4: [157, '02:37'],
+      5: [229, '03:49'], 6: [289, '04:49'], 7: [355, '05:55'], 8: [403, '06:43'],
+      9: [464, '07:44'], 10: [531, '08:51'], 11: [600, '10:00'], 12: [670, '11:10'],
+    },
+  },
 };
 function videoSolBoxHtml(q, autoOpen) {
-  if (!q || q.subject !== '數學' || String(q.year) !== '2012' || pno(q.paper) !== '1') return '';
-  const hit = YT_2012_P1_TS[Number(q.qno)];
+  if (!q || q.subject !== '數學') return '';
+  const entry = YT_VIDEO_MAP[`${String(q.year)}|${pno(q.paper)}`];
+  if (!entry) return '';
+  const hit = entry.ts[Number(q.qno)];
   if (!hit) return '';
   const [sec, ts] = hit;
-  const isSecB = Number(q.qno) >= 15;
-  const embed = `https://www.youtube-nocookie.com/embed/${YT_2012_P1_ID}?start=${sec}`;
-  const url = `https://youtu.be/${YT_2012_P1_ID}?t=${sec}`;
+  const isSecB = entry.secBFrom != null && Number(q.qno) >= entry.secBFrom;
+  const embed = `https://www.youtube-nocookie.com/embed/${entry.id}?start=${sec}`;
+  const url = `https://youtu.be/${entry.id}?t=${sec}`;
   const note = isSecB
     ? `乙部慢速＋解題思路提示（${ts} 起）· 原創同構題拆解 · 本頻道獨立教學，與考評局無關。`
     : `對應影片時間點 ${ts} 起 · 原創同構題拆解 · 本頻道獨立教學，與考評局無關。`;
@@ -512,7 +530,7 @@ function videoSolBoxHtml(q, autoOpen) {
       </div>
       <div id="ytSolPanel"${autoOpen ? '' : ' hidden'} style="margin-top:10px;">
         <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#0b1220;">
-          <iframe id="ytSolFrame" ${autoOpen ? `src="${embed}"` : ''} data-src="${embed}" title="2012 DSE 數學 卷一 Q${q.qno} 解題影片（${ts}）"
+          <iframe id="ytSolFrame" ${autoOpen ? `src="${embed}"` : ''} data-src="${embed}" title="${entry.label} Q${q.qno} 解題影片（${ts}）"
             loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
         </div>

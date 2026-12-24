@@ -412,6 +412,14 @@ const PAPER_VIDEOS = {
     label: "全卷解題影片 13:27",
     note: "原創同構題拆解（甲部 Q1–Q14＋乙部 Q15–Q19 慢速及解題思路提示）· 本頻道獨立教學，與考評局無關。",
   },
+  "m1|2012|M1": {
+    id: "ESHAlYKBzyY",
+    url: "https://youtu.be/ESHAlYKBzyY",
+    embed: "https://www.youtube-nocookie.com/embed/ESHAlYKBzyY",
+    title: "2012 DSE Maths M1 數學延伸部分單元一 全卷 Q1–Q12 解題方法分析｜Dr.hkdse",
+    label: "全卷解題影片 12:24",
+    note: "原創同構題拆解（動態圖表＋思考 5 秒倒數＋易錯陷阱警示）· 本頻道獨立教學，與考評局無關。",
+  },
 };
 function rowHtml(r) {
   const en = r.lang === "英文";

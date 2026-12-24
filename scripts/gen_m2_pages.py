@@ -46,8 +46,9 @@ footer{{color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding
 <body>
 <header><a href="/hub/">← DSE Hub</a> <span style="color:var(--mut)">｜ 數學延伸部分 M2</span></header>
 <main>
-<h1>M2 {year} · Paper 1（英文卷）</h1>
+<h1>M2 {year} · Paper 1（{langzh}）</h1>
 <p class="sub">共 {n} 題 · 官方評卷參考逐題對應</p>
+<p class="sub">{langnav}</p>
 <ul class="qs">{items}</ul>
 </main>
 <footer>題目版權屬香港考試及評核局。本站提供索引、課題標籤與解答整理。<br>
@@ -67,13 +68,14 @@ def q_href(year: str, qno) -> str:
 def main():
     src = (DOCS / "data.js").read_text(encoding="utf-8")
     data = json.loads(src[src.index("{"): src.rindex("}") + 1])
-    by_year = {}
+    by_year_lang = {}
     for q in data["questions"]:
         if q["paper"] == "Paper 2M" and q["type"] == "題目":
-            by_year.setdefault(str(q["year"]), []).append(q)
+            lang = "中文" if "中文" in (q.get("file") or "") else "英文"
+            by_year_lang.setdefault((str(q["year"]), lang), []).append(q)
 
     total = 0
-    for year, qs in sorted(by_year.items()):
+    for (year, lang), qs in sorted(by_year_lang.items()):
         qs.sort(key=lambda q: int(q["qno"]))
         rows = []
         for q in qs:
@@ -86,9 +88,18 @@ def main():
                 f'<span class="tag">{tags}{badge}</span></a></li>'
             )
         items = "".join(rows)
-        canonical = f"{SITE_URL}/m2/{year}/paper-1-en/"
-        title = f"DSE 數學延伸部分 M2 {year} Paper 1（英文）｜{len(qs)} 題｜DSE Hub"
-        desc = f"HKDSE 數學延伸部分單元二（M2，代數與微積分）{year} 年 Paper 1 英文卷，共 {len(qs)} 題，逐題可開來做，附課題標籤同深度分析。"
+        slug = "paper-1" if lang == "中文" else "paper-1-en"
+        langzh = "中文卷" if lang == "中文" else "英文卷"
+        other_slug = "paper-1-en" if lang == "中文" else "paper-1"
+        other_zh = "英文卷" if lang == "中文" else "中文卷"
+        has_other = (year, "英文" if lang == "中文" else "中文") in by_year_lang
+        langnav = (
+            f'本頁係{langzh}。'
+            + (f'另有 <a href="/m2/{year}/{other_slug}/">{year} 年 {other_zh}</a>。' if has_other else f'{year} 年{other_zh}暫未收錄。')
+        )
+        canonical = f"{SITE_URL}/m2/{year}/{slug}/"
+        title = f"DSE 數學延伸部分 M2 {year} Paper 1（{langzh}）｜{len(qs)} 題｜DSE Hub"
+        desc = f"HKDSE 數學延伸部分單元二（M2，代數與微積分）{year} 年 Paper 1 {langzh}，共 {len(qs)} 題，逐題可開來做，附課題標籤同深度分析。"
         head = seo_head(title, desc, canonical)
         ld = ld_json(
             {
@@ -99,7 +110,7 @@ def main():
                         "itemListElement": [
                             {"@type": "ListItem", "position": 1, "name": "DSE Hub", "item": f"{SITE_URL}/hub/"},
                             {"@type": "ListItem", "position": 2, "name": "數學延伸 M2", "item": f"{SITE_URL}/m2/"},
-                            {"@type": "ListItem", "position": 3, "name": f"M2 {year} Paper 1", "item": canonical},
+                            {"@type": "ListItem", "position": 3, "name": f"M2 {year} Paper 1（{langzh}）", "item": canonical},
                         ],
                     },
                     {
@@ -112,12 +123,12 @@ def main():
                 ],
             }
         )
-        html = TPL.format(year=year, n=len(qs), items=items, site=SITE_URL, head=head, ld=ld)
-        out = DOCS / "m2" / year / "paper-1-en" / "index.html"
+        html = TPL.format(year=year, langzh=langzh, langnav=langnav, n=len(qs), items=items, site=SITE_URL, head=head, ld=ld)
+        out = DOCS / "m2" / year / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
         total += 1
-        print(f"{year}: {len(qs)} 題 → {out.relative_to(REPO)}")
+        print(f"{year} {lang}: {len(qs)} 題 → {out.relative_to(REPO)}")
     print("pages:", total)
 
 

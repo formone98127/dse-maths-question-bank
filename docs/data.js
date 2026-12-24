@@ -1,6 +1,6 @@
 window.QB = {
  "generated": "2026-12-24 restore",
- "count": 3833,
+ "count": 3910,
  "questions": [
   {
    "subject": "數學",
@@ -63036,6 +63036,1177 @@ window.QB = {
    "text": "Let  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ . Denote the  $2 \\times 2$  identity matrix by  $I$ . (a) Using mathematical induction, prove that  $A^{n} = 3^{n}I + 3^{n - 1}n\\binom{0}{0}$  for all positive integers  $n$ . (4 marks) (b) Let  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ 4 & 1 \\end{array} \\right)$ . (i) Define  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ . Evaluate  $P^{-1}BP$ . (ii) Prove that  $B^{n} = 3^{n}I + 3^{n - 1}n\\binom{2}{- 4} - 2$  for any positive integer  $n$ . (iii) Does there exist a positive integer  $m$  such that  $|A^{m} - B^{m}| = 4m^{2}$ ? Explain your answer. (8 marks) nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
    "html": "<p>Let  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ . Denote the  $2 \\times 2$  identity matrix by  $I$ .</p>\n<p>(a) Using mathematical induction, prove that  $A^{n} = 3^{n}I + 3^{n - 1}n\\binom{0}{0}$  for all positive integers  $n$ .</p>\n<p>(4 marks)</p>\n<p>(b) Let  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ 4 & 1 \\end{array} \\right)$ .</p>\n<p>(i) Define  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ . Evaluate  $P^{-1}BP$ .</p>\n<p>(ii) Prove that  $B^{n} = 3^{n}I + 3^{n - 1}n\\binom{2}{- 4} - 2$  for any positive integer  $n$ .</p>\n<p>(iii) Does there exist a positive integer  $m$  such that  $|A^{m} - B^{m}| = 4m^{2}$ ? Explain your answer.</p>\n<p>(8 marks)</p>\n<p>nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn</p>",
    "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "設  $\\mathbf{f}(x) = e^{2x}$  。從基本原理求  $\\mathbf{f}^{\\prime}(0)$  。",
+   "html": "<p>設  $\\mathbf{f}(x) = e^{2x}$  。從基本原理求  $\\mathbf{f}^{\\prime}(0)$  。</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "已知 $(1 + a x)^{n} = 1 + 6x + 16x^{2}+$  包含  $\\pmb{x}$  較高幂的項, 其中  $\\pmb{n}$  為正整數,  $\\pmb{a}$  為常數。求  $\\pmb{a}$  和  $\\pmb{n}$  的值。 (5分) [附圖]",
+   "html": "<p>已知</p>\n<p>$(1 + a x)^{n} = 1 + 6x + 16x^{2}+$  包含  $\\pmb{x}$  較高幂的項,</p>\n<p>其中  $\\pmb{n}$  為正整數,  $\\pmb{a}$  為常數。求  $\\pmb{a}$  和  $\\pmb{n}$  的值。</p>\n<p>(5分)</p>\n<img src=\"M2_figs/2012zh/q2_1.jpg\" alt=\"DSE 2012 M2 第 2 題附圖\">",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "以數學歸納法證明對任意正整數  $n$ , $$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\dots + n(3n - 1) = n^2 (n + 1) \\tag{5分} $$ (5分)",
+   "html": "<p>以數學歸納法證明對任意正整數  $n$ ,</p>\n<p>$$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\dots + n(3n - 1) = n^2 (n + 1) \\tag{5分} $$</p>\n<p>(5分)</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "積分法"
+   ],
+   "text": "(a) 求  $\\int \\frac{x + 1}{x} \\mathrm{d}x$  。 (b) 利用代換  $u = x^2 - 1$ , 求  $\\int \\frac{x^3}{x^2 - 1} \\mathrm{d}x$  。 (5分) [附圖]",
+   "html": "<p>(a) 求  $\\int \\frac{x + 1}{x} \\mathrm{d}x$  。</p>\n<p>(b) 利用代換  $u = x^2 - 1$ , 求  $\\int \\frac{x^3}{x^2 - 1} \\mathrm{d}x$  。</p>\n<p>(5分)</p>\n<img src=\"M2_figs/2012zh/q4_1.jpg\" alt=\"DSE 2012 M2 第 4 題附圖\">",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "求  $y = \\frac{x^{2} + x + 1}{x + 1}$  的圖像上的極小點及漸近線。 (6分)",
+   "html": "<p>求  $y = \\frac{x^{2} + x + 1}{x + 1}$  的圖像上的極小點及漸近線。</p>\n<p>(6分)</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "[附圖] [附圖] 一個底半徑為  $R$  的直立圓錐體切去一個底半徑為  $r$  的直立圓錐體,從而得到一個高度為  $H$  的平截頭體(見圖1)。已知該平截頭體的體積為  $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。 有一复空的玻璃杯,其形狀為上述的倒置平截頭體,高度為  $10\\mathrm{cm}$ ,杯的邊緣和底的半徑分別為  $4\\mathrm{cm}$  和  $3\\mathrm{cm}$ 。現把水倒入杯中。設  $h\\mathrm{cm}$ $(0 \\leq h \\leq 10)$  為於時間  $t\\mathrm{s}$  時杯中水的深度(見圖2)。 (a) 證明於時間  $t\\mathrm{s}$  時杯中水的體積  $V\\mathrm{cm}^{3}$  可用下式算出: $$ V = \\frac{\\pi}{300} (h^{3} + 90h^{2} + 2700h) $$ (b) 若杯中水的體積以速率  $7\\pi \\mathrm{cm}^{3}\\mathrm{s}^{-1}$  遞增,求在  $h = 5$  時水深的遞增速率。 (6分)",
+   "html": "<img src=\"M2_figs/2012zh/q6_1.jpg\" alt=\"DSE 2012 M2 第 6 題附圖\">\n<img src=\"M2_figs/2012zh/q6_2.jpg\" alt=\"DSE 2012 M2 第 6 題附圖\">\n<p>一個底半徑為  $R$  的直立圓錐體切去一個底半徑為  $r$  的直立圓錐體,從而得到一個高度為  $H$  的平截頭體(見圖1)。已知該平截頭體的體積為  $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。</p>\n<p>有一复空的玻璃杯,其形狀為上述的倒置平截頭體,高度為  $10\\mathrm{cm}$ ,杯的邊緣和底的半徑分別為  $4\\mathrm{cm}$  和  $3\\mathrm{cm}$ 。現把水倒入杯中。設  $h\\mathrm{cm}$ $(0 \\leq h \\leq 10)$  為於時間  $t\\mathrm{s}$  時杯中水的深度(見圖2)。</p>\n<p>(a) 證明於時間  $t\\mathrm{s}$  時杯中水的體積  $V\\mathrm{cm}^{3}$  可用下式算出:</p>\n<p>$$ V = \\frac{\\pi}{300} (h^{3} + 90h^{2} + 2700h) $$</p>\n<p>(b) 若杯中水的體積以速率  $7\\pi \\mathrm{cm}^{3}\\mathrm{s}^{-1}$  遞增,求在  $h = 5$  時水深的遞增速率。</p>\n<p>(6分)</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "[附圖] 3 圖3顯示平行六面體OADBECFG。設  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$  ,  $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  及  $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  。 (a) 求平行四形OADB的面膜。 (b) 求點  $c$  與平面OADB之間的距離。 (5分)",
+   "html": "<img src=\"M2_figs/2012zh/q7_1.jpg\" alt=\"DSE 2012 M2 第 7 題附圖\">\n<p>3</p>\n<p>圖3顯示平行六面體OADBECFG。設  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$  ,  $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  及  $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  。</p>\n<p>(a) 求平行四形OADB的面膜。</p>\n<p>(b) 求點  $c$  與平面OADB之間的距離。</p>\n<p>(5分)</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) 解以下線性方程組: $$ \\left\\{ \\begin{array}{l l l l l}{x} & + & {y} & {+} & {z} & {=} & 0\\\\ {2x} & - & {y} & {+} & {5z} & {=} & 6 \\end{array} \\right.. $$ (b) 利用(a),或用其他方法,解以下線性方程組: $$ \\left\\{ \\begin{array}{l l l l l}{x} & + & {y} & {+} & {z} & {=} & 0\\\\ {2x} & - & {y} & {+} & {5z} & {=} & 6 \\end{array} \\right.,\\quad \\mathrm{H}\\mathrm{H}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm~\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{\\lambda~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\lambda\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda\\lambda\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda $$ (5分)",
+   "html": "<p>(a) 解以下線性方程組:</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l}{x} & + & {y} & {+} & {z} & {=} & 0\\\\ {2x} & - & {y} & {+} & {5z} & {=} & 6 \\end{array} \\right.. $$</p>\n<p>(b) 利用(a),或用其他方法,解以下線性方程組:</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l}{x} & + & {y} & {+} & {z} & {=} & 0\\\\ {2x} & - & {y} & {+} & {5z} & {=} & 6 \\end{array} \\right.,\\quad \\mathrm{H}\\mathrm{H}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm~\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{\\lambda~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\lambda\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda\\lambda\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda \\mathrm{~}\\lambda $$</p>\n<p>(5分)</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "(a) 利用分部積分法, 求  $\\int x \\sin x \\mathrm{~d} x$  。 (b) [附圖] 圆4 圖4顯示由線  $y = \\sqrt{x \\sin x}$  (其中  $0 \\leq x \\leq \\pi$  ) 和  $x$  軸圍成的陰影區域。求把該區域繞  $x$  軸旋轉所成立體的體積。 (4分)",
+   "html": "<p>(a) 利用分部積分法, 求  $\\int x \\sin x \\mathrm{~d} x$  。</p>\n<p>(b)</p>\n<img src=\"M2_figs/2012zh/q9_1.jpg\" alt=\"DSE 2012 M2 第 9 題附圖\">\n<p>圆4</p>\n<p>圖4顯示由線  $y = \\sqrt{x \\sin x}$  (其中  $0 \\leq x \\leq \\pi$  ) 和  $x$  軸圍成的陰影區域。求把該區域繞  $x$  軸旋轉所成立體的體積。</p>\n<p>(4分)</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "[附圖] 图5 在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。 (a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$ (b)求  $y$  值的圍 [提示: 考生可利用恒等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。] (6分) 乙部(50分) 本部答案须寫在DSE(B)答題簿內。",
+   "html": "<img src=\"M2_figs/2012zh/q10_1.jpg\" alt=\"DSE 2012 M2 第 10 題附圖\">\n<p>图5</p>\n<p>在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。</p>\n<p>(a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$</p>\n<p>(b)求  $y$  值的圍</p>\n<p>[提示: 考生可利用恒等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。]</p>\n<p>(6分)</p>\n<p>乙部(50分)</p>\n<p>本部答案须寫在DSE(B)答題簿內。</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) 解方程 $$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad $$ (2分) (b)設  $x_{1},x_{2}$ $\\left(x_{1}< x_{2}\\right)$  為  $(^{*})$  的根。設  $P = \\left( \\begin{array}{cc}a & c \\\\ b & 1 \\end{array} \\right)$  。已知 $$ \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right) = x_{1}\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right), \\quad \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) = x_{2}\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) \\quad \\text{及} \\quad \\left|P\\right| = 1 $$ 其中  $a\\cdot b$  及  $c$  為常數。 (i) 求  $P$  。 (ii)計算  $P^{- 1}{\\binom{1}{2}}P$ (iii) 利用(b)(ii),計算  $\\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)^{12}$  。",
+   "html": "<p>(a) 解方程</p>\n<p>$$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad \\qquad $$</p>\n<p>(2分)</p>\n<p>(b)設  $x_{1},x_{2}$ $\\left(x_{1}< x_{2}\\right)$  為  $(^{*})$  的根。設  $P = \\left( \\begin{array}{cc}a & c \\\\ b & 1 \\end{array} \\right)$  。已知</p>\n<p>$$ \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right) = x_{1}\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right), \\quad \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) = x_{2}\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) \\quad \\text{及} \\quad \\left|P\\right| = 1 $$</p>\n<p>其中  $a\\cdot b$  及  $c$  為常數。</p>\n<p>(i) 求  $P$  。</p>\n<p>(ii)計算  $P^{- 1}{\\binom{1}{2}}P$</p>\n<p>(iii) 利用(b)(ii),計算  $\\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)^{12}$  。</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "[附圖] 6 圖6顯示一個不等邊角角三角形ABC,其中  $D$  為  $AB$  的中點,  $G$  為形心,  $O$  為外心。設  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  和  $\\overrightarrow{OC} = \\mathbf{c}$ 。 (a) 以  $\\mathbf{a} \\cdot \\mathbf{b}$  及  $\\mathbf{c}$  表  $\\overrightarrow{AC}$ 。 (3分) (b)已知  $E$  是  $A B$  上一點使得  $C E$  為頂垂線。將  $O G$  延長,使與  $C E$  相交於  $F$  。 (i)證明  $\\Delta D O G\\sim \\Delta C F G$  。 由此求  $F G:G O$  。 (ii)證明  $\\overrightarrow{A F} = \\mathbf{b} + \\mathbf{c}$  。 由此證明  $F$  是  $\\Delta ABC$  的垂心。",
+   "html": "<img src=\"M2_figs/2012zh/q12_1.jpg\" alt=\"DSE 2012 M2 第 12 題附圖\">\n<p>6</p>\n<p>圖6顯示一個不等邊角角三角形ABC,其中  $D$  為  $AB$  的中點,  $G$  為形心,  $O$  為外心。設  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  和  $\\overrightarrow{OC} = \\mathbf{c}$ 。</p>\n<p>(a) 以  $\\mathbf{a} \\cdot \\mathbf{b}$  及  $\\mathbf{c}$  表  $\\overrightarrow{AC}$ 。</p>\n<p>(3分)</p>\n<p>(b)已知  $E$  是  $A B$  上一點使得  $C E$  為頂垂線。將  $O G$  延長,使與  $C E$  相交於  $F$  。</p>\n<p>(i)證明  $\\Delta D O G\\sim \\Delta C F G$  。</p>\n<p>由此求  $F G:G O$  。</p>\n<p>(ii)證明  $\\overrightarrow{A F} = \\mathbf{b} + \\mathbf{c}$  。</p>\n<p>由此證明  $F$  是  $\\Delta ABC$  的垂心。</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "(a) (i)  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  其中  $\\frac{-\\pi}{2} < u< \\frac{\\pi}{2}$  。證明  $u = \\frac{-\\pi}{5}$  。 (ii)  $\\tan v = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  求  $\\nu$  ，其中  $\\frac{- \\pi}{2} < \\nu < \\frac{\\pi}{2}$  。 （4分） (b）(i）将  $x^{2} + 2x\\cos {\\frac{2\\pi}{5}} + 1$  表示為  $(x + a)^{2} + b^{2}$  的形式，其中  $a$  和  $b$  為常數。 (ii)計算  $\\int_{1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\mathrm{d}x$ (c) 计算  $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\mathrm{d}x$ （6分） （3分）",
+   "html": "<p>(a) (i)  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  其中  $\\frac{-\\pi}{2} < u< \\frac{\\pi}{2}$  。證明  $u = \\frac{-\\pi}{5}$  。</p>\n<p>(ii)  $\\tan v = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  求  $\\nu$  ，其中  $\\frac{- \\pi}{2} < \\nu < \\frac{\\pi}{2}$  。</p>\n<p>（4分）</p>\n<p>(b）(i）将  $x^{2} + 2x\\cos {\\frac{2\\pi}{5}} + 1$  表示為  $(x + a)^{2} + b^{2}$  的形式，其中  $a$  和  $b$  為常數。</p>\n<p>(ii)計算  $\\int_{1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\mathrm{d}x$</p>\n<p>(c) 计算  $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\mathrm{d}x$</p>\n<p>（6分）</p>\n<p>（3分）</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "14",
+   "title": "第 14 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "考慮曲線  $\\Gamma : y = k x^{p}$ , 其中  $k > 0, p > 0$ 。在圖 7 中,  $\\Gamma$  於  $A(a, k a^{p})$  的切線與  $x$  軸相交於  $B(-a, 0)$ , 其中  $a > 0$ 。 [附圖] (a) 證明  $p = \\frac{1}{2}$ 。 (3分) (b)設  $a = 1$  。如圖8所示,圆  $C$  與  $\\Gamma$  相切於點  $A\\circ C$  的牛径為2,其圆心在  $y$  軸上。 [附圖] (i) 證明  $k = \\frac{2\\sqrt{3}}{3}$ 。 (ii) 求由  $\\Gamma \\cdot C$  及  $y$  軸所圍成陰影區域的面積。 (9分) # 試卷完",
+   "html": "<p>考慮曲線  $\\Gamma : y = k x^{p}$ , 其中  $k > 0, p > 0$ 。在圖 7 中,  $\\Gamma$  於  $A(a, k a^{p})$  的切線與  $x$  軸相交於  $B(-a, 0)$ , 其中  $a > 0$ 。</p>\n<img src=\"M2_figs/2012zh/q14_1.jpg\" alt=\"DSE 2012 M2 第 14 題附圖\">\n<p>(a) 證明  $p = \\frac{1}{2}$ 。</p>\n<p>(3分)</p>\n<p>(b)設  $a = 1$  。如圖8所示,圆  $C$  與  $\\Gamma$  相切於點  $A\\circ C$  的牛径為2,其圆心在  $y$  軸上。</p>\n<img src=\"M2_figs/2012zh/q14_2.jpg\" alt=\"DSE 2012 M2 第 14 題附圖\">\n<p>(i) 證明  $k = \\frac{2\\sqrt{3}}{3}$ 。</p>\n<p>(ii) 求由  $\\Gamma \\cdot C$  及  $y$  軸所圍成陰影區域的面積。</p>\n<p>(9分)</p>\n<p># 試卷完</p>",
+   "file": "2012_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。（4 分） [附圖]",
+   "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。（4 分）</p>\n<img src=\"M2_figs/2013zh/q1_1.jpg\" alt=\"DSE 2013 M2 第 1 題附圖\">",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "假設在  $(1 + ax)^n$  的展式中  $x$  和  $x^2$  項的係數分別為 -20 和 180, 求  $a$  和  $n$  的值。(4 分)",
+   "html": "<p>假設在  $(1 + ax)^n$  的展式中  $x$  和  $x^2$  項的係數分別為 -20 和 180, 求  $a$  和  $n$  的值。(4 分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "以數學歸納法,證明對所有正整數  $n$ , $$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1} $$ (5分)",
+   "html": "<p>以數學歸納法,證明對所有正整數  $n$ ,</p>\n<p>$$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1} $$</p>\n<p>(5分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "某曲線於任意點  $(x,y)$  的斜率為  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$  。已知該曲線通過點  $(1,e)$  。 (a) 求該曲線的方程。 (b) 求該曲線於曲線與  $y$  輸交點的切線方程。 (5分)",
+   "html": "<p>某曲線於任意點  $(x,y)$  的斜率為  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$  。已知該曲線通過點  $(1,e)$  。</p>\n<p>(a) 求該曲線的方程。</p>\n<p>(b) 求該曲線於曲線與  $y$  輸交點的切線方程。</p>\n<p>(5分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "考虑一連續函数  $f(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$  。已知 <table><tr><td>x</td><td>x &amp;lt; -1</td><td>-1</td><td>-1 &amp;lt; x &amp;lt; 0</td><td>0</td><td>0 &amp;lt; x &amp;lt; 1</td><td>1</td><td>x &amp;gt; 1</td></tr><tr><td>f&#x27;(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f&quot;(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table> $(\\Gamma +\\rfloor$  與「- 」分别標示「正值」與「負值」。) (a) 求所有極大及/或極小點和拐點。 (b) 求  $y = f(x)$  的圖像的渐近線。 (c) 在第 7 頁中描繪  $y = f(x)$  的圖像。 (6分)",
+   "html": "<p>考虑一連續函数  $f(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$  。已知</p>\n<p><table><tr><td>x</td><td>x &amp;lt; -1</td><td>-1</td><td>-1 &amp;lt; x &amp;lt; 0</td><td>0</td><td>0 &amp;lt; x &amp;lt; 1</td><td>1</td><td>x &amp;gt; 1</td></tr><tr><td>f&#x27;(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f&quot;(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table></p>\n<p>$(\\Gamma +\\rfloor$  與「- 」分别標示「正值」與「負值」。)</p>\n<p>(a) 求所有極大及/或極小點和拐點。</p>\n<p>(b) 求  $y = f(x)$  的圖像的渐近線。</p>\n<p>(c) 在第 7 頁中描繪  $y = f(x)$  的圖像。</p>\n<p>(6分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "[附圖] [附圖] 圈1 圖1顯示由  $C\\colon y = \\frac{- x^{2}}{2} +2x + 4\\cdot L_{1}\\colon y = 4$  和  $L_{2}:x = 5$  圍成的陰影區域。已知  $c$  與  $L_{1}$  相交於(0,4)和(4,4)。 (a) 求陰影區域的面積。 (b) 求把陰影區域繞  $L_{1}$  旋轉所得旋轉體的體積。 (6分)",
+   "html": "<img src=\"M2_figs/2013zh/q6_1.jpg\" alt=\"DSE 2013 M2 第 6 題附圖\">\n<img src=\"M2_figs/2013zh/q6_2.jpg\" alt=\"DSE 2013 M2 第 6 題附圖\">\n<p>圈1</p>\n<p>圖1顯示由  $C\\colon y = \\frac{- x^{2}}{2} +2x + 4\\cdot L_{1}\\colon y = 4$  和  $L_{2}:x = 5$  圍成的陰影區域。已知  $c$  與  $L_{1}$  相交於(0,4)和(4,4)。</p>\n<p>(a) 求陰影區域的面積。</p>\n<p>(b) 求把陰影區域繞  $L_{1}$  旋轉所得旋轉體的體積。</p>\n<p>(6分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a)證明等式  $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$ (b)利用(a),證明等式  $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ (5分)",
+   "html": "<p>(a)證明等式  $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$</p>\n<p>(b)利用(a),證明等式  $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$</p>\n<p>(5分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "設  $M$  為矩陣  $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中  $k \\neq 0$  。 (a) 求  $M^{-1}$  。 (b) 若  $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求  $k$  的值。 (5分) 0 [附圖]",
+   "html": "<p>設  $M$  為矩陣  $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中  $k \\neq 0$  。</p>\n<p>(a) 求  $M^{-1}$  。</p>\n<p>(b) 若  $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求  $k$  的值。</p>\n<p>(5分)</p>\n<p>0</p>\n<img src=\"M2_figs/2013zh/q8_1.jpg\" alt=\"DSE 2013 M2 第 8 題附圖\">",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "數列與級數"
+   ],
+   "text": "考慮下列  $x\\cdot y$  和  $\\boldsymbol{z}$  的線性方程組 $$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {x} & - & {a y} & - & {z} & = & 2 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\\\ {2x} & + & {(1 - 2a)y} & + & {(2 - b)z} & = & a + 4 & , & \\text{其中} a & \\text{和} b & \\text{為實數} & \\circ & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\end{array} $$ 已知  $(E)$  有無窮多個解。 (a) 求  $a$  和  $b$  的值。 (b) 解  $(E)$  。 (5分)",
+   "html": "<p>考慮下列  $x\\cdot y$  和  $\\boldsymbol{z}$  的線性方程組</p>\n<p>$$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {x} & - & {a y} & - & {z} & = & 2 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\\\ {2x} & + & {(1 - 2a)y} & + & {(2 - b)z} & = & a + 4 & , & \\text{其中} a & \\text{和} b & \\text{為實數} & \\circ & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\end{array} $$</p>\n<p>已知  $(E)$  有無窮多個解。</p>\n<p>(a) 求  $a$  和  $b$  的值。</p>\n<p>(b) 解  $(E)$  。</p>\n<p>(5分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "[附圖] 2 設  $\\overrightarrow{OA} = 2\\mathbf{i}$  和  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$  。  $M$  为  $OA$  的中點,而  $N$  则在  $AB$  上使得  $BN:NA = k:1 \\circ BM$  與  $ON$  相交於  $P$  (見圖2)。 (a) 以  $k$  表  $\\overrightarrow{ON}$  。 (b) 若  $A \\cdot N \\cdot P$  與  $M$  共圓,求  $k$  的值。 (5分) 乙部(50分)",
+   "html": "<img src=\"M2_figs/2013zh/q10_1.jpg\" alt=\"DSE 2013 M2 第 10 題附圖\">\n<p>2</p>\n<p>設  $\\overrightarrow{OA} = 2\\mathbf{i}$  和  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$  。  $M$  为  $OA$  的中點,而  $N$  则在  $AB$  上使得  $BN:NA = k:1 \\circ BM$  與  $ON$  相交於  $P$  (見圖2)。</p>\n<p>(a) 以  $k$  表  $\\overrightarrow{ON}$  。</p>\n<p>(b) 若  $A \\cdot N \\cdot P$  與  $M$  共圓,求  $k$  的值。</p>\n<p>(5分)</p>\n<p>乙部(50分)</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a)設  $0< \\theta < \\frac{\\pi}{2}$  。通過求  $\\frac{\\mathsf{c}}{\\mathsf{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  ,或用其他方法,證明  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  其中  $c$  為任意常數。 (b)(i)利用(a)和適當的代換,證明  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln (u + \\sqrt{u^{2} - 1}) + C$  ,其中  $u > 1$  。 (ii)利用(b)(i),證明  $\\int \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$  。 (c)設  $t = \\tan \\phi$  。證明  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$  。 由此計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\mathrm{d}\\phi$  。",
+   "html": "<p>(a)設  $0< \\theta < \\frac{\\pi}{2}$  。通過求  $\\frac{\\mathsf{c}}{\\mathsf{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  ,或用其他方法,證明  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  其中  $c$  為任意常數。</p>\n<p>(b)(i)利用(a)和適當的代換,證明  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln (u + \\sqrt{u^{2} - 1}) + C$  ,其中  $u > 1$  。</p>\n<p>(ii)利用(b)(i),證明  $\\int \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$  。</p>\n<p>(c)設  $t = \\tan \\phi$  。證明  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$  。</p>\n<p>由此計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\mathrm{d}\\phi$  。</p>",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "三角學"
+   ],
+   "text": "[附圖] [附圖] 3 [附圖] 4 在圖3中,座落在筆直河岸的兩間房子  $A$  和  $B$  相距  $40 \\mathrm{~m}$  。河的寬度為  $30 \\mathrm{~m}$  。起初,智朗站在河對岸與  $A$  相距  $30 \\mathrm{~m}$  的起點處  $P$  。位於  $A$  的智朗的妻子看着他以恒速率  $7 \\mathrm{~ms}^{- 1}$  沿河岸跑了  $x \\mathrm{~m}$  到達  $Q$  點,然後以恒速率  $1.4 \\mathrm{~ms}^{- 1}$  沿直線游向  $B$  ,最終到達  $B$  。 (a)設  $T$  秒為智朗由  $P$  到  $B$  的時間。 (i)以  $\\pmb{x}$  表  $T$  。 (ii)當  $T$  達到極小值時,證明  $\\pmb{x}$  满足方程  $2x^{2} - 160x + 3125 = 0$  。 由此證明  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{~m}$  。 (b)在圖4中,智朗正由  $Q$  游向  $B$  ,其中  $QB$  取(a)(i)所述的值,設  $\\angle MAB = \\alpha$  和  $\\angle ABM = \\beta$  其中  $M$  為智朗的位置。 (i)通過求  $\\sin \\beta$  和  $\\cos \\beta$  ,證明  $MB = \\frac{200\\tan\\alpha}{\\tan\\alpha + 2\\sqrt{6}}$  。 (ii)求當  $\\alpha = 0.2$  弧度時  $\\alpha$  的變率,答案須準確至4位小數。 (7分) [附圖]",
+   "html": "<img src=\"M2_figs/2013zh/q12_1.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<img src=\"M2_figs/2013zh/q12_2.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<p>3</p>\n<img src=\"M2_figs/2013zh/q12_3.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<p>4</p>\n<p>在圖3中,座落在筆直河岸的兩間房子  $A$  和  $B$  相距  $40 \\mathrm{~m}$  。河的寬度為  $30 \\mathrm{~m}$  。起初,智朗站在河對岸與  $A$  相距  $30 \\mathrm{~m}$  的起點處  $P$  。位於  $A$  的智朗的妻子看着他以恒速率  $7 \\mathrm{~ms}^{- 1}$  沿河岸跑了  $x \\mathrm{~m}$  到達  $Q$  點,然後以恒速率  $1.4 \\mathrm{~ms}^{- 1}$  沿直線游向  $B$  ,最終到達  $B$  。</p>\n<p>(a)設  $T$  秒為智朗由  $P$  到  $B$  的時間。</p>\n<p>(i)以  $\\pmb{x}$  表  $T$  。</p>\n<p>(ii)當  $T$  達到極小值時,證明  $\\pmb{x}$  满足方程  $2x^{2} - 160x + 3125 = 0$  。</p>\n<p>由此證明  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{~m}$  。</p>\n<p>(b)在圖4中,智朗正由  $Q$  游向  $B$  ,其中  $QB$  取(a)(i)所述的值,設  $\\angle MAB = \\alpha$  和  $\\angle ABM = \\beta$  其中  $M$  為智朗的位置。</p>\n<p>(i)通過求  $\\sin \\beta$  和  $\\cos \\beta$  ,證明  $MB = \\frac{200\\tan\\alpha}{\\tan\\alpha + 2\\sqrt{6}}$  。</p>\n<p>(ii)求當  $\\alpha = 0.2$  弧度時  $\\alpha$  的變率,答案須準確至4位小數。</p>\n<p>(7分)</p>\n<img src=\"M2_figs/2013zh/q12_4.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "對於任意矩陣  $M = \\left( \\begin{array}{cc}a & b \\\\ c & d \\end{array} \\right)$ , 定義  $\\operatorname {tr}(M) = a + d$ 。 設  $A$  和  $B$  為  $2 \\times 2$  矩陣, 使得  $BAB^{- 1} = \\left( \\begin{array}{cc}1 & 0 \\\\ 0 & 3 \\end{array} \\right)$ 。 (a) (i) 對於任意矩陣  $N = \\left( \\begin{array}{cc}e & f \\\\ g & h \\end{array} \\right)$ , 證明  $\\operatorname {tr}(MN) = \\operatorname {tr}(NM)$ 。 (ii) 證明  $\\operatorname {tr}(A) = 4$ 。 (iii) 求  $\\left|A\\right|$  的值。 (6分) (b)設  $C = \\left( \\begin{array}{c c}{p} & {q}\\\\ {r} & {s} \\end{array} \\right)$  。已知對於某些非零矩陣  $\\scriptstyle{\\binom{x}{y}}$  和相舆量  $\\lambda_{1}$  和  $\\lambda_{2}$  ,  $C{\\binom{x}{y}}=\\lambda_{1}{\\binom{x}{y}}$  和 $C{\\binom{x}{y}}=\\lambda_{2}{\\binom{x}{y}}$ (i) 證明  $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$  和  $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ 。 (ii) 證明  $\\lambda_{1}$  和  $\\lambda_{2}$  為方程  $A^{2} - \\operatorname {tr}(C) \\cdot \\lambda + \\left|C\\right| = 0$  的根。 (5分) (c) 求  $\\lambda$  的雨值使得對於某些非零矩陣  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right), \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ 。 (2分) [附圖]",
+   "html": "<p>對於任意矩陣  $M = \\left( \\begin{array}{cc}a & b \\\\ c & d \\end{array} \\right)$ , 定義  $\\operatorname {tr}(M) = a + d$ 。</p>\n<p>設  $A$  和  $B$  為  $2 \\times 2$  矩陣, 使得  $BAB^{- 1} = \\left( \\begin{array}{cc}1 & 0 \\\\ 0 & 3 \\end{array} \\right)$ 。</p>\n<p>(a) (i) 對於任意矩陣  $N = \\left( \\begin{array}{cc}e & f \\\\ g & h \\end{array} \\right)$ , 證明  $\\operatorname {tr}(MN) = \\operatorname {tr}(NM)$ 。</p>\n<p>(ii) 證明  $\\operatorname {tr}(A) = 4$ 。</p>\n<p>(iii) 求  $\\left|A\\right|$  的值。</p>\n<p>(6分)</p>\n<p>(b)設  $C = \\left( \\begin{array}{c c}{p} & {q}\\\\ {r} & {s} \\end{array} \\right)$  。已知對於某些非零矩陣  $\\scriptstyle{\\binom{x}{y}}$  和相舆量  $\\lambda_{1}$  和  $\\lambda_{2}$  ,  $C{\\binom{x}{y}}=\\lambda_{1}{\\binom{x}{y}}$  和 $C{\\binom{x}{y}}=\\lambda_{2}{\\binom{x}{y}}$</p>\n<p>(i) 證明  $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$  和  $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ 。</p>\n<p>(ii) 證明  $\\lambda_{1}$  和  $\\lambda_{2}$  為方程  $A^{2} - \\operatorname {tr}(C) \\cdot \\lambda + \\left|C\\right| = 0$  的根。</p>\n<p>(5分)</p>\n<p>(c) 求  $\\lambda$  的雨值使得對於某些非零矩陣  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right), \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ 。</p>\n<p>(2分)</p>\n<img src=\"M2_figs/2013zh/q13_1.jpg\" alt=\"DSE 2013 M2 第 13 題附圖\">",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "14",
+   "title": "第 14 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "[附圖] 圈5 圖5顯示一個固定四面體OABC,其中  $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$  。  $P$  是一個可變點,使得  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$  ,設  $D$  為固定點,使得  $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$  。設  $\\overrightarrow{OA} = \\mathbf{a}$  ,  $\\overrightarrow{OB} = \\mathbf{b}$  ,  $\\overrightarrow{OC} = \\mathbf{c}$  ,  $\\overrightarrow{OP} = \\mathbf{p}$  和  $\\overrightarrow{OD} = \\mathbf{d}$  。 (a)(i)證明  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$  。 (ii)利用(a)(i),證明  $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$  。 (iii)證明  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$  。 由此證明  $P$  位於以  $D$  為球心且有固定半徑的球體上。 (8分) (b)(i)思聲轉  $O$  位於(a)(ii)提到的球體上。你是否同意?解釋你的答案。 (ii)假設  $P_{1} \\cdot P_{2}$  和  $P_{3}$  為(a)(ii)所指球體上的三個相異點,使得  $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$  。思聲聲通過  $P_{1} \\cdot P_{2}$  和  $P_{3}$  的圓的半徑為  $OD$  。你是否同意?解釋你的答案。 (4分) [附圖]",
+   "html": "<img src=\"M2_figs/2013zh/q14_1.jpg\" alt=\"DSE 2013 M2 第 14 題附圖\">\n<p>圈5</p>\n<p>圖5顯示一個固定四面體OABC,其中  $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$  。  $P$  是一個可變點,使得  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$  ,設  $D$  為固定點,使得  $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$  。設  $\\overrightarrow{OA} = \\mathbf{a}$  ,  $\\overrightarrow{OB} = \\mathbf{b}$  ,  $\\overrightarrow{OC} = \\mathbf{c}$  ,  $\\overrightarrow{OP} = \\mathbf{p}$  和  $\\overrightarrow{OD} = \\mathbf{d}$  。</p>\n<p>(a)(i)證明  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$  。</p>\n<p>(ii)利用(a)(i),證明  $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$  。</p>\n<p>(iii)證明  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$  。</p>\n<p>由此證明  $P$  位於以  $D$  為球心且有固定半徑的球體上。</p>\n<p>(8分)</p>\n<p>(b)(i)思聲轉  $O$  位於(a)(ii)提到的球體上。你是否同意?解釋你的答案。</p>\n<p>(ii)假設  $P_{1} \\cdot P_{2}$  和  $P_{3}$  為(a)(ii)所指球體上的三個相異點,使得  $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$  。思聲聲通過  $P_{1} \\cdot P_{2}$  和  $P_{3}$  的圓的半徑為  $OD$  。你是否同意?解釋你的答案。</p>\n<p>(4分)</p>\n<img src=\"M2_figs/2013zh/q14_2.jpg\" alt=\"DSE 2013 M2 第 14 題附圖\">",
+   "file": "2013_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "在  $(1 - 4x)^2 (1 + x)^n$  的展式中, $x$  的係數是1。 (a) 求  $n$  的值。 (b) 求  $x^2$  的係數。 <table><tr><td>(4分)</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table>",
+   "html": "<p>在  $(1 - 4x)^2 (1 + x)^n$  的展式中, $x$  的係數是1。</p>\n<p>(a) 求  $n$  的值。</p>\n<p>(b) 求  $x^2$  的係數。</p>\n<p><table><tr><td>(4分)</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table></p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "考虑曲線  $C: y = x^{3} - 3x$  。 (a) 從基本原理求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  。 (b) 求當  $C$  選減時  $x$  的取值範圍。 (5分)",
+   "html": "<p>考虑曲線  $C: y = x^{3} - 3x$  。</p>\n<p>(a) 從基本原理求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  。</p>\n<p>(b) 求當  $C$  選減時  $x$  的取值範圍。</p>\n<p>(5分)</p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "求曲線  $x \\ln y + y = 2$  於該曲線與  $y$  輸交點的切線方程。 (5分)",
+   "html": "<p>求曲線  $x \\ln y + y = 2$  於該曲線與  $y$  輸交點的切線方程。</p>\n<p>(5分)</p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "設x=2y+sin y。求d²y/dx²,答案以y表示。 (3分)",
+   "html": "<p>設x=2y+sin y。求d²y/dx²,答案以y表示。 (3分)</p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "積分法"
+   ],
+   "text": "(a) 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , 其中  $x< 9$  。 (b) 利用代换積分法, 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , 其中  $-3< x< 3$  。 (6分) [附圖]",
+   "html": "<p>(a) 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , 其中  $x< 9$  。</p>\n<p>(b) 利用代换積分法, 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , 其中  $-3< x< 3$  。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2014zh/q5_1.jpg\" alt=\"DSE 2014 M2 第 5 題附圖\">",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "對數與指數"
+   ],
+   "text": "(a) 求  $\\int x e^{-x} \\mathrm{~d} x$  。 (b) [附圖] 图1 圖1顯示由線  $y = x e^{- x}$  和直線  $y = \\frac{x}{e}$  圍成的陰影區域。求陰影區域的面積。 (6分) [附圖]",
+   "html": "<p>(a) 求  $\\int x e^{-x} \\mathrm{~d} x$  。</p>\n<p>(b)</p>\n<img src=\"M2_figs/2014zh/q6_1.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">\n<p>图1</p>\n<p>圖1顯示由線  $y = x e^{- x}$  和直線  $y = \\frac{x}{e}$  圍成的陰影區域。求陰影區域的面積。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2014zh/q6_2.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "設  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ . (a) 以數學歸納法證明對所有正整數  $n$ ,  $A^{n + 1} = 2^n A$ 。 (b) 僅儀利用(a)的結果進行以下推導: $$ \\boxed{ \\begin{array}{l}A^{2} = 2A \\\\ A^{2}A^{n - 1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$ 解釋為何僅儀得出錯誤的結論。",
+   "html": "<p>設  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ .</p>\n<p>(a) 以數學歸納法證明對所有正整數  $n$ ,  $A^{n + 1} = 2^n A$ 。</p>\n<p>(b) 僅儀利用(a)的結果進行以下推導:</p>\n<p>$$ \\boxed{ \\begin{array}{l}A^{2} = 2A \\\\ A^{2}A^{n - 1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$</p>\n<p>解釋為何僅儀得出錯誤的結論。</p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "设  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  和  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$  。 (a) 求  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$  。 由此求四面體OPQR的體。 (b) 求平面  $OPQ$  與直線  $OR$  之間的銳角,準確至最接近的  $0.1^{\\circ}$  。 (8分) [附圖]",
+   "html": "<p>设  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  和  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$  。</p>\n<p>(a) 求  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$  。</p>\n<p>由此求四面體OPQR的體。</p>\n<p>(b) 求平面  $OPQ$  與直線  $OR$  之間的銳角,準確至最接近的  $0.1^{\\circ}$  。</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2014zh/q8_1.jpg\" alt=\"DSE 2014 M2 第 8 題附圖\">",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) 解線性方程組  $\\left\\{ \\begin{array}{l l l l l l}x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{array} \\right.$ 。 (b) 在某店鋪內,小、中、大三款彈珠每顆的價錢分別為  $\\)0.5 \\cdot \\\\(3$  和  $\\)5 \\cdot\\(。夢華計劃用盡$ \\ $100$  購買恰好 100 顆彈珠,當中包括  $m$  顆小彈珠、 $n$  顆中彈珠和  $k$  顆大彈珠。夢華聲稱只有一套  $m \\cdot n$  和  $k$  的組合。你是否同意?解釋你的答案。 (6分) [附圖] 乙部(50分)",
+   "html": "<p>(a) 解線性方程組  $\\left\\{ \\begin{array}{l l l l l l}x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{array} \\right.$ 。</p>\n<p>(b) 在某店鋪內,小、中、大三款彈珠每顆的價錢分別為  $\\)0.5 \\cdot \\\\(3$  和  $\\)5 \\cdot\\(。夢華計劃用盡$ \\ $100$  購買恰好 100 顆彈珠,當中包括  $m$  顆小彈珠、 $n$  顆中彈珠和  $k$  顆大彈珠。夢華聲稱只有一套  $m \\cdot n$  和  $k$  的組合。你是否同意?解釋你的答案。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2014zh/q9_1.jpg\" alt=\"DSE 2014 M2 第 9 題附圖\">\n<p>乙部(50分)</p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "[附圖] 智朗房間某角落有一個書架,其尺寸為  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$ 。他想在書架上方的牆壁上掛一個裝飾品,因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形  $ABCD$  為書架的側面,  $HK$  為梯子的側邊,並且  $AB = 24\\mathrm{cm}$  和  $BC = 192\\mathrm{cm}$  (見圖2)。設  $\\angle HKD = \\theta$ 。 (a) 求  $HK$  的長度,答案以  $\\theta$  表示。 (b) 證明梯子的最短長度為  $120\\sqrt{5}\\mathrm{cm}$ 。 (c) [附圖] 假設梯子的長度為  $270\\mathrm{cm}$ 。梯子突然滑下,導致梯子的一端  $K$  移向  $E$  (見圖3)。梯子同時與書架的頂邊和地板接觸。設  $x\\mathrm{cm}$  和  $y\\mathrm{cm}$  分別為  $H$  和  $K$  與牆壁的水平距離。 (i) 當  $CK = 160\\mathrm{cm}$  時, $\\theta$  的變率為  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ 。求  $x$  於此刻的變率,準確至4位有效數字。 (ii) 智朗聲稱  $K$  移向  $E$  的速率較  $H$  離開牆壁的水平速率快。你是否同意?解釋你的答案。(6分)",
+   "html": "<img src=\"M2_figs/2014zh/q10_1.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>智朗房間某角落有一個書架,其尺寸為  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$ 。他想在書架上方的牆壁上掛一個裝飾品,因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形  $ABCD$  為書架的側面,  $HK$  為梯子的側邊,並且  $AB = 24\\mathrm{cm}$  和  $BC = 192\\mathrm{cm}$  (見圖2)。設  $\\angle HKD = \\theta$ 。</p>\n<p>(a) 求  $HK$  的長度,答案以  $\\theta$  表示。</p>\n<p>(b) 證明梯子的最短長度為  $120\\sqrt{5}\\mathrm{cm}$ 。</p>\n<p>(c)</p>\n<img src=\"M2_figs/2014zh/q10_2.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>假設梯子的長度為  $270\\mathrm{cm}$ 。梯子突然滑下,導致梯子的一端  $K$  移向  $E$  (見圖3)。梯子同時與書架的頂邊和地板接觸。設  $x\\mathrm{cm}$  和  $y\\mathrm{cm}$  分別為  $H$  和  $K$  與牆壁的水平距離。</p>\n<p>(i) 當  $CK = 160\\mathrm{cm}$  時, $\\theta$  的變率為  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ 。求  $x$  於此刻的變率,準確至4位有效數字。</p>\n<p>(ii) 智朗聲稱  $K$  移向  $E$  的速率較  $H$  離開牆壁的水平速率快。你是否同意?解釋你的答案。(6分)</p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "[附圖] [附圖] [附圖] 4 在圈4中,  $c$  和  $D$  分别為OB和OA上的點,使得  $A D:D O = O C:C B = r1 - r$  ,其中  $0< t< 1$  · $B D$  和  $A C$  相交於  $E^{\\prime}$  ,使得  $A E:E C = m:1$  和  $B E:E D = n:1$  ,其中  $m$  和  $n$  為正數。設  $\\overline{{O A}} = \\mathbf{a}$  和 $\\overline{{O B}} = \\mathbf{b}$  。 (a)(i) 通過考慮  $\\Delta OAC$ ,以  $m \\cdot t \\cdot \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。 (ii) 通過考慮  $\\Delta OBD$ ,以  $n \\cdot t \\cdot \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。 (iii)證明  $m = \\frac{t}{(1 - t)^2}$  和  $n = \\frac{1 - t}{t^2}$ 。 (iv) 竖率聲稱: 「若  $m = n$  ,则  $E$  是  $\\Delta O A B$  的形心」。 你是否同意?解釋你的答案。 (b)已知  $O A = 1$  和  $O B = 2$  。少君聲: 「若  $AC$  與  $OB$  垂直,則  $BD$  總與  $OA$  垂直」。 你是否同意?解釋你的答案。 (9分) (4分) <table><tr><td></td></tr><tr><td>1</td></tr><tr><td>2</td></tr><tr><td>3</td></tr><tr><td>4</td></tr><tr><td>5</td></tr><tr><td>6</td></tr><tr><td>7</td></tr><tr><td>8</td></tr><tr><td>9</td></tr><tr><td>10</td></tr><tr><td>11</td></tr><tr><td>12</td></tr><tr><td>13</td></tr><tr><td>14</td></tr><tr><td>15</td></tr><tr><td>16</td></tr><tr><td>17</td></tr><tr><td>18</td></tr><tr><td>19</td></tr><tr><td>20</td></tr><tr><td>21</td></tr><tr><td>22</td></tr><tr><td>23</td></tr><tr><td>24</td></tr><tr><td>25</td></tr><tr><td>26</td></tr><tr><td>27</td></tr><tr><td>28</td></tr><tr><td>29</td></tr><tr><td>30</td></tr><tr><td>31</td></tr><tr><td>32</td></tr><tr><td>33</td></tr><tr><td>34</td></tr><tr><td>35</td></tr><tr><td>36</td></tr><tr><td>37</td></tr><tr><td>38</td></tr><tr><td>39</td></tr><tr><td>40</td></tr><tr><td>41</td></tr><tr><td>42</td></tr><tr><td>43</td></tr><tr><td>44</td></tr><tr><td>45</td></tr><tr><td>46</td></tr><tr><td>47</td></tr><tr><td>48</td></tr><tr><td>49</td></tr><tr><td>50</td></tr><tr><td>51</td></tr><tr><td>52</td></tr><tr><td>53</td></tr><tr><td>54</td></tr><tr><td>55</td></tr><tr><td>56</td></tr><tr><td>57</td></tr><tr><td>58</td></tr><tr><td>59</td></tr><tr><td>60</td></tr><tr><td>61</td></tr><tr><td>62</td></tr><tr><td>63</td></tr><tr><td>64</td></tr><tr><td>65</td></tr><tr><td>66</td></tr><tr><td>67</td></tr><tr><td>68</td></tr><tr><td>69</td></tr><tr><td>70</td></tr><tr><td>71</td></tr><tr><td>72</td></tr><tr><td>73</td></tr><tr><td>74</td></tr><tr><td>75</td></tr><tr><td>76</td></tr><tr><td>77</td></tr><tr><td>78</td></tr><tr><td>79</td></tr><tr><td>80</td></tr><tr><td>81</td></tr><tr><td>82</td></tr><tr><td>83</td></tr><tr><td>84</td></tr><tr><td>85</td></tr><tr><td>86</td></tr><tr><td>87</td></tr><tr><td>88</td></tr><tr><td>89</td></tr><tr><td>90</td></tr><tr><td>91</td></tr><tr><td>92</td></tr><tr><td>93</td></tr><tr><td>94</td></tr><tr><td>95</td></tr><tr><td>96</td></tr><tr><td>97</td></tr><tr><td>98</td></tr><tr><td>99</td></tr><tr><td>100</td></tr></table>",
+   "html": "<img src=\"M2_figs/2014zh/q11_1.jpg\" alt=\"DSE 2014 M2 第 11 題附圖\">\n<img src=\"M2_figs/2014zh/q11_2.jpg\" alt=\"DSE 2014 M2 第 11 題附圖\">\n<img src=\"M2_figs/2014zh/q11_3.jpg\" alt=\"DSE 2014 M2 第 11 題附圖\">\n<p>4</p>\n<p>在圈4中,  $c$  和  $D$  分别為OB和OA上的點,使得  $A D:D O = O C:C B = r1 - r$  ,其中  $0< t< 1$  · $B D$  和  $A C$  相交於  $E^{\\prime}$  ,使得  $A E:E C = m:1$  和  $B E:E D = n:1$  ,其中  $m$  和  $n$  為正數。設  $\\overline{{O A}} = \\mathbf{a}$  和 $\\overline{{O B}} = \\mathbf{b}$  。</p>\n<p>(a)(i) 通過考慮  $\\Delta OAC$ ,以  $m \\cdot t \\cdot \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。</p>\n<p>(ii) 通過考慮  $\\Delta OBD$ ,以  $n \\cdot t \\cdot \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。</p>\n<p>(iii)證明  $m = \\frac{t}{(1 - t)^2}$  和  $n = \\frac{1 - t}{t^2}$ 。</p>\n<p>(iv) 竖率聲稱:</p>\n<p>「若  $m = n$  ,则  $E$  是  $\\Delta O A B$  的形心」。</p>\n<p>你是否同意?解釋你的答案。</p>\n<p>(b)已知  $O A = 1$  和  $O B = 2$  。少君聲:</p>\n<p>「若  $AC$  與  $OB$  垂直,則  $BD$  總與  $OA$  垂直」。</p>\n<p>你是否同意?解釋你的答案。</p>\n<p>(9分)</p>\n<p>(4分)</p>\n<p><table><tr><td></td></tr><tr><td>1</td></tr><tr><td>2</td></tr><tr><td>3</td></tr><tr><td>4</td></tr><tr><td>5</td></tr><tr><td>6</td></tr><tr><td>7</td></tr><tr><td>8</td></tr><tr><td>9</td></tr><tr><td>10</td></tr><tr><td>11</td></tr><tr><td>12</td></tr><tr><td>13</td></tr><tr><td>14</td></tr><tr><td>15</td></tr><tr><td>16</td></tr><tr><td>17</td></tr><tr><td>18</td></tr><tr><td>19</td></tr><tr><td>20</td></tr><tr><td>21</td></tr><tr><td>22</td></tr><tr><td>23</td></tr><tr><td>24</td></tr><tr><td>25</td></tr><tr><td>26</td></tr><tr><td>27</td></tr><tr><td>28</td></tr><tr><td>29</td></tr><tr><td>30</td></tr><tr><td>31</td></tr><tr><td>32</td></tr><tr><td>33</td></tr><tr><td>34</td></tr><tr><td>35</td></tr><tr><td>36</td></tr><tr><td>37</td></tr><tr><td>38</td></tr><tr><td>39</td></tr><tr><td>40</td></tr><tr><td>41</td></tr><tr><td>42</td></tr><tr><td>43</td></tr><tr><td>44</td></tr><tr><td>45</td></tr><tr><td>46</td></tr><tr><td>47</td></tr><tr><td>48</td></tr><tr><td>49</td></tr><tr><td>50</td></tr><tr><td>51</td></tr><tr><td>52</td></tr><tr><td>53</td></tr><tr><td>54</td></tr><tr><td>55</td></tr><tr><td>56</td></tr><tr><td>57</td></tr><tr><td>58</td></tr><tr><td>59</td></tr><tr><td>60</td></tr><tr><td>61</td></tr><tr><td>62</td></tr><tr><td>63</td></tr><tr><td>64</td></tr><tr><td>65</td></tr><tr><td>66</td></tr><tr><td>67</td></tr><tr><td>68</td></tr><tr><td>69</td></tr><tr><td>70</td></tr><tr><td>71</td></tr><tr><td>72</td></tr><tr><td>73</td></tr><tr><td>74</td></tr><tr><td>75</td></tr><tr><td>76</td></tr><tr><td>77</td></tr><tr><td>78</td></tr><tr><td>79</td></tr><tr><td>80</td></tr><tr><td>81</td></tr><tr><td>82</td></tr><tr><td>83</td></tr><tr><td>84</td></tr><tr><td>85</td></tr><tr><td>86</td></tr><tr><td>87</td></tr><tr><td>88</td></tr><tr><td>89</td></tr><tr><td>90</td></tr><tr><td>91</td></tr><tr><td>92</td></tr><tr><td>93</td></tr><tr><td>94</td></tr><tr><td>95</td></tr><tr><td>96</td></tr><tr><td>97</td></tr><tr><td>98</td></tr><tr><td>99</td></tr><tr><td>100</td></tr></table></p>",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "數列與級數"
+   ],
+   "text": "设  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  和  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , 其中  $k$  和  $p$  為實數, 且  $p \\neq -1$  。 (a) (i) 求  $A^{-1}$ , 答案以  $p$  表示。 (ii) 證明  $A^{-1} M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$  。 (iii) 假設  $p = k$  。利用(ii)求  $M^{n}$ , 答案以  $k$  和  $n$  表示, 其中  $n$  為正整數。 (8分) (b) 定義一數列為 $x_{1} = 0, x_{2} = 1$  和  $x_{n} = x_{n - 1} + 2 x_{n - 2}$  對  $n = 3, 4, 5, \\ldots$  。 已知此數列可以表示為相陣形式  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 0 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$  。 利用(a)(iii)的結果, 以  $n$  表  $x_{n}$  。 (3分) [附圖] [附圖] [附圖]",
+   "html": "<p>设  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  和  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , 其中  $k$  和  $p$  為實數, 且  $p \\neq -1$  。</p>\n<p>(a) (i) 求  $A^{-1}$ , 答案以  $p$  表示。</p>\n<p>(ii) 證明  $A^{-1} M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$  。</p>\n<p>(iii) 假設  $p = k$  。利用(ii)求  $M^{n}$ , 答案以  $k$  和  $n$  表示, 其中  $n$  為正整數。</p>\n<p>(8分)</p>\n<p>(b) 定義一數列為</p>\n<p>$x_{1} = 0, x_{2} = 1$  和  $x_{n} = x_{n - 1} + 2 x_{n - 2}$  對  $n = 3, 4, 5, \\ldots$  。</p>\n<p>已知此數列可以表示為相陣形式  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 0 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$  。</p>\n<p>利用(a)(iii)的結果, 以  $n$  表  $x_{n}$  。</p>\n<p>(3分)</p>\n<img src=\"M2_figs/2014zh/q12_1.jpg\" alt=\"DSE 2014 M2 第 12 題附圖\">\n<img src=\"M2_figs/2014zh/q12_2.jpg\" alt=\"DSE 2014 M2 第 12 題附圖\">\n<img src=\"M2_figs/2014zh/q12_3.jpg\" alt=\"DSE 2014 M2 第 12 題附圖\">",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "(a)證明  $1 - \\cos 4\\theta -2\\cos 2\\theta \\sin^{2}2\\theta = 16\\cos^{2}\\theta \\sin^{4}\\theta$  。 (2分) (b)證明  $\\int_{0}^{n\\pi}\\cos^{2}x\\sin^{4}x\\mathrm{d}x = \\frac{n\\pi}{16}$  ,其中  $n$  為正整數。 (4分) (c)設  $\\operatorname {f}(x)$  為連續函数,使得  $\\operatorname {f}(k - x) = \\operatorname {f}(x)$  ,其中  $k$  為常數。 證明  $\\int_{0}^{k}x\\mathbf{f}(x)\\mathrm{d}x = \\frac{k}{2}\\int_{0}^{k}\\mathbf{f}(x)\\mathrm{d}x$  。 (4分) (d) [附圖] 圖5顯示由曲線  $y = \\cos^{2}x\\sin^{4}x$  和  $x$  軸圍成的陰影區域,其中  $\\pi \\leq x\\leq 2\\pi$  。求把陰影區域繞  $y$  軸旋轉所得旋轉體的體積。 [附圖] [附圖] [附圖] [附圖]",
+   "html": "<p>(a)證明  $1 - \\cos 4\\theta -2\\cos 2\\theta \\sin^{2}2\\theta = 16\\cos^{2}\\theta \\sin^{4}\\theta$  。</p>\n<p>(2分)</p>\n<p>(b)證明  $\\int_{0}^{n\\pi}\\cos^{2}x\\sin^{4}x\\mathrm{d}x = \\frac{n\\pi}{16}$  ,其中  $n$  為正整數。</p>\n<p>(4分)</p>\n<p>(c)設  $\\operatorname {f}(x)$  為連續函数,使得  $\\operatorname {f}(k - x) = \\operatorname {f}(x)$  ,其中  $k$  為常數。</p>\n<p>證明  $\\int_{0}^{k}x\\mathbf{f}(x)\\mathrm{d}x = \\frac{k}{2}\\int_{0}^{k}\\mathbf{f}(x)\\mathrm{d}x$  。</p>\n<p>(4分)</p>\n<p>(d)</p>\n<img src=\"M2_figs/2014zh/q13_1.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<p>圖5顯示由曲線  $y = \\cos^{2}x\\sin^{4}x$  和  $x$  軸圍成的陰影區域,其中  $\\pi \\leq x\\leq 2\\pi$  。求把陰影區域繞  $y$  軸旋轉所得旋轉體的體積。</p>\n<img src=\"M2_figs/2014zh/q13_2.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<img src=\"M2_figs/2014zh/q13_3.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<img src=\"M2_figs/2014zh/q13_4.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<img src=\"M2_figs/2014zh/q13_5.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">",
+   "file": "2014_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (x^{5} + 4)$  。 (4分)",
+   "html": "<p>從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (x^{5} + 4)$  。 (4分)</p>",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "段  $y = x \\sin x + \\cos x$  。 (a) 求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  及  $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$  。 (b)設k為一常數使得對所有x的實數值,  $x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} +k\\frac{\\mathrm{d}y}{\\mathrm{d}x} +x y = 0$  。求  $k$  的值。 (5分)",
+   "html": "<p>段  $y = x \\sin x + \\cos x$  。</p>\n<p>(a) 求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  及  $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$  。</p>\n<p>(b)設k為一常數使得對所有x的實數值,  $x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} +k\\frac{\\mathrm{d}y}{\\mathrm{d}x} +x y = 0$  。求  $k$  的值。</p>\n<p>(5分)</p>",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "對數與指數"
+   ],
+   "text": "(a) 求  $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$  。 (b) 利用代换積分法,計算  $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$  。 (7分)",
+   "html": "<p>(a) 求  $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$  。</p>\n<p>(b) 利用代换積分法,計算  $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$  。</p>\n<p>(7分)</p>",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "(a) 利用分部積分法,求  $\\int x^{2} \\ln x \\mathrm{~d} x$  。 (b)在曲線  $\\boldsymbol{\\cal T}$  上的任意點  $(x,y)$  ,  $\\boldsymbol{\\cal T}$  的切線的斜率为  $9x^{2}\\ln x$  。已知  $\\boldsymbol{\\cal T}$  通過點(1,4)。求  $\\boldsymbol{\\cal T}$  的方程。 (7分)",
+   "html": "<p>(a) 利用分部積分法,求  $\\int x^{2} \\ln x \\mathrm{~d} x$  。</p>\n<p>(b)在曲線  $\\boldsymbol{\\cal T}$  上的任意點  $(x,y)$  ,  $\\boldsymbol{\\cal T}$  的切線的斜率为  $9x^{2}\\ln x$  。已知  $\\boldsymbol{\\cal T}$  通過點(1,4)。求  $\\boldsymbol{\\cal T}$  的方程。</p>\n<p>(7分)</p>",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "解下列實變數  $x, y, z$  的線性方程組: (a)  $\\left\\{ \\begin{array}{l l l l l}x & + & y & + & z & = & 2 \\\\ 2x & + & 3y & - & 3z & = & 4 \\end{array} \\right.$ ; (b)  $\\left\\{ \\begin{array}{l l l l l}x & + & y & + & z & = & 2 \\\\ 2x & + & 3y & - & 3z & = & 4 \\\\ 3x & + & 2y & + & kz & = & 6 \\end{array} \\right.$ , 其中  $k$  為一實常數。 (6分) [附圖]",
+   "html": "<p>解下列實變數  $x, y, z$  的線性方程組:</p>\n<p>(a)  $\\left\\{ \\begin{array}{l l l l l}x & + & y & + & z & = & 2 \\\\ 2x & + & 3y & - & 3z & = & 4 \\end{array} \\right.$ ;</p>\n<p>(b)  $\\left\\{ \\begin{array}{l l l l l}x & + & y & + & z & = & 2 \\\\ 2x & + & 3y & - & 3z & = & 4 \\\\ 3x & + & 2y & + & kz & = & 6 \\end{array} \\right.$ , 其中  $k$  為一實常數。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2015zh/q5_1.jpg\" alt=\"DSE 2015 M2 第 5 題附圖\">",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "(a)設  $M$  為一  $3\\times 3$  實矩陣使得  $M^{T} = -M$  ,其中  $M^{T}$  為  $M$  的轉置矩陣。證明  $\\mid M\\mid = 0$  。 (b)設  $A = \\left( \\begin{array}{ccc} - 1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{array} \\right)$ ,其中  $a$  及  $b$  均為實數。將  $3\\times 3$  單位矩陣記為  $I$  。 (i) 利用(a),或其他方法,證明  $\\left|A + I\\right| = 0$  。 (ii) 某人宣稱  $A^{3} + I$  為一奇異矩陣。你是否同意?解釋你的答案。 (6分) [附圖]",
+   "html": "<p>(a)設  $M$  為一  $3\\times 3$  實矩陣使得  $M^{T} = -M$  ,其中  $M^{T}$  為  $M$  的轉置矩陣。證明  $\\mid M\\mid = 0$  。</p>\n<p>(b)設  $A = \\left( \\begin{array}{ccc} - 1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{array} \\right)$ ,其中  $a$  及  $b$  均為實數。將  $3\\times 3$  單位矩陣記為  $I$  。</p>\n<p>(i) 利用(a),或其他方法,證明  $\\left|A + I\\right| = 0$  。</p>\n<p>(ii) 某人宣稱  $A^{3} + I$  為一奇異矩陣。你是否同意?解釋你的答案。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2015zh/q6_1.jpg\" alt=\"DSE 2015 M2 第 6 題附圖\">",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a)證明  $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos4x}{8}$ (b)設  $\\mathbf{f}(x) = \\sin^{4}x + \\cos^{4}x$  。 (i)將  $\\mathbf{f}(x)$  表為  $A\\cos B x + C$  的形式,其中  $A\\cdot B$  及  $c$  均為常數。 (ii) 解方程  $8\\mathbf{f}(x) = 7$  ,其中  $0\\leq x\\leq \\frac{\\pi}{2}$  。 (7分)",
+   "html": "<p>(a)證明  $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos4x}{8}$</p>\n<p>(b)設  $\\mathbf{f}(x) = \\sin^{4}x + \\cos^{4}x$  。</p>\n<p>(i)將  $\\mathbf{f}(x)$  表為  $A\\cos B x + C$  的形式,其中  $A\\cdot B$  及  $c$  均為常數。</p>\n<p>(ii) 解方程  $8\\mathbf{f}(x) = 7$  ,其中  $0\\leq x\\leq \\frac{\\pi}{2}$  。</p>\n<p>(7分)</p>",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$ 。 567 27 (b) 利用(a),計算 cos kπ (8分) [附圖] # 乙部(50分)",
+   "html": "<p>(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$ 。</p>\n<p>567 27 (b) 利用(a),計算 cos kπ</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2015zh/q8_1.jpg\" alt=\"DSE 2015 M2 第 8 題附圖\">\n<p># 乙部(50分)</p>",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "對所有  $x \\neq 2$  ,定義  $\\operatorname {f}(x) = \\frac{x^{2} + 12}{x - 2}$  。 (a) 求  $\\operatorname {f}'(x)$  。 (2分) (b) 證明  $\\operatorname {f}(x)$  的極大值及極小值分別為 -4 及 12 。 (4分) (c) 求  $y = \\operatorname {f}(x)$  的圖像的漸近線 。 (3分) (d) 求  $y = \\operatorname {f}(x)$  的圖像與水平線  $y = 14$  圍成的區域的面積 。 (4分) [附圖]",
+   "html": "<p>對所有  $x \\neq 2$  ,定義  $\\operatorname {f}(x) = \\frac{x^{2} + 12}{x - 2}$  。</p>\n<p>(a) 求  $\\operatorname {f}'(x)$  。 (2分)</p>\n<p>(b) 證明  $\\operatorname {f}(x)$  的極大值及極小值分別為 -4 及 12 。 (4分)</p>\n<p>(c) 求  $y = \\operatorname {f}(x)$  的圖像的漸近線 。 (3分)</p>\n<p>(d) 求  $y = \\operatorname {f}(x)$  的圖像與水平線  $y = 14$  圍成的區域的面積 。 (4分)</p>\n<img src=\"M2_figs/2015zh/q9_1.jpg\" alt=\"DSE 2015 M2 第 9 題附圖\">",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "OAB為三角形。  $P$  為  $O A$  的中點。  $Q$  為AB上的一點使得  $A Q:Q B = 1:2$  ,而  $R$  為OB上的一點使得  $O R:B B = 3:1$  。  $P R$  與  $O Q$  相交於  $c$  。 (a) (i)設  $t$  為一常數使得  $P C:C R = t:(1 - t)$  。 藉以  $\\overrightarrow{O A}$  及  $\\overrightarrow{O B}$  表  $\\overrightarrow{O Q}$  ,求  $t$  的值。 (ii)求  $C Q:O Q$  。 (7分) (b)假定  $\\overrightarrow{O A} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$  、  $\\overrightarrow{O B} = 16\\mathbf{i} - 16\\mathbf{j}$  及  $\\overrightarrow{O D} = 1 + 3\\mathbf{j} - 6\\mathbf{k}$  、其中  $O$  為原點。求 (i)  $\\Delta O A B$  的面積, (ii) 四面體  $A B C D$  的體積。 (5分) [附圖]",
+   "html": "<p>OAB為三角形。  $P$  為  $O A$  的中點。  $Q$  為AB上的一點使得  $A Q:Q B = 1:2$  ,而  $R$  為OB上的一點使得  $O R:B B = 3:1$  。  $P R$  與  $O Q$  相交於  $c$  。</p>\n<p>(a) (i)設  $t$  為一常數使得  $P C:C R = t:(1 - t)$  。</p>\n<p>藉以  $\\overrightarrow{O A}$  及  $\\overrightarrow{O B}$  表  $\\overrightarrow{O Q}$  ,求  $t$  的值。</p>\n<p>(ii)求  $C Q:O Q$  。</p>\n<p>(7分)</p>\n<p>(b)假定  $\\overrightarrow{O A} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$  、  $\\overrightarrow{O B} = 16\\mathbf{i} - 16\\mathbf{j}$  及  $\\overrightarrow{O D} = 1 + 3\\mathbf{j} - 6\\mathbf{k}$  、其中  $O$  為原點。求</p>\n<p>(i)  $\\Delta O A B$  的面積,</p>\n<p>(ii) 四面體  $A B C D$  的體積。</p>\n<p>(5分)</p>\n<img src=\"M2_figs/2015zh/q10_1.jpg\" alt=\"DSE 2015 M2 第 10 題附圖\">",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "(a)設  $\\lambda$  及  $\\mu$  均為實數使得  $\\mu -\\lambda \\neq 2$  。將  $2\\times 2$  單位矩陣記為  $I$  。 定義  $A = \\frac{1}{\\lambda - \\mu + 2} (I - \\mu I + M)$  及  $B = \\frac{1}{\\lambda - \\mu + 2} (I + \\lambda I - M)$  ,其中 $$ M = \\left( \\begin{array}{cc}\\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{array} \\right) \\circ $$ (i)計算  $A B \\cdot B A$  及  $A + B$  。 (ii)證明  $A^{2} = A$  及  $B^{2} = B$  。 (iii)證明對所有正整數  $n$ , $M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$  。 (8分) (b)利用(a),或其他方法,計算  $\\left( \\begin{array}{cc}4 & 2 \\\\ 0 & 6 \\end{array} \\right)^{315}$  。 (4分) [附圖] [附圖] [附圖]",
+   "html": "<p>(a)設  $\\lambda$  及  $\\mu$  均為實數使得  $\\mu -\\lambda \\neq 2$  。將  $2\\times 2$  單位矩陣記為  $I$  。</p>\n<p>定義  $A = \\frac{1}{\\lambda - \\mu + 2} (I - \\mu I + M)$  及  $B = \\frac{1}{\\lambda - \\mu + 2} (I + \\lambda I - M)$  ,其中</p>\n<p>$$ M = \\left( \\begin{array}{cc}\\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{array} \\right) \\circ $$</p>\n<p>(i)計算  $A B \\cdot B A$  及  $A + B$  。</p>\n<p>(ii)證明  $A^{2} = A$  及  $B^{2} = B$  。</p>\n<p>(iii)證明對所有正整數  $n$ , $M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$  。</p>\n<p>(8分)</p>\n<p>(b)利用(a),或其他方法,計算  $\\left( \\begin{array}{cc}4 & 2 \\\\ 0 & 6 \\end{array} \\right)^{315}$  。 (4分)</p>\n<img src=\"M2_figs/2015zh/q11_1.jpg\" alt=\"DSE 2015 M2 第 11 題附圖\">\n<img src=\"M2_figs/2015zh/q11_2.jpg\" alt=\"DSE 2015 M2 第 11 題附圖\">\n<img src=\"M2_figs/2015zh/q11_3.jpg\" alt=\"DSE 2015 M2 第 11 題附圖\">",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2015",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "(a) 圖中,曲線  $\\boldsymbol{\\mathcal{T}}$  包含曲線AB、線段BC及線段CO,其中  $o$  為原點,  $B$  在第一象限内且  $c$  在  $\\boldsymbol{x}$  輸上。AB及BC的方程分别為  $x^{2} - 4y + 8 = 0$  及  $3x + y - 9 = 0$  。 [附圖] (i) 求  $B$  的坐標。 (ii)設  $h$  為  $\\boldsymbol{A}$  的  $y$  坐標,其中  $h > 3$  。將  $\\boldsymbol{\\mathcal{T}}$  錄  $y$  輸旋轉成一杯。證明該杯的容量為  $\\pi (2h^{2} - 8h + 25)$  。 (b) 將(a)(ii)所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為  $3 \\mathrm{~cm}$  及  $6 \\mathrm{~cm}$  。 (i) 求該杯的容量。 (ii) 將水以恒速舉  $24 \\mathrm{~r} \\mathrm{~cm}^{3} / \\mathrm{s}$  注入該杯內,求當在該杯內的水的體積為  $35 \\mathrm{~r} \\mathrm{~cm}^{3}$  時水深的變率。 [附圖] [附圖]",
+   "html": "<p>(a) 圖中,曲線  $\\boldsymbol{\\mathcal{T}}$  包含曲線AB、線段BC及線段CO,其中  $o$  為原點,  $B$  在第一象限内且  $c$  在  $\\boldsymbol{x}$  輸上。AB及BC的方程分别為  $x^{2} - 4y + 8 = 0$  及  $3x + y - 9 = 0$  。</p>\n<img src=\"M2_figs/2015zh/q12_1.jpg\" alt=\"DSE 2015 M2 第 12 題附圖\">\n<p>(i) 求  $B$  的坐標。</p>\n<p>(ii)設  $h$  為  $\\boldsymbol{A}$  的  $y$  坐標,其中  $h > 3$  。將  $\\boldsymbol{\\mathcal{T}}$  錄  $y$  輸旋轉成一杯。證明該杯的容量為  $\\pi (2h^{2} - 8h + 25)$  。</p>\n<p>(b) 將(a)(ii)所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為  $3 \\mathrm{~cm}$  及  $6 \\mathrm{~cm}$  。</p>\n<p>(i) 求該杯的容量。</p>\n<p>(ii) 將水以恒速舉  $24 \\mathrm{~r} \\mathrm{~cm}^{3} / \\mathrm{s}$  注入該杯內,求當在該杯內的水的體積為  $35 \\mathrm{~r} \\mathrm{~cm}^{3}$  時水深的變率。</p>\n<img src=\"M2_figs/2015zh/q12_2.jpg\" alt=\"DSE 2015 M2 第 12 題附圖\">\n<img src=\"M2_figs/2015zh/q12_3.jpg\" alt=\"DSE 2015 M2 第 12 題附圖\">",
+   "file": "2015_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "展開  $(5 + x)^{4}$  。由此,求  $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$  的展開式中的常數项。(5分)",
+   "html": "<p>展開  $(5 + x)^{4}$  。由此,求  $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$  的展開式中的常數项。(5分)</p>",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "福明  $\\frac{1}{\\sqrt{x}} -\\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x + x\\sqrt{x + h}}}$  。由此, 径基本原理求  $\\frac{d}{dx}\\sqrt{\\frac{3}{x}}$  。 (5分)",
+   "html": "<p>福明  $\\frac{1}{\\sqrt{x}} -\\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x + x\\sqrt{x + h}}}$  。由此, 径基本原理求  $\\frac{d}{dx}\\sqrt{\\frac{3}{x}}$  。 (5分)</p>",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "考慮曲線  $C: y = 2e^{x}$ ,其中  $x > 0$ 。已知  $P$  為  $C$  上的一點。通過  $P$  的水平線與  $y$  輸相交於點  $Q$ 。設  $O$  為原點。將  $P$  的  $x$  坐標記為  $u$ 。 (a) 以  $u$  表  $\\Delta OPQ$  的面積。 (b) 若  $P$  沿  $C$  移動使得  $OQ$  以每秒 6 單位的恆速率增加,求當  $u = 4$  時  $\\Delta OPQ$  的面積的變率。 (5分)",
+   "html": "<p>考慮曲線  $C: y = 2e^{x}$ ,其中  $x > 0$ 。已知  $P$  為  $C$  上的一點。通過  $P$  的水平線與  $y$  輸相交於點  $Q$ 。設  $O$  為原點。將  $P$  的  $x$  坐標記為  $u$ 。</p>\n<p>(a) 以  $u$  表  $\\Delta OPQ$  的面積。</p>\n<p>(b) 若  $P$  沿  $C$  移動使得  $OQ$  以每秒 6 單位的恆速率增加,求當  $u = 4$  時  $\\Delta OPQ$  的面積的變率。</p>\n<p>(5分)</p>",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "對所有  $x \\neq 1$  ,定義  $\\mathbf{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $\\mathbf{G}$  。求 (a)  $G$  的漸近線, (b)  $G$  在點(2,11)的法線的斜率。 (7分)",
+   "html": "<p>對所有  $x \\neq 1$  ,定義  $\\mathbf{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $\\mathbf{G}$  。求</p>\n<p>(a)  $G$  的漸近線,</p>\n<p>(b)  $G$  在點(2,11)的法線的斜率。</p>\n<p>(7分)</p>",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}(n + 1)}{2}$ 。 (6分) [附圖]",
+   "html": "<p>(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}(n + 1)}{2}$ 。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2016zh/q5_1.jpg\" alt=\"DSE 2016 M2 第 5 題附圖\">",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a)證明  $x + 1$  為  $4x^{3} + 2x^{2} - 3x - 1$  的因式。 (b)以  $\\cos \\theta$  表  $\\cos 3\\theta$  。 (c)利用(a)及(b)的结果,證明  $\\cos {\\frac{3\\pi}{5}} = \\frac{1 - \\sqrt{5}}{4}$  。 (6分) [附圖]",
+   "html": "<p>(a)證明  $x + 1$  為  $4x^{3} + 2x^{2} - 3x - 1$  的因式。</p>\n<p>(b)以  $\\cos \\theta$  表  $\\cos 3\\theta$  。</p>\n<p>(c)利用(a)及(b)的结果,證明  $\\cos {\\frac{3\\pi}{5}} = \\frac{1 - \\sqrt{5}}{4}$  。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2016zh/q6_1.jpg\" alt=\"DSE 2016 M2 第 6 題附圖\">",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "積分法"
+   ],
+   "text": "(a) 利用代换積分法,求  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$  。 (b) 考虑曲線  $\\Gamma : y = 4x^{2} - 4x$  ,其中  $1 \\leq x \\leq 4$  。設  $R$  為  $\\Gamma$  直線  $y = 48$  與兩軸圍成的區域。求  $R$  總  $y$  軸旋轉所得的旋轉體的體積。(8分) (8分) [附圖]",
+   "html": "<p>(a) 利用代换積分法,求  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$  。</p>\n<p>(b) 考虑曲線  $\\Gamma : y = 4x^{2} - 4x$  ,其中  $1 \\leq x \\leq 4$  。設  $R$  為  $\\Gamma$  直線  $y = 48$  與兩軸圍成的區域。求  $R$  總  $y$  軸旋轉所得的旋轉體的體積。(8分)</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2016zh/q7_1.jpg\" alt=\"DSE 2016 M2 第 7 題附圖\">",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "設  $n$  為一正整數。 (a) 定義  $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ 。計算 (i)  $A^{2}$ (ii)  $A^{n}$ (iii)  $(A^{-1})^{n}$ (b) 計算 (i)  $\\sum_{k = 0}^{n - 1} 2^{k}$ (ii)  $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$ (8分) [附圖] # 乙部(50分)",
+   "html": "<p>設  $n$  為一正整數。</p>\n<p>(a) 定義  $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ 。計算</p>\n<p>(i)  $A^{2}$</p>\n<p>(ii)  $A^{n}$</p>\n<p>(iii)  $(A^{-1})^{n}$</p>\n<p>(b) 計算</p>\n<p>(i)  $\\sum_{k = 0}^{n - 1} 2^{k}$</p>\n<p>(ii)  $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2016zh/q8_1.jpg\" alt=\"DSE 2016 M2 第 8 題附圖\">\n<p># 乙部(50分)</p>",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "設  $a$  及  $b$  均為常數。對所有實數  $x$  ,定義  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  。將曲線  $y = \\mathbf{f}(x)$  記為  $c$  。已知  $P(-1,10)$  為  $c$  的轉向點。 (a) 求  $a$  及  $b$  。 (3分) (b)  $P$  是否  $c$  的極大點?解釋你的答案。 (2分) (c) 求  $\\mathbf{f}(x)$  的極小值。 (2分) (d) 求  $c$  的拐點。 (2分) (e) 設  $L$  為  $c$  在  $P$  的切線。求  $c$  與  $L$  圍成的區域的面積。 (4分) [附圖]",
+   "html": "<p>設  $a$  及  $b$  均為常數。對所有實數  $x$  ,定義  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  。將曲線  $y = \\mathbf{f}(x)$  記為  $c$  。已知  $P(-1,10)$  為  $c$  的轉向點。</p>\n<p>(a) 求  $a$  及  $b$  。 (3分)</p>\n<p>(b)  $P$  是否  $c$  的極大點?解釋你的答案。 (2分)</p>\n<p>(c) 求  $\\mathbf{f}(x)$  的極小值。 (2分)</p>\n<p>(d) 求  $c$  的拐點。 (2分)</p>\n<p>(e) 設  $L$  為  $c$  在  $P$  的切線。求  $c$  與  $L$  圍成的區域的面積。 (4分)</p>\n<img src=\"M2_figs/2016zh/q9_1.jpg\" alt=\"DSE 2016 M2 第 9 題附圖\">",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a) f(x) [0, a] (3分) 證明  $\\int_{0}^{a}f(x)\\mathrm{d}x = \\int_{0}^{a}f(a - x)\\mathrm{d}x$  。 (b)  $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}}\\ln \\left(\\frac{2}{1 + \\tan x}\\right)\\mathrm{d}x$  。 (3分) (c) 利用 (b),  $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\frac{\\pi\\ln 2}{8}$  。 (3分) (d) 利用分部積分法,計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{x\\sec^{2}x}{1 + \\tan x}\\mathrm{d}x$  。 (3分) [附圖]",
+   "html": "<p>(a) f(x) [0, a] (3分)</p>\n<p>證明  $\\int_{0}^{a}f(x)\\mathrm{d}x = \\int_{0}^{a}f(a - x)\\mathrm{d}x$  。</p>\n<p>(b)  $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}}\\ln \\left(\\frac{2}{1 + \\tan x}\\right)\\mathrm{d}x$  。 (3分)</p>\n<p>(c) 利用 (b),  $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\frac{\\pi\\ln 2}{8}$  。 (3分)</p>\n<p>(d) 利用分部積分法,計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{x\\sec^{2}x}{1 + \\tan x}\\mathrm{d}x$  。 (3分)</p>\n<img src=\"M2_figs/2016zh/q10_1.jpg\" alt=\"DSE 2016 M2 第 10 題附圖\">",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) 考慮實變數  $x, y, z$  的線性方程組 $$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {x} & + & y & - & z & = & 3 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\\\ {4x} & + & 6y & + & a z & = & b & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\end{array} $$ (i) 假設  $(E)$  有唯一解。 (1) 證明  $a \\neq -2$  及  $a \\neq -12$  。 (2) 解  $(E)$  。 (ii) 假設  $a = -2$  且  $(E)$  有解。 (1) 求  $b$  。 (2) 解  $(E)$  。 (9分) (b) 線性方程組 $$ \\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\right.}\\\\ {x} & + & y & - & z & = & {3} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & 2x + 3y - z = 7 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & } & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {5x} + 3y - 7y = 13} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {x}^{2} + y^{2} - 6z^{2} > 14} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {x^{2} + y^{2} - 6z^{2} > 14} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {x^{2} + y^{2} - 6z^{2} > 12} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\) 是否有實解能满足 \\(x^{2} + y^{2} - 6z^{2} > 14\\) ? 解釋你的答案。 $$ 是否有實解能满足  $x^{2} + y^{2} - 6z^{2} > 14$  ? 解釋你的答案。 (3分) [附圖] [附圖] [附圖]",
+   "html": "<p>(a) 考慮實變數  $x, y, z$  的線性方程組</p>\n<p>$$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {x} & + & y & - & z & = & 3 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\\\ {4x} & + & 6y & + & a z & = & b & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\end{array} $$</p>\n<p>(i) 假設  $(E)$  有唯一解。</p>\n<p>(1) 證明  $a \\neq -2$  及  $a \\neq -12$  。</p>\n<p>(2) 解  $(E)$  。</p>\n<p>(ii) 假設  $a = -2$  且  $(E)$  有解。</p>\n<p>(1) 求  $b$  。</p>\n<p>(2) 解  $(E)$  。</p>\n<p>(9分)</p>\n<p>(b) 線性方程組</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\right.}\\\\ {x} & + & y & - & z & = & {3} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & 2x + 3y - z = 7 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & } & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {5x} + 3y - 7y = 13} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {x}^{2} + y^{2} - 6z^{2} > 14} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {x^{2} + y^{2} - 6z^{2} > 14} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & {x^{2} + y^{2} - 6z^{2} > 12} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\) 是否有實解能满足 \\(x^{2} + y^{2} - 6z^{2} > 14\\) ? 解釋你的答案。 $$</p>\n<p>是否有實解能满足  $x^{2} + y^{2} - 6z^{2} > 14$  ? 解釋你的答案。</p>\n<p>(3分)</p>\n<img src=\"M2_figs/2016zh/q11_1.jpg\" alt=\"DSE 2016 M2 第 11 題附圖\">\n<img src=\"M2_figs/2016zh/q11_2.jpg\" alt=\"DSE 2016 M2 第 11 題附圖\">\n<img src=\"M2_figs/2016zh/q11_3.jpg\" alt=\"DSE 2016 M2 第 11 題附圖\">",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "设  $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$  及  $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$  ,其中  $t$  為一常數及  $O$  為原點。已知  $P$  與  $A$  及  $B$  等距。 (a) 求  $t$  。 (3分) (b)設  $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$  及  $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$  。將包含  $A\\cdot B$  及  $c$  的平面記為  $\\pi$  。 (i) 求一垂直於  $\\pi$  的單位向量。 (ii) 求  $CD$  與  $\\pi$  周的交角。 (iii)已知  $E$  為  $\\pi$  上的一點使得  $\\overrightarrow{DE}$  垂直於  $\\pi$  。設  $F$  為一點使得  $\\overrightarrow{PF} = \\overrightarrow{PA} +\\overrightarrow{PB} +\\overrightarrow{PC}$  。描述  $D\\cdot E$  與  $F$  之間的幾何關係。解釋你的答案。 (10分) [附圖] [附圖]",
+   "html": "<p>设  $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$  及  $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$  ,其中  $t$  為一常數及  $O$  為原點。已知  $P$  與  $A$  及  $B$  等距。</p>\n<p>(a) 求  $t$  。</p>\n<p>(3分)</p>\n<p>(b)設  $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$  及  $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$  。將包含  $A\\cdot B$  及  $c$  的平面記為  $\\pi$  。</p>\n<p>(i) 求一垂直於  $\\pi$  的單位向量。</p>\n<p>(ii) 求  $CD$  與  $\\pi$  周的交角。</p>\n<p>(iii)已知  $E$  為  $\\pi$  上的一點使得  $\\overrightarrow{DE}$  垂直於  $\\pi$  。設  $F$  為一點使得  $\\overrightarrow{PF} = \\overrightarrow{PA} +\\overrightarrow{PB} +\\overrightarrow{PC}$  。描述  $D\\cdot E$  與  $F$  之間的幾何關係。解釋你的答案。</p>\n<p>(10分)</p>\n<img src=\"M2_figs/2016zh/q12_1.jpg\" alt=\"DSE 2016 M2 第 12 題附圖\">\n<img src=\"M2_figs/2016zh/q12_2.jpg\" alt=\"DSE 2016 M2 第 12 題附圖\">",
+   "file": "2016_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "1. 從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$  。",
+   "html": "<p>1. 從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$  。</p>",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "设  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  及  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ ,其中  $a$  及  $b$  均為常數。已知  $\\lambda_{2}:\\mu_{7} = 7:4$  及  $\\lambda_{1} + \\mu_{8} + 6 = 0$ 。求  $a$ 。(5分)",
+   "html": "<p>设  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  及  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ ,其中  $a$  及  $b$  均為常數。已知  $\\lambda_{2}:\\mu_{7} = 7:4$  及  $\\lambda_{1} + \\mu_{8} + 6 = 0$ 。求  $a$ 。(5分)</p>",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "$P$  為  $AB$  上的一點使得  $AP:PB = 3:2$ 。設  $\\overrightarrow{OA} = \\mathbf{a}$  及  $\\overrightarrow{OB} = \\mathbf{b}$ ，其中  $O$  為原點。 (a) 以  $\\mathbf{a}$  及  $\\mathbf{b}$  表  $\\overrightarrow{OB}$ 。 (b) 已知  $|\\mathbf{a}| = 45\\cdot |\\mathbf{b}| = 20$  及  $\\cos \\angle AOB = \\frac{1}{4}$ 。求 (i) a·b, (ii)  $\\left|\\overrightarrow{OP}\\right|$ 。 (5分)",
+   "html": "<p>$P$  為  $AB$  上的一點使得  $AP:PB = 3:2$ 。設  $\\overrightarrow{OA} = \\mathbf{a}$  及  $\\overrightarrow{OB} = \\mathbf{b}$ ，其中  $O$  為原點。</p>\n<p>(a) 以  $\\mathbf{a}$  及  $\\mathbf{b}$  表  $\\overrightarrow{OB}$ 。</p>\n<p>(b) 已知  $|\\mathbf{a}| = 45\\cdot |\\mathbf{b}| = 20$  及  $\\cos \\angle AOB = \\frac{1}{4}$ 。求</p>\n<p>(i) a·b,</p>\n<p>(ii)  $\\left|\\overrightarrow{OP}\\right|$ 。</p>\n<p>(5分)</p>",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "對數與指數"
+   ],
+   "text": "(a) 利用分部積分法,求  $\\int x^{2}e^{-x} \\mathrm{d}x$  。 (b) 求  $y = x^{2}e^{-x}$  的圖像、  $x$  輸與直線  $x = 6$  圖成的區域的面積。 (6分)",
+   "html": "<p>(a) 利用分部積分法,求  $\\int x^{2}e^{-x} \\mathrm{d}x$  。</p>\n<p>(b) 求  $y = x^{2}e^{-x}$  的圖像、  $x$  輸與直線  $x = 6$  圖成的區域的面積。</p>\n<p>(6分)</p>",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "考虑下列實變數  $x, y, z$  的線性方程組 $\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\end{array} \\right.$  (E):  $\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\end{array} \\right.$  (a) 假設  $(E)$  有唯一解。 (a) 假設  $(E)$  有唯一解。 (i) 求  $h$  值的範圍。 (ii) 以  $h$  及  $k$  表  $z$ 。 (b) 假設  $(E)$  有無限多個解。解  $(E)$ 。 (6分) [附圖]",
+   "html": "<p>考虑下列實變數  $x, y, z$  的線性方程組</p>\n<p>$\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\end{array} \\right.$  (E):  $\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\end{array} \\right.$  (a) 假設  $(E)$  有唯一解。</p>\n<p>(a) 假設  $(E)$  有唯一解。</p>\n<p>(i) 求  $h$  值的範圍。</p>\n<p>(ii) 以  $h$  及  $k$  表  $z$ 。</p>\n<p>(b) 假設  $(E)$  有無限多個解。解  $(E)$ 。</p>\n<p>(6分)</p>\n<img src=\"M2_figs/2017zh/q5_1.jpg\" alt=\"DSE 2017 M2 第 5 題附圖\">",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "将一倒置直立圆锥形的容器鉛垂放置。該容器的高度及底半徑分別為  $20 \\mathrm{~cm}$  及  $15 \\mathrm{~cm}$  。現將水注入該容器內。 (a) 設  $A \\mathrm{~cm}^{2}$  為該容器被浸濕的曲面面積及  $h \\mathrm{~cm}$  為該容器內的水深。證明  $A = \\frac{15}{16} \\pi h^{2}$ 。 (b) 該容器內的水深以恆速率  $\\frac{3}{\\pi} \\mathrm{~cm} / \\mathrm{s}$  增加。求當該容器內的水的體積為  $96 \\pi \\mathrm{~cm}^{3}$  時該容器被浸濕的曲面面積的變率。 (7分) [附圖]",
+   "html": "<p>将一倒置直立圆锥形的容器鉛垂放置。該容器的高度及底半徑分別為  $20 \\mathrm{~cm}$  及  $15 \\mathrm{~cm}$  。現將水注入該容器內。</p>\n<p>(a) 設  $A \\mathrm{~cm}^{2}$  為該容器被浸濕的曲面面積及  $h \\mathrm{~cm}$  為該容器內的水深。證明  $A = \\frac{15}{16} \\pi h^{2}$ 。</p>\n<p>(b) 該容器內的水深以恆速率  $\\frac{3}{\\pi} \\mathrm{~cm} / \\mathrm{s}$  增加。求當該容器內的水的體積為  $96 \\pi \\mathrm{~cm}^{3}$  時該容器被浸濕的曲面面積的變率。</p>\n<p>(7分)</p>\n<img src=\"M2_figs/2017zh/q6_1.jpg\" alt=\"DSE 2017 M2 第 6 題附圖\">",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a) 證明  $\\sin 3x = 3\\sin x - 4\\sin^3 x$  。 (b) 設  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$  。 (i) 證明  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$  。 (ii) 解方程  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$  。 (8分) [附圖]",
+   "html": "<p>(a) 證明  $\\sin 3x = 3\\sin x - 4\\sin^3 x$  。</p>\n<p>(b) 設  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$  。</p>\n<p>(i) 證明  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$  。</p>\n<p>(ii) 解方程  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$  。</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2017zh/q7_1.jpg\" alt=\"DSE 2017 M2 第 7 題附圖\">",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "设  $\\mathbf{f}(x)$  為一定義在  $\\mathbf{R}^{+}$  上的連續函数,其中  $\\mathbf{R}^{+}$  為正實數集。將曲線  $y = \\mathbf{f}(x)$  記為  $\\boldsymbol{\\Gamma}$  。已知  $\\boldsymbol{\\Gamma}$  通過點  $P(e^{3},7)$  且對所有  $x > 0$ ,  $\\mathbf{f}^{\\prime}(x) = \\frac{1}{x}\\ln x^{2}$  。求 (a)  $\\boldsymbol{\\Gamma}$  在  $P$  的切線的方程, (b)  $\\boldsymbol{\\Gamma}$  的方程, (c)  $\\boldsymbol{\\Gamma}$  的拐點。 (8分) [附圖] # 乙部(50分)",
+   "html": "<p>设  $\\mathbf{f}(x)$  為一定義在  $\\mathbf{R}^{+}$  上的連續函数,其中  $\\mathbf{R}^{+}$  為正實數集。將曲線  $y = \\mathbf{f}(x)$  記為  $\\boldsymbol{\\Gamma}$  。已知  $\\boldsymbol{\\Gamma}$  通過點  $P(e^{3},7)$  且對所有  $x > 0$ ,  $\\mathbf{f}^{\\prime}(x) = \\frac{1}{x}\\ln x^{2}$  。求</p>\n<p>(a)  $\\boldsymbol{\\Gamma}$  在  $P$  的切線的方程,</p>\n<p>(b)  $\\boldsymbol{\\Gamma}$  的方程,</p>\n<p>(c)  $\\boldsymbol{\\Gamma}$  的拐點。</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2017zh/q8_1.jpg\" alt=\"DSE 2017 M2 第 8 題附圖\">\n<p># 乙部(50分)</p>",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "對所有  $x \\neq -4$  ,定義  $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $G$  。 (a) 求  $G$  的渐近線。 (3分) (b) 求  $\\mathbf{f}'(x)$  。 (2分) (c) 求  $G$  的極大點及極小點。 (4分) (d) 設  $R$  為  $G$  與  $x$  輸團成的區域。求  $R$  錄  $x$  輸旋轉所得的旋轉體的體積。 (4分) [附圖] [附圖] [附圖]",
+   "html": "<p>對所有  $x \\neq -4$  ,定義  $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $G$  。</p>\n<p>(a) 求  $G$  的渐近線。 (3分)</p>\n<p>(b) 求  $\\mathbf{f}'(x)$  。 (2分)</p>\n<p>(c) 求  $G$  的極大點及極小點。 (4分)</p>\n<p>(d) 設  $R$  為  $G$  與  $x$  輸團成的區域。求  $R$  錄  $x$  輸旋轉所得的旋轉體的體積。 (4分)</p>\n<img src=\"M2_figs/2017zh/q9_1.jpg\" alt=\"DSE 2017 M2 第 9 題附圖\">\n<img src=\"M2_figs/2017zh/q9_2.jpg\" alt=\"DSE 2017 M2 第 9 題附圖\">\n<img src=\"M2_figs/2017zh/q9_3.jpg\" alt=\"DSE 2017 M2 第 9 題附圖\">",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "ABC為三角形。  $D$  為AC的中點。  $E$  為BC上的一點使得  $B E:E C = 1:r$  。AB的延線與  $D E$  的延線相交於點  $F$  。已知  $D E:E F = 1:10$  。設  $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$  、  $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$  及  $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$  ,其中  $o$  為原點。 (a) 藉以  $r$  表  $\\overrightarrow{A E}$  及  $\\overrightarrow{A F}$  ,求  $r$  。 (4分) (b) (i) 求  $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$  。 (ii)  $B \\cdot D \\cdot C$  與  $F$  是否共圓?解釋你的答案。 (5分) (c)設  $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$  。將  $\\Delta B C F$  的外心記為  $Q$  。求四面體  $A B P Q$  的體積。 (3分) [附圖] [附圖] [附圖]",
+   "html": "<p>ABC為三角形。  $D$  為AC的中點。  $E$  為BC上的一點使得  $B E:E C = 1:r$  。AB的延線與  $D E$  的延線相交於點  $F$  。已知  $D E:E F = 1:10$  。設  $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$  、  $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$  及  $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$  ,其中  $o$  為原點。</p>\n<p>(a) 藉以  $r$  表  $\\overrightarrow{A E}$  及  $\\overrightarrow{A F}$  ,求  $r$  。 (4分)</p>\n<p>(b) (i) 求  $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$  。</p>\n<p>(ii)  $B \\cdot D \\cdot C$  與  $F$  是否共圓?解釋你的答案。</p>\n<p>(5分)</p>\n<p>(c)設  $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$  。將  $\\Delta B C F$  的外心記為  $Q$  。求四面體  $A B P Q$  的體積。</p>\n<p>(3分)</p>\n<img src=\"M2_figs/2017zh/q10_1.jpg\" alt=\"DSE 2017 M2 第 10 題附圖\">\n<img src=\"M2_figs/2017zh/q10_2.jpg\" alt=\"DSE 2017 M2 第 10 題附圖\">\n<img src=\"M2_figs/2017zh/q10_3.jpg\" alt=\"DSE 2017 M2 第 10 題附圖\">",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "(a) 利用  $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ ,計算  $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\mathrm{d}x$  。(3分) (b) (i) 设  $0\\leq \\theta \\leq \\frac{\\pi}{4}$  。證明  $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$  及  $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$  。 (ii) 利用代換  $r = \\tan \\theta$ ,計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。 (c)證明  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(2分) (d)計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(3分) [附圖] [附圖] [附圖]",
+   "html": "<p>(a) 利用  $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ ,計算  $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\mathrm{d}x$  。(3分)</p>\n<p>(b) (i) 设  $0\\leq \\theta \\leq \\frac{\\pi}{4}$  。證明  $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$  及  $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$  。</p>\n<p>(ii) 利用代換  $r = \\tan \\theta$ ,計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。</p>\n<p>(c)證明  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(2分)</p>\n<p>(d)計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(3分)</p>\n<img src=\"M2_figs/2017zh/q11_1.jpg\" alt=\"DSE 2017 M2 第 11 題附圖\">\n<img src=\"M2_figs/2017zh/q11_2.jpg\" alt=\"DSE 2017 M2 第 11 題附圖\">\n<img src=\"M2_figs/2017zh/q11_3.jpg\" alt=\"DSE 2017 M2 第 11 題附圖\">",
+   "file": "2017_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "设  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。将  $2 \\times 2$  單位矩阵记为  $I$  。 (a) 利用数學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n{\\binom{0}{0}}$  。(4分) (b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。 (i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。 (ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n{\\binom{2}{- 4}}$ (iii)是否存在正整数  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。 (8分) [附圖] [附圖]",
+   "html": "<p>设  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。将  $2 \\times 2$  單位矩阵记为  $I$  。</p>\n<p>(a) 利用数學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n{\\binom{0}{0}}$  。(4分)</p>\n<p>(b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。</p>\n<p>(i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。</p>\n<p>(ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n{\\binom{2}{- 4}}$</p>\n<p>(iii)是否存在正整数  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2017zh/q12_1.jpg\" alt=\"DSE 2017 M2 第 12 題附圖\">\n<img src=\"M2_figs/2017zh/q12_2.jpg\" alt=\"DSE 2017 M2 第 12 題附圖\">",
+   "file": "2017_P2M_題目中文卷.md"
   }
  ]
 };

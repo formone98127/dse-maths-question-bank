@@ -1,6 +1,6 @@
 window.QB = {
  "generated": "2026-12-24 restore",
- "count": 3782,
+ "count": 3833,
  "questions": [
   {
    "subject": "數學",
@@ -62260,6 +62260,782 @@ window.QB = {
    "text": "**Tags:** Probability\n\nENDOFPAPER\n2012-DSE-MATH-EP(M2)-15\n更多試卷歡迎瀏覽 http://dsepp.com",
    "html": "<p>**Tags:** Probability</p>\n<p>ENDOFPAPER 2012-DSE-MATH-EP(M2)-15 更多試卷歡迎瀏覽 http://dsepp.com</p>",
    "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "Find  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (\\sin 2x)$  from first principles.",
+   "html": "<p>Find  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (\\sin 2x)$  from first principles.</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Suppose the coefficients of  $x$  and  $x^{2}$  in the expansion of  $(1 + ax)^{n}$  are  $-20$  and 180 respectively. Find the values of  $a$  and  $n$ . (4 marks)",
+   "html": "<p>Suppose the coefficients of  $x$  and  $x^{2}$  in the expansion of  $(1 + ax)^{n}$  are  $-20$  and 180 respectively. Find the values of  $a$  and  $n$ .</p>\n<p>(4 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Prove, by mathematical induction, that for all positive integers  $n$ , $$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}. $$ (5 marks)",
+   "html": "<p>Prove, by mathematical induction, that for all positive integers  $n$ ,</p>\n<p>$$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}. $$</p>\n<p>(5 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "The slope at any point  $(x, y)$  of a curve is given by  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$ . It is given that the curve passes through the point  $(1, e)$ . (a) Find the equation of the curve. (b) Find the equation of tangent to the curve at the point where the curve cuts the  $y$ -axis. (5 marks)",
+   "html": "<p>The slope at any point  $(x, y)$  of a curve is given by  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$ . It is given that the curve passes through the point  $(1, e)$ .</p>\n<p>(a) Find the equation of the curve.</p>\n<p>(b) Find the equation of tangent to the curve at the point where the curve cuts the  $y$ -axis.</p>\n<p>(5 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Consider a continuous function  $\\mathbf{f}(x) = \\frac{3 - 3x^2}{3 + x^2}$ . It is given that <table><tr><td>x</td><td>x &amp;lt; -1</td><td>-1</td><td>-1 &amp;lt; x &amp;lt; 0</td><td>0</td><td>0 &amp;lt; x &amp;lt; 1</td><td>1</td><td>x &amp;gt; 1</td></tr><tr><td>f&#x27;(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f&quot;(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table> $^{\\mathrm{~\\scriptsize~\\ddagger~}} + ^{\\mathrm{~\\scriptsize~\\ddagger~}}$  and  $\\mathbf{\\omega}^{\\epsilon}\\mathbf{-}\\mathbf{\\omega}^{\\epsilon}$  denote 'positive value' and 'negative value' respectively.) (a) Find all the maximum and/or minimum point(s) and point(s) of inflexion. (b) Find the asymptote(s) of the graph of  $y = \\mathbf{f}(x)$ . (c) Sketch the graph of  $y = \\mathbf{f}(x)$  on page 7.",
+   "html": "<p>Consider a continuous function  $\\mathbf{f}(x) = \\frac{3 - 3x^2}{3 + x^2}$ . It is given that</p>\n<p><table><tr><td>x</td><td>x &amp;lt; -1</td><td>-1</td><td>-1 &amp;lt; x &amp;lt; 0</td><td>0</td><td>0 &amp;lt; x &amp;lt; 1</td><td>1</td><td>x &amp;gt; 1</td></tr><tr><td>f&#x27;(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f&quot;(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table></p>\n<p>$^{\\mathrm{~\\scriptsize~\\ddagger~}} + ^{\\mathrm{~\\scriptsize~\\ddagger~}}$  and  $\\mathbf{\\omega}^{\\epsilon}\\mathbf{-}\\mathbf{\\omega}^{\\epsilon}$  denote 'positive value' and 'negative value' respectively.)</p>\n<p>(a) Find all the maximum and/or minimum point(s) and point(s) of inflexion.</p>\n<p>(b) Find the asymptote(s) of the graph of  $y = \\mathbf{f}(x)$ .</p>\n<p>(c) Sketch the graph of  $y = \\mathbf{f}(x)$  on page 7.</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "[附圖] Figure 1 shows the shaded region with boundaries  $C: y = \\frac{- x^{2}}{2} + 2x + 4$ ,  $L_{1}: y = 4$  and  $L_{2}: x = 5$ . It is given that  $C$  intersects  $L_{1}$  at  $(0, 4)$  and  $(4, 4)$ . (a) Find the area of the shaded region. (b) Find the volume of solid of revolution when the shaded region is revolved about  $L_{1}$ . (6 marks)",
+   "html": "<img src=\"M2_figs/2013/q6_1.jpg\" alt=\"DSE 2013 M2 第 6 題附圖\">\n<p>Figure 1 shows the shaded region with boundaries  $C: y = \\frac{- x^{2}}{2} + 2x + 4$ ,  $L_{1}: y = 4$  and  $L_{2}: x = 5$ . It is given that  $C$  intersects  $L_{1}$  at  $(0, 4)$  and  $(4, 4)$ .</p>\n<p>(a) Find the area of the shaded region.</p>\n<p>(b) Find the volume of solid of revolution when the shaded region is revolved about  $L_{1}$ .</p>\n<p>(6 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a) Prove the identity tan  $x = \\frac{\\sin 2x}{1 + \\cos 2x}$ . (b) Using (a), prove the identity tan  $y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ . (5 marks)",
+   "html": "<p>(a) Prove the identity tan  $x = \\frac{\\sin 2x}{1 + \\cos 2x}$ .</p>\n<p>(b) Using (a), prove the identity tan  $y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ .</p>\n<p>(5 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "Let  $M$  be the matrix  $\\left( \\begin{array}{lll}1 & k & 0\\\\ 0 & 1 & 1\\\\ k & 0 & 0 \\end{array} \\right)$ , where  $k \\neq 0$ . (a) Find  $M^{-1}$ . (b) If  $M\\left( \\begin{array}{c}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{c}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , find the value of  $k$ . (5 marks)",
+   "html": "<p>Let  $M$  be the matrix  $\\left( \\begin{array}{lll}1 & k & 0\\\\ 0 & 1 & 1\\\\ k & 0 & 0 \\end{array} \\right)$ , where  $k \\neq 0$ .</p>\n<p>(a) Find  $M^{-1}$ .</p>\n<p>(b) If  $M\\left( \\begin{array}{c}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{c}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , find the value of  $k$ .</p>\n<p>(5 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Consider the following system of linear equations in  $x, y$  and  $z$ $$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {x} & - & {a y} & + & z & = & 2 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\\\ {2x} & + & {(1 - 2a)y} & + & {(2 - b)z} & = & a + 4 & , & \\mathrm{where} & a & \\mathrm{and} & b & \\mathrm{are} & \\mathrm{real} & \\mathrm{number} & . & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\end{array} $$ It is given that  $(E)$  has infinitely many solutions. (a) Find the values of  $a$  and  $b$ . (b) Solve  $(E)$ . (5 marks)",
+   "html": "<p>Consider the following system of linear equations in  $x, y$  and  $z$</p>\n<p>$$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {x} & - & {a y} & + & z & = & 2 & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\\\ {2x} & + & {(1 - 2a)y} & + & {(2 - b)z} & = & a + 4 & , & \\mathrm{where} & a & \\mathrm{and} & b & \\mathrm{are} & \\mathrm{real} & \\mathrm{number} & . & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\end{array} $$</p>\n<p>It is given that  $(E)$  has infinitely many solutions.</p>\n<p>(a) Find the values of  $a$  and  $b$ .</p>\n<p>(b) Solve  $(E)$ .</p>\n<p>(5 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "[附圖] Let  $\\overrightarrow{OA} = 2\\mathbf{i}$  and  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ .  $M$  is the mid- point of  $OA$  and  $N$  lies on  $AB$  such that  $BN:NA = k:1$ .  $BM$  intersects  $ON$  at  $P$  (see Figure 2). (a) Express  $\\overrightarrow{ON}$  in terms of  $k$ . (b) If  $A, N, P$  and  $M$  are concyclic, find the value of  $k$ . (5 marks) # Section B (50 marks)",
+   "html": "<img src=\"M2_figs/2013/q10_1.jpg\" alt=\"DSE 2013 M2 第 10 題附圖\">\n<p>Let  $\\overrightarrow{OA} = 2\\mathbf{i}$  and  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ .  $M$  is the mid- point of  $OA$  and  $N$  lies on  $AB$  such that  $BN:NA = k:1$ .  $BM$  intersects  $ON$  at  $P$  (see Figure 2).</p>\n<p>(a) Express  $\\overrightarrow{ON}$  in terms of  $k$ .</p>\n<p>(b) If  $A, N, P$  and  $M$  are concyclic, find the value of  $k$ .</p>\n<p>(5 marks)</p>\n<p># Section B (50 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a) Let  $0< \\theta < \\frac{\\pi}{2}$  . By finding  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  , or otherwise, show that  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  where  $c$  is any constant. (2 marks) (b) (i) Using (a) and a suitable substitution, show that  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^2 - 1}} = \\ln (u + \\sqrt{u^2 - 1}) + C$  for  $u > 1$ . (ii) Using (b)(i), show that  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^4 + 4x^2 + 3}} \\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ . (5 marks) (c) Let  $t = \\tan \\phi$ . Show that  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^2}$ . Hence evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{\\tan \\phi}{\\sqrt{1 + 2\\cos^2 \\phi}} \\mathrm{d}\\phi$ . (5 marks)",
+   "html": "<p>(a) Let  $0< \\theta < \\frac{\\pi}{2}$  . By finding  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  , or otherwise, show that  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  where  $c$  is any constant.</p>\n<p>(2 marks)</p>\n<p>(b) (i) Using (a) and a suitable substitution, show that  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^2 - 1}} = \\ln (u + \\sqrt{u^2 - 1}) + C$  for  $u > 1$ .</p>\n<p>(ii) Using (b)(i), show that  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^4 + 4x^2 + 3}} \\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ .</p>\n<p>(5 marks)</p>\n<p>(c) Let  $t = \\tan \\phi$ . Show that  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^2}$ .</p>\n<p>Hence evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{\\tan \\phi}{\\sqrt{1 + 2\\cos^2 \\phi}} \\mathrm{d}\\phi$ .</p>\n<p>(5 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "三角學"
+   ],
+   "text": "[附圖] [附圖] In Figure 3, the distance between two houses  $A$  and  $B$  lying on a straight river bank is  $40 \\mathrm{m}$ . The width of the river is always  $30 \\mathrm{m}$ . In the beginning, Mike stands at the starting point  $P$  in the opposite bank which is  $30 \\mathrm{m}$  from  $A$ . Mike's wife, situated at  $A$ , is watching him running along the bank for  $x \\mathrm{m}$  at a constant speed of  $7 \\mathrm{m} \\mathrm{s}^{- 1}$  to point  $Q$  and then swimming at a constant speed of  $1.4 \\mathrm{m} \\mathrm{s}^{- 1}$  along a straight path to reach  $B$ . (a) Let  $T$  seconds be the time that Mike travels from  $P$  to  $B$ . (i) Express  $T$  in terms of  $x$ . (ii) When  $T$  is minimum, show that  $x$  satisfies the equation  $2x^{2} - 160x + 3125 = 0$ . Hence show that  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{m}$ . (6 marks) (b) In Figure 4, Mike is swimming from  $Q$  to  $B$  with  $QB$  equal to the value mentioned in (a)(ii). Let  $\\angle MAB = \\alpha$  and  $\\angle ABM = \\beta$ , where  $M$  is the position of Mike. (i) By finding  $\\sin \\beta$  and  $\\cos \\beta$ , show that  $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$ . (ii) Find the rate of change of  $\\alpha$  when  $\\alpha = 0.2$  radian. Correct your answer to 4 decimal places. (7 marks)",
+   "html": "<img src=\"M2_figs/2013/q12_1.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<img src=\"M2_figs/2013/q12_2.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<p>In Figure 3, the distance between two houses  $A$  and  $B$  lying on a straight river bank is  $40 \\mathrm{m}$ . The width of the river is always  $30 \\mathrm{m}$ . In the beginning, Mike stands at the starting point  $P$  in the opposite bank which is  $30 \\mathrm{m}$  from  $A$ . Mike's wife, situated at  $A$ , is watching him running along the bank for  $x \\mathrm{m}$  at a constant speed of  $7 \\mathrm{m} \\mathrm{s}^{- 1}$  to point  $Q$  and then swimming at a constant speed of  $1.4 \\mathrm{m} \\mathrm{s}^{- 1}$  along a straight path to reach  $B$ .</p>\n<p>(a) Let  $T$  seconds be the time that Mike travels from  $P$  to  $B$ .</p>\n<p>(i) Express  $T$  in terms of  $x$ .</p>\n<p>(ii) When  $T$  is minimum, show that  $x$  satisfies the equation  $2x^{2} - 160x + 3125 = 0$ .</p>\n<p>Hence show that  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{m}$ .</p>\n<p>(6 marks)</p>\n<p>(b) In Figure 4, Mike is swimming from  $Q$  to  $B$  with  $QB$  equal to the value mentioned in (a)(ii). Let  $\\angle MAB = \\alpha$  and  $\\angle ABM = \\beta$ , where  $M$  is the position of Mike.</p>\n<p>(i) By finding  $\\sin \\beta$  and  $\\cos \\beta$ , show that  $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$ .</p>\n<p>(ii) Find the rate of change of  $\\alpha$  when  $\\alpha = 0.2$  radian. Correct your answer to 4 decimal places.</p>\n<p>(7 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "For any matrix  $M = \\left( \\begin{array}{ll}a & b \\\\ c & d \\end{array} \\right)$ , define  $\\operatorname {tr}(M) = a + d$ . Let  $A$  and  $B$  be  $2 \\times 2$  matrices such that  $BAB^{- 1} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 3 \\end{pmatrix}$ . (a) (i) For any matrix  $N = \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix}$ , prove that  $\\operatorname {tr}(MN) = \\operatorname {tr}(NM)$ . (ii) Show that  $\\operatorname {tr}(A) = 4$ . (iii) Find the value of  $|A|$ . (b) Let  $C = \\left( \\begin{array}{cc}p & q \\\\ r & s \\end{array} \\right)$ . It is given that  $C\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda_{1}\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  and  $C\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda_{2}\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  for some non-zero matrices  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  and distinct scalars  $\\lambda_{1}$  and  $\\lambda_{2}$ . (i) Prove that  $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$  and  $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ . (ii) Prove that  $\\lambda_{1}$  and  $\\lambda_{2}$  are the roots of the equation  $\\lambda^{2} - \\operatorname {tr}(C) \\cdot \\lambda + |C| = 0$ . (c) Find the two values of  $\\lambda$  such that  $A\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  for some non-zero matrices  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ . (2 marks)",
+   "html": "<p>For any matrix  $M = \\left( \\begin{array}{ll}a & b \\\\ c & d \\end{array} \\right)$ , define  $\\operatorname {tr}(M) = a + d$ .</p>\n<p>Let  $A$  and  $B$  be  $2 \\times 2$  matrices such that  $BAB^{- 1} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 3 \\end{pmatrix}$ .</p>\n<p>(a) (i) For any matrix  $N = \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix}$ , prove that  $\\operatorname {tr}(MN) = \\operatorname {tr}(NM)$ .</p>\n<p>(ii) Show that  $\\operatorname {tr}(A) = 4$ .</p>\n<p>(iii) Find the value of  $|A|$ .</p>\n<p>(b) Let  $C = \\left( \\begin{array}{cc}p & q \\\\ r & s \\end{array} \\right)$ . It is given that  $C\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda_{1}\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  and  $C\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda_{2}\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  for some non-zero matrices  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  and distinct scalars  $\\lambda_{1}$  and  $\\lambda_{2}$ .</p>\n<p>(i) Prove that  $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$  and  $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ .</p>\n<p>(ii) Prove that  $\\lambda_{1}$  and  $\\lambda_{2}$  are the roots of the equation  $\\lambda^{2} - \\operatorname {tr}(C) \\cdot \\lambda + |C| = 0$ .</p>\n<p>(c) Find the two values of  $\\lambda$  such that  $A\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$  for some non-zero matrices  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ .</p>\n<p>(2 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2013",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "14",
+   "title": "第 14 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "[附圖] Figure 5 shows a fixed tetrahedron OABC with  $\\angle A O B = \\angle B O C = \\angle C O A = 90^{\\circ}$ $P$  is a variable point such that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} +\\overrightarrow{B P}\\cdot \\overrightarrow{C P} +\\overrightarrow{C P}\\cdot \\overrightarrow{A P} = 0$  . Let  $D$  be the fixed point such that  $\\overrightarrow{O D} = \\frac{\\overrightarrow{O A} + \\overrightarrow{O B} + \\overrightarrow{O C}}{3}$  . Let  $\\overrightarrow{O A} = \\mathbf{a}$ $\\overrightarrow{O B} = \\mathbf{b}$  ,  $\\overrightarrow{O C} = \\mathbf{c}$  ,  $\\overrightarrow{O P} = \\mathbf{p}$  and  $\\overrightarrow{O D} = \\mathbf{d}$  . (a) (i) Show that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} = \\mathbf{p}\\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b})\\cdot \\mathbf{p}$ (ii) Using (a)(i), show that  $\\mathbf{p}\\cdot \\mathbf{p} = 2\\mathbf{p}\\cdot \\mathbf{d}$ (iii) Show that  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$ Hence show that  $P$  lies on the sphere centred at  $D$  with fixed radius. (8 marks) (b) (i) Alice claims that  $O$  lies on the sphere mentioned in (a)(ii). Do you agree? Explain your answer. (ii) Suppose  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  are three distinct points on the sphere in (a)(iii) such that  $\\overrightarrow{D P_{1}}\\times \\overrightarrow{D P_{2}} = \\overrightarrow{D P_{2}}\\times \\overrightarrow{D P_{1}}$  . Alice claims that the radius of the circle passing through  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  is  $O D$  . Do you agree? Explain your answer. (4 marks)",
+   "html": "<img src=\"M2_figs/2013/q14_1.jpg\" alt=\"DSE 2013 M2 第 14 題附圖\">\n<p>Figure 5 shows a fixed tetrahedron OABC with  $\\angle A O B = \\angle B O C = \\angle C O A = 90^{\\circ}$ $P$  is a variable point such that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} +\\overrightarrow{B P}\\cdot \\overrightarrow{C P} +\\overrightarrow{C P}\\cdot \\overrightarrow{A P} = 0$  . Let  $D$  be the fixed point such that  $\\overrightarrow{O D} = \\frac{\\overrightarrow{O A} + \\overrightarrow{O B} + \\overrightarrow{O C}}{3}$  . Let  $\\overrightarrow{O A} = \\mathbf{a}$ $\\overrightarrow{O B} = \\mathbf{b}$  ,  $\\overrightarrow{O C} = \\mathbf{c}$  ,  $\\overrightarrow{O P} = \\mathbf{p}$  and  $\\overrightarrow{O D} = \\mathbf{d}$  .</p>\n<p>(a) (i) Show that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} = \\mathbf{p}\\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b})\\cdot \\mathbf{p}$</p>\n<p>(ii) Using (a)(i), show that  $\\mathbf{p}\\cdot \\mathbf{p} = 2\\mathbf{p}\\cdot \\mathbf{d}$</p>\n<p>(iii) Show that  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$</p>\n<p>Hence show that  $P$  lies on the sphere centred at  $D$  with fixed radius.</p>\n<p>(8 marks)</p>\n<p>(b) (i) Alice claims that  $O$  lies on the sphere mentioned in (a)(ii). Do you agree? Explain your answer.</p>\n<p>(ii) Suppose  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  are three distinct points on the sphere in (a)(iii) such that  $\\overrightarrow{D P_{1}}\\times \\overrightarrow{D P_{2}} = \\overrightarrow{D P_{2}}\\times \\overrightarrow{D P_{1}}$  . Alice claims that the radius of the circle passing through  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  is  $O D$  . Do you agree? Explain your answer.</p>\n<p>(4 marks)</p>",
+   "file": "2013_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "In the expansion of  $(1 - 4x)^2 (1 + x)^n$ , the coefficient of  $x$  is 1. (a) Find the value of  $n$ (b) Find the coefficient of  $x^2$ (4 marks)",
+   "html": "<p>In the expansion of  $(1 - 4x)^2 (1 + x)^n$ , the coefficient of  $x$  is 1.</p>\n<p>(a) Find the value of  $n$</p>\n<p>(b) Find the coefficient of  $x^2$</p>\n<p>(4 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Consider the curve  $C: y = x^3 - 3x$ . (a) Find  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  from first principles. (b) Find the range of  $x$  where  $C$  is decreasing. (5 marks)",
+   "html": "<p>Consider the curve  $C: y = x^3 - 3x$ .</p>\n<p>(a) Find  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  from first principles.</p>\n<p>(b) Find the range of  $x$  where  $C$  is decreasing.</p>\n<p>(5 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "Find the equation of tangent to the curve  $x \\ln y + y = 2$  at the point where the curve cuts the  $y$ -axis. (5 marks)",
+   "html": "<p>Find the equation of tangent to the curve  $x \\ln y + y = 2$  at the point where the curve cuts the  $y$ -axis.</p>\n<p>(5 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "Let  $x = 2y + \\sin y$ . Find  $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$  in terms of  $y$ . (3 marks)",
+   "html": "<p>Let  $x = 2y + \\sin y$ . Find  $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$  in terms of  $y$ .</p>\n<p>(3 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "積分法"
+   ],
+   "text": "(a) Find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , where  $x < 9$ . (b) Using integration by substitution, find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , where  $-3 < x < 3$ . (6 marks)",
+   "html": "<p>(a) Find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , where  $x < 9$ .</p>\n<p>(b) Using integration by substitution, find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , where  $-3 < x < 3$ .</p>\n<p>(6 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "對數與指數"
+   ],
+   "text": "(a) Find  $\\int x e^{-x} \\mathrm{d}x$ . (b) [附圖] Figure 1 shows the shaded region bounded by the curve  $y = x e^{- x}$  and the straight line  $y = \\frac{x}{e}$ . Find the area of the shaded region. (6 marks) [附圖] [附圖]",
+   "html": "<p>(a) Find  $\\int x e^{-x} \\mathrm{d}x$ .</p>\n<p>(b)</p>\n<img src=\"M2_figs/2014/q6_1.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">\n<p>Figure 1 shows the shaded region bounded by the curve  $y = x e^{- x}$  and the straight line  $y = \\frac{x}{e}$ . Find the area of the shaded region.</p>\n<p>(6 marks)</p>\n<img src=\"M2_figs/2014/q6_2.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">\n<img src=\"M2_figs/2014/q6_3.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Let  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ . (a) Prove, by mathematical induction, that for all positive integers  $n$ ,  $A^{n + 1} = 2^n A$ . (b) Using the result of (a), Willy proceeds in the following way: $$ \\boxed{ \\begin{array}{r l} & {\\boxed{A^{2} = 2A}\\\\ & {\\boxed{A^{2}A^{-1} = 2A A^{-1}}}\\\\ & {A = 2I} \\end{array} } $$ Explain why Willy arrives at a wrong conclusion. (7 marks)",
+   "html": "<p>Let  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ .</p>\n<p>(a) Prove, by mathematical induction, that for all positive integers  $n$ ,  $A^{n + 1} = 2^n A$ .</p>\n<p>(b) Using the result of (a), Willy proceeds in the following way:</p>\n<p>$$ \\boxed{ \\begin{array}{r l} & {\\boxed{A^{2} = 2A}\\\\ & {\\boxed{A^{2}A^{-1} = 2A A^{-1}}}\\\\ & {A = 2I} \\end{array} } $$</p>\n<p>Explain why Willy arrives at a wrong conclusion.</p>\n<p>(7 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "Let  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$ ,  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  and  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$ . (a) Find  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$ . Hence find the volume of tetrahedron OPQR. (b) Find the acute angle between the plane OPQ and the line OR, correct to the nearest  $0.1^{\\circ}$ . (8 marks)",
+   "html": "<p>Let  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$ ,  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  and  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$ .</p>\n<p>(a) Find  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$ .</p>\n<p>Hence find the volume of tetrahedron OPQR.</p>\n<p>(b) Find the acute angle between the plane OPQ and the line OR, correct to the nearest  $0.1^{\\circ}$ .</p>\n<p>(8 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Solve the system of linear equations  $\\left\\{ \\begin{array}{l l l l l}x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{array} \\right.$ (b) In a store, the prices of each of small, medium and large marbles are  $\\)0.5, \\\\(3$  and  $\\)5\\(respectively. Aubrey plans to spend all$ \\ $100$  for exactly 100 marbles, which include  $m$  small marbles,  $n$  medium marbles and  $k$  large marbles. Aubrey claims that there is only one set of combination of  $m, n$  and  $k$ . Do you agree? Explain your answer. (6 marks) Section B (50 marks)",
+   "html": "<p>(a) Solve the system of linear equations  $\\left\\{ \\begin{array}{l l l l l}x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{array} \\right.$</p>\n<p>(b) In a store, the prices of each of small, medium and large marbles are  $\\)0.5, \\\\(3$  and  $\\)5\\(respectively. Aubrey plans to spend all$ \\ $100$  for exactly 100 marbles, which include  $m$  small marbles,  $n$  medium marbles and  $k$  large marbles.</p>\n<p>Aubrey claims that there is only one set of combination of  $m, n$  and  $k$ . Do you agree? Explain your answer.</p>\n<p>(6 marks)</p>\n<p>Section B (50 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "[附圖] Thomas has a bookcase of dimensions  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$  at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle  $ABCD$  be the side- view of the bookcase and  $HK$  be the side- view of the ladder, so that  $AB = 24\\mathrm{cm}$  and  $BC = 192\\mathrm{cm}$  (see Figure 2). Let  $\\angle HKD = \\theta$ . (a) Find the length of  $HK$  in terms of  $\\theta$ . (b) Prove that the shortest length of the ladder is  $120\\sqrt{5}\\mathrm{cm}$ . (c) [附圖] Suppose the length of the ladder is  $270\\mathrm{cm}$ . Suddenly, the ladder slides down so that the end of the ladder,  $K$ , moves towards  $E$  (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let  $x\\mathrm{cm}$  and  $y\\mathrm{cm}$  be the horizontal distances from  $H$  and  $K$  respectively to the wall. (i) When  $CK = 160\\mathrm{cm}$ , the rate of change of  $\\theta$  is  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ . Find the rate of change of  $x$  at this moment, correct to 4 significant figures. (ii) Thomas claims that  $K$  is moving towards  $E$  at a speed faster than the horizontal speed  $H$  is leaving the wall. Do you agree? Explain your answer. (6 marks)",
+   "html": "<img src=\"M2_figs/2014/q10_1.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>Thomas has a bookcase of dimensions  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$  at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle  $ABCD$  be the side- view of the bookcase and  $HK$  be the side- view of the ladder, so that  $AB = 24\\mathrm{cm}$  and  $BC = 192\\mathrm{cm}$  (see Figure 2). Let  $\\angle HKD = \\theta$ .</p>\n<p>(a) Find the length of  $HK$  in terms of  $\\theta$ .</p>\n<p>(b) Prove that the shortest length of the ladder is  $120\\sqrt{5}\\mathrm{cm}$ .</p>\n<p>(c)</p>\n<img src=\"M2_figs/2014/q10_2.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>Suppose the length of the ladder is  $270\\mathrm{cm}$ . Suddenly, the ladder slides down so that the end of the ladder,  $K$ , moves towards  $E$  (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let  $x\\mathrm{cm}$  and  $y\\mathrm{cm}$  be the horizontal distances from  $H$  and  $K$  respectively to the wall.</p>\n<p>(i) When  $CK = 160\\mathrm{cm}$ , the rate of change of  $\\theta$  is  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ . Find the rate of change of  $x$  at this moment, correct to 4 significant figures.</p>\n<p>(ii) Thomas claims that  $K$  is moving towards  $E$  at a speed faster than the horizontal speed  $H$  is leaving the wall. Do you agree? Explain your answer.</p>\n<p>(6 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "[附圖] In Figure 4,  $c$  and  $D$  are points on OB and OA respectively such that  $AD:DO = OC:CB = t:1 - t$  , where  $0< t< 1$  .  $B D$  and  $A C$  intersect at  $E$  such that  $A E:E C = m:1$  and  $B E:E D = n:1$  , where m and  $\\pmb{n}$  are positive. Let  $\\overrightarrow{O A} = \\mathbf{a}$  and  $\\overrightarrow{O B} = \\mathbf{b}$  . (a) (i) By considering  $\\Delta OAC$ , express  $\\overrightarrow{OE}$  in terms of  $m, t, \\mathbf{a}$  and  $\\mathbf{b}$ . (ii) By considering  $\\Delta OBD$ , express  $\\overrightarrow{OE}$  in terms of  $n, t, \\mathbf{a}$  and  $\\mathbf{b}$ . (iii) Show that  $m = \\frac{t}{(1 - t)^2}$  and  $n = \\frac{1 - t}{t^2}$ . (iv) Chris claims that \"if  $m = n$ , then  $E$  is the centroid of  $\\Delta OAB$ \". Do you agree? Explain your answer. (b) It is given that  $OA = 1$  and  $OB = 2$ . Francis claims that \"if  $AC$  is perpendicular to  $OB$ , then  $BD$  is always perpendicular to  $OA$ \". Do you agree? Explain your answer. <table><tr><td></td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr></table>",
+   "html": "<img src=\"M2_figs/2014/q11_1.jpg\" alt=\"DSE 2014 M2 第 11 題附圖\">\n<p>In Figure 4,  $c$  and  $D$  are points on OB and OA respectively such that  $AD:DO = OC:CB = t:1 - t$  , where  $0< t< 1$  .  $B D$  and  $A C$  intersect at  $E$  such that  $A E:E C = m:1$  and  $B E:E D = n:1$  , where m and  $\\pmb{n}$  are positive. Let  $\\overrightarrow{O A} = \\mathbf{a}$  and  $\\overrightarrow{O B} = \\mathbf{b}$  .</p>\n<p>(a) (i) By considering  $\\Delta OAC$ , express  $\\overrightarrow{OE}$  in terms of  $m, t, \\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(ii) By considering  $\\Delta OBD$ , express  $\\overrightarrow{OE}$  in terms of  $n, t, \\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(iii) Show that  $m = \\frac{t}{(1 - t)^2}$  and  $n = \\frac{1 - t}{t^2}$ .</p>\n<p>(iv) Chris claims that</p>\n<p>\"if  $m = n$ , then  $E$  is the centroid of  $\\Delta OAB$ \".</p>\n<p>Do you agree? Explain your answer.</p>\n<p>(b) It is given that  $OA = 1$  and  $OB = 2$ . Francis claims that</p>\n<p>\"if  $AC$  is perpendicular to  $OB$ , then  $BD$  is always perpendicular to  $OA$ \".</p>\n<p>Do you agree? Explain your answer.</p>\n<p><table><tr><td></td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr></table></p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "矩陣",
+    "數列與級數"
+   ],
+   "text": "Let  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  and  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , where  $k$  and  $p$  are real numbers and  $p \\neq -1$ . (a) (i) Find  $A^{-1}$  in terms of  $p$ . (ii) Show that  $A^{-1}M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$ . (iii) Suppose  $p = k$ . Using (ii), find  $M^n$  in terms of  $k$  and  $n$ , where  $n$  is a positive integer. (8 marks) (b) A sequence is defined by $$ x_{1} = 0, x_{2} = 1 \\text{and} x_{n} = x_{n - 1} + 2x_{n - 2} \\text{for} n = 3, 4, 5, \\ldots . $$ It is known that this sequence can be expressed in the matrix form  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$ . Using the result of (a)(iii), express  $x_{n}$  in terms of  $n$ . (3 marks)",
+   "html": "<p>Let  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  and  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , where  $k$  and  $p$  are real numbers and  $p \\neq -1$ .</p>\n<p>(a) (i) Find  $A^{-1}$  in terms of  $p$ .</p>\n<p>(ii) Show that  $A^{-1}M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$ .</p>\n<p>(iii) Suppose  $p = k$ . Using (ii), find  $M^n$  in terms of  $k$  and  $n$ , where  $n$  is a positive integer.</p>\n<p>(8 marks)</p>\n<p>(b) A sequence is defined by</p>\n<p>$$ x_{1} = 0, x_{2} = 1 \\text{and} x_{n} = x_{n - 1} + 2x_{n - 2} \\text{for} n = 3, 4, 5, \\ldots . $$</p>\n<p>It is known that this sequence can be expressed in the matrix form  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$ .</p>\n<p>Using the result of (a)(iii), express  $x_{n}$  in terms of  $n$ .</p>\n<p>(3 marks)</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2014",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "(a) Prove that  $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$ . (2 marks) (b) Show that  $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x \\mathrm{d}x = \\frac{n\\pi}{16}$ , where  $n$  is a positive integer. (4 marks) (c) Let  $\\operatorname {f}(x)$  be a continuous function such that  $\\operatorname {f}(k - x) = \\operatorname {f}(x)$ , where  $k$  is a constant. Show that  $\\int_{0}^{k} x \\operatorname {f}(x) \\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\operatorname {f}(x) \\mathrm{d}x$ . (4 marks) (d) [附圖] Figure 5 shows the shaded region bounded by the curve  $y = \\cos^2 x \\sin^4 x$  and the  $x$ - axis, where  $\\pi \\leq x \\leq 2\\pi$ . Find the volume of the solid of revolution when the shaded region is revolved about the  $y$ - axis.",
+   "html": "<p>(a) Prove that  $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$ .</p>\n<p>(2 marks)</p>\n<p>(b) Show that  $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x \\mathrm{d}x = \\frac{n\\pi}{16}$ , where  $n$  is a positive integer.</p>\n<p>(4 marks)</p>\n<p>(c) Let  $\\operatorname {f}(x)$  be a continuous function such that  $\\operatorname {f}(k - x) = \\operatorname {f}(x)$ , where  $k$  is a constant.</p>\n<p>Show that  $\\int_{0}^{k} x \\operatorname {f}(x) \\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\operatorname {f}(x) \\mathrm{d}x$ .</p>\n<p>(4 marks)</p>\n<p>(d)</p>\n<img src=\"M2_figs/2014/q13_1.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<p>Figure 5 shows the shaded region bounded by the curve  $y = \\cos^2 x \\sin^4 x$  and the  $x$ - axis, where  $\\pi \\leq x \\leq 2\\pi$ . Find the volume of the solid of revolution when the shaded region is revolved about the  $y$ - axis.</p>",
+   "file": "2014_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Expand $(5 + x)^4$ . Hence, find the constant term in the expansion of $(5 + x)^4\\left(1 - \\frac{2}{x}\\right)^3$ . (5 marks)",
+   "html": "<p>Expand $(5 + x)^4$ . Hence, find the constant term in the expansion of $(5 + x)^4\\left(1 - \\frac{2}{x}\\right)^3$ . (5 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Prove that $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x+h}} = \\frac{h}{(x+h)\\sqrt{x} + x\\sqrt{x+h}}$ . Hence, find $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ from first principles. (5 marks)",
+   "html": "<p>Prove that $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x+h}} = \\frac{h}{(x+h)\\sqrt{x} + x\\sqrt{x+h}}$ . Hence, find $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ from first principles. (5 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "Consider the curve  $C: y = 2e^{x}$ , where  $x > 0$ . It is given that  $P$  is a point lying on  $C$ . The horizontal line which passes through  $P$  cuts the  $y$ -axis at the point  $Q$ . Let  $O$  be the origin. Denote the  $x$ -coordinate of  $P$  by  $u$ . (a) Express the area of  $\\Delta OPQ$  in terms of  $u$ . (b) If  $P$  moves along  $C$  such that  $OQ$  increases at a constant rate of 6 units per second, find the rate of change of the area of  $\\Delta OPQ$  when  $u = 4$ . (5 marks)",
+   "html": "<p>Consider the curve  $C: y = 2e^{x}$ , where  $x > 0$ . It is given that  $P$  is a point lying on  $C$ . The horizontal line which passes through  $P$  cuts the  $y$ -axis at the point  $Q$ . Let  $O$  be the origin. Denote the  $x$ -coordinate of  $P$  by  $u$ .</p>\n<p>(a) Express the area of  $\\Delta OPQ$  in terms of  $u$ .</p>\n<p>(b) If  $P$  moves along  $C$  such that  $OQ$  increases at a constant rate of 6 units per second, find the rate of change of the area of  $\\Delta OPQ$  when  $u = 4$ .</p>\n<p>(5 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Define  $f(x) = \\frac{2x^2 + x + 1}{x - 1}$  for all  $x \\neq 1$ . Denote the graph of  $y = f(x)$  by  $G$ . Find (a) the asymptote(s) of  $G$ , (b) the slope of the normal to  $G$  at the point (2,11). (7 marks)",
+   "html": "<p>Define  $f(x) = \\frac{2x^2 + x + 1}{x - 1}$  for all  $x \\neq 1$ . Denote the graph of  $y = f(x)$  by  $G$ . Find</p>\n<p>(a) the asymptote(s) of  $G$ ,</p>\n<p>(b) the slope of the normal to  $G$  at the point (2,11).</p>\n<p>(7 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Using mathematical induction, prove that  $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(r + 1)}{2}$  for all positive integers  $n$ . (b) Using (a), evaluate  $\\sum_{k = 3}^{333}(-1)^{k + 1}k^{2}$ . (6 marks)",
+   "html": "<p>(a) Using mathematical induction, prove that  $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(r + 1)}{2}$  for all positive integers  $n$ .</p>\n<p>(b) Using (a), evaluate  $\\sum_{k = 3}^{333}(-1)^{k + 1}k^{2}$ .</p>\n<p>(6 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a) Prove that  $x + 1$  is a factor of  $4x^{3} + 2x^{2} - 3x - 1$ . (b) Express  $\\cos 3\\theta$  in terms of  $\\cos \\theta$ . (c) Using the results of (a) and (b), prove that  $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$ . (6 marks)",
+   "html": "<p>(a) Prove that  $x + 1$  is a factor of  $4x^{3} + 2x^{2} - 3x - 1$ .</p>\n<p>(b) Express  $\\cos 3\\theta$  in terms of  $\\cos \\theta$ .</p>\n<p>(c) Using the results of (a) and (b), prove that  $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$ .</p>\n<p>(6 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "積分法"
+   ],
+   "text": "(a) Using integration by substitution, find  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{d}t$ . (b) Consider the curve  $\\Gamma : y = 4x^{2} - 4x$ , where  $1 \\leq x \\leq 4$ . Let  $R$  be the region bounded by  $\\Gamma$ , the straight line  $y = 48$  and the two axes. Find the volume of the solid of revolution generated by revolving  $R$  about the  $y$ -axis. (8 marks)",
+   "html": "<p>(a) Using integration by substitution, find  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{d}t$ .</p>\n<p>(b) Consider the curve  $\\Gamma : y = 4x^{2} - 4x$ , where  $1 \\leq x \\leq 4$ . Let  $R$  be the region bounded by  $\\Gamma$ , the straight line  $y = 48$  and the two axes. Find the volume of the solid of revolution generated by revolving  $R$  about the  $y$ -axis.</p>\n<p>(8 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Let  $n$  be a positive integer. (a) Define  $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ . Evaluate (i)  $A^{2}$ (ii)  $A^{n}$ (iii)  $(A^{-1})^{n}$ (b) Evaluate (i)  $\\sum_{k = 0}^{n - 1} 2^{k}$ (ii)  $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$ . (8 marks) # SECTION B (50 marks)",
+   "html": "<p>Let  $n$  be a positive integer.</p>\n<p>(a) Define  $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ . Evaluate</p>\n<p>(i)  $A^{2}$</p>\n<p>(ii)  $A^{n}$</p>\n<p>(iii)  $(A^{-1})^{n}$</p>\n<p>(b) Evaluate</p>\n<p>(i)  $\\sum_{k = 0}^{n - 1} 2^{k}$</p>\n<p>(ii)  $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$ .</p>\n<p>(8 marks)</p>\n<p># SECTION B (50 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Let  $a$  and  $b$  be constants. Define  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  for all real numbers  $x$ . Denote the curve  $y = \\mathbf{f}(x)$  by  $C$ . It is given that  $P(-1,10)$  is a turning point of  $C$ . (a) Find  $a$  and  $b$ . (3 marks) (b) Is  $P$  a maximum point of  $C$ ? Explain your answer. (2 marks) (c) Find the minimum values of  $\\mathbf{f}(x)$ . (2 marks) (d) Find the point(s) of inflexion of  $C$ . (2 marks) (e) Let  $L$  be the tangent to  $C$  at  $P$ . Find the area of the region bounded by  $C$  and  $L$ . (4 marks)",
+   "html": "<p>Let  $a$  and  $b$  be constants. Define  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  for all real numbers  $x$ . Denote the curve  $y = \\mathbf{f}(x)$  by  $C$ . It is given that  $P(-1,10)$  is a turning point of  $C$ .</p>\n<p>(a) Find  $a$  and  $b$ . (3 marks)</p>\n<p>(b) Is  $P$  a maximum point of  $C$ ? Explain your answer. (2 marks)</p>\n<p>(c) Find the minimum values of  $\\mathbf{f}(x)$ . (2 marks)</p>\n<p>(d) Find the point(s) of inflexion of  $C$ . (2 marks)</p>\n<p>(e) Let  $L$  be the tangent to  $C$  at  $P$ . Find the area of the region bounded by  $C$  and  $L$ . (4 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a) Let  $\\mathbf{f}(x)$  be a continuous function defined on the interval  $[0, a]$ , where  $a$  is a positive constant. Prove that  $\\int_{0}^{a} \\mathbf{f}(x) \\mathrm{d}x = \\int_{0}^{a} \\mathbf{f}(a - x) \\mathrm{d}x$ . (3 marks) (b) Prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln \\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$ . (3 marks) (c) Using (b), prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$ . (3 marks) (d) Using integration by parts, evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\mathrm{d}x$ . (3 marks)",
+   "html": "<p>(a) Let  $\\mathbf{f}(x)$  be a continuous function defined on the interval  $[0, a]$ , where  $a$  is a positive constant. Prove that  $\\int_{0}^{a} \\mathbf{f}(x) \\mathrm{d}x = \\int_{0}^{a} \\mathbf{f}(a - x) \\mathrm{d}x$ . (3 marks)</p>\n<p>(b) Prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln \\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$ . (3 marks)</p>\n<p>(c) Using (b), prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$ . (3 marks)</p>\n<p>(d) Using integration by parts, evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\mathrm{d}x$ . (3 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Consider the system of linear equations in real variables  $x, y, z$ $\\begin{array}{r}{\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\right.}\\\\ {4x} & {+} & {6y} & {+} & {a z} & {=} & {b} & {,} & {w h e r e} & {a} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {a} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n.} \\end{array} \\right.} \\end{array}$  (E):  $\\begin{array}{r l}{\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\right.}\\\\ {4x} & {+ & 6y} & {+} & {a z} & {=} & {b} & {,} & {w h e r e} & {a} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n}.} \\end{array} \\right.} \\end{array}$  (i) Assume that  $(E)$  has a unique solution. (1) Prove that  $a \\neq -2$  and  $a \\neq -12$ . (2) Solve  $(E)$ . (ii) Assume that  $a = -2$  and  $(E)$  is consistent. (1) Find  $b$ . (2) Solve  $(E)$ . (9 marks) (i) Assume that  $(E)$  has a unique solution. (1) Prove that  $a \\neq -2$  and  $a \\neq -12$ . (2) Solve  $(E)$ . (ii) Assume that  $a = -2$  and  $(E)$  is consistent. (1) Find  $b$ . (2) Solve  $(E)$ . (b) Is there a real solution of the system of linear equations $$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {2x} & {+} & {3y} & {-} & {z} & {=} & {7} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {5x} & {+} & {3y} & {-} & {7z} & {=} & {13} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} \\end{array} $$ satisfying  $x^{2} + y^{2} - 6z^{2} > 14$ ? Explain your answer.",
+   "html": "<p>(a) Consider the system of linear equations in real variables  $x, y, z$</p>\n<p>$\\begin{array}{r}{\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\right.}\\\\ {4x} & {+} & {6y} & {+} & {a z} & {=} & {b} & {,} & {w h e r e} & {a} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {a} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n.} \\end{array} \\right.} \\end{array}$  (E):  $\\begin{array}{r l}{\\left\\{ \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l \\right.}\\\\ {4x} & {+ & 6y} & {+} & {a z} & {=} & {b} & {,} & {w h e r e} & {a} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n d} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n} & {b} & {a n}.} \\end{array} \\right.} \\end{array}$  (i) Assume that  $(E)$  has a unique solution. (1) Prove that  $a \\neq -2$  and  $a \\neq -12$ . (2) Solve  $(E)$ . (ii) Assume that  $a = -2$  and  $(E)$  is consistent. (1) Find  $b$ . (2) Solve  $(E)$ . (9 marks)</p>\n<p>(i) Assume that  $(E)$  has a unique solution.</p>\n<p>(1) Prove that  $a \\neq -2$  and  $a \\neq -12$ .</p>\n<p>(2) Solve  $(E)$ .</p>\n<p>(ii) Assume that  $a = -2$  and  $(E)$  is consistent.</p>\n<p>(1) Find  $b$ .</p>\n<p>(2) Solve  $(E)$ .</p>\n<p>(b) Is there a real solution of the system of linear equations</p>\n<p>$$ { \\begin{array}{l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l l }\\\\ {2x} & {+} & {3y} & {-} & {z} & {=} & {7} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {5x} & {+} & {3y} & {-} & {7z} & {=} & {13} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} & {} \\end{array} $$</p>\n<p>satisfying  $x^{2} + y^{2} - 6z^{2} > 14$ ? Explain your answer.</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2016",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "Let  $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$  ,  $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$  and  $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$  , where  $\\pmb{t}$  is a constant and  $o$  is the origin. It is given that  $P$  is equidistant from  $\\pmb{A}$  and  $\\textbf{B}$  . (a) Find  $t$ (b) Let  $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$  and  $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$  . Denote the plane which contains  $\\pmb{A}$  ，  $\\pmb{B}$  and  $c$  by  $\\pi$  . (i) Find a unit vector which is perpendicular to  $\\pi$ (ii) Find the angle between CD and  $\\pi$ (iii) It is given that  $E$  is a point lying on  $\\pi$  such that  $\\overrightarrow{D E}$  is perpendicular to  $\\pi$  Let  $F$  be a point such that  $\\overrightarrow{P F} = \\overrightarrow{P A} +\\overrightarrow{P B} +\\overrightarrow{P C}$  . Describe the geometric relationship between  $D$  ，  $E$  and  $F$  . Explain your answer. (10 marks)",
+   "html": "<p>Let  $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$  ,  $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$  and  $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$  , where  $\\pmb{t}$  is a constant and  $o$  is the origin. It is given that  $P$  is equidistant from  $\\pmb{A}$  and  $\\textbf{B}$  .</p>\n<p>(a) Find  $t$</p>\n<p>(b) Let  $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$  and  $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$  . Denote the plane which contains  $\\pmb{A}$  ，  $\\pmb{B}$  and  $c$  by  $\\pi$  .</p>\n<p>(i) Find a unit vector which is perpendicular to  $\\pi$</p>\n<p>(ii) Find the angle between CD and  $\\pi$</p>\n<p>(iii) It is given that  $E$  is a point lying on  $\\pi$  such that  $\\overrightarrow{D E}$  is perpendicular to  $\\pi$  Let  $F$  be a point such that  $\\overrightarrow{P F} = \\overrightarrow{P A} +\\overrightarrow{P B} +\\overrightarrow{P C}$  . Describe the geometric relationship between  $D$  ，  $E$  and  $F$  . Explain your answer.</p>\n<p>(10 marks)</p>",
+   "file": "2016_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Find  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$  from first principles. (5 marks)",
+   "html": "<p>Find  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$  from first principles.</p>\n<p>(5 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Let  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  and  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ , where  $a$  and  $b$  are constants. It is given that  $\\lambda_{k}:\\mu_{k} = 7:4$  and  $\\lambda_{1} + \\mu_{0} + 6 = 0$ . Find  $a$ . (5 marks)",
+   "html": "<p>Let  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  and  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ , where  $a$  and  $b$  are constants. It is given that  $\\lambda_{k}:\\mu_{k} = 7:4$  and  $\\lambda_{1} + \\mu_{0} + 6 = 0$ . Find  $a$ . (5 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "$P$  is a point lying on  $AB$  such that  $AP:PB = 3:2$ . Let  $\\overrightarrow{OA} = \\mathbf{a}$  and  $\\overrightarrow{OB} = \\mathbf{b}$ , where  $O$  is the origin. (a) Express  $\\overrightarrow{OP}$  in terms of  $\\mathbf{a}$  and  $\\mathbf{b}$ . (b) It is given that  $|\\mathbf{a}| = 45$ ,  $|\\mathbf{b}| = 20$  and  $\\cos \\angle AOB = \\frac{1}{4}$ . Find (i)  $\\mathbf{a} \\cdot \\mathbf{b}$ , (ii)  $\\left|\\overrightarrow{OP}\\right|$ . (5 marks)",
+   "html": "<p>$P$  is a point lying on  $AB$  such that  $AP:PB = 3:2$ . Let  $\\overrightarrow{OA} = \\mathbf{a}$  and  $\\overrightarrow{OB} = \\mathbf{b}$ , where  $O$  is the origin.</p>\n<p>(a) Express  $\\overrightarrow{OP}$  in terms of  $\\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(b) It is given that  $|\\mathbf{a}| = 45$ ,  $|\\mathbf{b}| = 20$  and  $\\cos \\angle AOB = \\frac{1}{4}$ . Find</p>\n<p>(i)  $\\mathbf{a} \\cdot \\mathbf{b}$ ,</p>\n<p>(ii)  $\\left|\\overrightarrow{OP}\\right|$ .</p>\n<p>(5 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "對數與指數"
+   ],
+   "text": "(a) Using integration by parts, find  $\\int x^{2}e^{-x} \\mathrm{d}x$ . (b) Find the area of the region bounded by the graph of  $y = x^{2}e^{-x}$ , the  $x$ -axis and the straight line  $x = 6$ . (6 marks)",
+   "html": "<p>(a) Using integration by parts, find  $\\int x^{2}e^{-x} \\mathrm{d}x$ .</p>\n<p>(b) Find the area of the region bounded by the graph of  $y = x^{2}e^{-x}$ , the  $x$ -axis and the straight line  $x = 6$ .</p>\n<p>(6 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Consider the following system of linear equations in real variables  $x, y, z$ $$ \\left\\{ \\begin{array}{l l l l l}x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49, \\text{where} h, k \\in \\mathbf{R}. \\\\ 2x + 3y + hz = k \\end{array} \\right. $$ (a) Assume that  $(E)$  has a unique solution. (i) Find the range of values of  $h$ . (ii) Express  $z$  in terms of  $h$  and  $k$ . (b) Assume that  $(E)$  has infinitely many solutions. Solve  $(E)$ . (6 marks)",
+   "html": "<p>Consider the following system of linear equations in real variables  $x, y, z$</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l}x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49, \\text{where} h, k \\in \\mathbf{R}. \\\\ 2x + 3y + hz = k \\end{array} \\right. $$</p>\n<p>(a) Assume that  $(E)$  has a unique solution.</p>\n<p>(i) Find the range of values of  $h$ .</p>\n<p>(ii) Express  $z$  in terms of  $h$  and  $k$ .</p>\n<p>(b) Assume that  $(E)$  has infinitely many solutions. Solve  $(E)$ .</p>\n<p>(6 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "A container in the form of an inverted right circular cone is held vertically. The height and the base radius of the container are  $20 \\mathrm{cm}$  and  $15 \\mathrm{cm}$  respectively. Water is now poured into the container. (a) Let  $A \\mathrm{cm}^2$  be the wet curved surface area of the container and  $h \\mathrm{cm}$  be the depth of water in the container. Prove that  $A = \\frac{15}{16} \\pi h^2$ . (b) The depth of water in the container increases at a constant rate of  $\\frac{1}{\\pi} \\mathrm{cm / s}$ . Find the rate of change of the wet curved surface area of the container when the volume of water in the container is  $96 \\pi \\mathrm{cm}^3$ . (7 marks)",
+   "html": "<p>A container in the form of an inverted right circular cone is held vertically. The height and the base radius of the container are  $20 \\mathrm{cm}$  and  $15 \\mathrm{cm}$  respectively. Water is now poured into the container.</p>\n<p>(a) Let  $A \\mathrm{cm}^2$  be the wet curved surface area of the container and  $h \\mathrm{cm}$  be the depth of water in the container. Prove that  $A = \\frac{15}{16} \\pi h^2$ .</p>\n<p>(b) The depth of water in the container increases at a constant rate of  $\\frac{1}{\\pi} \\mathrm{cm / s}$ . Find the rate of change of the wet curved surface area of the container when the volume of water in the container is  $96 \\pi \\mathrm{cm}^3$ .</p>\n<p>(7 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a) Prove that  $\\sin 3x = 3\\sin x - 4\\sin^3 x$ . (b) Let  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$ . (i) Prove that  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$ . (ii) Solve the equation  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$ . (8 marks)",
+   "html": "<p>(a) Prove that  $\\sin 3x = 3\\sin x - 4\\sin^3 x$ .</p>\n<p>(b) Let  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$ .</p>\n<p>(i) Prove that  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$ .</p>\n<p>(ii) Solve the equation  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$ .</p>\n<p>(8 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "對數與指數"
+   ],
+   "text": "Let  $\\mathbf{f}(x)$  be a continuous function defined on  $\\mathbf{R}^{+}$ , where  $\\mathbf{R}^{+}$  is the set of positive real numbers. Denote the curve  $y = \\mathbf{f}(x)$  by  $\\Gamma$ . It is given that  $\\Gamma$  passes through the point  $P(e^{3}, 7)$  and  $\\mathbf{f}'(x) = \\frac{1}{x} \\ln x^{2}$  for all  $x > 0$ . Find (a) the equation of the tangent to  $\\Gamma$  at  $P$ , (b) the equation of  $\\Gamma$ , (c) the point(s) of inflexion of  $\\Gamma$ . (8 marks) # SECTION B (50 marks)",
+   "html": "<p>Let  $\\mathbf{f}(x)$  be a continuous function defined on  $\\mathbf{R}^{+}$ , where  $\\mathbf{R}^{+}$  is the set of positive real numbers. Denote the curve  $y = \\mathbf{f}(x)$  by  $\\Gamma$ . It is given that  $\\Gamma$  passes through the point  $P(e^{3}, 7)$  and  $\\mathbf{f}'(x) = \\frac{1}{x} \\ln x^{2}$  for all  $x > 0$ . Find</p>\n<p>(a) the equation of the tangent to  $\\Gamma$  at  $P$ ,</p>\n<p>(b) the equation of  $\\Gamma$ ,</p>\n<p>(c) the point(s) of inflexion of  $\\Gamma$ .</p>\n<p>(8 marks)</p>\n<p># SECTION B (50 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Define  $\\operatorname {f}(x) = \\frac{x^{2} - 5x}{x + 4}$  for all  $x \\neq -4$ . Denote the graph of  $y = \\operatorname {f}(x)$  by  $G$ . (a) Find the asymptote(s) of  $G$ . (3 marks) (b) Find  $\\operatorname {f}'(x)$ . (2 marks) (c) Find the maximum point(s) and the minimum point(s) of  $G$ . (4 marks) (d) Let  $R$  be the region bounded by  $G$  and the  $x$ -axis. Find the volume of the solid of revolution generated by revolving  $R$  about the  $x$ -axis. (4 marks)",
+   "html": "<p>Define  $\\operatorname {f}(x) = \\frac{x^{2} - 5x}{x + 4}$  for all  $x \\neq -4$ . Denote the graph of  $y = \\operatorname {f}(x)$  by  $G$ .</p>\n<p>(a) Find the asymptote(s) of  $G$ . (3 marks)</p>\n<p>(b) Find  $\\operatorname {f}'(x)$ . (2 marks)</p>\n<p>(c) Find the maximum point(s) and the minimum point(s) of  $G$ . (4 marks)</p>\n<p>(d) Let  $R$  be the region bounded by  $G$  and the  $x$ -axis. Find the volume of the solid of revolution generated by revolving  $R$  about the  $x$ -axis. (4 marks)</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "ABC is a triangle.  $D$  is the mid-point of  $A C$  .  $E$  is a point lying on  $B C$  such that  $B E:E C = 1:r$  .  $A B$  produced and  $D E$  produced meet at the point  $F$  . It is given that  $D E:E F = 1:10$  . Let  $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$  ,  $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$  and  $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$  , where  $o$  is the origin. (a) By expressing  $\\overrightarrow{A E}$  and  $\\overrightarrow{A F}$  in terms of  $r$ , find  $r$ . (4 marks) (b) (i) Find  $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$ . (ii) Are  $B$ ,  $D$ ,  $C$  and  $F$  concyclic? Explain your answer. (5 marks) (c) Let  $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$ . Denote the circumcentre of  $\\triangle B C F$  by  $Q$ . Find the volume of the tetrahedron  $A B P Q$ . (3 marks) nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+   "html": "<p>ABC is a triangle.  $D$  is the mid-point of  $A C$  .  $E$  is a point lying on  $B C$  such that  $B E:E C = 1:r$  .  $A B$  produced and  $D E$  produced meet at the point  $F$  . It is given that  $D E:E F = 1:10$  . Let  $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$  ,  $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$  and  $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$  , where  $o$  is the origin.</p>\n<p>(a) By expressing  $\\overrightarrow{A E}$  and  $\\overrightarrow{A F}$  in terms of  $r$ , find  $r$ . (4 marks)</p>\n<p>(b) (i) Find  $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$ .</p>\n<p>(ii) Are  $B$ ,  $D$ ,  $C$  and  $F$  concyclic? Explain your answer.</p>\n<p>(5 marks)</p>\n<p>(c) Let  $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$ . Denote the circumcentre of  $\\triangle B C F$  by  $Q$ . Find the volume of the tetrahedron  $A B P Q$ . (3 marks)</p>\n<p>nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "(a) Using  $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ , evaluate  $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3} dx$ . (3 marks) (b) (i) Let  $0\\leq \\theta \\leq \\frac{\\pi}{4}$ . Prove that  $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$  and  $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$ . (ii) Using the substitution  $t = \\tan \\theta$ , evaluate  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta$ . (c) Prove that  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta$ . (2 marks) (d) Evaluate  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta$ . (3 marks) nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+   "html": "<p>(a) Using  $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ , evaluate  $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3} dx$ . (3 marks)</p>\n<p>(b) (i) Let  $0\\leq \\theta \\leq \\frac{\\pi}{4}$ . Prove that  $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$  and  $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$ .</p>\n<p>(ii) Using the substitution  $t = \\tan \\theta$ , evaluate  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta$ .</p>\n<p>(c) Prove that  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta$ . (2 marks)</p>\n<p>(d) Evaluate  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2} \\mathrm{d}\\theta$ . (3 marks)</p>\n<p>nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn</p>\n<p>nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn</p>",
+   "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2017",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "Let  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ . Denote the  $2 \\times 2$  identity matrix by  $I$ . (a) Using mathematical induction, prove that  $A^{n} = 3^{n}I + 3^{n - 1}n\\binom{0}{0}$  for all positive integers  $n$ . (4 marks) (b) Let  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ 4 & 1 \\end{array} \\right)$ . (i) Define  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ . Evaluate  $P^{-1}BP$ . (ii) Prove that  $B^{n} = 3^{n}I + 3^{n - 1}n\\binom{2}{- 4} - 2$  for any positive integer  $n$ . (iii) Does there exist a positive integer  $m$  such that  $|A^{m} - B^{m}| = 4m^{2}$ ? Explain your answer. (8 marks) nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+   "html": "<p>Let  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ . Denote the  $2 \\times 2$  identity matrix by  $I$ .</p>\n<p>(a) Using mathematical induction, prove that  $A^{n} = 3^{n}I + 3^{n - 1}n\\binom{0}{0}$  for all positive integers  $n$ .</p>\n<p>(4 marks)</p>\n<p>(b) Let  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ 4 & 1 \\end{array} \\right)$ .</p>\n<p>(i) Define  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ . Evaluate  $P^{-1}BP$ .</p>\n<p>(ii) Prove that  $B^{n} = 3^{n}I + 3^{n - 1}n\\binom{2}{- 4} - 2$  for any positive integer  $n$ .</p>\n<p>(iii) Does there exist a positive integer  $m$  such that  $|A^{m} - B^{m}| = 4m^{2}$ ? Explain your answer.</p>\n<p>(8 marks)</p>\n<p>nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn</p>",
+   "file": "2017_P2M_題目英文卷.md"
   }
  ]
 };

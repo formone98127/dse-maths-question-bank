@@ -63229,7 +63229,7 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "",
+   "text": "图5\n在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。\n(a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$\n(b)求  $y$  值的圍\n[提示: 考生可利用恒等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。]\n(6分)",
    "html": "<img src=\"M2_figs/2012zh/q10_1.jpg\" alt=\"DSE 2012 M2 第 10 題附圖\">\n<p>图5</p>\n<p>在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。</p>\n<p>(a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$</p>\n<p>(b)求  $y$  值的圍</p>\n<p>[提示: 考生可利用恒等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。]</p>\n<p>(6分)</p>",
    "file": "2012_P2M_題目中文卷.md"
   },

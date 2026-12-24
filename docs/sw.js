@@ -2,7 +2,7 @@
 "use strict";
 
 
-const CACHE = "dsehub-v202612250030";
+const CACHE = "dsehub-v202612250045";
 const SHELL = [
   "./",
   "./hub/",

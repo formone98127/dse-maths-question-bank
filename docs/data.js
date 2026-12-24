@@ -12036,7 +12036,7 @@ window.QB = {
     "微分法"
    ],
    "text": "(a) In the figure, the curve $\\Gamma$ consists of the curve $AB$, the line segments $BC$ and $CO$, where $O$ is the origin, $B$ lies in the first quadrant and $C$ lies on the $x$-axis. The equations of $AB$ and $BC$ are $x^2 - 4y + 8 = 0$ and $3x + y - 9 = 0$ respectively.\n(i) Find the coordinates of $B$.\n(ii) Let $h$ be the $y$-coordinate of $A$, where $h > 3$. A cup is formed by revolving $\\Gamma$ about the $y$-axis. Prove that the capacity of the cup is $\\pi(2h^2 - 8h + 25)$.\n(7 marks)\n(b) A cup described in (a)(ii) is placed on a horizontal table. The radii of the base and the lip of the cup are 3 cm and 6 cm respectively.\n(i) Find the capacity of the cup.\n(ii) Water is poured into the cup at a constant rate of $24\\pi \\text{ cm}^3/\\text{s}$. Find the rate of change of the depth of water when the volume of water in the cup is $35\\pi \\text{ cm}^3$.\n(6 marks)",
-   "html": "<p>(a) In the figure, the curve $\\Gamma$ consists of the curve $AB$, the line segments $BC$ and $CO$, where $O$ is the origin, $B$ lies in the first quadrant and $C$ lies on the $x$-axis. The equations of $AB$ and $BC$ are $x^2 - 4y + 8 = 0$ and $3x + y - 9 = 0$ respectively. (i) Find the coordinates of $B$. (ii) Let $h$ be the $y$-coordinate of $A$, where $h > 3$. A cup is formed by revolving $\\Gamma$ about the $y$-axis. Prove that the capacity of the cup is $\\pi(2h^2 - 8h + 25)$. (7 marks) (b) A cup described in (a)(ii) is placed on a horizontal table. The radii of the base and the lip of the cup are 3 cm and 6 cm respectively. (i) Find the capacity of the cup. (ii) Water is poured into the cup at a constant rate of $24\\pi \\text{ cm}^3/\\text{s}$. Find the rate of change of the depth of water when the volume of water in the cup is $35\\pi \\text{ cm}^3$. (6 marks)</p>\n<figure><img src=\"/M2_figs/2015_Q12.png\" alt=\"2015 M2 Q12 曲線 Γ 圖\" loading=\"lazy\"><figcaption>原卷圖（曲線 Γ）</figcaption></figure>",
+   "html": "<p>(a) In the figure, the curve $\\Gamma$ consists of the curve $AB$, the line segments $BC$ and $CO$, where $O$ is the origin, $B$ lies in the first quadrant and $C$ lies on the $x$-axis. The equations of $AB$ and $BC$ are $x^2 - 4y + 8 = 0$ and $3x + y - 9 = 0$ respectively. (i) Find the coordinates of $B$. (ii) Let $h$ be the $y$-coordinate of $A$, where $h > 3$. A cup is formed by revolving $\\Gamma$ about the $y$-axis. Prove that the capacity of the cup is $\\pi(2h^2 - 8h + 25)$. (7 marks) (b) A cup described in (a)(ii) is placed on a horizontal table. The radii of the base and the lip of the cup are 3 cm and 6 cm respectively. (i) Find the capacity of the cup. (ii) Water is poured into the cup at a constant rate of $24\\pi \\text{ cm}^3/\\text{s}$. Find the rate of change of the depth of water when the volume of water in the cup is $35\\pi \\text{ cm}^3$. (6 marks)</p>\n<figure><img src=\"/M2_figs/2015_Q12.png\" alt=\"2015 M2 Q12 curve Γ figure\" loading=\"lazy\"><figcaption>Original diagram (curve Γ)</figcaption></figure>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -62183,7 +62183,7 @@ window.QB = {
     "M2"
    ],
    "text": "[附圖] Figure 1 shows the shaded region with boundaries  $C: y = \\frac{- x^{2}}{2} + 2x + 4$ ,  $L_{1}: y = 4$  and  $L_{2}: x = 5$ . It is given that  $C$  intersects  $L_{1}$  at  $(0, 4)$  and  $(4, 4)$ . (a) Find the area of the shaded region. (b) Find the volume of solid of revolution when the shaded region is revolved about  $L_{1}$ . (6 marks)",
-   "html": "<img src=\"M2_figs/2013/q6_1.jpg\" alt=\"DSE 2013 M2 第 6 題附圖\">\n<p>Figure 1 shows the shaded region with boundaries  $C: y = \\frac{- x^{2}}{2} + 2x + 4$ ,  $L_{1}: y = 4$  and  $L_{2}: x = 5$ . It is given that  $C$  intersects  $L_{1}$  at  $(0, 4)$  and  $(4, 4)$ .</p>\n<p>(a) Find the area of the shaded region.</p>\n<p>(b) Find the volume of solid of revolution when the shaded region is revolved about  $L_{1}$ .</p>\n<p>(6 marks)</p>",
+   "html": "<img src=\"M2_figs/2013/q6_1.jpg\" alt=\"DSE 2013 M2 Q6 figure\">\n<p>Figure 1 shows the shaded region with boundaries  $C: y = \\frac{- x^{2}}{2} + 2x + 4$ ,  $L_{1}: y = 4$  and  $L_{2}: x = 5$ . It is given that  $C$  intersects  $L_{1}$  at  $(0, 4)$  and  $(4, 4)$ .</p>\n<p>(a) Find the area of the shaded region.</p>\n<p>(b) Find the volume of solid of revolution when the shaded region is revolved about  $L_{1}$ .</p>\n<p>(6 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62243,7 +62243,7 @@ window.QB = {
     "向量"
    ],
    "text": "[附圖] Let  $\\overrightarrow{OA} = 2\\mathbf{i}$  and  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ .  $M$  is the mid- point of  $OA$  and  $N$  lies on  $AB$  such that  $BN:NA = k:1$ .  $BM$  intersects  $ON$  at  $P$  (see Figure 2). (a) Express  $\\overrightarrow{ON}$  in terms of  $k$ . (b) If  $A, N, P$  and  $M$  are concyclic, find the value of  $k$ . (5 marks) # Section B (50 marks)",
-   "html": "<img src=\"M2_figs/2013/q10_1.jpg\" alt=\"DSE 2013 M2 第 10 題附圖\">\n<p>Let  $\\overrightarrow{OA} = 2\\mathbf{i}$  and  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ .  $M$  is the mid- point of  $OA$  and  $N$  lies on  $AB$  such that  $BN:NA = k:1$ .  $BM$  intersects  $ON$  at  $P$  (see Figure 2).</p>\n<p>(a) Express  $\\overrightarrow{ON}$  in terms of  $k$ .</p>\n<p>(b) If  $A, N, P$  and  $M$  are concyclic, find the value of  $k$ .</p>\n<p>(5 marks)</p>\n<p># Section B (50 marks)</p>",
+   "html": "<img src=\"M2_figs/2013/q10_1.jpg\" alt=\"DSE 2013 M2 Q10 figure\">\n<p>Let  $\\overrightarrow{OA} = 2\\mathbf{i}$  and  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ .  $M$  is the mid- point of  $OA$  and  $N$  lies on  $AB$  such that  $BN:NA = k:1$ .  $BM$  intersects  $ON$  at  $P$  (see Figure 2).</p>\n<p>(a) Express  $\\overrightarrow{ON}$  in terms of  $k$ .</p>\n<p>(b) If  $A, N, P$  and  $M$  are concyclic, find the value of  $k$ .</p>\n<p>(5 marks)</p>\n<p># Section B (50 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62276,7 +62276,7 @@ window.QB = {
     "三角學"
    ],
    "text": "[附圖] [附圖] In Figure 3, the distance between two houses  $A$  and  $B$  lying on a straight river bank is  $40 \\mathrm{m}$ . The width of the river is always  $30 \\mathrm{m}$ . In the beginning, Mike stands at the starting point  $P$  in the opposite bank which is  $30 \\mathrm{m}$  from  $A$ . Mike's wife, situated at  $A$ , is watching him running along the bank for  $x \\mathrm{m}$  at a constant speed of  $7 \\mathrm{m} \\mathrm{s}^{- 1}$  to point  $Q$  and then swimming at a constant speed of  $1.4 \\mathrm{m} \\mathrm{s}^{- 1}$  along a straight path to reach  $B$ . (a) Let  $T$  seconds be the time that Mike travels from  $P$  to  $B$ . (i) Express  $T$  in terms of  $x$ . (ii) When  $T$  is minimum, show that  $x$  satisfies the equation  $2x^{2} - 160x + 3125 = 0$ . Hence show that  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{m}$ . (6 marks) (b) In Figure 4, Mike is swimming from  $Q$  to  $B$  with  $QB$  equal to the value mentioned in (a)(ii). Let  $\\angle MAB = \\alpha$  and  $\\angle ABM = \\beta$ , where  $M$  is the position of Mike. (i) By finding  $\\sin \\beta$  and  $\\cos \\beta$ , show that  $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$ . (ii) Find the rate of change of  $\\alpha$  when  $\\alpha = 0.2$  radian. Correct your answer to 4 decimal places. (7 marks)",
-   "html": "<img src=\"M2_figs/2013/q12_1.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<img src=\"M2_figs/2013/q12_2.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<p>In Figure 3, the distance between two houses  $A$  and  $B$  lying on a straight river bank is  $40 \\mathrm{m}$ . The width of the river is always  $30 \\mathrm{m}$ . In the beginning, Mike stands at the starting point  $P$  in the opposite bank which is  $30 \\mathrm{m}$  from  $A$ . Mike's wife, situated at  $A$ , is watching him running along the bank for  $x \\mathrm{m}$  at a constant speed of  $7 \\mathrm{m} \\mathrm{s}^{- 1}$  to point  $Q$  and then swimming at a constant speed of  $1.4 \\mathrm{m} \\mathrm{s}^{- 1}$  along a straight path to reach  $B$ .</p>\n<p>(a) Let  $T$  seconds be the time that Mike travels from  $P$  to  $B$ .</p>\n<p>(i) Express  $T$  in terms of  $x$ .</p>\n<p>(ii) When  $T$  is minimum, show that  $x$  satisfies the equation  $2x^{2} - 160x + 3125 = 0$ .</p>\n<p>Hence show that  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{m}$ .</p>\n<p>(6 marks)</p>\n<p>(b) In Figure 4, Mike is swimming from  $Q$  to  $B$  with  $QB$  equal to the value mentioned in (a)(ii). Let  $\\angle MAB = \\alpha$  and  $\\angle ABM = \\beta$ , where  $M$  is the position of Mike.</p>\n<p>(i) By finding  $\\sin \\beta$  and  $\\cos \\beta$ , show that  $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$ .</p>\n<p>(ii) Find the rate of change of  $\\alpha$  when  $\\alpha = 0.2$  radian. Correct your answer to 4 decimal places.</p>\n<p>(7 marks)</p>",
+   "html": "<img src=\"M2_figs/2013/q12_1.jpg\" alt=\"DSE 2013 M2 Q12 figure\">\n<img src=\"M2_figs/2013/q12_2.jpg\" alt=\"DSE 2013 M2 Q12 figure\">\n<p>In Figure 3, the distance between two houses  $A$  and  $B$  lying on a straight river bank is  $40 \\mathrm{m}$ . The width of the river is always  $30 \\mathrm{m}$ . In the beginning, Mike stands at the starting point  $P$  in the opposite bank which is  $30 \\mathrm{m}$  from  $A$ . Mike's wife, situated at  $A$ , is watching him running along the bank for  $x \\mathrm{m}$  at a constant speed of  $7 \\mathrm{m} \\mathrm{s}^{- 1}$  to point  $Q$  and then swimming at a constant speed of  $1.4 \\mathrm{m} \\mathrm{s}^{- 1}$  along a straight path to reach  $B$ .</p>\n<p>(a) Let  $T$  seconds be the time that Mike travels from  $P$  to  $B$ .</p>\n<p>(i) Express  $T$  in terms of  $x$ .</p>\n<p>(ii) When  $T$  is minimum, show that  $x$  satisfies the equation  $2x^{2} - 160x + 3125 = 0$ .</p>\n<p>Hence show that  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{m}$ .</p>\n<p>(6 marks)</p>\n<p>(b) In Figure 4, Mike is swimming from  $Q$  to  $B$  with  $QB$  equal to the value mentioned in (a)(ii). Let  $\\angle MAB = \\alpha$  and  $\\angle ABM = \\beta$ , where  $M$  is the position of Mike.</p>\n<p>(i) By finding  $\\sin \\beta$  and  $\\cos \\beta$ , show that  $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$ .</p>\n<p>(ii) Find the rate of change of  $\\alpha$  when  $\\alpha = 0.2$  radian. Correct your answer to 4 decimal places.</p>\n<p>(7 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62306,7 +62306,7 @@ window.QB = {
     "M2"
    ],
    "text": "[附圖] Figure 5 shows a fixed tetrahedron OABC with  $\\angle A O B = \\angle B O C = \\angle C O A = 90^{\\circ}$ $P$  is a variable point such that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} +\\overrightarrow{B P}\\cdot \\overrightarrow{C P} +\\overrightarrow{C P}\\cdot \\overrightarrow{A P} = 0$  . Let  $D$  be the fixed point such that  $\\overrightarrow{O D} = \\frac{\\overrightarrow{O A} + \\overrightarrow{O B} + \\overrightarrow{O C}}{3}$  . Let  $\\overrightarrow{O A} = \\mathbf{a}$ $\\overrightarrow{O B} = \\mathbf{b}$  ,  $\\overrightarrow{O C} = \\mathbf{c}$  ,  $\\overrightarrow{O P} = \\mathbf{p}$  and  $\\overrightarrow{O D} = \\mathbf{d}$  . (a) (i) Show that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} = \\mathbf{p}\\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b})\\cdot \\mathbf{p}$ (ii) Using (a)(i), show that  $\\mathbf{p}\\cdot \\mathbf{p} = 2\\mathbf{p}\\cdot \\mathbf{d}$ (iii) Show that  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$ Hence show that  $P$  lies on the sphere centred at  $D$  with fixed radius. (8 marks) (b) (i) Alice claims that  $O$  lies on the sphere mentioned in (a)(ii). Do you agree? Explain your answer. (ii) Suppose  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  are three distinct points on the sphere in (a)(iii) such that  $\\overrightarrow{D P_{1}}\\times \\overrightarrow{D P_{2}} = \\overrightarrow{D P_{2}}\\times \\overrightarrow{D P_{1}}$  . Alice claims that the radius of the circle passing through  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  is  $O D$  . Do you agree? Explain your answer. (4 marks)",
-   "html": "<img src=\"M2_figs/2013/q14_1.jpg\" alt=\"DSE 2013 M2 第 14 題附圖\">\n<p>Figure 5 shows a fixed tetrahedron OABC with  $\\angle A O B = \\angle B O C = \\angle C O A = 90^{\\circ}$ $P$  is a variable point such that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} +\\overrightarrow{B P}\\cdot \\overrightarrow{C P} +\\overrightarrow{C P}\\cdot \\overrightarrow{A P} = 0$  . Let  $D$  be the fixed point such that  $\\overrightarrow{O D} = \\frac{\\overrightarrow{O A} + \\overrightarrow{O B} + \\overrightarrow{O C}}{3}$  . Let  $\\overrightarrow{O A} = \\mathbf{a}$ $\\overrightarrow{O B} = \\mathbf{b}$  ,  $\\overrightarrow{O C} = \\mathbf{c}$  ,  $\\overrightarrow{O P} = \\mathbf{p}$  and  $\\overrightarrow{O D} = \\mathbf{d}$  .</p>\n<p>(a) (i) Show that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} = \\mathbf{p}\\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b})\\cdot \\mathbf{p}$</p>\n<p>(ii) Using (a)(i), show that  $\\mathbf{p}\\cdot \\mathbf{p} = 2\\mathbf{p}\\cdot \\mathbf{d}$</p>\n<p>(iii) Show that  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$</p>\n<p>Hence show that  $P$  lies on the sphere centred at  $D$  with fixed radius.</p>\n<p>(8 marks)</p>\n<p>(b) (i) Alice claims that  $O$  lies on the sphere mentioned in (a)(ii). Do you agree? Explain your answer.</p>\n<p>(ii) Suppose  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  are three distinct points on the sphere in (a)(iii) such that  $\\overrightarrow{D P_{1}}\\times \\overrightarrow{D P_{2}} = \\overrightarrow{D P_{2}}\\times \\overrightarrow{D P_{1}}$  . Alice claims that the radius of the circle passing through  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  is  $O D$  . Do you agree? Explain your answer.</p>\n<p>(4 marks)</p>",
+   "html": "<img src=\"M2_figs/2013/q14_1.jpg\" alt=\"DSE 2013 M2 Q14 figure\">\n<p>Figure 5 shows a fixed tetrahedron OABC with  $\\angle A O B = \\angle B O C = \\angle C O A = 90^{\\circ}$ $P$  is a variable point such that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} +\\overrightarrow{B P}\\cdot \\overrightarrow{C P} +\\overrightarrow{C P}\\cdot \\overrightarrow{A P} = 0$  . Let  $D$  be the fixed point such that  $\\overrightarrow{O D} = \\frac{\\overrightarrow{O A} + \\overrightarrow{O B} + \\overrightarrow{O C}}{3}$  . Let  $\\overrightarrow{O A} = \\mathbf{a}$ $\\overrightarrow{O B} = \\mathbf{b}$  ,  $\\overrightarrow{O C} = \\mathbf{c}$  ,  $\\overrightarrow{O P} = \\mathbf{p}$  and  $\\overrightarrow{O D} = \\mathbf{d}$  .</p>\n<p>(a) (i) Show that  $\\overrightarrow{A P}\\cdot \\overrightarrow{B P} = \\mathbf{p}\\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b})\\cdot \\mathbf{p}$</p>\n<p>(ii) Using (a)(i), show that  $\\mathbf{p}\\cdot \\mathbf{p} = 2\\mathbf{p}\\cdot \\mathbf{d}$</p>\n<p>(iii) Show that  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$</p>\n<p>Hence show that  $P$  lies on the sphere centred at  $D$  with fixed radius.</p>\n<p>(8 marks)</p>\n<p>(b) (i) Alice claims that  $O$  lies on the sphere mentioned in (a)(ii). Do you agree? Explain your answer.</p>\n<p>(ii) Suppose  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  are three distinct points on the sphere in (a)(iii) such that  $\\overrightarrow{D P_{1}}\\times \\overrightarrow{D P_{2}} = \\overrightarrow{D P_{2}}\\times \\overrightarrow{D P_{1}}$  . Alice claims that the radius of the circle passing through  $P_{1}$  ,  $P_{2}$  and  $P_{3}$  is  $O D$  . Do you agree? Explain your answer.</p>\n<p>(4 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62397,7 +62397,7 @@ window.QB = {
     "對數與指數"
    ],
    "text": "(a) Find  $\\int x e^{-x} \\mathrm{d}x$ . (b) [附圖] Figure 1 shows the shaded region bounded by the curve  $y = x e^{- x}$  and the straight line  $y = \\frac{x}{e}$ . Find the area of the shaded region. (6 marks) [附圖] [附圖]",
-   "html": "<p>(a) Find  $\\int x e^{-x} \\mathrm{d}x$ .</p>\n<p>(b)</p>\n<img src=\"M2_figs/2014/q6_1.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">\n<p>Figure 1 shows the shaded region bounded by the curve  $y = x e^{- x}$  and the straight line  $y = \\frac{x}{e}$ . Find the area of the shaded region.</p>\n<p>(6 marks)</p>\n<img src=\"M2_figs/2014/q6_2.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">\n<img src=\"M2_figs/2014/q6_3.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">",
+   "html": "<p>(a) Find  $\\int x e^{-x} \\mathrm{d}x$ .</p>\n<p>(b)</p>\n<img src=\"M2_figs/2014/q6_1.jpg\" alt=\"DSE 2014 M2 Q6 figure\">\n<p>Figure 1 shows the shaded region bounded by the curve  $y = x e^{- x}$  and the straight line  $y = \\frac{x}{e}$ . Find the area of the shaded region.</p>\n<p>(6 marks)</p>\n<img src=\"M2_figs/2014/q6_2.jpg\" alt=\"DSE 2014 M2 Q6 figure\">\n<img src=\"M2_figs/2014/q6_3.jpg\" alt=\"DSE 2014 M2 Q6 figure\">",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62457,7 +62457,7 @@ window.QB = {
     "微分法"
    ],
    "text": "[附圖] Thomas has a bookcase of dimensions  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$  at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle  $ABCD$  be the side- view of the bookcase and  $HK$  be the side- view of the ladder, so that  $AB = 24\\mathrm{cm}$  and  $BC = 192\\mathrm{cm}$  (see Figure 2). Let  $\\angle HKD = \\theta$ . (a) Find the length of  $HK$  in terms of  $\\theta$ . (b) Prove that the shortest length of the ladder is  $120\\sqrt{5}\\mathrm{cm}$ . (c) [附圖] Suppose the length of the ladder is  $270\\mathrm{cm}$ . Suddenly, the ladder slides down so that the end of the ladder,  $K$ , moves towards  $E$  (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let  $x\\mathrm{cm}$  and  $y\\mathrm{cm}$  be the horizontal distances from  $H$  and  $K$  respectively to the wall. (i) When  $CK = 160\\mathrm{cm}$ , the rate of change of  $\\theta$  is  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ . Find the rate of change of  $x$  at this moment, correct to 4 significant figures. (ii) Thomas claims that  $K$  is moving towards  $E$  at a speed faster than the horizontal speed  $H$  is leaving the wall. Do you agree? Explain your answer. (6 marks)",
-   "html": "<img src=\"M2_figs/2014/q10_1.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>Thomas has a bookcase of dimensions  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$  at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle  $ABCD$  be the side- view of the bookcase and  $HK$  be the side- view of the ladder, so that  $AB = 24\\mathrm{cm}$  and  $BC = 192\\mathrm{cm}$  (see Figure 2). Let  $\\angle HKD = \\theta$ .</p>\n<p>(a) Find the length of  $HK$  in terms of  $\\theta$ .</p>\n<p>(b) Prove that the shortest length of the ladder is  $120\\sqrt{5}\\mathrm{cm}$ .</p>\n<p>(c)</p>\n<img src=\"M2_figs/2014/q10_2.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>Suppose the length of the ladder is  $270\\mathrm{cm}$ . Suddenly, the ladder slides down so that the end of the ladder,  $K$ , moves towards  $E$  (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let  $x\\mathrm{cm}$  and  $y\\mathrm{cm}$  be the horizontal distances from  $H$  and  $K$  respectively to the wall.</p>\n<p>(i) When  $CK = 160\\mathrm{cm}$ , the rate of change of  $\\theta$  is  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ . Find the rate of change of  $x$  at this moment, correct to 4 significant figures.</p>\n<p>(ii) Thomas claims that  $K$  is moving towards  $E$  at a speed faster than the horizontal speed  $H$  is leaving the wall. Do you agree? Explain your answer.</p>\n<p>(6 marks)</p>",
+   "html": "<img src=\"M2_figs/2014/q10_1.jpg\" alt=\"DSE 2014 M2 Q10 figure\">\n<p>Thomas has a bookcase of dimensions  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$  at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle  $ABCD$  be the side- view of the bookcase and  $HK$  be the side- view of the ladder, so that  $AB = 24\\mathrm{cm}$  and  $BC = 192\\mathrm{cm}$  (see Figure 2). Let  $\\angle HKD = \\theta$ .</p>\n<p>(a) Find the length of  $HK$  in terms of  $\\theta$ .</p>\n<p>(b) Prove that the shortest length of the ladder is  $120\\sqrt{5}\\mathrm{cm}$ .</p>\n<p>(c)</p>\n<img src=\"M2_figs/2014/q10_2.jpg\" alt=\"DSE 2014 M2 Q10 figure\">\n<p>Suppose the length of the ladder is  $270\\mathrm{cm}$ . Suddenly, the ladder slides down so that the end of the ladder,  $K$ , moves towards  $E$  (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let  $x\\mathrm{cm}$  and  $y\\mathrm{cm}$  be the horizontal distances from  $H$  and  $K$  respectively to the wall.</p>\n<p>(i) When  $CK = 160\\mathrm{cm}$ , the rate of change of  $\\theta$  is  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ . Find the rate of change of  $x$  at this moment, correct to 4 significant figures.</p>\n<p>(ii) Thomas claims that  $K$  is moving towards  $E$  at a speed faster than the horizontal speed  $H$  is leaving the wall. Do you agree? Explain your answer.</p>\n<p>(6 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62472,7 +62472,7 @@ window.QB = {
     "M2"
    ],
    "text": "[附圖] In Figure 4,  $c$  and  $D$  are points on OB and OA respectively such that  $AD:DO = OC:CB = t:1 - t$  , where  $0< t< 1$  .  $B D$  and  $A C$  intersect at  $E$  such that  $A E:E C = m:1$  and  $B E:E D = n:1$  , where m and  $\\pmb{n}$  are positive. Let  $\\overrightarrow{O A} = \\mathbf{a}$  and  $\\overrightarrow{O B} = \\mathbf{b}$  . (a) (i) By considering  $\\Delta OAC$ , express  $\\overrightarrow{OE}$  in terms of  $m, t, \\mathbf{a}$  and  $\\mathbf{b}$ . (ii) By considering  $\\Delta OBD$ , express  $\\overrightarrow{OE}$  in terms of  $n, t, \\mathbf{a}$  and  $\\mathbf{b}$ . (iii) Show that  $m = \\frac{t}{(1 - t)^2}$  and  $n = \\frac{1 - t}{t^2}$ . (iv) Chris claims that \"if  $m = n$ , then  $E$  is the centroid of  $\\Delta OAB$ \". Do you agree? Explain your answer. (b) It is given that  $OA = 1$  and  $OB = 2$ . Francis claims that \"if  $AC$  is perpendicular to  $OB$ , then  $BD$  is always perpendicular to  $OA$ \". Do you agree? Explain your answer. <table><tr><td></td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr></table>",
-   "html": "<img src=\"M2_figs/2014/q11_1.jpg\" alt=\"DSE 2014 M2 第 11 題附圖\">\n<p>In Figure 4,  $c$  and  $D$  are points on OB and OA respectively such that  $AD:DO = OC:CB = t:1 - t$  , where  $0< t< 1$  .  $B D$  and  $A C$  intersect at  $E$  such that  $A E:E C = m:1$  and  $B E:E D = n:1$  , where m and  $\\pmb{n}$  are positive. Let  $\\overrightarrow{O A} = \\mathbf{a}$  and  $\\overrightarrow{O B} = \\mathbf{b}$  .</p>\n<p>(a) (i) By considering  $\\Delta OAC$ , express  $\\overrightarrow{OE}$  in terms of  $m, t, \\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(ii) By considering  $\\Delta OBD$ , express  $\\overrightarrow{OE}$  in terms of  $n, t, \\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(iii) Show that  $m = \\frac{t}{(1 - t)^2}$  and  $n = \\frac{1 - t}{t^2}$ .</p>\n<p>(iv) Chris claims that</p>\n<p>\"if  $m = n$ , then  $E$  is the centroid of  $\\Delta OAB$ \".</p>\n<p>Do you agree? Explain your answer.</p>\n<p>(b) It is given that  $OA = 1$  and  $OB = 2$ . Francis claims that</p>\n<p>\"if  $AC$  is perpendicular to  $OB$ , then  $BD$  is always perpendicular to  $OA$ \".</p>\n<p>Do you agree? Explain your answer.</p>\n<p><table><tr><td></td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr></table></p>",
+   "html": "<img src=\"M2_figs/2014/q11_1.jpg\" alt=\"DSE 2014 M2 Q11 figure\">\n<p>In Figure 4,  $c$  and  $D$  are points on OB and OA respectively such that  $AD:DO = OC:CB = t:1 - t$  , where  $0< t< 1$  .  $B D$  and  $A C$  intersect at  $E$  such that  $A E:E C = m:1$  and  $B E:E D = n:1$  , where m and  $\\pmb{n}$  are positive. Let  $\\overrightarrow{O A} = \\mathbf{a}$  and  $\\overrightarrow{O B} = \\mathbf{b}$  .</p>\n<p>(a) (i) By considering  $\\Delta OAC$ , express  $\\overrightarrow{OE}$  in terms of  $m, t, \\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(ii) By considering  $\\Delta OBD$ , express  $\\overrightarrow{OE}$  in terms of  $n, t, \\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(iii) Show that  $m = \\frac{t}{(1 - t)^2}$  and  $n = \\frac{1 - t}{t^2}$ .</p>\n<p>(iv) Chris claims that</p>\n<p>\"if  $m = n$ , then  $E$  is the centroid of  $\\Delta OAB$ \".</p>\n<p>Do you agree? Explain your answer.</p>\n<p>(b) It is given that  $OA = 1$  and  $OB = 2$ . Francis claims that</p>\n<p>\"if  $AC$  is perpendicular to  $OB$ , then  $BD$  is always perpendicular to  $OA$ \".</p>\n<p>Do you agree? Explain your answer.</p>\n<p><table><tr><td></td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr><tr><td>-</td></tr></table></p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62504,7 +62504,7 @@ window.QB = {
     "三角學"
    ],
    "text": "(a) Prove that  $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$ . (2 marks) (b) Show that  $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x \\mathrm{d}x = \\frac{n\\pi}{16}$ , where  $n$  is a positive integer. (4 marks) (c) Let  $\\mathbf{f}(x)$  be a continuous function such that  $\\mathbf{f}(k - x) = \\mathbf{f}(x)$ , where  $k$  is a constant. Show that  $\\int_{0}^{k} x \\mathbf{f}(x) \\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathbf{f}(x) \\mathrm{d}x$ . (4 marks) (d) [附圖] Figure 5 shows the shaded region bounded by the curve  $y = \\cos^2 x \\sin^4 x$  and the  $x$ - axis, where  $\\pi \\leq x \\leq 2\\pi$ . Find the volume of the solid of revolution when the shaded region is revolved about the  $y$ - axis.",
-   "html": "<p>(a) Prove that  $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$ .</p>\n<p>(2 marks)</p>\n<p>(b) Show that  $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x \\mathrm{d}x = \\frac{n\\pi}{16}$ , where  $n$  is a positive integer.</p>\n<p>(4 marks)</p>\n<p>(c) Let  $\\mathbf{f}(x)$  be a continuous function such that  $\\mathbf{f}(k - x) = \\mathbf{f}(x)$ , where  $k$  is a constant.</p>\n<p>Show that  $\\int_{0}^{k} x \\mathbf{f}(x) \\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathbf{f}(x) \\mathrm{d}x$ .</p>\n<p>(4 marks)</p>\n<p>(d)</p>\n<img src=\"M2_figs/2014/q13_1.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<p>Figure 5 shows the shaded region bounded by the curve  $y = \\cos^2 x \\sin^4 x$  and the  $x$ - axis, where  $\\pi \\leq x \\leq 2\\pi$ . Find the volume of the solid of revolution when the shaded region is revolved about the  $y$ - axis.</p>",
+   "html": "<p>(a) Prove that  $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$ .</p>\n<p>(2 marks)</p>\n<p>(b) Show that  $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x \\mathrm{d}x = \\frac{n\\pi}{16}$ , where  $n$  is a positive integer.</p>\n<p>(4 marks)</p>\n<p>(c) Let  $\\mathbf{f}(x)$  be a continuous function such that  $\\mathbf{f}(k - x) = \\mathbf{f}(x)$ , where  $k$  is a constant.</p>\n<p>Show that  $\\int_{0}^{k} x \\mathbf{f}(x) \\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathbf{f}(x) \\mathrm{d}x$ .</p>\n<p>(4 marks)</p>\n<p>(d)</p>\n<img src=\"M2_figs/2014/q13_1.jpg\" alt=\"DSE 2014 M2 Q13 figure\">\n<p>Figure 5 shows the shaded region bounded by the curve  $y = \\cos^2 x \\sin^4 x$  and the  $x$ - axis, where  $\\pi \\leq x \\leq 2\\pi$ . Find the volume of the solid of revolution when the shaded region is revolved about the  $y$ - axis.</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62871,6 +62871,216 @@ window.QB = {
    "text": "Let  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ . Denote the  $2 \\times 2$  identity matrix by  $I$ . (a) Using mathematical induction, prove that  $A^{n} = 3^{n}I + 3^{n - 1}n\\binom{0}{0}$  for all positive integers  $n$ . (4 marks) (b) Let  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ 4 & 1 \\end{array} \\right)$ . (i) Define  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ . Evaluate  $P^{-1}BP$ . (ii) Prove that  $B^{n} = 3^{n}I + 3^{n - 1}n\\binom{2}{- 4} - 2$  for any positive integer  $n$ . (iii) Does there exist a positive integer  $m$  such that  $|A^{m} - B^{m}| = 4m^{2}$ ? Explain your answer. (8 marks) nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
    "html": "<p>Let  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ . Denote the  $2 \\times 2$  identity matrix by  $I$ .</p>\n<p>(a) Using mathematical induction, prove that  $A^{n} = 3^{n}I + 3^{n - 1}n\\binom{0}{0}$  for all positive integers  $n$ .</p>\n<p>(4 marks)</p>\n<p>(b) Let  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ 4 & 1 \\end{array} \\right)$ .</p>\n<p>(i) Define  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ . Evaluate  $P^{-1}BP$ .</p>\n<p>(ii) Prove that  $B^{n} = 3^{n}I + 3^{n - 1}n\\binom{2}{- 4} - 2$  for any positive integer  $n$ .</p>\n<p>(iii) Does there exist a positive integer  $m$  such that  $|A^{m} - B^{m}| = 4m^{2}$ ? Explain your answer.</p>\n<p>(8 marks)</p>\n<p>nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn</p>",
    "file": "2017_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Let  $\\mathbf{f}(x) = e^{2x}$ . Find  $\\mathbf{f}'(0)$  from first principles.",
+   "html": "<p>Let  $\\mathbf{f}(x) = e^{2x}$ . Find  $\\mathbf{f}'(0)$  from first principles.</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "It is given that $(1 + ax)^n = 1 + 6x + 16x^2 +$  terms involving higher powers of  $x$ where  $n$  is a positive integer and  $a$  is a constant. Find the values of  $a$  and  $n$ <table><tr><td>(5 marks)</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table>",
+   "html": "<p>It is given that</p>\n<p>$(1 + ax)^n = 1 + 6x + 16x^2 +$  terms involving higher powers of  $x$</p>\n<p>where  $n$  is a positive integer and  $a$  is a constant. Find the values of  $a$  and  $n$</p>\n<p><table><tr><td>(5 marks)</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table></p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Prove, by mathematical induction, that for all positive integers  $n$ , $$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\dots +n(3n - 1) = n^{2}(n + 1). $$",
+   "html": "<p>Prove, by mathematical induction, that for all positive integers  $n$ ,</p>\n<p>$$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\dots +n(3n - 1) = n^{2}(n + 1). $$</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Find  $\\int \\frac{x + 1}{x} \\mathrm{d}x$ . (b) Using the substitution  $u = x^{2} - 1$ , find  $\\int \\frac{x^{3}}{x^{2} - 1} \\mathrm{d}x$ . (5 marks) <table><tr><td>Answers written in the margin will not be marked.</td></tr></table>",
+   "html": "<p>(a) Find  $\\int \\frac{x + 1}{x} \\mathrm{d}x$ .</p>\n<p>(b) Using the substitution  $u = x^{2} - 1$ , find  $\\int \\frac{x^{3}}{x^{2} - 1} \\mathrm{d}x$ .</p>\n<p>(5 marks)</p>\n<p><table><tr><td>Answers written in the margin will not be marked.</td></tr></table></p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Find the minimum point(s) and asymptote(s) of the graph of  $y = \\frac{x^2 + x + 1}{x + 1}$ . (6 marks)",
+   "html": "<p>Find the minimum point(s) and asymptote(s) of the graph of  $y = \\frac{x^2 + x + 1}{x + 1}$ .</p>\n<p>(6 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "A frustum of height  $H$  is made by cutting off a right circular cone of base radius  $r$  from a right circular cone of base radius  $R$  (see Figure 1). It is given that the volume of the frustum is  $\\frac{\\pi}{3} H(r^2 + rR + R^2)$ . An empty glass is in the form of an inverted frustum described above with height  $10 \\text{cm}$ , the radii of the rim and the base  $4 \\text{cm}$  and  $3 \\text{cm}$  respectively. Water is being poured into the glass. Let  $h \\text{cm} \\left(0 \\leq h \\leq 10\\right)$  be the depth of the water inside the glass at time  $t \\text{s}$  (see Figure 2). (a) Show that the volume  $V \\text{cm}^3$  of water inside the glass at time  $t \\text{s}$  is given by $$ V = \\frac{\\pi}{300} (h^3 + 90h^2 + 2700h). $$ (b) If the volume of water in the glass is increasing at the rate  $7\\pi \\text{cm}^3 \\text{s}^{-1}$ , find the rate of increase of depth of water at the instant when  $h = 5$ . (6 marks)",
+   "html": "<img src=\"M2_figs/2012/q6_1.jpg\" alt=\"DSE 2012 M2 Q6 figure\">\n<img src=\"M2_figs/2012/q6_2.jpg\" alt=\"DSE 2012 M2 Q6 figure\">\n<p>A frustum of height  $H$  is made by cutting off a right circular cone of base radius  $r$  from a right circular cone of base radius  $R$  (see Figure 1). It is given that the volume of the frustum is  $\\frac{\\pi}{3} H(r^2 + rR + R^2)$ .</p>\n<p>An empty glass is in the form of an inverted frustum described above with height  $10 \\text{cm}$ , the radii of the rim and the base  $4 \\text{cm}$  and  $3 \\text{cm}$  respectively. Water is being poured into the glass. Let  $h \\text{cm} \\left(0 \\leq h \\leq 10\\right)$  be the depth of the water inside the glass at time  $t \\text{s}$  (see Figure 2).</p>\n<p>(a) Show that the volume  $V \\text{cm}^3$  of water inside the glass at time  $t \\text{s}$  is given by</p>\n<p>$$ V = \\frac{\\pi}{300} (h^3 + 90h^2 + 2700h). $$</p>\n<p>(b) If the volume of water in the glass is increasing at the rate  $7\\pi \\text{cm}^3 \\text{s}^{-1}$ , find the rate of increase of depth of water at the instant when  $h = 5$ .</p>\n<p>(6 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Figure 3 shows a parallelepiped OADBRECFL. Let  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j}$  -  $\\mathbf{h}$ $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  and  $\\overrightarrow{OC} = 3\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ (a) Find the area of the parallelogram OADB. (b) Find the distance between point  $C$  and the plane OADB. (5 marks)",
+   "html": "<img src=\"M2_figs/2012/q7_1.jpg\" alt=\"DSE 2012 M2 Q7 figure\">\n<p>Figure 3 shows a parallelepiped OADBRECFL. Let  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j}$  -  $\\mathbf{h}$ $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  and  $\\overrightarrow{OC} = 3\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$</p>\n<p>(a) Find the area of the parallelogram OADB.</p>\n<p>(b) Find the distance between point  $C$  and the plane OADB.</p>\n<p>(5 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Solve the following system of linear equations: $$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.. $$ (b) Using (a), or otherwise, solve the following system of linear equations: $$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.,\\mathrm{~where~}\\lambda \\mathrm{~is~a~constant}. $$",
+   "html": "<p>(a) Solve the following system of linear equations:</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.. $$</p>\n<p>(b) Using (a), or otherwise, solve the following system of linear equations:</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.,\\mathrm{~where~}\\lambda \\mathrm{~is~a~constant}. $$</p>\n<img src=\"M2_figs/2012/q8_1.jpg\" alt=\"DSE 2012 M2 Q8 figure\">",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Using integration by parts, find  $\\int x \\sin x \\mathrm{d}x$ . (b) Figure 4 shows the shaded region bounded by the curve  $y = \\sqrt{x \\sin x}$  for  $0 \\leq x \\leq \\pi$  and the  $x$ - axis. Find the volume of the solid generated by revolving the region about the  $x$ - axis. (4 marks)",
+   "html": "<p>(a) Using integration by parts, find  $\\int x \\sin x \\mathrm{d}x$ .</p>\n<p>(b)</p>\n<img src=\"M2_figs/2012/q9_1.jpg\" alt=\"DSE 2012 M2 Q9 figure\">\n<p>Figure 4 shows the shaded region bounded by the curve  $y = \\sqrt{x \\sin x}$  for  $0 \\leq x \\leq \\pi$  and the  $x$ - axis. Find the volume of the solid generated by revolving the region about the  $x$ - axis.</p>\n<p>(4 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "In Figure 5, OAB is an isosceles triangle with OA=OB, AB=1, AY=y, A0Y=0 and BOY=30 (a) Show that  $y = \\frac{1}{4} \\sec^2 \\theta$ . (b) Find the range of values of  $y$ . [Hint: you may use the identity  $\\sin 3\\theta = 3 \\sin \\theta - 4 \\sin^3 \\theta$ .] (6 marks) Section B (50 marks) In this section, write your answers in the DSE(B) answer book.",
+   "html": "<img src=\"M2_figs/2012/q10_1.jpg\" alt=\"DSE 2012 M2 Q10 figure\">\n<p>In Figure 5, OAB is an isosceles triangle with OA=OB, AB=1, AY=y, A0Y=0 and BOY=30</p>\n<p>(a) Show that  $y = \\frac{1}{4} \\sec^2 \\theta$ .</p>\n<p>(b) Find the range of values of  $y$ .</p>\n<p>[Hint: you may use the identity  $\\sin 3\\theta = 3 \\sin \\theta - 4 \\sin^3 \\theta$ .]</p>\n<p>(6 marks)</p>\n<p>Section B (50 marks) In this section, write your answers in the DSE(B) answer book.</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Solve the equation $$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad \\text{(1) (2 marks)} $$ (2 marks) (b) Let  $x_{1}, x_{2} \\left(x_{1} < x_{2}\\right)$  be the roots of  $(\\star)$ . Let  $P = \\begin{pmatrix} a & c \\\\ b & 1 \\end{pmatrix}$ . It is given that $$ {\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{a}{b}}=x_{1}{\\binom{a}{b}}}}&{{{\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{c}{1}}=x_{2}{\\binom{c}{1}}}}&{{{\\mathrm{and}}}}\\end{array}}}\\end{array}|P|=1\\ , $$ where  $a, b$  and  $c$  are constants. (i) Find  $P$ (ii) Evaluate  $P^{-1} \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix} P$ (iii) Using (b)(i), evaluate  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$ (11 marks)",
+   "html": "<p>(a) Solve the equation</p>\n<p>$$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad \\text{(1) (2 marks)} $$</p>\n<p>(2 marks)</p>\n<p>(b) Let  $x_{1}, x_{2} \\left(x_{1} < x_{2}\\right)$  be the roots of  $(\\star)$ . Let  $P = \\begin{pmatrix} a & c \\\\ b & 1 \\end{pmatrix}$ . It is given that</p>\n<p>$$ {\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{a}{b}}=x_{1}{\\binom{a}{b}}}}&{{{\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{c}{1}}=x_{2}{\\binom{c}{1}}}}&{{{\\mathrm{and}}}}\\end{array}}}\\end{array}|P|=1\\ , $$</p>\n<p>where  $a, b$  and  $c$  are constants.</p>\n<p>(i) Find  $P$</p>\n<p>(ii) Evaluate  $P^{-1} \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix} P$</p>\n<p>(iii) Using (b)(i), evaluate  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$</p>\n<p>(11 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ . (a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ . (3 marks) (b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ . (i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ . Hence find  $FG:GO$ . (ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ . Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ . (9 marks)",
+   "html": "<img src=\"M2_figs/2012/q12_1.jpg\" alt=\"DSE 2012 M2 Q12 figure\">\n<p>Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ .</p>\n<p>(a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ .</p>\n<p>(3 marks)</p>\n<p>(b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ .</p>\n<p>(i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ .</p>\n<p>Hence find  $FG:GO$ .</p>\n<p>(ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ .</p>\n<p>Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ .</p>\n<p>(9 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) (i) Suppose  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ , where  $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$ . Show that  $u = \\frac{-\\pi}{5}$ . (ii) Suppose  $\\tan \\nu = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ . Find  $\\nu$ , where  $\\frac{-\\pi}{2} < \\nu < \\frac{\\pi}{2}$ . (4 marks) (b) (i) Express  $x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1$  in the form  $(x + a)^{2} + b^{2}$ , where  $a$  and  $b$  are constants. (ii) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{2\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1}\\mathrm{d}x$ . (6 marks) (c) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{7\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{7\\pi}{5}} + 1}\\mathrm{d}x$ . (3 marks)",
+   "html": "<p>(a) (i) Suppose  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ , where  $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$ . Show that  $u = \\frac{-\\pi}{5}$ .</p>\n<p>(ii) Suppose  $\\tan \\nu = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ . Find  $\\nu$ , where  $\\frac{-\\pi}{2} < \\nu < \\frac{\\pi}{2}$ .</p>\n<p>(4 marks)</p>\n<p>(b) (i) Express  $x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1$  in the form  $(x + a)^{2} + b^{2}$ , where  $a$  and  $b$  are constants.</p>\n<p>(ii) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{2\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1}\\mathrm{d}x$ .</p>\n<p>(6 marks)</p>\n<p>(c) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{7\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{7\\pi}{5}} + 1}\\mathrm{d}x$ .</p>\n<p>(3 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2012",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "14",
+   "title": "第 14 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Consider the curve  $\\Gamma \\colon y = k x^{k}$  , where  $k > 0$  ,  $p > 0$  . In Figure 7, the tangent to  $\\Gamma$  at  $A(a,k a^{p})$  cuts the  $\\pmb{x}$  -axis at  $B(-a,0)$  , where  $a > 0$  . (a) Show that  $p = \\frac{1}{2}$ (3 marks) (b) Suppose that  $a = 1$  . As shown in Figure 8, the circle  $C$  , with radius 2 and centre on the  $y$  -axis, touches  $\\Gamma$  at point  $_{A}$  . (i) Show that  $k = \\frac{2\\sqrt{3}}{3}$ (ii) Find the area of the shaded region bounded by  $\\Gamma$  ,  $C$  and the  $y$  -axis. (9 marks)",
+   "html": "<p>Consider the curve  $\\Gamma \\colon y = k x^{k}$  , where  $k > 0$  ,  $p > 0$  . In Figure 7, the tangent to  $\\Gamma$  at  $A(a,k a^{p})$  cuts the  $\\pmb{x}$  -axis at  $B(-a,0)$  , where  $a > 0$  .</p>\n<img src=\"M2_figs/2012/q14_1.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(a) Show that  $p = \\frac{1}{2}$</p>\n<p>(3 marks)</p>\n<p>(b) Suppose that  $a = 1$  . As shown in Figure 8, the circle  $C$  , with radius 2 and centre on the  $y$  -axis, touches  $\\Gamma$  at point  $_{A}$  .</p>\n<img src=\"M2_figs/2012/q14_2.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(i) Show that  $k = \\frac{2\\sqrt{3}}{3}$</p>\n<p>(ii) Find the area of the shaded region bounded by  $\\Gamma$  ,  $C$  and the  $y$  -axis.</p>\n<p>(9 marks)</p>",
+   "file": "2012_P2M_題目英文卷.md"
   },
   {
    "subject": "數學",
@@ -64042,216 +64252,6 @@ window.QB = {
    "text": "设  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。将  $2 \\times 2$  單位矩阵记为  $I$  。 (a) 利用数學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n{\\binom{0}{0}}$  。(4分) (b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。 (i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。 (ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n{\\binom{2}{- 4}}$ (iii)是否存在正整数  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。 (8分)  ",
    "html": "<p>设  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。将  $2 \\times 2$  單位矩阵记为  $I$  。</p>\n<p>(a) 利用数學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n{\\binom{0}{0}}$  。(4分)</p>\n<p>(b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。</p>\n<p>(i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。</p>\n<p>(ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n{\\binom{2}{- 4}}$</p>\n<p>(iii)是否存在正整数  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。</p>\n<p>(8分)</p>\n<img src=\"M2_figs/2017zh/q12_1.jpg\" alt=\"DSE 2017 M2 第 12 題附圖\">\n<img src=\"M2_figs/2017zh/q12_2.jpg\" alt=\"DSE 2017 M2 第 12 題附圖\">",
    "file": "2017_P2M_題目中文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "1",
-   "title": "第 1 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "Let  $\\mathbf{f}(x) = e^{2x}$ . Find  $\\mathbf{f}'(0)$  from first principles.",
-   "html": "<p>Let  $\\mathbf{f}(x) = e^{2x}$ . Find  $\\mathbf{f}'(0)$  from first principles.</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "2",
-   "title": "第 2 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "It is given that $(1 + ax)^n = 1 + 6x + 16x^2 +$  terms involving higher powers of  $x$ where  $n$  is a positive integer and  $a$  is a constant. Find the values of  $a$  and  $n$ <table><tr><td>(5 marks)</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table>",
-   "html": "<p>It is given that</p>\n<p>$(1 + ax)^n = 1 + 6x + 16x^2 +$  terms involving higher powers of  $x$</p>\n<p>where  $n$  is a positive integer and  $a$  is a constant. Find the values of  $a$  and  $n$</p>\n<p><table><tr><td>(5 marks)</td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr><tr><td></td></tr></table></p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "3",
-   "title": "第 3 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "Prove, by mathematical induction, that for all positive integers  $n$ , $$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\dots +n(3n - 1) = n^{2}(n + 1). $$",
-   "html": "<p>Prove, by mathematical induction, that for all positive integers  $n$ ,</p>\n<p>$$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\dots +n(3n - 1) = n^{2}(n + 1). $$</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "4",
-   "title": "第 4 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "(a) Find  $\\int \\frac{x + 1}{x} \\mathrm{d}x$ . (b) Using the substitution  $u = x^{2} - 1$ , find  $\\int \\frac{x^{3}}{x^{2} - 1} \\mathrm{d}x$ . (5 marks) <table><tr><td>Answers written in the margin will not be marked.</td></tr></table>",
-   "html": "<p>(a) Find  $\\int \\frac{x + 1}{x} \\mathrm{d}x$ .</p>\n<p>(b) Using the substitution  $u = x^{2} - 1$ , find  $\\int \\frac{x^{3}}{x^{2} - 1} \\mathrm{d}x$ .</p>\n<p>(5 marks)</p>\n<p><table><tr><td>Answers written in the margin will not be marked.</td></tr></table></p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "5",
-   "title": "第 5 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "Find the minimum point(s) and asymptote(s) of the graph of  $y = \\frac{x^2 + x + 1}{x + 1}$ . (6 marks)",
-   "html": "<p>Find the minimum point(s) and asymptote(s) of the graph of  $y = \\frac{x^2 + x + 1}{x + 1}$ .</p>\n<p>(6 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "6",
-   "title": "第 6 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "A frustum of height  $H$  is made by cutting off a right circular cone of base radius  $r$  from a right circular cone of base radius  $R$  (see Figure 1). It is given that the volume of the frustum is  $\\frac{\\pi}{3} H(r^2 + rR + R^2)$ . An empty glass is in the form of an inverted frustum described above with height  $10 \\text{cm}$ , the radii of the rim and the base  $4 \\text{cm}$  and  $3 \\text{cm}$  respectively. Water is being poured into the glass. Let  $h \\text{cm} \\left(0 \\leq h \\leq 10\\right)$  be the depth of the water inside the glass at time  $t \\text{s}$  (see Figure 2). (a) Show that the volume  $V \\text{cm}^3$  of water inside the glass at time  $t \\text{s}$  is given by $$ V = \\frac{\\pi}{300} (h^3 + 90h^2 + 2700h). $$ (b) If the volume of water in the glass is increasing at the rate  $7\\pi \\text{cm}^3 \\text{s}^{-1}$ , find the rate of increase of depth of water at the instant when  $h = 5$ . (6 marks)",
-   "html": "<img src=\"M2_figs/2012/q6_1.jpg\" alt=\"DSE 2012 M2 Q6 figure\">\n<img src=\"M2_figs/2012/q6_2.jpg\" alt=\"DSE 2012 M2 Q6 figure\">\n<p>A frustum of height  $H$  is made by cutting off a right circular cone of base radius  $r$  from a right circular cone of base radius  $R$  (see Figure 1). It is given that the volume of the frustum is  $\\frac{\\pi}{3} H(r^2 + rR + R^2)$ .</p>\n<p>An empty glass is in the form of an inverted frustum described above with height  $10 \\text{cm}$ , the radii of the rim and the base  $4 \\text{cm}$  and  $3 \\text{cm}$  respectively. Water is being poured into the glass. Let  $h \\text{cm} \\left(0 \\leq h \\leq 10\\right)$  be the depth of the water inside the glass at time  $t \\text{s}$  (see Figure 2).</p>\n<p>(a) Show that the volume  $V \\text{cm}^3$  of water inside the glass at time  $t \\text{s}$  is given by</p>\n<p>$$ V = \\frac{\\pi}{300} (h^3 + 90h^2 + 2700h). $$</p>\n<p>(b) If the volume of water in the glass is increasing at the rate  $7\\pi \\text{cm}^3 \\text{s}^{-1}$ , find the rate of increase of depth of water at the instant when  $h = 5$ .</p>\n<p>(6 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "7",
-   "title": "第 7 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "Figure 3 shows a parallelepiped OADBRECFL. Let  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j}$  -  $\\mathbf{h}$ $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  and  $\\overrightarrow{OC} = 3\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ (a) Find the area of the parallelogram OADB. (b) Find the distance between point  $C$  and the plane OADB. (5 marks)",
-   "html": "<img src=\"M2_figs/2012/q7_1.jpg\" alt=\"DSE 2012 M2 Q7 figure\">\n<p>Figure 3 shows a parallelepiped OADBRECFL. Let  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j}$  -  $\\mathbf{h}$ $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  and  $\\overrightarrow{OC} = 3\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$</p>\n<p>(a) Find the area of the parallelogram OADB.</p>\n<p>(b) Find the distance between point  $C$  and the plane OADB.</p>\n<p>(5 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "8",
-   "title": "第 8 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "(a) Solve the following system of linear equations: $$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.. $$ (b) Using (a), or otherwise, solve the following system of linear equations: $$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.,\\mathrm{~where~}\\lambda \\mathrm{~is~a~constant}. $$",
-   "html": "<p>(a) Solve the following system of linear equations:</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.. $$</p>\n<p>(b) Using (a), or otherwise, solve the following system of linear equations:</p>\n<p>$$ \\left\\{ \\begin{array}{l l l l l l}{x} & + & {y} & + & {z} & = & 0\\\\ {2x} & - & {y} & + & {5z} & = & 6 \\end{array} \\right.,\\mathrm{~where~}\\lambda \\mathrm{~is~a~constant}. $$</p>\n<img src=\"M2_figs/2012/q8_1.jpg\" alt=\"DSE 2012 M2 Q8 figure\">",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "9",
-   "title": "第 9 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "(a) Using integration by parts, find  $\\int x \\sin x \\mathrm{d}x$ . (b) Figure 4 shows the shaded region bounded by the curve  $y = \\sqrt{x \\sin x}$  for  $0 \\leq x \\leq \\pi$  and the  $x$ - axis. Find the volume of the solid generated by revolving the region about the  $x$ - axis. (4 marks)",
-   "html": "<p>(a) Using integration by parts, find  $\\int x \\sin x \\mathrm{d}x$ .</p>\n<p>(b)</p>\n<img src=\"M2_figs/2012/q9_1.jpg\" alt=\"DSE 2012 M2 Q9 figure\">\n<p>Figure 4 shows the shaded region bounded by the curve  $y = \\sqrt{x \\sin x}$  for  $0 \\leq x \\leq \\pi$  and the  $x$ - axis. Find the volume of the solid generated by revolving the region about the  $x$ - axis.</p>\n<p>(4 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "10",
-   "title": "第 10 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "In Figure 5, OAB is an isosceles triangle with OA=OB, AB=1, AY=y, A0Y=0 and BOY=30 (a) Show that  $y = \\frac{1}{4} \\sec^2 \\theta$ . (b) Find the range of values of  $y$ . [Hint: you may use the identity  $\\sin 3\\theta = 3 \\sin \\theta - 4 \\sin^3 \\theta$ .] (6 marks) Section B (50 marks) In this section, write your answers in the DSE(B) answer book.",
-   "html": "<img src=\"M2_figs/2012/q10_1.jpg\" alt=\"DSE 2012 M2 Q10 figure\">\n<p>In Figure 5, OAB is an isosceles triangle with OA=OB, AB=1, AY=y, A0Y=0 and BOY=30</p>\n<p>(a) Show that  $y = \\frac{1}{4} \\sec^2 \\theta$ .</p>\n<p>(b) Find the range of values of  $y$ .</p>\n<p>[Hint: you may use the identity  $\\sin 3\\theta = 3 \\sin \\theta - 4 \\sin^3 \\theta$ .]</p>\n<p>(6 marks)</p>\n<p>Section B (50 marks) In this section, write your answers in the DSE(B) answer book.</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "11",
-   "title": "第 11 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "(a) Solve the equation $$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad \\text{(1) (2 marks)} $$ (2 marks) (b) Let  $x_{1}, x_{2} \\left(x_{1} < x_{2}\\right)$  be the roots of  $(\\star)$ . Let  $P = \\begin{pmatrix} a & c \\\\ b & 1 \\end{pmatrix}$ . It is given that $$ {\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{a}{b}}=x_{1}{\\binom{a}{b}}}}&{{{\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{c}{1}}=x_{2}{\\binom{c}{1}}}}&{{{\\mathrm{and}}}}\\end{array}}}\\end{array}|P|=1\\ , $$ where  $a, b$  and  $c$  are constants. (i) Find  $P$ (ii) Evaluate  $P^{-1} \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix} P$ (iii) Using (b)(i), evaluate  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$ (11 marks)",
-   "html": "<p>(a) Solve the equation</p>\n<p>$$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad \\text{(1) (2 marks)} $$</p>\n<p>(2 marks)</p>\n<p>(b) Let  $x_{1}, x_{2} \\left(x_{1} < x_{2}\\right)$  be the roots of  $(\\star)$ . Let  $P = \\begin{pmatrix} a & c \\\\ b & 1 \\end{pmatrix}$ . It is given that</p>\n<p>$$ {\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{a}{b}}=x_{1}{\\binom{a}{b}}}}&{{{\\binom{1}{2}}\\begin{array}{c c}{{4{\\binom{c}{1}}=x_{2}{\\binom{c}{1}}}}&{{{\\mathrm{and}}}}\\end{array}}}\\end{array}|P|=1\\ , $$</p>\n<p>where  $a, b$  and  $c$  are constants.</p>\n<p>(i) Find  $P$</p>\n<p>(ii) Evaluate  $P^{-1} \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix} P$</p>\n<p>(iii) Using (b)(i), evaluate  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$</p>\n<p>(11 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "12",
-   "title": "第 12 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ . (a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ . (3 marks) (b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ . (i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ . Hence find  $FG:GO$ . (ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ . Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ . (9 marks)",
-   "html": "<img src=\"M2_figs/2012/q12_1.jpg\" alt=\"DSE 2012 M2 Q12 figure\">\n<p>Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ .</p>\n<p>(a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ .</p>\n<p>(3 marks)</p>\n<p>(b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ .</p>\n<p>(i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ .</p>\n<p>Hence find  $FG:GO$ .</p>\n<p>(ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ .</p>\n<p>Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ .</p>\n<p>(9 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "13",
-   "title": "第 13 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "(a) (i) Suppose  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ , where  $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$ . Show that  $u = \\frac{-\\pi}{5}$ . (ii) Suppose  $\\tan \\nu = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ . Find  $\\nu$ , where  $\\frac{-\\pi}{2} < \\nu < \\frac{\\pi}{2}$ . (4 marks) (b) (i) Express  $x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1$  in the form  $(x + a)^{2} + b^{2}$ , where  $a$  and  $b$  are constants. (ii) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{2\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1}\\mathrm{d}x$ . (6 marks) (c) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{7\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{7\\pi}{5}} + 1}\\mathrm{d}x$ . (3 marks)",
-   "html": "<p>(a) (i) Suppose  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ , where  $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$ . Show that  $u = \\frac{-\\pi}{5}$ .</p>\n<p>(ii) Suppose  $\\tan \\nu = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$ . Find  $\\nu$ , where  $\\frac{-\\pi}{2} < \\nu < \\frac{\\pi}{2}$ .</p>\n<p>(4 marks)</p>\n<p>(b) (i) Express  $x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1$  in the form  $(x + a)^{2} + b^{2}$ , where  $a$  and  $b$  are constants.</p>\n<p>(ii) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{2\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{2\\pi}{5}} + 1}\\mathrm{d}x$ .</p>\n<p>(6 marks)</p>\n<p>(c) Evaluate  $\\int_{1}^{1}\\frac{\\sin{\\frac{7\\pi}{5}}}{x^{2} + 2x\\cos{\\frac{7\\pi}{5}} + 1}\\mathrm{d}x$ .</p>\n<p>(3 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
-  },
-  {
-   "subject": "數學",
-   "year": "2012",
-   "paper": "Paper 2M",
-   "type": "題目",
-   "qno": "14",
-   "title": "第 14 題",
-   "section": "M2",
-   "tags": [
-    "M2"
-   ],
-   "text": "Consider the curve  $\\Gamma \\colon y = k x^{k}$  , where  $k > 0$  ,  $p > 0$  . In Figure 7, the tangent to  $\\Gamma$  at  $A(a,k a^{p})$  cuts the  $\\pmb{x}$  -axis at  $B(-a,0)$  , where  $a > 0$  . (a) Show that  $p = \\frac{1}{2}$ (3 marks) (b) Suppose that  $a = 1$  . As shown in Figure 8, the circle  $C$  , with radius 2 and centre on the  $y$  -axis, touches  $\\Gamma$  at point  $_{A}$  . (i) Show that  $k = \\frac{2\\sqrt{3}}{3}$ (ii) Find the area of the shaded region bounded by  $\\Gamma$  ,  $C$  and the  $y$  -axis. (9 marks)",
-   "html": "<p>Consider the curve  $\\Gamma \\colon y = k x^{k}$  , where  $k > 0$  ,  $p > 0$  . In Figure 7, the tangent to  $\\Gamma$  at  $A(a,k a^{p})$  cuts the  $\\pmb{x}$  -axis at  $B(-a,0)$  , where  $a > 0$  .</p>\n<img src=\"M2_figs/2012/q14_1.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(a) Show that  $p = \\frac{1}{2}$</p>\n<p>(3 marks)</p>\n<p>(b) Suppose that  $a = 1$  . As shown in Figure 8, the circle  $C$  , with radius 2 and centre on the  $y$  -axis, touches  $\\Gamma$  at point  $_{A}$  .</p>\n<img src=\"M2_figs/2012/q14_2.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(i) Show that  $k = \\frac{2\\sqrt{3}}{3}$</p>\n<p>(ii) Find the area of the shaded region bounded by  $\\Gamma$  ,  $C$  and the  $y$  -axis.</p>\n<p>(9 marks)</p>",
-   "file": "2012_P2M_題目英文卷.md"
   }
  ]
 };

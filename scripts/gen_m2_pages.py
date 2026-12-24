@@ -58,11 +58,12 @@ footer{{color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding
 """
 
 
-def q_href(year: str, qno) -> str:
-    """有靜態逐題頁（/hub/math/<year>/paper-2m-en/qN/）就直連，否則返 reader 深連結。"""
-    if (ROOT / "hub" / "math" / year / "paper-2m-en" / f"q{qno}" / "index.html").is_file():
+def q_href(year: str, qno, lang: str) -> str:
+    """有靜態逐題頁（/hub/math/<year>/paper-2m-en/qN/，英文）就直連，否則返帶語言參數的 reader 深連結。"""
+    if lang == "英文" and (ROOT / "hub" / "math" / year / "paper-2m-en" / f"q{qno}" / "index.html").is_file():
         return f"/hub/math/{year}/paper-2m-en/q{qno}/"
-    return f"/#{year}P2MQ{qno}"
+    lang_q = "zh" if lang == "中文" else "en"
+    return f"/?lang={lang_q}#{year}P2MQ{qno}"
 
 
 def main():
@@ -80,11 +81,11 @@ def main():
         rows = []
         for q in qs:
             qno = q["qno"]
-            has_deep = (ROOT / "hub" / "math" / year / "paper-2m-en" / f"q{qno}" / "index.html").is_file()
+            has_deep = (lang == "英文") and (ROOT / "hub" / "math" / year / "paper-2m-en" / f"q{qno}" / "index.html").is_file()
             badge = '<span class="deep">逐題詳解</span>' if has_deep else ""
             tags = "、".join(q.get("tags") or []) or "—"
             rows.append(
-                f'<li><a href="{q_href(year, qno)}"><span>第 {qno} 題</span>'
+                f'<li><a href="{q_href(year, qno, lang)}"><span>第 {qno} 題</span>'
                 f'<span class="tag">{tags}{badge}</span></a></li>'
             )
         items = "".join(rows)

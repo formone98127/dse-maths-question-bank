@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2023 DSE Maths Paper 1 Q8 (平面幾何) Solution｜DSE</title>
+<meta name="description" content="Worked solution for 2023 DSE Maths Paper 1 Q8: answer, option traps, and speed strategy. Topic: 平面幾何.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="index, follow">
+<meta name="author" content="DSE 數學題庫">
+<link rel="canonical" href="https://hkdse.exampaper.cloud/hub/math/2023/paper-1-en/q8/">
+<link rel="alternate" hreflang="en" href="https://hkdse.exampaper.cloud/hub/math/2023/paper-1-en/q8/">
+<link rel="alternate" hreflang="zh-Hant-HK" href="https://hkdse.exampaper.cloud/hub/math/2023/paper-1/q8/">
+<link rel="alternate" hreflang="x-default" href="https://hkdse.exampaper.cloud/hub/math/2023/paper-1/q8/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DSE 數學題庫">
+<meta property="og:locale" content="en_HK">
+<meta property="og:title" content="2023 DSE Maths Paper 1 Q8 (平面幾何) Solution｜DSE">
+<meta property="og:description" content="Worked solution for 2023 DSE Maths Paper 1 Q8: answer, option traps, and speed strategy. Topic: 平面幾何.">
+<meta property="og:url" content="https://hkdse.exampaper.cloud/hub/math/2023/paper-1-en/q8/">
+<meta property="og:image" content="https://hkdse.exampaper.cloud/og/math/2023/paper-1/q8.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2023 DSE Maths Paper 1 Q8 (平面幾何) Solution｜DSE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2023 DSE Maths Paper 1 Q8 (平面幾何) Solution｜DSE">
+<meta name="twitter:description" content="Worked solution for 2023 DSE Maths Paper 1 Q8: answer, option traps, and speed strategy. Topic: 平面幾何.">
+<meta name="twitter:image" content="https://hkdse.exampaper.cloud/og/math/2023/paper-1/q8.png">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="/dse-maths-question-bank/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/dse-maths-question-bank/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/dse-maths-question-bank/icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/dse-maths-question-bank/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="DSE 數學題庫">
+<meta name="application-name" content="DSE 數學題庫">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/dse-maths-question-bank/hub/style.css?v=202612211807">
+<link rel="alternate" type="application/rss+xml" title="DSE 數學題庫 最新題目分析" href="https://hkdse.exampaper.cloud/feed.xml">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LTB27V0RGW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LTB27V0RGW');
+</script>
+<script defer src="/dse-maths-question-bank/js/track.js?v=202612211807"></script>
+
+<link rel="stylesheet" href="/dse-maths-question-bank/katex/katex.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DSE 數學題庫",
+          "item": "https://hkdse.exampaper.cloud/hub/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mathematics (Compulsory Part)",
+          "item": "https://hkdse.exampaper.cloud/math/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "2023",
+          "item": "https://hkdse.exampaper.cloud/hub/math/2023/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "卷一（英文）",
+          "item": "https://hkdse.exampaper.cloud/hub/math/2023/paper-1-en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Question 8",
+          "item": "https://hkdse.exampaper.cloud/hub/math/2023/paper-1-en/q8/"
+        }
+      ]
+    },
+    {
+      "@type": "QAPage",
+      "mainEntity": {
+        "@type": "Question",
+        "name": "DSE Maths 2023 Paper 1 Question 8",
+        "text": "In Figure 2, AB and CD intersect at the point E . It is given that AC \\parallel DB . ![Figure Q8](2023P1_figs/Q08.png) (a) Prove that \\triangle ACE \\sim \\triangle BDE . (b) Suppose that AB = 20 \\, \\text{cm} , AC = 10 \\, \\text{cm} , BD = 15 \\, \\text{cm} and CE = 7 \\, \\text{cm} . Is \\triangle BDE a right-angled triangle? Explain your answer. (5 marks)",
+        "answerCount": 0,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": ""
+        }
+      }
+    },
+    {
+      "@type": "LearningResource",
+      "name": "DSE Maths 2023 Paper 1 Question 8",
+      "url": "https://hkdse.exampaper.cloud/hub/math/2023/paper-1-en/q8/",
+      "inLanguage": "en",
+      "learningResourceType": "Exam question",
+      "educationalLevel": "HKDSE",
+      "isPartOf": {
+        "@id": "https://hkdse.exampaper.cloud/#website"
+      },
+      "about": "平面幾何",
+      "teaches": "平面幾何"
+    }
+  ]
+}
+</script>
+</head>
+<body class="subj-page" data-qpage data-topic="平面幾何" data-year="2023" data-paper="paper-1" data-qno="8" data-lang="en">
+<header class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <nav class="crumb" aria-label="麵包屑">
+      <a href="/dse-maths-question-bank/hub/">DSE 數學題庫</a>
+      <span aria-hidden="true">／</span>
+      <a href="/dse-maths-question-bank/math/">Maths</a>
+      <span aria-hidden="true">／</span>
+      <a href="/dse-maths-question-bank/hub/math/2023/">2023</a>
+      <span aria-hidden="true">／</span>
+      <a href="/dse-maths-question-bank/hub/math/2023/paper-1-en/">Paper 1 (English)</a>
+      <span aria-hidden="true">／</span>
+      <span>Question 8</span>
+      </nav>
+    <p class="brand">DSE 數學題庫</p>
+    <h1>DSE Maths 2023 Paper 1 Question 8</h1>
+    <p class="tagline">Correct answer · Option traps · Speed strategy · Detailed analysis in Chinese</p>
+        <nav class="subj-nav" aria-label="科目">
+        <a href="/dse-maths-question-bank/math/" class="on">數學<span class="n">54 卷</span></a>
+        <a href="/dse-maths-question-bank/econ/">經濟<span class="n">0 卷</span></a>
+        <a href="/dse-maths-question-bank/chem/">化學<span class="n">0 卷</span></a>
+        <a href="/dse-maths-question-bank/bio/">生物<span class="n">0 卷</span></a>
+        <a href="/dse-maths-question-bank/phys/">物理<span class="n">0 卷</span></a>
+        </nav>
+        
+    <p class="page-cta open-cta"><a href="https://hkdse.exampaper.cloud/?subject=%E6%95%B8%E5%AD%B8#2023P1Q8">Open this question in the bank</a> · <a href="/dse-maths-question-bank/hub/math/2023/paper-1-en/">Back to 2023 Paper 1</a> · <a href="https://hkdse.exampaper.cloud/hub/math/2023/paper-1/q8/">中文版</a> · <a href="/dse-maths-question-bank/topics/plane-geometry/">Topic: 平面幾何（89 questions）</a> · <a href="/dse-maths-question-bank/topics/similar-triangles/">Topic: 相似三角形（52 questions）</a></p>
+  </div>
+</header>
+<main class="subj-main">
+<section class="kw-block" aria-label="Question">
+  <h2>Question</h2>
+  <div class="q-embed"><p>In Figure 2, ( AB ) and ( CD ) intersect at the point ( E ). It is given that ( AC \parallel DB ).</p>
+<p><img alt="Figure Q8" src="/dse-maths-question-bank/2023P1_figs/Q08.png"  width="1486" height="884" fetchpriority="high"/></p>
+<p>(a) Prove that ( \triangle ACE \sim \triangle BDE ).</p>
+<p>(b) Suppose that ( AB = 20 \, \text{cm} ), ( AC = 10 \, \text{cm} ), ( BD = 15 \, \text{cm} ) and ( CE = 7 \, \text{cm} ). Is ( \triangle BDE ) a right-angled triangle? Explain your answer.</p>
+<p>(5 marks)</p></div>
+</section>
+<nav class="share-row" aria-label="Share this question"><a data-share="whatsapp" href="https://wa.me/?text=DSE%20Maths%202023%20Paper%201%20Question%208%20%28%E5%B9%B3%E9%9D%A2%E5%B9%BE%E4%BD%95%29%20https%3A%2F%2Fhkdse.exampaper.cloud%2Fhub%2Fmath%2F2023%2Fpaper-1-en%2Fq8%2F" rel="noopener" target="_blank">Share on WhatsApp</a><a data-share="telegram" href="https://t.me/share/url?url=https%3A%2F%2Fhkdse.exampaper.cloud%2Fhub%2Fmath%2F2023%2Fpaper-1-en%2Fq8%2F&amp;text=DSE%20Maths%202023%20Paper%201%20Question%208%20%28%E5%B9%B3%E9%9D%A2%E5%B9%BE%E4%BD%95%29" rel="noopener" target="_blank">Share on Telegram</a><button type="button" data-copy-link="https://hkdse.exampaper.cloud/hub/math/2023/paper-1-en/q8/">Copy link</button></nav>
+<section class="kw-section" aria-label="Deep analysis">
+  <h2>Deep analysis (Chinese)</h2>
+  <p>The full step-by-step analysis (scaffolding hints, wrong-option traps, speed strategy) is written in Chinese. <a href="https://hkdse.exampaper.cloud/hub/math/2023/paper-1/q8/">中文版深度分析</a></p>
+  <details><summary>展開中文深度分析（Open detailed analysis）</summary>
+<section class="kw-section" aria-label="深度分析">
+  <h2>深度分析</h2>
+<p class="ai-chips"><span class="q-ai">平面幾何</span>　認知層次：分析　建議作答 180 秒</p><p>核心公式／定理：<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">△</mi><mi>A</mi><mi>C</mi><mi>E</mi><mo>∼</mo><mi mathvariant="normal">△</mi><mi>B</mi><mi>D</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\triangle ACE \sim \triangle BDE</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">△</span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∼</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">△</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span></span></span></span> (AA 相似)、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>A</mi><mi>C</mi></mrow><mrow><mi>B</mi><mi>D</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>C</mi><mi>E</mi></mrow><mrow><mi>D</mi><mi>E</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\frac{AC}{BD} = \frac{CE}{DE}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.2173em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8723em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0502em;">B</span><span class="mord mathnormal mtight" style="margin-right:0.0278em;">D</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">A</span><span class="mord mathnormal mtight" style="margin-right:0.0715em;">C</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.2173em;vertical-align:-0.345em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8723em;"><span style="top:-2.655em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0278em;">D</span><span class="mord mathnormal mtight" style="margin-right:0.0576em;">E</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.0715em;">C</span><span class="mord mathnormal mtight" style="margin-right:0.0576em;">E</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>、<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2 + b^2 = c^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal">c</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></p><div class="ai-hints"><details class="ai-hint"><summary>提示 1（啟發）</summary><div>提示：平行線 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>C</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">/</mi><mi>D</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AC // DB</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord">//</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span></span></span></span> 會產生哪兩組相等的角？</div></details><details class="ai-hint"><summary>提示 2（知識）</summary><div>知識：相似三角形的對應邊成比例，注意哪條邊對應哪條邊。</div></details><details class="ai-hint"><summary>提示 3（破題）</summary><div>破題：算出三邊後，先找出最長的邊作為假設斜邊進行驗證。</div></details></div><p class="ai-strategy"><strong>速解策略：</strong>先證相似得 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mi>E</mi><mo>=</mo><mn>10.5</mn></mrow><annotation encoding="application/x-tex">DE=10.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">10.5</span></span></span></span>，再求 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>E</mi><mo>=</mo><mn>12</mn><mo separator="true">,</mo><mi>B</mi><mi>E</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">AE=12, BE=8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">12</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">8</span></span></span></span>。檢查 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>7</mn><mn>2</mn></msup><mo>+</mo><msup><mn>8</mn><mn>2</mn></msup><mo mathvariant="normal">≠</mo><msup><mn>10.5</mn><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">7^2+8^2 \neq 10.5^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8974em;vertical-align:-0.0833em;"></span><span class="mord"><span class="mord">7</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1.0085em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord">8</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel"><span class="mrel"><span class="mord katex-vbox"><span class="katex-thinbox"><span class="rlap"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="katex-inner"><span class="mord"><span class="mrel"></span></span></span><span class="katex-fix"></span></span></span></span></span><span class="mspace nobreak"></span><span class="mrel">=</span></span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8141em;"></span><span class="mord">10.</span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span>，故非直角三角形。</p>
+</section>
+  </details>
+</section>
+<nav class="q-prevnext" aria-label="上一題／下一題"><a href="/dse-maths-question-bank/hub/math/2023/paper-1-en/q7/" rel="prev">← Q7</a>　<a href="/dse-maths-question-bank/hub/math/2023/paper-1-en/q9/" rel="next">Q9 →</a></nav>
+</main>
+<footer><a href="/dse-maths-question-bank/hub/math/2023/paper-1-en/">Back to 2023 Paper 1</a> · <a href="https://hkdse.exampaper.cloud/?subject=%E6%95%B8%E5%AD%B8#2023P1Q8">Open in the bank</a> · <a href="/dse-maths-question-bank/hub/">DSE 數學題庫 主頁</a> · 相關：<a href="https://dsemaths.canonlessons.com" rel="noopener">免費 DSE 數學視覺教程</a> · 站內只放索引、連結同課題標籤，只顯示資料庫已有內容</footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# 舊 /questions/math/ 問題頁併入新深度分析頁（Pages 301）
+/hub/maths  /hub/math/  301
+/hub/maths/*  /hub/math/:splat  301
+/hub/math/2024/paper-2-zh/  /hub/math/2024/paper-2/  301
+/questions/math/2022/paper-2/q:qno/  /hub/math/2022/paper-2-en/q:qno/  301
+/questions/math/2025/paper-1/q:qno/  /hub/math/2025/paper-1-en/q:qno/  301
+/questions/math/:year/:paper/q:qno/  /hub/math/:year/:paper/q:qno/  301

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2012 DSE Maths Paper 2 Q4 (多項式除法與餘數定理) Solution｜DSE</title>
+<meta name="description" content="Worked solution for 2012 DSE Maths Paper 2 Q4: answer, option traps, and speed strategy. Topic: 多項式除法與餘數定理.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="index, follow">
+<meta name="author" content="DSE 數學題庫">
+<link rel="canonical" href="https://hkdse.exampaper.cloud/hub/math/2012/paper-2-en/q4/">
+<link rel="alternate" hreflang="en" href="https://hkdse.exampaper.cloud/hub/math/2012/paper-2-en/q4/">
+<link rel="alternate" hreflang="zh-Hant-HK" href="https://hkdse.exampaper.cloud/hub/math/2012/paper-2/q4/">
+<link rel="alternate" hreflang="x-default" href="https://hkdse.exampaper.cloud/hub/math/2012/paper-2/q4/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DSE 數學題庫">
+<meta property="og:locale" content="en_HK">
+<meta property="og:title" content="2012 DSE Maths Paper 2 Q4 (多項式除法與餘數定理) Solution｜DSE">
+<meta property="og:description" content="Worked solution for 2012 DSE Maths Paper 2 Q4: answer, option traps, and speed strategy. Topic: 多項式除法與餘數定理.">
+<meta property="og:url" content="https://hkdse.exampaper.cloud/hub/math/2012/paper-2-en/q4/">
+<meta property="og:image" content="https://hkdse.exampaper.cloud/og/math/2012/paper-2/q4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2012 DSE Maths Paper 2 Q4 (多項式除法與餘數定理) Solution｜DSE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2012 DSE Maths Paper 2 Q4 (多項式除法與餘數定理) Solution｜DSE">
+<meta name="twitter:description" content="Worked solution for 2012 DSE Maths Paper 2 Q4: answer, option traps, and speed strategy. Topic: 多項式除法與餘數定理.">
+<meta name="twitter:image" content="https://hkdse.exampaper.cloud/og/math/2012/paper-2/q4.png">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="/dse-maths-question-bank/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/dse-maths-question-bank/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/dse-maths-question-bank/icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/dse-maths-question-bank/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="DSE 數學題庫">
+<meta name="application-name" content="DSE 數學題庫">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/dse-maths-question-bank/hub/style.css?v=202612211807">
+<link rel="alternate" type="application/rss+xml" title="DSE 數學題庫 最新題目分析" href="https://hkdse.exampaper.cloud/feed.xml">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LTB27V0RGW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LTB27V0RGW');
+</script>
+<script defer src="/dse-maths-question-bank/js/track.js?v=202612211807"></script>
+
+<link rel="stylesheet" href="/dse-maths-question-bank/katex/katex.min.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "DSE 數學題庫",
+          "item": "https://hkdse.exampaper.cloud/hub/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mathematics (Compulsory Part)",
+          "item": "https://hkdse.exampaper.cloud/math/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "2012",
+          "item": "https://hkdse.exampaper.cloud/hub/math/2012/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "卷二（英文）",
+          "item": "https://hkdse.exampaper.cloud/hub/math/2012/paper-2-en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Question 4",
+          "item": "https://hkdse.exampaper.cloud/hub/math/2012/paper-2-en/q4/"
+        }
+      ]
+    },
+    {
+      "@type": "QAPage",
+      "mainEntity": {
+        "@type": "Question",
+        "name": "DSE Maths 2012 Paper 2 Question 4",
+        "text": "If k is a constant such that x^3 + 4x^2 + kx - 12 is divisible by x + 3 , then k = - A. -25. - B. -1. - C. 1. - D. 17.",
+        "answerCount": 4,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "B. -1."
+        },
+        "suggestedAnswer": [
+          {
+            "@type": "Answer",
+            "text": "A. -25"
+          },
+          {
+            "@type": "Answer",
+            "text": "B. -1"
+          },
+          {
+            "@type": "Answer",
+            "text": "C. 1"
+          },
+          {
+            "@type": "Answer",
+            "text": "D. 17"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "LearningResource",
+      "name": "DSE Maths 2012 Paper 2 Question 4",
+      "url": "https://hkdse.exampaper.cloud/hub/math/2012/paper-2-en/q4/",
+      "inLanguage": "en",
+      "learningResourceType": "Exam question",
+      "educationalLevel": "HKDSE",
+      "isPartOf": {
+        "@id": "https://hkdse.exampaper.cloud/#website"
+      },
+      "about": "多項式除法與餘數定理",
+      "teaches": "多項式除法與餘數定理"
+    }
+  ]
+}
+</script>
+</head>
+<body class="subj-page" data-qpage data-topic="多項式除法與餘數定理" data-year="2012" data-paper="paper-2" data-qno="4" data-lang="en">
+<header class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <nav class="crumb" aria-label="麵包屑">
+      <a href="/dse-maths-question-bank/hub/">DSE 數學題庫</a>
+      <span aria-hidden="true">／</span>
+      <a href="/dse-maths-question-bank/math/">Maths</a>
+      <span aria-hidden="true">／</span>
+      <a href="/dse-maths-question-bank/hub/math/2012/">2012</a>
+      <span aria-hidden="true">／</span>
+      <a href="/dse-maths-question-bank/hub/math/2012/paper-2-en/">Paper 2 (English)</a>
+      <span aria-hidden="true">／</span>
+      <span>Question 4</span>
+      </nav>
+    <p class="brand">DSE 數學題庫</p>
+    <h1>DSE Maths 2012 Paper 2 Question 4</h1>
+    <p class="tagline">Correct answer · Option traps · Speed strategy · Detailed analysis in Chinese</p>
+        <nav class="subj-nav" aria-label="科目">
+        <a href="/dse-maths-question-bank/math/" class="on">數學<span class="n">54 卷</span></a>
+        <a href="/dse-maths-question-bank/econ/">經濟<span class="n">0 卷</span></a>
+        <a href="/dse-maths-question-bank/chem/">化學<span class="n">0 卷</span></a>
+        <a href="/dse-maths-question-bank/bio/">生物<span class="n">0 卷</span></a>
+        <a href="/dse-maths-question-bank/phys/">物理<span class="n">0 卷</span></a>
+        </nav>
+        
+    <p class="page-cta open-cta"><a href="https://hkdse.exampaper.cloud/?subject=%E6%95%B8%E5%AD%B8#2012P2Q4">Open this question in the bank</a> · <a href="/dse-maths-question-bank/hub/math/2012/paper-2-en/">Back to 2012 Paper 2</a> · <a href="https://hkdse.exampaper.cloud/hub/math/2012/paper-2/q4/">中文版</a> · <a href="/dse-maths-question-bank/topics/polynomials/">Topic: 多項式（40 questions）</a> · <a href="/dse-maths-question-bank/topics/factorisation/">Topic: 因式分解（45 questions）</a></p>
+  </div>
+</header>
+<main class="subj-main">
+<section class="kw-block" aria-label="Question">
+  <h2>Question</h2>
+  <div class="q-embed"><p>If $ k $ is a constant such that $ x^3 + 4x^2 + kx - 12 $ is divisible by $ x + 3 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo separator="true">,</mo><mi>t</mi><mi>h</mi><mi>e</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">, then</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">t</span><span class="mord mathnormal">h</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span></span></span></span> k = $</p>
+<ul>
+<li>A. <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">-25</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">25</span></span></span></span>.</li>
+<li>B. <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">1</span></span></span></span>.</li>
+<li>C. $1$.</li>
+<li>D. $17$.</li>
+</ul></div>
+</section>
+<nav class="share-row" aria-label="Share this question"><a data-share="whatsapp" href="https://wa.me/?text=DSE%20Maths%202012%20Paper%202%20Question%204%20%28%E5%A4%9A%E9%A0%85%E5%BC%8F%E9%99%A4%E6%B3%95%E8%88%87%E9%A4%98%E6%95%B8%E5%AE%9A%E7%90%86%29%20https%3A%2F%2Fhkdse.exampaper.cloud%2Fhub%2Fmath%2F2012%2Fpaper-2-en%2Fq4%2F" rel="noopener" target="_blank">Share on WhatsApp</a><a data-share="telegram" href="https://t.me/share/url?url=https%3A%2F%2Fhkdse.exampaper.cloud%2Fhub%2Fmath%2F2012%2Fpaper-2-en%2Fq4%2F&amp;text=DSE%20Maths%202012%20Paper%202%20Question%204%20%28%E5%A4%9A%E9%A0%85%E5%BC%8F%E9%99%A4%E6%B3%95%E8%88%87%E9%A4%98%E6%95%B8%E5%AE%9A%E7%90%86%29" rel="noopener" target="_blank">Share on Telegram</a><button type="button" data-copy-link="https://hkdse.exampaper.cloud/hub/math/2012/paper-2-en/q4/">Copy link</button></nav>
+<section class="kw-block" aria-label="Answer">
+  <h2>Answer</h2>
+  <p class="ai-strategy"><strong>Correct answer: B.</strong> -1</p>
+</section>
+<section class="kw-section" aria-label="Video solution">
+  <h2>Video Solution</h2>
+  <div class="yt-q-jump" data-yt-q="4" style="padding:14px;border-radius:12px;border:0.5px solid rgba(243,211,107,0.42);background:rgba(243,211,107,0.05);"><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;"><span style="font-size:14px;font-weight:700;color:#F3D36B;">▶ Q4 Video Walkthrough (starts at 01:18)</span><a href="https://youtu.be/1SmvV8qGPNo?t=78" target="_blank" rel="noopener" style="font-size:13px;color:#F3D36B;text-decoration:none;white-space:nowrap;">Jump to 01:18 on YouTube →</a></div><div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0b1220;"><iframe src="https://www.youtube-nocookie.com/embed/1SmvV8qGPNo?start=78" title="2012 DSE 數學 卷二 Q4 (01:18)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div><p style="margin:8px 0 0;font-size:12px;color:rgba(255,255,255,0.72);">Original isomorphic question breakdown by Dr.hkdse. Independent teaching channel, not affiliated with HKEAA.</p></div>
+</section>
+<nav class="q-prevnext" aria-label="上一題／下一題"><a href="/dse-maths-question-bank/hub/math/2012/paper-2-en/q3/" rel="prev">← Q3</a>　<a href="/dse-maths-question-bank/hub/math/2012/paper-2-en/q5/" rel="next">Q5 →</a></nav>
+</main>
+<footer><a href="/dse-maths-question-bank/hub/math/2012/paper-2-en/">Back to 2012 Paper 2</a> · <a href="https://hkdse.exampaper.cloud/?subject=%E6%95%B8%E5%AD%B8#2012P2Q4">Open in the bank</a> · <a href="/dse-maths-question-bank/hub/">DSE 數學題庫 主頁</a> · 相關：<a href="https://dsemaths.canonlessons.com" rel="noopener">免費 DSE 數學視覺教程</a> · 站內只放索引、連結同課題標籤，只顯示資料庫已有內容</footer>
+</body>
+</html>

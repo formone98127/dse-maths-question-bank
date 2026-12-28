@@ -482,10 +482,10 @@ function hashFor(q, withSol) {
 /* 全卷解題影片對應時間點地圖：key = `${year}|${pno(paper)}`（有影片題解即只保留影片並自動展開） */
 const YT_VIDEO_MAP = {
   '2012|1': {
-    id: 'j1CipNV2wpc',
+    playlist: 'PLdaMt3sStwa8',
     label: '2012 DSE 數學 卷一',
     secBFrom: 15,
-    ts: { 1: [0, '00:00'], 2: [45, '00:45'], 3: [94, '01:34'], 4: [155, '02:35'], 5: [224, '03:44'], 6: [293, '04:53'], 7: [375, '06:15'], 8: [437, '07:17'], 9: [527, '08:47'], 10: [618, '10:18'], 11: [701, '11:41'], 12: [766, '12:46'], 13: [890, '14:50'], 14: [993, '16:33'], 15: [1128, '18:48'], 16: [1183, '19:43'], 17: [1245, '20:45'], 18: [1339, '22:19'], 19: [1457, '24:17'] },
+    qVideos: { 1: { id: 'pLLhp27HFyo', dur: '00:37' }, 2: { id: 'H2ymTSIN7ZY', dur: '00:45' }, 3: { id: 'sGj1l0n9uc0', dur: '00:52' }, 4: { id: 'Kv6lX2RNIqc', dur: '00:40' }, 5: { id: '7fsOkXIkzDY', dur: '00:43' }, 6: { id: 'sdXx2293pKM', dur: '00:46' }, 7: { id: 'wFySctjAYsQ', dur: '00:41' }, 8: { id: '53ytKTy9u5I', dur: '00:50' }, 9: { id: '99JvRQ8wCUc', dur: '00:52' }, 10: { id: 'Y-8hbefwTVY', dur: '01:08' }, 11: { id: 'WFWjVauJG7I', dur: '01:12' }, 12: { id: 'gjcX1lb8_Y0', dur: '01:23' }, 13: { id: 'IMtmBK8OYww', dur: '01:04' }, 14: { id: 'XCRIMvJIo6k', dur: '01:19' }, 15: { id: '1780TTZixNs', dur: '00:33' }, 16: { id: 'rExFmmJx_0M', dur: '00:37' }, 17: { id: 'RRlFQ6xGxJg', dur: '01:03' }, 18: { id: 'ZUvPpO8jeUk', dur: '01:19' }, 19: { id: 'RFdfWr_JB24', dur: '02:47' } },
   },
   '2012|1M': {
     id: 'ESHAlYKBzyY',
@@ -508,19 +508,31 @@ function videoSolBoxHtml(q, autoOpen) {
   if (!q || q.subject !== '數學') return '';
   const entry = YT_VIDEO_MAP[`${String(q.year)}|${pno(q.paper)}`];
   if (!entry) return '';
-  const hit = entry.ts[Number(q.qno)];
-  if (!hit) return '';
-  const [sec, ts] = hit;
+  const qv = entry.qVideos && entry.qVideos[Number(q.qno)];
   const isSecB = entry.secBFrom != null && Number(q.qno) >= entry.secBFrom;
-  const embed = `https://www.youtube-nocookie.com/embed/${entry.id}?start=${sec}`;
-  const url = `https://youtu.be/${entry.id}?t=${sec}`;
-  const note = isSecB
-    ? `乙部慢速＋解題思路提示（${ts} 起）· 原創同構題拆解 · 本頻道獨立教學，與考評局無關。`
-    : `對應影片時間點 ${ts} 起 · 原創同構題拆解 · 本頻道獨立教學，與考評局無關。`;
+  let embed, url, headLabel, note, ts = '';
+  if (qv) {
+    ts = qv.dur;
+    embed = `https://www.youtube-nocookie.com/embed/${qv.id}`;
+    url = entry.playlist ? `https://youtu.be/${qv.id}?list=${entry.playlist}` : `https://youtu.be/${qv.id}`;
+    headLabel = `▶ 本題獨立解題影片（${qv.dur}）`;
+    note = `一題一片獨立推導（抽象數學條件＋原創解題）· 本頻道獨立教學，與考評局無關。`;
+  } else {
+    const hit = entry.ts && entry.ts[Number(q.qno)];
+    if (!hit) return '';
+    const [sec, tstr] = hit;
+    ts = tstr;
+    embed = `https://www.youtube-nocookie.com/embed/${entry.id}?start=${sec}`;
+    url = `https://youtu.be/${entry.id}?t=${sec}`;
+    headLabel = `▶ 呢題解題影片（由 ${ts} 開始）${isSecB ? ' · 含思路提示' : ''}`;
+    note = isSecB
+      ? `乙部慢速＋解題思路提示（${ts} 起）· 原創同構題拆解 · 本頻道獨立教學，與考評局無關。`
+      : `對應影片時間點 ${ts} 起 · 原創同構題拆解 · 本頻道獨立教學，與考評局無關。`;
+  }
   return `
     <div class="yt-sol-box" style="margin-top:14px;padding:12px;border-radius:12px;border:0.5px solid rgba(243,211,107,0.42);background:rgba(243,211,107,0.06);">
       <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
-        <span style="font-size:13px;font-weight:700;color:#F3D36B;">▶ 呢題解題影片（由 ${ts} 開始）${isSecB ? ' · 含思路提示' : ''}</span>
+        <span style="font-size:13px;font-weight:700;color:#F3D36B;">${headLabel}</span>
         <div style="display:flex;gap:8px;align-items:center;">
           <button type="button" id="ytSolToggle" aria-expanded="${autoOpen ? 'true' : 'false'}"
             style="cursor:pointer;border:0.5px solid rgba(243,211,107,0.55);background:rgba(243,211,107,0.16);color:#F3D36B;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;">

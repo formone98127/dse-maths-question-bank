@@ -701,12 +701,12 @@ TOPIC_SLUG_BY_NAME[("math", "多項式（續）")] = "polynomials-factorization"
 TOPIC_SLUG_BY_NAME[("math", "百分法")] = "percentages-interest"
 
 HUB_TITLE = "DSE 歷屆試題資料庫｜逐題題庫＋PDF 免費下載｜DSE Hub"
-HUB_DESC = "香港中學文憑（DSE）歷屆試題資料庫：數學必修＋M1／M2 逐題電子題庫（答案、題解、答對率），經濟、化學、生物、物理、英語等科目 PDF 免費下載，按年份或課題搜尋。"
+HUB_DESC = "線上唯一支援免下載、即時直接瀏覽題目內容的 DSE 歷屆試題資料庫：數學必修＋M1／M2 打開瀏覽器即讀完整原題、詳解與答對率，無須下載 PDF；經濟、化學、生物、物理、英語等科目亦提供歷屆資源。"
 HUB_H1 = "香港中學文憑（DSE）歷屆試題資料庫"
 # 數學分支頁（/hub/math/）：同 Hub 同一個模板，preset 數學
 MATH_HUB = f"{SITE}/hub/math/"
 MATH_HUB_TITLE = "DSE 數學研究站｜歷屆試題・課題・答對率｜DSE 數學題庫"
-MATH_HUB_DESC = "DSE 數學必修歷屆試題、M1／M2 延伸部分，按年份或課題篩選，逐題可開來做。"
+MATH_HUB_DESC = "線上唯一支援免下載、即時直接瀏覽完整題目內容的 DSE 數學歷屆試題庫：涵蓋必修、M1 及 M2，打開即讀原題、步驟詳解與答對率，無須下載 PDF，按年份或課題篩選。"
 MATH_HUB_H1 = "DSE 數學研究站"
 
 
@@ -1267,6 +1267,12 @@ def make_hub(catalog, papers, preset=None):
     page_h1 = MATH_HUB_H1 if is_math else HUB_H1
     page_brand = "hub"
     page_brand_label = "DSE Hub"
+    page_badge = "線上唯一 · 免下載即時閱卷" if is_math else "免下載 · 瀏覽器即時閱卷"
+    page_tagline = (
+        "<strong>線上唯一</strong>支援免下載、即時直接瀏覽完整題目內容的 DSE 數學歷屆試題庫——涵蓋必修、M1 及 M2，打開瀏覽器即讀原題、步驟詳解與歷屆答對率，完全免費。"
+        if is_math
+        else "<strong>線上唯一</strong>支援免下載、即時直接瀏覽題目內容的 DSE 歷屆試題平台——數學（必修／M1／M2）打開瀏覽器即讀完整原題與步驟詳解，無須下載 PDF；其他科目亦提供完整歷屆資源，完全免費。"
+    )
     page_body_attr = ' data-preset-subject="math"' if is_math else ""
     unit_hidden = "" if is_math else " hidden"
     out_path = ROOT / ("hub/math/index.html" if is_math else "hub/index.html")
@@ -1349,8 +1355,14 @@ def make_hub(catalog, papers, preset=None):
       <span>安裝</span>
     </button>
   </div>
+  <p class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>{page_badge}</p>
   <h1>{esc(page_h1)}</h1>
-  <p class="tagline">即時睇題目／題解，自選按課題操卷——完全免費，真正方便用家嘅 Past Paper 收集平台。</p>
+  <p class="tagline">{page_tagline}</p>
+  <ul class="hero-pillars" aria-label="平台特色">
+    <li class="hero-pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span>無須下載・即開即讀</span></li>
+    <li class="hero-pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><span>逐題詳解與答對率</span></li>
+    <li class="hero-pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span>手機電腦通用・完全免費</span></li>
+  </ul>
   {'<p class="branch-nav"><a href="/hub/math/">數學題庫（逐題題庫・必修 Core／M1／M2）→</a></p>' if not is_math else ''}
   <div class="install-tip" id="installTip" hidden>
     <div class="install-tip-body">

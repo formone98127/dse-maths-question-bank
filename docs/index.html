@@ -358,7 +358,7 @@ footer { text-align:center; color:var(--mut); font-size:11.5px; padding:4px 0 12
 </details>
 
 <script src="hub/papers.js?v=202612290826"></script>
-<script src="data.js?v=202612290915"></script>
+<script src="data.js?v=202612291400"></script>
 <script src="answers.js?v=202612250200"></script>
 <script>
 const QS = window.QB.questions;
@@ -452,15 +452,19 @@ function syncPdfTop(q) {
 function findSolution(q) {
   if (!q) return null;
   /* 解答 entry 由 MS 匯入時 year／qno 係 number，題目係 string，
-     用 === 會永遠配唔到（題解鍵因此長期唔出）。一律轉字串比較。 */
+     用 === 會永遠配唔到（題解鍵因此長期唔出）。一律轉字串比較。
+     中英雙語 MS 並存時，優先配對同語言題解，找不到則 fallback 第一份。 */
   const y = String(q.year), p = String(q.paper), n = String(q.qno);
-  return QS.find(x =>
+  const cands = QS.filter(x =>
     x.type === '解答' &&
     x.subject === q.subject &&
     String(x.year) === y &&
     String(x.paper) === p &&
     String(x.qno) === n
-  ) || null;
+  );
+  if (!cands.length) return null;
+  const qLang = langOfQ(q);
+  return cands.find(x => langOfQ(x) === qLang) || cands[0] || null;
 }
 function findQuestion(q) {
   if (!q) return null;
@@ -864,10 +868,13 @@ const wantLang = (params.get('lang') || '').toLowerCase();
 const langIsEn = wantLang === 'en' || wantLang === '英文';
 const langIsZh = wantLang === 'zh' || wantLang === '中文';
 const langOfQ = q => {
-  const f = String(q.file || '');
-  if (/英文|_EN|(EN)/i.test(f)) return 'en';
-  if (/中文|CHI/.test(f)) return 'zh';
-  return (String(q.text || '').match(/[一-鿿]/g) || []).length > 8 ? 'zh' : 'en';
+  const lg = String((q && q.lang) || '').trim().toLowerCase();
+  if (lg === 'en' || lg === '英文') return 'en';
+  if (lg === 'zh' || lg === '中文') return 'zh';
+  const f = String((q && q.file) || '');
+  if (/英文|_EN|\(EN\)/i.test(f)) return 'en';
+  if (/中文|CHI|_ZH/i.test(f)) return 'zh';
+  return (String((q && q.text) || '').match(/[一-鿿]/g) || []).length > 8 ? 'zh' : 'en';
 };
 const subjs = [...new Set(QS.map(q => q.subject))];
 
@@ -1181,8 +1188,12 @@ function openFromHash() {
   const candQ = QS.filter(x => x.subject===subj && x.year==y && x.paper==p
     && (n != null ? x.qno==n : x.ref===ref) && (n != null ? x.type==='題目' : x.type==='篇章'));
   const qu = candQ.find(langOk) || candQ[0];
-  const sol = n != null
-    ? QS.find(x => x.subject===subj && x.year==y && x.paper==p && x.qno==n && x.type==='解答')
+  const candS = n != null
+    ? QS.filter(x => x.subject===subj && x.year==y && x.paper==p && x.qno==n && x.type==='解答')
+    : [];
+  const solLang = langIsEn ? 'en' : langIsZh ? 'zh' : (qu ? langOfQ(qu) : null);
+  const sol = candS.length
+    ? ((solLang && candS.find(x => langOfQ(x) === solLang)) || candS[0] || null)
     : null;
   const q = qu || sol || qlist.find(x => x.year==y && x.paper===p && (n != null ? x.qno==n : x.ref===ref)) ||
             QS.find(x => x.subject===subj && x.year==y && x.paper===p

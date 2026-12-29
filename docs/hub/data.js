@@ -152,6 +152,15 @@ const CATALOG = [
   { id: "math", name: "數學（必修部分）", year: "SP", paper: "卷一", lang: "中文", hash: "#SPP1Q1" , path: "https://hkdse.exampaper.cloud/#SPP1Q1"},
   { id: "math", name: "數學（必修部分）", year: "PP", paper: "卷一", lang: "英文", hash: "#PPP1Q1" , path: "https://hkdse.exampaper.cloud/#PPP1Q1"},
   { id: "m1", name: "數學（延伸部分 M1）", year: "PP", paper: "M1", lang: "英文", hash: "#PPP1MQ1" , path: "https://hkdse.exampaper.cloud/#PPP1MQ1"},
+  { id: "m1", name: "數學（延伸部分 M1）", year: "SP", paper: "M1", lang: "英文", hash: "#SPP1MQ1" , path: "https://hkdse.exampaper.cloud/?lang=en#SPP1MQ1"},
+  { id: "math", name: "數學（必修部分）", year: 2025, paper: "卷一", lang: "中文", hash: "#2025P1Q1" , path: "https://hkdse.exampaper.cloud/?lang=zh#2025P1Q1"},
+  { id: "math", name: "數學（必修部分）", year: 2026, paper: "卷二", lang: "中文", hash: "#2026P2Q1" , path: "https://hkdse.exampaper.cloud/?lang=zh#2026P2Q1"},
+  { id: "m1", name: "數學（延伸部分 M1）", year: 2024, paper: "M1", lang: "中文", hash: "#2024P1MQ1" , path: "https://hkdse.exampaper.cloud/?lang=zh#2024P1MQ1"},
+  { id: "m1", name: "數學（延伸部分 M1）", year: 2025, paper: "M1", lang: "中文", hash: "#2025P1MQ1" , path: "https://hkdse.exampaper.cloud/?lang=zh#2025P1MQ1"},
+  { id: "m1", name: "數學（延伸部分 M1）", year: 2026, paper: "M1", lang: "英文", hash: "#2026P1MQ1" , path: "https://hkdse.exampaper.cloud/?lang=en#2026P1MQ1"},
+  { id: "m2", name: "數學（延伸部分 M2）", year: 2024, paper: "M2", lang: "中文", hash: "#2024P2MQ1" , path: "https://hkdse.exampaper.cloud/?lang=zh#2024P2MQ1"},
+  { id: "m2", name: "數學（延伸部分 M2）", year: 2025, paper: "M2", lang: "中文", hash: "#2025P2MQ1" , path: "https://hkdse.exampaper.cloud/?lang=zh#2025P2MQ1"},
+  { id: "m2", name: "數學（延伸部分 M2）", year: 2026, paper: "M2", lang: "英文", hash: "#2026P2MQ1" , path: "https://hkdse.exampaper.cloud/?lang=en#2026P2MQ1"},
 ];
 
 /* 按課題：只為資料庫有的科目提供（葉節點對齊電子題庫 tags） */

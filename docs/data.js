@@ -1,6 +1,6 @@
 window.QB = {
- "generated": "2026-12-29 08:22",
- "count": 3981,
+ "generated": "2026-12-29 08:45",
+ "count": 4120,
  "questions": [
   {
    "subject": "數學",
@@ -40210,7 +40210,7 @@ window.QB = {
     "三角學"
    ],
    "text": "Two toy cars, $A$ and $B$, move along a straight line towards east with constant speeds 4 metres per second and 1 metre per second respectively. They start at the point $O$ at the same time. The fixed point $C$ is 10 metres due north of $O$. The following figure shows the positions of $A$ and $B$ after $t$ seconds. Let $\\angle ACB = \\theta$ radians.\n(a) Prove that $\\tan \\theta = \\frac{15t}{2(t^2 + 25)}$.\n(b) It is given that $\\angle BAC = \\angle ACB$ when $t = T$. Find\n(i) $T$,\n(ii) the rate of change of $\\theta$ when $t = T$.\n(7 marks)",
-   "html": "<p>Two toy cars, $A$ and $B$, move along a straight line towards east with constant speeds 4 metres per second and 1 metre per second respectively. They start at the point $O$ at the same time. The fixed point $C$ is 10 metres due north of $O$. The following figure shows the positions of $A$ and $B$ after $t$ seconds. Let $\\angle ACB = \\theta$ radians. (a) Prove that $\\tan \\theta = \\frac{15t}{2(t^2 + 25)}$. (b) It is given that $\\angle BAC = \\angle ACB$ when $t = T$. Find (i) $T$, (ii) the rate of change of $\\theta$ when $t = T$. (7 marks)</p>\n<figure><img src=\"/M2_figs/2024_Q9.png\" alt=\"2024 M2 Q9 兩車與 C 點示意圖\" loading=\"lazy\"><figcaption>原卷圖</figcaption></figure>",
+   "html": "<p>Two toy cars, $A$ and $B$, move along a straight line towards east with constant speeds 4 metres per second and 1 metre per second respectively. They start at the point $O$ at the same time. The fixed point $C$ is 10 metres due north of $O$. The following figure shows the positions of $A$ and $B$ after $t$ seconds. Let $\\angle ACB = \\theta$ radians. (a) Prove that $\\tan \\theta = \\frac{15t}{2(t^2 + 25)}$. (b) It is given that $\\angle BAC = \\angle ACB$ when $t = T$. Find (i) $T$, (ii) the rate of change of $\\theta$ when $t = T$. (7 marks)</p>\n<figure><img src=\"M2_figs_svg/2024/M2_2024_en_Q09.svg\" alt=\"2024 M2 Q9 兩車與 C 點示意圖\" loading=\"lazy\"><figcaption>原卷圖</figcaption></figure>",
    "file": "2024_P1_題目英文卷.md",
    "report": "((a)) Good. Many candidates completed the proof using the formula tan(A-B) = tanA-tanB/1+tanAtanB. A small number of candidates successfully completed the proof using the sine formula and/or the cosine formula.\nGood. About half of the candidates were able to set up an equation to solve for T. However, some of them did not simplify the answer, leaving expressions like √12.5 or √50/2 as the final answer.\nFair. Most candidates who attempted this part differentiated both sides of the equality in (a) with respect to t. However, various computational mistakes were made and hence some of them were not able to arrive at the correct answer.\nPerformance in General",
    "fig_desc": "Two perpendicular coordinate rays meeting at origin O: a vertical arrow pointing north labeled N and a horizontal arrow pointing east labeled E. Point C lies on the vertical ray ON, while points B (closer to O) and A (farther right) lie on the horizontal ray OE. Two dashed line segments connect C to B and C to A; the acute angle ACB between dashed segments CB and CA is marked with an arc and labeled theta."
@@ -66038,6 +66038,2077 @@ window.QB = {
    "text": "14. The Body Mass Index (BMI) value (in $\\text{kg}/\\text{m}^2$) of children aged $12$ in a city are assumed to follow a normal distribution with mean $\\mu\\ \\text{kg}/\\text{m}^2$ and standard deviation $4.5\\ \\text{kg}/\\text{m}^2$.\n(a) A random sample of nine children aged $12$ is drawn and their BMI values (in $\\text{kg}/\\text{m}^2$) are recorded as follows:\n$16.0, 18.3, 15.2, 17.8, 19.5, 15.9, 18.6, 22.5, 23.6$\n(i) Find an unbiased estimate for $\\mu$.\n(ii) Construct a $95\\%$ confidence interval for $\\mu$. (3 marks)\n(b) Assume $\\mu = 18.7$. If a random sample of $25$ children aged $12$ is drawn and their BMI values are recorded, find the probability that the sample mean is less than $17.8\\ \\text{kg}/\\text{m}^2$. (4 marks)\n(c) A child aged $12$ having a BMI value greater than $25\\ \\text{kg}/\\text{m}^2$ is said to be overweight. Children aged $12$ are randomly selected one after another and their BMI values are recorded until two overweight children are found. Assume that $\\mu = 18.7$.\n(i) Find the probability that a selected child is overweight.\n(ii) Find the probability that more than eight children have to be selected in this sampling process.\n(iii) Given that more than eight children will be selected in this sampling process, find the probability that exactly ten children are selected. (8 marks)",
    "html": "<p>14. The Body Mass Index (BMI) value (in $\\text{kg}/\\text{m}^2$) of children aged $12$ in a city are assumed to follow a normal distribution with mean $\\mu\\ \\text{kg}/\\text{m}^2$ and standard deviation $4.5\\ \\text{kg}/\\text{m}^2$.</p>\n<p>(a) A random sample of nine children aged $12$ is drawn and their BMI values (in $\\text{kg}/\\text{m}^2$) are recorded as follows:</p>\n<p>$16.0, 18.3, 15.2, 17.8, 19.5, 15.9, 18.6, 22.5, 23.6$</p>\n<p>(i) Find an unbiased estimate for $\\mu$.</p>\n<p>(ii) Construct a $95\\%$ confidence interval for $\\mu$.</p>\n<p>(3 marks)</p>\n<p>(b) Assume $\\mu = 18.7$. If a random sample of $25$ children aged $12$ is drawn and their BMI values are recorded, find the probability that the sample mean is less than $17.8\\ \\text{kg}/\\text{m}^2$.</p>\n<p>(4 marks)</p>\n<p>(c) A child aged $12$ having a BMI value greater than $25\\ \\text{kg}/\\text{m}^2$ is said to be <i>overweight</i>. Children aged $12$ are randomly selected one after another and their BMI values are recorded until two <i>overweight</i> children are found. Assume that $\\mu = 18.7$.</p>\n<p>(i) Find the probability that a selected child is <i>overweight</i>.</p>\n<p>(ii) Find the probability that more than eight children have to be selected in this sampling process.</p>\n<p>(iii) Given that more than eight children will be selected in this sampling process, find the probability that exactly ten children are selected.</p>\n<p>(8 marks)</p>",
    "file": "M1_SP_P1_EN.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "1",
+   "title": "甲部(1) 第 1 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "指數定律"
+   ],
+   "text": "化簡 $\\frac{(x^4 y^{-5})^3}{xy^2}$，並以正指數表示答案。（3 分）",
+   "html": "<p>化簡 $\\frac{(x^4 y^{-5})^3}{xy^2}$，並以正指數表示答案。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "2",
+   "title": "甲部(1) 第 2 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "代數化簡"
+   ],
+   "text": "化簡 $\\frac{1}{3d-4} - \\frac{2}{6d+5}$。（3 分）",
+   "html": "<p>化簡 $\\frac{1}{3d-4} - \\frac{2}{6d+5}$。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "3",
+   "title": "甲部(1) 第 3 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "比率與比例"
+   ],
+   "text": "設 $m$ 及 $n$ 為兩數。$2m$ 與 $3n$ 之和為 999 而 $m$ 與 $n$ 之比為 $8:7$。求 $n$。（3 分）",
+   "html": "<p>設 $m$ 及 $n$ 為兩數。$2m$ 與 $3n$ 之和為 999 而 $m$ 與 $n$ 之比為 $8:7$。求 $n$。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "4",
+   "title": "甲部(1) 第 4 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "變換與對稱",
+    "坐標幾何"
+   ],
+   "text": "點 $A$ 的坐標為 $(4, -2)$。$A$ 繞原點 $O$ 順時針方向旋轉 $90^\\circ$ 至 $B$。\n\n(a) 寫出 $B$ 的坐標。\n\n(b) 假定 $B$ 向上平移 $t$ 單位至點 $C$。若 $A$、$O$ 與 $C$ 共線，求 $t$。（3 分）",
+   "html": "<p>點 $A$ 的坐標為 $(4, -2)$。$A$ 繞原點 $O$ 順時針方向旋轉 $90^\\circ$ 至 $B$。</p>\n<p>(a) 寫出 $B$ 的坐標。</p>\n<p>(b) 假定 $B$ 向上平移 $t$ 單位至點 $C$。若 $A$、$O$ 與 $C$ 共線，求 $t$。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "5",
+   "title": "甲部(1) 第 5 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "因式分解"
+   ],
+   "text": "因式分解\n\n(a) $10pr - 6qr$，\n\n(b) $25p^2 - 9q^2$，\n\n(c) $25p^2 - 9q^2 - 10pr + 6qr$。（4 分）",
+   "html": "<p>因式分解</p>\n<p>(a) $10pr - 6qr$，</p>\n<p>(b) $25p^2 - 9q^2$，</p>\n<p>(c) $25p^2 - 9q^2 - 10pr + 6qr$。（4 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "6",
+   "title": "甲部(1) 第 6 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "一元一次不等式"
+   ],
+   "text": "考慮複合不等式\n\n$$\\frac{6x+1}{2} < x - 8 \\quad \\text{或} \\quad 3x \\leq -21 \\quad \\cdots\\cdots\\cdots \\text{(*)}。$$\n\n(a) 解 (*)。\n\n(b) 寫出滿足 (*) 的最大整數。（4 分）",
+   "html": "<p>考慮複合不等式</p>\n<p>$$\\frac{6x+1}{2} &lt; x - 8 \\quad \\text{或} \\quad 3x \\leq -21 \\quad \\cdots\\cdots\\cdots \\text{(*)}。$$</p>\n<p>(a) 解 (*)。</p>\n<p>(b) 寫出滿足 (*) 的最大整數。（4 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "7",
+   "title": "甲部(1) 第 7 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "百分數"
+   ],
+   "text": "某紀念品的售價為 \\$378。該紀念品以其標價四折售出。該紀念品的標價較其成本高 $75\\%$。\n\n(a) 求該紀念品的標價。\n\n(b) 求該紀念品的成本。\n\n(c) 判別售出該紀念品後是獲利還是虧蝕。試解釋你的答案。（5 分）",
+   "html": "<p>某紀念品的售價為 \\$378。該紀念品以其標價四折售出。該紀念品的標價較其成本高 $75\\%$。</p>\n<p>(a) 求該紀念品的標價。</p>\n<p>(b) 求該紀念品的成本。</p>\n<p>(c) 判別售出該紀念品後是獲利還是虧蝕。試解釋你的答案。（5 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "8",
+   "title": "甲部(1) 第 8 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "平面幾何"
+   ],
+   "text": "圖中，$ST$ 與 $UV$ 相交於點 $W$。已知 $SU \\parallel VT$ 及 $W$ 為 $ST$ 的中點。\n\n![Figure Q8](2025P1_zh_figs_svg/2025P1_zh_Q08.svg)\n\n(a) 證明 $\\triangle SUW \\cong \\triangle TVW$。\n\n(b) 設 $X$ 為 $TW$ 上的一點使得 $\\triangle SUW \\sim \\triangle VXW$。若 $SU = 57\\,\\text{cm}$、$SW = 63\\,\\text{cm}$ 及 $WX = 7\\,\\text{cm}$，求 $\\triangle TVX$ 的周界。（5 分）",
+   "html": "<p>圖中，$ST$ 與 $UV$ 相交於點 $W$。已知 $SU \\parallel VT$ 及 $W$ 為 $ST$ 的中點。</p>\n<p><img alt=\"Figure Q8\" src=\"2025P1_zh_figs_svg/2025P1_zh_Q08.svg\" /></p>\n<p>(a) 證明 $\\triangle SUW \\cong \\triangle TVW$。</p>\n<p>(b) 設 $X$ 為 $TW$ 上的一點使得 $\\triangle SUW \\sim \\triangle VXW$。若 $SU = 57\\,\\text{cm}$、$SW = 63\\,\\text{cm}$ 及 $WX = 7\\,\\text{cm}$，求 $\\triangle TVX$ 的周界。（5 分）</p>",
+   "file": "2025_P1_題目中文卷.md",
+   "fig_desc": "兩個全等三角形 △SUW（右上）及 △TVW（左下）組成的蝴蝶結形平面幾何圖。線段 ST 由左下 T 連至右上 S，線段 UV 由左上 V 連至右下 U，兩者相交於 W；VT 與 SU 為兩側平行線段（圖中沒有平行箭嘴、等長記號或點 X）。"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "9",
+   "title": "甲部(1) 第 9 題",
+   "section": "Paper 1　甲部(1)",
+   "tags": [
+    "統計"
+   ],
+   "text": "下表顯示一些學生擁有原子筆的數目的分佈。\n\n| 原子筆的數目 | 5 | 6 | 7 | 8 | 9 |\n| --- | --- | --- | --- | --- | --- |\n| 學生人數 | 9 | 13 | 2 | $s$ | 11 |\n\n該分佈的中位數為 7。\n\n(a) 求 $s$ 的最小可取值。\n\n(b) 寫出 $s$ 的最大可取值。\n\n(c) 求該分佈的最大可取標準差。（5 分）",
+   "html": "<p>下表顯示一些學生擁有原子筆的數目的分佈。</p>\n<table>\n<thead>\n<tr>\n<th>原子筆的數目</th>\n<th>5</th>\n<th>6</th>\n<th>7</th>\n<th>8</th>\n<th>9</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>學生人數</td>\n<td>9</td>\n<td>13</td>\n<td>2</td>\n<td>$s$</td>\n<td>11</td>\n</tr>\n</tbody>\n</table>\n<p>該分佈的中位數為 7。</p>\n<p>(a) 求 $s$ 的最小可取值。</p>\n<p>(b) 寫出 $s$ 的最大可取值。</p>\n<p>(c) 求該分佈的最大可取標準差。（5 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "10",
+   "title": "甲部(2) 第 10 題",
+   "section": "Paper 1　甲部(2)",
+   "tags": [
+    "多項式"
+   ],
+   "text": "設 $\\mathrm{f}(x) = 2x^3 + hx^2 + kx + 15$，其中 $h$ 及 $k$ 均為常數。當 $\\mathrm{f}(x)$ 除以 $x + 2$ 時，餘數為 $-45$。已知 $\\mathrm{f}(x)$ 可被 $2x - 5$ 整除。\n\n(a) 求 $h$ 及 $k$。（3 分）\n\n(b) 某人宣稱方程 $\\mathrm{f}(x) = 0$ 所有的根均為有理數。你是否同意？試解釋你的答案。（3 分）",
+   "html": "<p>設 $\\mathrm{f}(x) = 2x^3 + hx^2 + kx + 15$，其中 $h$ 及 $k$ 均為常數。當 $\\mathrm{f}(x)$ 除以 $x + 2$ 時，餘數為 $-45$。已知 $\\mathrm{f}(x)$ 可被 $2x - 5$ 整除。</p>\n<p>(a) 求 $h$ 及 $k$。（3 分）</p>\n<p>(b) 某人宣稱方程 $\\mathrm{f}(x) = 0$ 所有的根均為有理數。你是否同意？試解釋你的答案。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "11",
+   "title": "甲部(2) 第 11 題",
+   "section": "Paper 1　甲部(2)",
+   "tags": [
+    "變分"
+   ],
+   "text": "已知 $\\mathrm{p}(x)$ 的一部分隨 $x$ 正變，而另一部分則隨 $x^2$ 正變。假定 $\\mathrm{p}(7) = 56$ 及 $\\mathrm{p}(9) = 216$。\n\n(a) 求 $\\mathrm{p}(x)$。（3 分）\n\n(b) 設 $c$ 為一實常數。求 $c$ 值的範圍使得方程 $\\mathrm{p}(x) = c$ 有兩個相異的實根。（3 分）",
+   "html": "<p>已知 $\\mathrm{p}(x)$ 的一部分隨 $x$ 正變，而另一部分則隨 $x^2$ 正變。假定 $\\mathrm{p}(7) = 56$ 及 $\\mathrm{p}(9) = 216$。</p>\n<p>(a) 求 $\\mathrm{p}(x)$。（3 分）</p>\n<p>(b) 設 $c$ 為一實常數。求 $c$ 值的範圍使得方程 $\\mathrm{p}(x) = c$ 有兩個相異的實根。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "12",
+   "title": "甲部(2) 第 12 題",
+   "section": "Paper 1　甲部(2)",
+   "tags": [
+    "統計",
+    "幹葉圖",
+    "框線圖"
+   ],
+   "text": "下面的幹葉圖顯示一些運動員在訓練前的體重（以 $\\text{kg}$ 為單位）的分佈。\n\n| 幹（十位） | 葉（個位） |\n| --- | --- |\n| 4 | 5 6 8 |\n| 5 | $w$ $w$ 6 7 |\n| 6 | 3 4 5 6 9 9 |\n| 7 | 0 2 |\n| 8 | 7 |\n\n上述分佈的分佈域與四分位數間距之差為 $25\\,\\text{kg}$。\n\n(a) 寫出上述分佈的分佈域。由此，求 $w$。（3 分）\n\n(b) 下面的框線圖顯示該些運動員在訓練後的體重（以 $\\text{kg}$ 為單位）的分佈。\n\n![Figure Q12](2025P1_zh_figs_svg/2025P1_zh_Q12.svg)\n\n(i) 求因訓練而引致該分佈的上四分位數的改變。\n\n(ii) 該些運動員在訓練後的體重的分佈的離差是否較訓練前的小？試解釋你的答案。（4 分）",
+   "html": "<p>下面的幹葉圖顯示一些運動員在訓練前的體重（以 $\\text{kg}$ 為單位）的分佈。</p>\n<table>\n<thead>\n<tr>\n<th>幹（十位）</th>\n<th>葉（個位）</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>4</td>\n<td>5 6 8</td>\n</tr>\n<tr>\n<td>5</td>\n<td>$w$ $w$ 6 7</td>\n</tr>\n<tr>\n<td>6</td>\n<td>3 4 5 6 9 9</td>\n</tr>\n<tr>\n<td>7</td>\n<td>0 2</td>\n</tr>\n<tr>\n<td>8</td>\n<td>7</td>\n</tr>\n</tbody>\n</table>\n<p>上述分佈的分佈域與四分位數間距之差為 $25\\,\\text{kg}$。</p>\n<p>(a) 寫出上述分佈的分佈域。由此，求 $w$。（3 分）</p>\n<p>(b) 下面的框線圖顯示該些運動員在訓練後的體重（以 $\\text{kg}$ 為單位）的分佈。</p>\n<p><img alt=\"Figure Q12\" src=\"2025P1_zh_figs_svg/2025P1_zh_Q12.svg\" /></p>\n<p>(i) 求因訓練而引致該分佈的上四分位數的改變。</p>\n<p>(ii) 該些運動員在訓練後的體重的分佈的離差是否較訓練前的小？試解釋你的答案。（4 分）</p>",
+   "file": "2025_P1_題目中文卷.md",
+   "fig_desc": "顯示一組運動員在某次訓練後的體重（kg）的水平框線圖，位於無箭嘴及無刻度的水平軸上方，軸右端標有「體重 (kg)」。五數摘要依比例標於軸下：最小值 46、下四分位數 54、中位數 61、上四分位數 64、最大值 67。"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "13",
+   "title": "甲部(2) 第 13 題",
+   "section": "Paper 1　甲部(2)",
+   "tags": [
+    "軌跡",
+    "坐標幾何"
+   ],
+   "text": "直線 $L$ 分別與正 $x$ 軸及正 $y$ 軸相交於點 $M$ 及點 $N$。設 $P$ 為直角坐標平面上的一動點使得 $MP = NP$。將 $P$ 的軌跡記為 $\\Gamma$。已知 $\\Gamma$ 的方程為 $3x - 2y - 30 = 0$。\n\n(a) 描述 $\\Gamma$ 與 $MN$ 之間的幾何關係。（1 分）\n\n(b) 求 $L$ 的方程。（3 分）\n\n(c) 假定 $\\Gamma$ 分別與 $L$ 及 $x$ 軸相交於點 $Q$ 及點 $R$。求四邊形 $ONQR$ 的面積，其中 $O$ 為原點。（3 分）",
+   "html": "<p>直線 $L$ 分別與正 $x$ 軸及正 $y$ 軸相交於點 $M$ 及點 $N$。設 $P$ 為直角坐標平面上的一動點使得 $MP = NP$。將 $P$ 的軌跡記為 $\\Gamma$。已知 $\\Gamma$ 的方程為 $3x - 2y - 30 = 0$。</p>\n<p>(a) 描述 $\\Gamma$ 與 $MN$ 之間的幾何關係。（1 分）</p>\n<p>(b) 求 $L$ 的方程。（3 分）</p>\n<p>(c) 假定 $\\Gamma$ 分別與 $L$ 及 $x$ 軸相交於點 $Q$ 及點 $R$。求四邊形 $ONQR$ 的面積，其中 $O$ 為原點。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "14",
+   "title": "甲部(2) 第 14 題",
+   "section": "Paper 1　甲部(2)",
+   "tags": [
+    "立體圖形",
+    "求積法"
+   ],
+   "text": "一實心金屬直立圓錐體的高及底半徑分別為 $45\\,\\text{cm}$ 及 $24\\,\\text{cm}$。將該圓錐體以一平行於其底的平面分成一圓錐體及一平截頭體 $X$。已知 $X$ 的高為 $30\\,\\text{cm}$。\n\n(a) 以 $\\pi$ 表 $X$ 的體積。（3 分）\n\n(b) 以 $\\pi$ 表 $X$ 的總表面面積。（3 分）\n\n(c) 把 $X$ 熔化，並重鑄成一實心正方體。該正方體的總表面面積是否超過 $X$ 的總表面面積？試解釋你的答案。（3 分）",
+   "html": "<p>一實心金屬直立圓錐體的高及底半徑分別為 $45\\,\\text{cm}$ 及 $24\\,\\text{cm}$。將該圓錐體以一平行於其底的平面分成一圓錐體及一平截頭體 $X$。已知 $X$ 的高為 $30\\,\\text{cm}$。</p>\n<p>(a) 以 $\\pi$ 表 $X$ 的體積。（3 分）</p>\n<p>(b) 以 $\\pi$ 表 $X$ 的總表面面積。（3 分）</p>\n<p>(c) 把 $X$ 熔化，並重鑄成一實心正方體。該正方體的總表面面積是否超過 $X$ 的總表面面積？試解釋你的答案。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "15",
+   "title": "乙部 第 15 題",
+   "section": "Paper 1　乙部",
+   "tags": [
+    "概率"
+   ],
+   "text": "某盒子內有 8 隻白色碟、4 隻紅色碟及 1 隻黑色碟。若從該盒子中隨機同時抽出 3 隻碟，求\n\n(a) 所抽出 3 隻碟的顏色是相同的概率；（2 分）\n\n(b) 所抽出 3 隻碟的顏色是全不相同的概率。（2 分）",
+   "html": "<p>某盒子內有 8 隻白色碟、4 隻紅色碟及 1 隻黑色碟。若從該盒子中隨機同時抽出 3 隻碟，求</p>\n<p>(a) 所抽出 3 隻碟的顏色是相同的概率；（2 分）</p>\n<p>(b) 所抽出 3 隻碟的顏色是全不相同的概率。（2 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "16",
+   "title": "乙部 第 16 題",
+   "section": "Paper 1　乙部",
+   "tags": [
+    "對數"
+   ],
+   "text": "已知 $\\begin{cases} \\log_3 x + \\log_3 y = 9 \\\\ \\log_x 81 - \\log_y 9 = 1 \\end{cases}$，其中 $0 < x < y$。\n\n(a) 設 $u = \\log_3 y$。證明 $u^2 - 3u - 18 = 0$。（2 分）\n\n(b) 求 $x$。（2 分）",
+   "html": "<p>已知 $\\begin{cases} \\log_3 x + \\log_3 y = 9 \\\\ \\log_x 81 - \\log_y 9 = 1 \\end{cases}$，其中 $0 &lt; x &lt; y$。</p>\n<p>(a) 設 $u = \\log_3 y$。證明 $u^2 - 3u - 18 = 0$。（2 分）</p>\n<p>(b) 求 $x$。（2 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "17",
+   "title": "乙部 第 17 題",
+   "section": "Paper 1　乙部",
+   "tags": [
+    "數列"
+   ],
+   "text": "設 $\\mathrm{T}(n)$ 為一等差數列的第 $n$ 項使得 $\\mathrm{T}(1) \\neq \\mathrm{T}(2)$ 及 $\\mathrm{T}(47) = 456$。已知 $\\mathrm{T}(9)$、$\\mathrm{T}(47)$、$\\mathrm{T}(199)$ 為一等比數列。\n\n(a) 求 $\\mathrm{T}(1)$。（3 分）\n\n(b) 求 $n$ 的最小值使得該等差數列的首 $n$ 項之和大於 $10^6$。（3 分）",
+   "html": "<p>設 $\\mathrm{T}(n)$ 為一等差數列的第 $n$ 項使得 $\\mathrm{T}(1) \\neq \\mathrm{T}(2)$ 及 $\\mathrm{T}(47) = 456$。已知 $\\mathrm{T}(9)$、$\\mathrm{T}(47)$、$\\mathrm{T}(199)$ 為一等比數列。</p>\n<p>(a) 求 $\\mathrm{T}(1)$。（3 分）</p>\n<p>(b) 求 $n$ 的最小值使得該等差數列的首 $n$ 項之和大於 $10^6$。（3 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "18",
+   "title": "乙部 第 18 題",
+   "section": "Paper 1　乙部",
+   "tags": [
+    "二次函數"
+   ],
+   "text": "設 $\\mathrm{g}(x) = 3x^2 - 6kx + 24x + 3k^2 - 24k + 55$，其中 $k$ 為一正常數。將 $y = \\mathrm{g}(x)$ 的圖像的頂點記為 $R$。\n\n(a) 利用配方法，以 $k$ 表 $R$ 的坐標。（2 分）\n\n(b) 藉將 $y = \\mathrm{g}(x)$ 的圖像向右平移 6 單位，然後向下平移 10 單位得出 $y = \\mathrm{h}(x)$ 的圖像。將 $y = \\mathrm{h}(x)$ 的圖像的頂點記為 $S$。設 $T$ 為一點使得 $\\triangle RST$ 的垂心為原點。\n\n(i) 以 $k$ 表 $T$ 的坐標。\n\n(ii) 點 $U$ 的坐標為 $(-5, 5)$。設 $V$ 為 $RS$ 上的一點使得 $TV$ 垂直於 $RS$。已知 $S$、$T$、$U$ 與 $V$ 共圓。求 $k$。（7 分）",
+   "html": "<p>設 $\\mathrm{g}(x) = 3x^2 - 6kx + 24x + 3k^2 - 24k + 55$，其中 $k$ 為一正常數。將 $y = \\mathrm{g}(x)$ 的圖像的頂點記為 $R$。</p>\n<p>(a) 利用配方法，以 $k$ 表 $R$ 的坐標。（2 分）</p>\n<p>(b) 藉將 $y = \\mathrm{g}(x)$ 的圖像向右平移 6 單位，然後向下平移 10 單位得出 $y = \\mathrm{h}(x)$ 的圖像。將 $y = \\mathrm{h}(x)$ 的圖像的頂點記為 $S$。設 $T$ 為一點使得 $\\triangle RST$ 的垂心為原點。</p>\n<p>(i) 以 $k$ 表 $T$ 的坐標。</p>\n<p>(ii) 點 $U$ 的坐標為 $(-5, 5)$。設 $V$ 為 $RS$ 上的一點使得 $TV$ 垂直於 $RS$。已知 $S$、$T$、$U$ 與 $V$ 共圓。求 $k$。（7 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": "19",
+   "title": "乙部 第 19 題",
+   "section": "Paper 1　乙部",
+   "tags": [
+    "圓的方程"
+   ],
+   "text": "直線 $L$ 的方程為 $4x - 3y + 83 = 0$。圓 $C$ 的方程為 $x^2 + y^2 + ax - 2y + b = 0$，其中 $a$ 及 $b$ 均為正常數。已知 $C$ 通過點 $(-10, 9)$ 且 $L$ 為 $C$ 的切線。\n\n(a) 證明方程 $25x^2 + (9a + 640)x + (90a + 4924) = 0$ 有等根。由此，求 $a$ 及 $b$。（4 分）\n\n(b) 點 $P$ 的坐標為 $(-20, 1)$。設 $Q$ 為在 $L$ 之下的一點使得 $PQ$ 與 $C$ 相切且 $PQ = 25$。將 $C$ 的圓心記為 $I$。\n\n(i) 求 $\\cos \\angle IPQ$。\n\n(ii) 求 $I$ 與 $Q$ 間的距離，答案以根式表示。\n\n(iii) 設 $R$ 為 $L$ 上的一點使得 $C$ 為 $\\triangle PQR$ 的內切圓。將 $\\triangle PQR$ 的外接圓的半徑記為 $r$。某人宣稱 $r > PQ$。該宣稱是否正確？試解釋你的答案。（8 分）",
+   "html": "<p>直線 $L$ 的方程為 $4x - 3y + 83 = 0$。圓 $C$ 的方程為 $x^2 + y^2 + ax - 2y + b = 0$，其中 $a$ 及 $b$ 均為正常數。已知 $C$ 通過點 $(-10, 9)$ 且 $L$ 為 $C$ 的切線。</p>\n<p>(a) 證明方程 $25x^2 + (9a + 640)x + (90a + 4924) = 0$ 有等根。由此，求 $a$ 及 $b$。（4 分）</p>\n<p>(b) 點 $P$ 的坐標為 $(-20, 1)$。設 $Q$ 為在 $L$ 之下的一點使得 $PQ$ 與 $C$ 相切且 $PQ = 25$。將 $C$ 的圓心記為 $I$。</p>\n<p>(i) 求 $\\cos \\angle IPQ$。</p>\n<p>(ii) 求 $I$ 與 $Q$ 間的距離，答案以根式表示。</p>\n<p>(iii) 設 $R$ 為 $L$ 上的一點使得 $C$ 為 $\\triangle PQR$ 的內切圓。將 $\\triangle PQR$ 的外接圓的半徑記為 $r$。某人宣稱 $r &gt; PQ$。該宣稱是否正確？試解釋你的答案。（8 分）</p>",
+   "file": "2025_P1_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "$\\frac{1}{k+2}+\\frac{3}{5k-6}=$\n\n- A. $\\frac{-8k}{(k+2)(5k-6)}$。\n- B. $\\frac{-2k}{(k+2)(5k-6)}$。\n- C. $\\frac{2k}{(k+2)(5k-6)}$。\n- D. $\\frac{8k}{(k+2)(5k-6)}$。",
+   "html": "<p>$\\frac{1}{k+2}+\\frac{3}{5k-6}=$</p>\n<ul>\n<li>A. $\\frac{-8k}{(k+2)(5k-6)}$。</li>\n<li>B. $\\frac{-2k}{(k+2)(5k-6)}$。</li>\n<li>C. $\\frac{2k}{(k+2)(5k-6)}$。</li>\n<li>D. $\\frac{8k}{(k+2)(5k-6)}$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "$\\frac{9^{3n+1}}{(3^{2n+3})(27^{2n+1})}=$\n\n- A. $9^{-n-2}$。\n- B. $9^{-n-1}$。\n- C. $9^{n-2}$。\n- D. $9^{n-1}$。",
+   "html": "<p>$\\frac{9^{3n+1}}{(3^{2n+3})(27^{2n+1})}=$</p>\n<ul>\n<li>A. $9^{-n-2}$。</li>\n<li>B. $9^{-n-1}$。</li>\n<li>C. $9^{n-2}$。</li>\n<li>D. $9^{n-1}$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "$(2\\alpha-\\beta)^2+(\\alpha-2\\beta)^2=$\n\n- A. $3\\alpha^2-4\\alpha\\beta+3\\beta^2$。\n- B. $3\\alpha^2-8\\alpha\\beta+3\\beta^2$。\n- C. $5\\alpha^2-4\\alpha\\beta+5\\beta^2$。\n- D. $5\\alpha^2-8\\alpha\\beta+5\\beta^2$。",
+   "html": "<p>$(2\\alpha-\\beta)^2+(\\alpha-2\\beta)^2=$</p>\n<ul>\n<li>A. $3\\alpha^2-4\\alpha\\beta+3\\beta^2$。</li>\n<li>B. $3\\alpha^2-8\\alpha\\beta+3\\beta^2$。</li>\n<li>C. $5\\alpha^2-4\\alpha\\beta+5\\beta^2$。</li>\n<li>D. $5\\alpha^2-8\\alpha\\beta+5\\beta^2$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "$230.045678=$\n\n- A. 230.0（準確至四位有效數字）。\n- B. 230.046（準確至四位有效數字）。\n- C. 230.0456（準確至四位小數）。\n- D. 230.04568（準確至四位小數）。",
+   "html": "<p>$230.045678=$</p>\n<ul>\n<li>A. 230.0（準確至四位有效數字）。</li>\n<li>B. 230.046（準確至四位有效數字）。</li>\n<li>C. 230.0456（準確至四位小數）。</li>\n<li>D. 230.04568（準確至四位小數）。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "若 $m$ 及 $n$ 均為常數使得 $(x-5)(x+m)-4(x+n)\\equiv x(x+6)+1$，則 $n=$\n\n- A. $-19$。\n- B. $-3$。\n- C. $9$。\n- D. $15$。",
+   "html": "<p>若 $m$ 及 $n$ 均為常數使得 $(x-5)(x+m)-4(x+n)\\equiv x(x+6)+1$，則 $n=$</p>\n<ul>\n<li>A. $-19$。</li>\n<li>B. $-3$。</li>\n<li>C. $9$。</li>\n<li>D. $15$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "解 $(x+2s)(x+t)=sx+st$，其中 $s$ 及 $t$ 均為常數。\n\n- A. $x=-s$\n- B. $x=-2s$\n- C. $x=-s$ 或 $x=-t$\n- D. $x=-2s$ 或 $x=-t$",
+   "html": "<p>解 $(x+2s)(x+t)=sx+st$，其中 $s$ 及 $t$ 均為常數。</p>\n<ul>\n<li>A. $x=-s$</li>\n<li>B. $x=-2s$</li>\n<li>C. $x=-s$ 或 $x=-t$</li>\n<li>D. $x=-2s$ 或 $x=-t$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "設 $\\mathrm{f}(x)=(x+d)(x-2)+9x$，其中 $d$ 為一常數。若 $\\mathrm{f}(1+d)=0$，則 $d=$\n\n- A. $-2$。\n- B. $-1$。\n- C. $1$。\n- D. $2$。",
+   "html": "<p>設 $\\mathrm{f}(x)=(x+d)(x-2)+9x$，其中 $d$ 為一常數。若 $\\mathrm{f}(1+d)=0$，則 $d=$</p>\n<ul>\n<li>A. $-2$。</li>\n<li>B. $-1$。</li>\n<li>C. $1$。</li>\n<li>D. $2$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "設 $\\mathrm{g}(x)=hx^3+2x^2+kx-5$，其中 $h$ 及 $k$ 均為常數。若 $\\mathrm{g}(x)$ 可被 $x-4$ 整除，求當 $\\mathrm{g}(x)$ 除以 $x+4$ 時的餘數。\n\n- A. $-27$\n- B. $-10$\n- C. $0$\n- D. $54$",
+   "html": "<p>設 $\\mathrm{g}(x)=hx^3+2x^2+kx-5$，其中 $h$ 及 $k$ 均為常數。若 $\\mathrm{g}(x)$ 可被 $x-4$ 整除，求當 $\\mathrm{g}(x)$ 除以 $x+4$ 時的餘數。</p>\n<ul>\n<li>A. $-27$</li>\n<li>B. $-10$</li>\n<li>C. $0$</li>\n<li>D. $54$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "$x-1>\\frac{2x-9}{3}$ 或 $3x+12\\geq 0$ 的解為\n\n- A. $x\\leq -4$。\n- B. $x\\geq -4$。\n- C. $x<-6$。\n- D. $x>-6$。",
+   "html": "<p>$x-1&gt;\\frac{2x-9}{3}$ 或 $3x+12\\geq 0$ 的解為</p>\n<ul>\n<li>A. $x\\leq -4$。</li>\n<li>B. $x\\geq -4$。</li>\n<li>C. $x&lt;-6$。</li>\n<li>D. $x&gt;-6$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "$S$ 牌米及 $T$ 牌米的成本分別為 \\$12/kg 及 \\$18/kg。若 $s\\text{ kg}$ 的 $S$ 牌米與 $t\\text{ kg}$ 的 $T$ 牌米混合使得混合後的米的成本為 \\$16/kg，則 $s:t=$\n\n- A. $1:2$。\n- B. $2:1$。\n- C. $2:3$。\n- D. $3:2$。",
+   "html": "<p>$S$ 牌米及 $T$ 牌米的成本分別為 \\$12/kg 及 \\$18/kg。若 $s\\text{ kg}$ 的 $S$ 牌米與 $t\\text{ kg}$ 的 $T$ 牌米混合使得混合後的米的成本為 \\$16/kg，則 $s:t=$</p>\n<ul>\n<li>A. $1:2$。</li>\n<li>B. $2:1$。</li>\n<li>C. $2:3$。</li>\n<li>D. $3:2$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "存款 \\$$P$，年利率 $4\\%$，年期 $5$ 年，複利計算，每季一結。若本利和為 \\$80 000，求 $P$ 準確至最接近的整數。\n\n- A. 65 520\n- B. 65 564\n- C. 65 754\n- D. 66 667",
+   "html": "<p>存款 \\$$P$，年利率 $4\\%$，年期 $5$ 年，複利計算，每季一結。若本利和為 \\$80 000，求 $P$ 準確至最接近的整數。</p>\n<ul>\n<li>A. 65 520</li>\n<li>B. 65 564</li>\n<li>C. 65 754</li>\n<li>D. 66 667</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "已知 $w$ 隨 $u$ 的平方根正變且隨 $v$ 反變。若 $u$ 增加 $44\\%$ 且 $v$ 減少 $20\\%$，則 $w$ 增加\n\n- A. $40\\%$。\n- B. $50\\%$。\n- C. $64\\%$。\n- D. $80\\%$。",
+   "html": "<p>已知 $w$ 隨 $u$ 的平方根正變且隨 $v$ 反變。若 $u$ 增加 $44\\%$ 且 $v$ 減少 $20\\%$，則 $w$ 增加</p>\n<ul>\n<li>A. $40\\%$。</li>\n<li>B. $50\\%$。</li>\n<li>C. $64\\%$。</li>\n<li>D. $80\\%$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "設 $a_n$ 為某數列的第 $n$ 項。若 $a_2=7$、$a_5=35$ 及對任意正整數 $n$，$a_{n+2}=3a_{n+1}-2a_n$，則 $a_8=$\n\n- A. $67$。\n- B. $131$。\n- C. $259$。\n- D. $515$。",
+   "html": "<p>設 $a_n$ 為某數列的第 $n$ 項。若 $a_2=7$、$a_5=35$ 及對任意正整數 $n$，$a_{n+2}=3a_{n+1}-2a_n$，則 $a_8=$</p>\n<ul>\n<li>A. $67$。</li>\n<li>B. $131$。</li>\n<li>C. $259$。</li>\n<li>D. $515$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "14",
+   "title": "第 14 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圖中，直線 $L_1$ 及直線 $L_2$ 的方程分別為 $ax+y=b$ 及 $cx+y=d$。已知 $L_1$ 與 $L_2$ 相交於正 $x$ 軸上的一點。下列何者正確？\n\nI. $a<c$\nII. $b>d$\nIII. $ad=bc$\n\n\n![Figure Q14](2026P2_zh_figs_svg/2026P2_zh_Q14.svg)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>圖中，直線 $L_1$ 及直線 $L_2$ 的方程分別為 $ax+y=b$ 及 $cx+y=d$。已知 $L_1$ 與 $L_2$ 相交於正 $x$ 軸上的一點。下列何者正確？</p>\n<p>I. $a&lt;c$\nII. $b&gt;d$\nIII. $ad=bc$</p>\n<p><img alt=\"Figure Q14\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q14.svg\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "直角坐標平面（x 軸、y 軸附箭嘴，原點 O）：兩條負斜率直線 L1（較陡、y 截距較高）及 L2（較緩、y 截距較低）均標於 y 軸左側，兩線相交於正 x 軸上並略為伸入第四象限。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "15",
+   "title": "第 15 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "設 $p$ 及 $q$ 均為實常數使得 $pq<0$。下列有關 $y=(px+1)(qx+2)$ 的圖像之敍述，何者正確？\n\nI. 該圖像開口向下。\nII. 該圖像有兩個 $x$ 截距。\nIII. 該圖像通過原點。\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>設 $p$ 及 $q$ 均為實常數使得 $pq&lt;0$。下列有關 $y=(px+1)(qx+2)$ 的圖像之敍述，何者正確？</p>\n<p>I. 該圖像開口向下。\nII. 該圖像有兩個 $x$ 截距。\nIII. 該圖像通過原點。</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "16",
+   "title": "第 16 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "某扇形的周界及面積分別為 $k\\text{ cm}$ 及 $3k\\text{ cm}^2$。若該扇形的半徑為 $14\\text{ cm}$，則該扇形的弧長為\n\n- A. $19\\text{ cm}$。\n- B. $21\\text{ cm}$。\n- C. $28\\text{ cm}$。\n- D. $49\\text{ cm}$。",
+   "html": "<p>某扇形的周界及面積分別為 $k\\text{ cm}$ 及 $3k\\text{ cm}^2$。若該扇形的半徑為 $14\\text{ cm}$，則該扇形的弧長為</p>\n<ul>\n<li>A. $19\\text{ cm}$。</li>\n<li>B. $21\\text{ cm}$。</li>\n<li>C. $28\\text{ cm}$。</li>\n<li>D. $49\\text{ cm}$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "17",
+   "title": "第 17 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "某直立角錐體的底為一長方形。該底的長及闊分別為 $18\\text{ cm}$ 及 $16\\text{ cm}$。該角錐體的高為 $12\\text{ cm}$。將該角錐體以一平行於其底的平面分成一角錐體 $X$ 及一平截頭體 $Y$。若 $X$ 的底的闊為 $12\\text{ cm}$，則 $Y$ 的體積為\n\n- A. $486\\text{ cm}^3$。\n- B. $666\\text{ cm}^3$。\n- C. $688\\text{ cm}^3$。\n- D. $944\\text{ cm}^3$。",
+   "html": "<p>某直立角錐體的底為一長方形。該底的長及闊分別為 $18\\text{ cm}$ 及 $16\\text{ cm}$。該角錐體的高為 $12\\text{ cm}$。將該角錐體以一平行於其底的平面分成一角錐體 $X$ 及一平截頭體 $Y$。若 $X$ 的底的闊為 $12\\text{ cm}$，則 $Y$ 的體積為</p>\n<ul>\n<li>A. $486\\text{ cm}^3$。</li>\n<li>B. $666\\text{ cm}^3$。</li>\n<li>C. $688\\text{ cm}^3$。</li>\n<li>D. $944\\text{ cm}^3$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "18",
+   "title": "第 18 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圖中，$ABCD$ 為一梯形且 $AB//DC$ 及 $AB:CD=3:5$。設 $E$ 為 $BD$ 上的一點使得 $BE:ED=2:3$。已知 $AB//EF$ 及 $AD//BF$。若 $\\Delta ABD$ 的面積為 $225\\text{ cm}^2$，則梯形 $CDEF$ 的面積為\n\n\n![Figure Q18](2026P2_zh_figs_svg/2026P2_zh_Q18.svg)\n\n- A. $222\\text{ cm}^2$。\n- B. $260\\text{ cm}^2$。\n- C. $279\\text{ cm}^2$。\n- D. $285\\text{ cm}^2$。",
+   "html": "<p>圖中，$ABCD$ 為一梯形且 $AB//DC$ 及 $AB:CD=3:5$。設 $E$ 為 $BD$ 上的一點使得 $BE:ED=2:3$。已知 $AB//EF$ 及 $AD//BF$。若 $\\Delta ABD$ 的面積為 $225\\text{ cm}^2$，則梯形 $CDEF$ 的面積為</p>\n<p><img alt=\"Figure Q18\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q18.svg\" /></p>\n<ul>\n<li>A. $222\\text{ cm}^2$。</li>\n<li>B. $260\\text{ cm}^2$。</li>\n<li>C. $279\\text{ cm}^2$。</li>\n<li>D. $285\\text{ cm}^2$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "梯形 ABCD（AB // DC，AB < DC，A 左上、B 右上、D 左下、C 右下），對角線 BD 上有一點 E（BE:ED = 2:3）。內部點 F 位於 E 右側，水平線段 EF // AB，BF // AD，並連 FC 形成梯形 CDEF。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "19",
+   "title": "第 19 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "已知 $\\Delta PQR$ 為一直角三角形且 $\\angle QPR=90^\\circ$。將 $\\Delta PQR$ 的面積記為 $S$。若 $QR=p$、$PR=q$ 及 $\\angle PQR=\\theta$，則下列何者必為正確？\n\n- A. $S=\\frac{1}{2}pq$\n- B. $S=\\frac{1}{2}pq\\sin\\theta$\n- C. $S=\\frac{1}{2}pq\\cos\\theta$\n- D. $S=\\frac{1}{2}pq\\tan\\theta$",
+   "html": "<p>已知 $\\Delta PQR$ 為一直角三角形且 $\\angle QPR=90^\\circ$。將 $\\Delta PQR$ 的面積記為 $S$。若 $QR=p$、$PR=q$ 及 $\\angle PQR=\\theta$，則下列何者必為正確？</p>\n<ul>\n<li>A. $S=\\frac{1}{2}pq$</li>\n<li>B. $S=\\frac{1}{2}pq\\sin\\theta$</li>\n<li>C. $S=\\frac{1}{2}pq\\cos\\theta$</li>\n<li>D. $S=\\frac{1}{2}pq\\tan\\theta$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "20",
+   "title": "第 20 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圖中，$ABCD$ 為一長方形。設 $E$ 為 $BC$ 上的一點。$AB$ 的延線與 $DE$ 的延線相交於點 $F$。若 $AB=3\\text{ cm}$、$BE=12\\text{ cm}$ 及 $CE=4\\text{ cm}$，則 $EF=$\n\n\n![Figure Q20](2026P2_zh_figs_svg/2026P2_zh_Q20.svg)\n\n- A. $13\\text{ cm}$。\n- B. $15\\text{ cm}$。\n- C. $16\\text{ cm}$。\n- D. $20\\text{ cm}$。",
+   "html": "<p>圖中，$ABCD$ 為一長方形。設 $E$ 為 $BC$ 上的一點。$AB$ 的延線與 $DE$ 的延線相交於點 $F$。若 $AB=3\\text{ cm}$、$BE=12\\text{ cm}$ 及 $CE=4\\text{ cm}$，則 $EF=$</p>\n<p><img alt=\"Figure Q20\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q20.svg\" /></p>\n<ul>\n<li>A. $13\\text{ cm}$。</li>\n<li>B. $15\\text{ cm}$。</li>\n<li>C. $16\\text{ cm}$。</li>\n<li>D. $20\\text{ cm}$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "水平長方形 ABCD（C 左上、B 右上、D 左下、A 右下）。E 為 BC 上較近 C 的點，AB 的延長線與 DE 的延長線相交於上方點 F（圖中無直角記號）。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "21",
+   "title": "第 21 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "已知 $WXYZ$ 為四邊形，其中 $\\angle WXY=\\angle YWZ$ 及 $\\angle WYX=\\angle WZY$。若 $WX=9\\text{ cm}$、$WY=40\\text{ cm}$ 及 $XY=41\\text{ cm}$，求四邊形 $WXYZ$ 的周界。\n\n- A. $100\\text{ cm}$\n- B. $180\\text{ cm}$\n- C. $410\\text{ cm}$\n- D. $490\\text{ cm}$",
+   "html": "<p>已知 $WXYZ$ 為四邊形，其中 $\\angle WXY=\\angle YWZ$ 及 $\\angle WYX=\\angle WZY$。若 $WX=9\\text{ cm}$、$WY=40\\text{ cm}$ 及 $XY=41\\text{ cm}$，求四邊形 $WXYZ$ 的周界。</p>\n<ul>\n<li>A. $100\\text{ cm}$</li>\n<li>B. $180\\text{ cm}$</li>\n<li>C. $410\\text{ cm}$</li>\n<li>D. $490\\text{ cm}$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "22",
+   "title": "第 22 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "根據圖中所示，下列何者必為正確？\n\n\n![Figure Q22](2026P2_zh_figs_svg/2026P2_zh_Q22.svg)\n\n- A. $p=r$\n- B. $q=90^\\circ$\n- C. $p+r=q$\n- D. $p+q+r=180^\\circ$",
+   "html": "<p>根據圖中所示，下列何者必為正確？</p>\n<p><img alt=\"Figure Q22\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q22.svg\" /></p>\n<ul>\n<li>A. $p=r$</li>\n<li>B. $q=90^\\circ$</li>\n<li>C. $p+r=q$</li>\n<li>D. $p+q+r=180^\\circ$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "凹五邊形：左側垂直，上下邊水平且左上與左下角均有直角記號。右側兩條斜邊向內凹入成頂點，右上銳角標為 p、右下銳角標為 r，右側外側介乎兩斜邊之間的角標為 q。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "23",
+   "title": "第 23 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "已知 $ABCDEF$ 為一正 $6$ 邊形。若 $AC$ 與 $BF$ 相交於點 $G$，則下列何者正確？\n\nI. $BG//CE$\nII. $\\Delta ABG\\sim\\Delta BDC$\nIII. $\\Delta AGF\\cong\\Delta BGC$\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>已知 $ABCDEF$ 為一正 $6$ 邊形。若 $AC$ 與 $BF$ 相交於點 $G$，則下列何者正確？</p>\n<p>I. $BG//CE$\nII. $\\Delta ABG\\sim\\Delta BDC$\nIII. $\\Delta AGF\\cong\\Delta BGC$</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "24",
+   "title": "第 24 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "點 $(3,1)$ 向左平移 $5$ 單位至點 $U$，然後 $U$ 繞原點逆時針方向旋轉 $270^\\circ$ 至點 $V$。求 $V$ 的 $y$ 坐標。\n\n- A. $-2$\n- B. $-1$\n- C. $1$\n- D. $2$",
+   "html": "<p>點 $(3,1)$ 向左平移 $5$ 單位至點 $U$，然後 $U$ 繞原點逆時針方向旋轉 $270^\\circ$ 至點 $V$。求 $V$ 的 $y$ 坐標。</p>\n<ul>\n<li>A. $-2$</li>\n<li>B. $-1$</li>\n<li>C. $1$</li>\n<li>D. $2$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "25",
+   "title": "第 25 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圖中，$O$ 為圓 $PQRS$ 的圓心。$PR$ 與 $OQ$ 相交於點 $T$。若 $\\angle POT=82^\\circ$ 及 $\\angle PTQ=104^\\circ$，則 $\\angle QSR=$\n\n\n![Figure Q25](2026P2_zh_figs_svg/2026P2_zh_Q25.svg)\n\n- A. $22^\\circ$。\n- B. $27^\\circ$。\n- C. $30^\\circ$。\n- D. $49^\\circ$。",
+   "html": "<p>圖中，$O$ 為圓 $PQRS$ 的圓心。$PR$ 與 $OQ$ 相交於點 $T$。若 $\\angle POT=82^\\circ$ 及 $\\angle PTQ=104^\\circ$，則 $\\angle QSR=$</p>\n<p><img alt=\"Figure Q25\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q25.svg\" /></p>\n<ul>\n<li>A. $22^\\circ$。</li>\n<li>B. $27^\\circ$。</li>\n<li>C. $30^\\circ$。</li>\n<li>D. $49^\\circ$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "圓 PQRS，圓心 O 位於內部（P 左下、Q 右下、R 右上、S 左上）。畫出半徑 OP、OQ 及弦 PR、SQ、SR，PR 與 OQ 相交於 T，頂點 S 處標有 ∠QSR 的角弧。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "26",
+   "title": "第 26 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "直線 $L_1$ 及直線 $L_2$ 的方程分別為 $3x+5y=6$ 及 $6x-10y=13$。設 $P$ 為直角坐標平面上的一動點使得由 $P$ 至 $L_1$ 的垂直距離等於由 $P$ 至 $L_2$ 的垂直距離。$P$ 的軌跡為\n\n- A. 一點。\n- B. 一圓。\n- C. 一正方形。\n- D. 一對直線。",
+   "html": "<p>直線 $L_1$ 及直線 $L_2$ 的方程分別為 $3x+5y=6$ 及 $6x-10y=13$。設 $P$ 為直角坐標平面上的一動點使得由 $P$ 至 $L_1$ 的垂直距離等於由 $P$ 至 $L_2$ 的垂直距離。$P$ 的軌跡為</p>\n<ul>\n<li>A. 一點。</li>\n<li>B. 一圓。</li>\n<li>C. 一正方形。</li>\n<li>D. 一對直線。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "27",
+   "title": "第 27 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圓 $C$ 的圓心的 $x$ 坐標為 $5$。若 $C$ 通過點 $(5,0)$ 及點 $(11,4)$，則 $C$ 的圓周為\n\n- A. $13\\pi$。\n- B. $14\\pi$。\n- C. $22\\pi$。\n- D. $42\\pi$。",
+   "html": "<p>圓 $C$ 的圓心的 $x$ 坐標為 $5$。若 $C$ 通過點 $(5,0)$ 及點 $(11,4)$，則 $C$ 的圓周為</p>\n<ul>\n<li>A. $13\\pi$。</li>\n<li>B. $14\\pi$。</li>\n<li>C. $22\\pi$。</li>\n<li>D. $42\\pi$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "28",
+   "title": "第 28 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "某袋子內有五張分別記有數字 $2$、$2$、$3$、$4$ 及 $6$ 的紙卡。從該袋子中隨機同時抽出兩張紙卡。求抽出數字之和大於 $7$ 的概率。\n\n- A. $\\frac{1}{2}$\n- B. $\\frac{1}{5}$\n- C. $\\frac{2}{5}$\n- D. $\\frac{3}{10}$",
+   "html": "<p>某袋子內有五張分別記有數字 $2$、$2$、$3$、$4$ 及 $6$ 的紙卡。從該袋子中隨機同時抽出兩張紙卡。求抽出數字之和大於 $7$ 的概率。</p>\n<ul>\n<li>A. $\\frac{1}{2}$</li>\n<li>B. $\\frac{1}{5}$</li>\n<li>C. $\\frac{2}{5}$</li>\n<li>D. $\\frac{3}{10}$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "29",
+   "title": "第 29 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "下列何者能從任意一框線圖得出？\n\nI. 平均值\nII. 下四分位數\nIII. 四分位數間距\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
+   "html": "<p>下列何者能從任意一框線圖得出？</p>\n<p>I. 平均值\nII. 下四分位數\nIII. 四分位數間距</p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "30",
+   "title": "第 30 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "考慮以下整數：\n\n4　　7　　7　　7　　8　　11　　11　　13　　$x$　　$y$\n\n設 $u$、$v$ 及 $w$ 分別為以上整數的方差、中位數及眾數。若以上整數的平均值及分佈域均為 $9$，則下列何者必為正確？\n\nI. $u<7$\nII. $v>7$\nIII. $w=7$\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
+   "html": "<p>考慮以下整數：</p>\n<p>4　　7　　7　　7　　8　　11　　11　　13　　$x$　　$y$</p>\n<p>設 $u$、$v$ 及 $w$ 分別為以上整數的方差、中位數及眾數。若以上整數的平均值及分佈域均為 $9$，則下列何者必為正確？</p>\n<p>I. $u&lt;7$\nII. $v&gt;7$\nIII. $w=7$</p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "31",
+   "title": "第 31 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "$1010100000001110_2=$\n\n- A. $21\\times 2^{11}+14$。\n- B. $21\\times 2^{11}+28$。\n- C. $21\\times 2^{12}+14$。\n- D. $21\\times 2^{12}+28$。",
+   "html": "<p>$1010100000001110_2=$</p>\n<ul>\n<li>A. $21\\times 2^{11}+14$。</li>\n<li>B. $21\\times 2^{11}+28$。</li>\n<li>C. $21\\times 2^{12}+14$。</li>\n<li>D. $21\\times 2^{12}+28$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "32",
+   "title": "第 32 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "三個數式的 H.C.F. 及 L.C.M. 分別為 $xy^2z^3$ 及 $x^2y^4z^6$。若第一個數式及第二個數式分別為 $xy^3z^6$ 及 $xy^2z^4$，則第三個數式為\n\n- A. $xy^2z^3$。\n- B. $xy^4z^4$。\n- C. $x^2y^2z^4$。\n- D. $x^2y^4z^3$。",
+   "html": "<p>三個數式的 H.C.F. 及 L.C.M. 分別為 $xy^2z^3$ 及 $x^2y^4z^6$。若第一個數式及第二個數式分別為 $xy^3z^6$ 及 $xy^2z^4$，則第三個數式為</p>\n<ul>\n<li>A. $xy^2z^3$。</li>\n<li>B. $xy^4z^4$。</li>\n<li>C. $x^2y^2z^4$。</li>\n<li>D. $x^2y^4z^3$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "33",
+   "title": "第 33 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "某數列的首 $n$ 項之和為 $3^n-1$。下列何者正確？\n\nI. 該數列的第 $2$ 項為 $8$。\nII. 該數列為一等比數列。\nIII. 該數列的所有項均為偶數。\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>某數列的首 $n$ 項之和為 $3^n-1$。下列何者正確？</p>\n<p>I. 該數列的第 $2$ 項為 $8$。\nII. 該數列為一等比數列。\nIII. 該數列的所有項均為偶數。</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "34",
+   "title": "第 34 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "若 $\\beta$ 及 $\\frac{i^4+2i^3+3i^2+4i}{\\beta i-1}$ 均為實數，則 $\\beta=$\n\n- A. $-2$。\n- B. $-1$。\n- C. $1$。\n- D. $2$。",
+   "html": "<p>若 $\\beta$ 及 $\\frac{i^4+2i^3+3i^2+4i}{\\beta i-1}$ 均為實數，則 $\\beta=$</p>\n<ul>\n<li>A. $-2$。</li>\n<li>B. $-1$。</li>\n<li>C. $1$。</li>\n<li>D. $2$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "35",
+   "title": "第 35 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "下列有關 $y=2-\\log_3(x+4)$ 的圖像之敍述，何者正確？\n\nI. 當 $x$ 增加時，$y$ 增加。\nII. 該圖像的 $x$ 截距為 $5$。\nIII. 該圖像的 $y$ 截距為 $2$。\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
+   "html": "<p>下列有關 $y=2-\\log_3(x+4)$ 的圖像之敍述，何者正確？</p>\n<p>I. 當 $x$ 增加時，$y$ 增加。\nII. 該圖像的 $x$ 截距為 $5$。\nIII. 該圖像的 $y$ 截距為 $2$。</p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "36",
+   "title": "第 36 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "已知 $\\log y$ 為 $x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 $2$ 及 $1$。若 $y=ab^x$，求 $a$。\n\n- A. $0.01$\n- B. $0.1$\n- C. $10$\n- D. $100$",
+   "html": "<p>已知 $\\log y$ 為 $x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 $2$ 及 $1$。若 $y=ab^x$，求 $a$。</p>\n<ul>\n<li>A. $0.01$</li>\n<li>B. $0.1$</li>\n<li>C. $10$</li>\n<li>D. $100$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "37",
+   "title": "第 37 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "考慮以下的不等式組：\n\n$\\left\\{\\begin{array}{l} y\\leq 7 \\\\ 3x-4y\\leq 2 \\\\ 6x+13y\\geq 25 \\end{array}\\right.$\n\n設 $R$ 為表示以上的不等式組的解之區域。若 $(x,y)$ 為 $R$ 中的一點，則 $5x+4y+28$ 的最小值為\n\n- A. $1$。\n- B. $19$。\n- C. $42$。\n- D. $106$。",
+   "html": "<p>考慮以下的不等式組：</p>\n<p>$\\left\\{\\begin{array}{l} y\\leq 7 \\\\ 3x-4y\\leq 2 \\\\ 6x+13y\\geq 25 \\end{array}\\right.$</p>\n<p>設 $R$ 為表示以上的不等式組的解之區域。若 $(x,y)$ 為 $R$ 中的一點，則 $5x+4y+28$ 的最小值為</p>\n<ul>\n<li>A. $1$。</li>\n<li>B. $19$。</li>\n<li>C. $42$。</li>\n<li>D. $106$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "38",
+   "title": "第 38 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圖中，$ABCD$ 為一圓。$AC$ 與 $BD$ 相交於點 $E$。延長 $BD$ 至點 $T$ 使得 $TC$ 與該圓相切。已知 $AB//TC$。若 $\\angle AED=85^\\circ$ 及 $\\angle CTE=23^\\circ$，則 $\\angle ADE=$\n\n\n![Figure Q38](2026P2_zh_figs_svg/2026P2_zh_Q38.svg)\n\n- A. $39^\\circ$。\n- B. $56^\\circ$。\n- C. $62^\\circ$。\n- D. $72^\\circ$。",
+   "html": "<p>圖中，$ABCD$ 為一圓。$AC$ 與 $BD$ 相交於點 $E$。延長 $BD$ 至點 $T$ 使得 $TC$ 與該圓相切。已知 $AB//TC$。若 $\\angle AED=85^\\circ$ 及 $\\angle CTE=23^\\circ$，則 $\\angle ADE=$</p>\n<p><img alt=\"Figure Q38\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q38.svg\" /></p>\n<ul>\n<li>A. $39^\\circ$。</li>\n<li>B. $56^\\circ$。</li>\n<li>C. $62^\\circ$。</li>\n<li>D. $72^\\circ$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "圓 ABCD（A 右上、B 左、C 下、D 右），畫出弦 AB、AD、AC、BD，AC 與 BD 相交於 E。BD 延長至圓外點 T，TC 為圓在 C 的切線（AB // TC），頂點 D 處標有 ∠ADE 的角弧。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "39",
+   "title": "第 39 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圖中所示為四邊形 $STUV$，其中 $ST=8\\text{ cm}$ 及 $SV=5\\text{ cm}$。若 $\\angle UTV=30^\\circ$ 及 $\\angle TSU=\\angle TVU=90^\\circ$，求 $\\angle SUV$ 準確至最接近的度。\n\n\n![Figure Q39](2026P2_zh_figs_svg/2026P2_zh_Q39.svg)\n\n- A. $22^\\circ$\n- B. $28^\\circ$\n- C. $30^\\circ$\n- D. $38^\\circ$",
+   "html": "<p>圖中所示為四邊形 $STUV$，其中 $ST=8\\text{ cm}$ 及 $SV=5\\text{ cm}$。若 $\\angle UTV=30^\\circ$ 及 $\\angle TSU=\\angle TVU=90^\\circ$，求 $\\angle SUV$ 準確至最接近的度。</p>\n<p><img alt=\"Figure Q39\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q39.svg\" /></p>\n<ul>\n<li>A. $22^\\circ$</li>\n<li>B. $28^\\circ$</li>\n<li>C. $30^\\circ$</li>\n<li>D. $38^\\circ$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "四邊形 STUV（T 左上、U 右上、S 左下、V 右下），畫出四邊及兩條對角線 TV、SU（於內部相交），頂點 U 處標有 ∠SUV 的角弧（圖中無直角記號）。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "40",
+   "title": "第 40 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "圖中所示為直立角柱體 $ABCDEF$，其中 $AB:AC:AE=1:1:2$。設 $\\theta$ 為平面 $ABC$ 與平面 $BCE$ 間之交角。若 $\\angle BAC=90^\\circ$，求 $\\sin\\theta$。\n\n\n![Figure Q40](2026P2_zh_figs_svg/2026P2_zh_Q40.svg)\n\n- A. $\\frac{1}{3}$\n- B. $\\frac{2}{3}$\n- C. $\\frac{\\sqrt{2}}{4}$\n- D. $\\frac{2\\sqrt{2}}{3}$",
+   "html": "<p>圖中所示為直立角柱體 $ABCDEF$，其中 $AB:AC:AE=1:1:2$。設 $\\theta$ 為平面 $ABC$ 與平面 $BCE$ 間之交角。若 $\\angle BAC=90^\\circ$，求 $\\sin\\theta$。</p>\n<p><img alt=\"Figure Q40\" src=\"2026P2_zh_figs_svg/2026P2_zh_Q40.svg\" /></p>\n<ul>\n<li>A. $\\frac{1}{3}$</li>\n<li>B. $\\frac{2}{3}$</li>\n<li>C. $\\frac{\\sqrt{2}}{4}$</li>\n<li>D. $\\frac{2\\sqrt{2}}{3}$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md",
+   "fig_desc": "直立三角柱體 ABCDEF：頂面 △ABC（C 左上、A 前中右、B 右上後），底面 △DEF（D 左下、E 前中右、F 右下後）。側棱 CD、AE、BF 及前邊均為實線，隱藏底邊 DF 為虛線；並畫出實線面對角線 CE 及 BE 構成 △BCE。"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "41",
+   "title": "第 41 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "當 $90^\\circ\\leq\\theta\\leq 360^\\circ$ 時，方程 $6\\sin^4\\theta-5\\sin^2\\theta+1=0$ 有多少個根？\n\n- A. $2$\n- B. $4$\n- C. $6$\n- D. $8$",
+   "html": "<p>當 $90^\\circ\\leq\\theta\\leq 360^\\circ$ 時，方程 $6\\sin^4\\theta-5\\sin^2\\theta+1=0$ 有多少個根？</p>\n<ul>\n<li>A. $2$</li>\n<li>B. $4$</li>\n<li>C. $6$</li>\n<li>D. $8$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "42",
+   "title": "第 42 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "某班有 $3$ 名男生及 $7$ 名女生。若從該班中隨機選出 $5$ 名學生組成一委員會，求選出至多 $2$ 名男生的概率。\n\n- A. $\\frac{5}{6}$\n- B. $\\frac{11}{12}$\n- C. $\\frac{119}{120}$\n- D. $\\frac{251}{252}$",
+   "html": "<p>某班有 $3$ 名男生及 $7$ 名女生。若從該班中隨機選出 $5$ 名學生組成一委員會，求選出至多 $2$ 名男生的概率。</p>\n<ul>\n<li>A. $\\frac{5}{6}$</li>\n<li>B. $\\frac{11}{12}$</li>\n<li>C. $\\frac{119}{120}$</li>\n<li>D. $\\frac{251}{252}$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "43",
+   "title": "第 43 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "某公司有 $5$ 名全職僱員及 $3$ 名兼職僱員。從該公司中選出 $7$ 名僱員排成一隊。若沒有兼職僱員相鄰而排，則可排成多少不同的隊？\n\n- A. 5 040\n- B. 14 400\n- C. 18 000\n- D. 32 400",
+   "html": "<p>某公司有 $5$ 名全職僱員及 $3$ 名兼職僱員。從該公司中選出 $7$ 名僱員排成一隊。若沒有兼職僱員相鄰而排，則可排成多少不同的隊？</p>\n<ul>\n<li>A. 5 040</li>\n<li>B. 14 400</li>\n<li>C. 18 000</li>\n<li>D. 32 400</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "44",
+   "title": "第 44 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "下表顯示四名學生在某測驗的得分（以分為單位）及其對應的標準分。\n\n| 得分（分） | $\\alpha$ | 40 | 58 | $\\beta$ |\n| --- | :---: | :---: | :---: | :---: |\n| 標準分 | $-1$ | 0 | 2 | 3 |\n\n求 $\\beta-\\alpha$。\n\n- A. $31$\n- B. $36$\n- C. $54$\n- D. $98$",
+   "html": "<p>下表顯示四名學生在某測驗的得分（以分為單位）及其對應的標準分。</p>\n<table>\n<thead>\n<tr>\n<th>得分（分）</th>\n<th style=\"text-align: center;\">$\\alpha$</th>\n<th style=\"text-align: center;\">40</th>\n<th style=\"text-align: center;\">58</th>\n<th style=\"text-align: center;\">$\\beta$</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>標準分</td>\n<td style=\"text-align: center;\">$-1$</td>\n<td style=\"text-align: center;\">0</td>\n<td style=\"text-align: center;\">2</td>\n<td style=\"text-align: center;\">3</td>\n</tr>\n</tbody>\n</table>\n<p>求 $\\beta-\\alpha$。</p>\n<ul>\n<li>A. $31$</li>\n<li>B. $36$</li>\n<li>C. $54$</li>\n<li>D. $98$</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2",
+   "type": "題目",
+   "qno": "45",
+   "title": "第 45 題",
+   "section": "Paper 2",
+   "tags": [],
+   "text": "若五個數 $p$、$q$、$r$、$s$ 及 $t$ 的標準差為 $5$，則 $\\frac{p+2}{5}$、$\\frac{q+2}{5}$、$\\frac{r+2}{5}$、$\\frac{s+2}{5}$ 及 $\\frac{t+2}{5}$ 這五個數的方差為\n\n- A. $1$。\n- B. $5$。\n- C. $9$。\n- D. $25$。",
+   "html": "<p>若五個數 $p$、$q$、$r$、$s$ 及 $t$ 的標準差為 $5$，則 $\\frac{p+2}{5}$、$\\frac{q+2}{5}$、$\\frac{r+2}{5}$、$\\frac{s+2}{5}$ 及 $\\frac{t+2}{5}$ 這五個數的方差為</p>\n<ul>\n<li>A. $1$。</li>\n<li>B. $5$。</li>\n<li>C. $9$。</li>\n<li>D. $25$。</li>\n</ul>",
+   "file": "2026_P2_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M1",
+   "tags": [
+    "概率分佈",
+    "獨立事件"
+   ],
+   "text": "下表顯示一離散隨機變量 $X$ 的概率分佈，其中 $a$ 及 $b$ 均為常數使得 $6 < b < 15$。\n\n| $x$ | 0 | 3 | 6 | $b$ | 15 |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $\\mathrm{P}(X = x)$ | 0.3 | $a$ | 0.1 | 0.2 | 0.2 |\n\n已知 $\\mathrm{Var}(5X) = 739$。\n\n(a) 求 $a$ 及 $b$。\n\n(b) 設 $C$ 為事件 $0 < X \\le 7$。\n\n(i) 設 $D$ 為事件 $4 < X \\le 15$。$C$ 與 $D$ 是否獨立？解釋你的答案。\n\n(ii) 設 $E$ 為一事件使得 $\\mathrm{P}(E) \\neq 0$。若 $C$ 與 $E$ 互斥，寫出 $\\mathrm{P}(E)$ 的最大可取值。 （7 分）",
+   "html": "<p>下表顯示一離散隨機變量 $X$ 的概率分佈，其中 $a$ 及 $b$ 均為常數使得 $6 &lt; b &lt; 15$。</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">$x$</th>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">3</th>\n<th style=\"text-align: center;\">6</th>\n<th style=\"text-align: center;\">$b$</th>\n<th style=\"text-align: center;\">15</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">$\\mathrm{P}(X = x)$</td>\n<td style=\"text-align: center;\">0.3</td>\n<td style=\"text-align: center;\">$a$</td>\n<td style=\"text-align: center;\">0.1</td>\n<td style=\"text-align: center;\">0.2</td>\n<td style=\"text-align: center;\">0.2</td>\n</tr>\n</tbody>\n</table>\n<p>已知 $\\mathrm{Var}(5X) = 739$。</p>\n<p>(a) 求 $a$ 及 $b$。</p>\n<p>(b) 設 $C$ 為事件 $0 &lt; X \\le 7$。</p>\n<p>(i) 設 $D$ 為事件 $4 &lt; X \\le 15$。$C$ 與 $D$ 是否獨立？解釋你的答案。</p>\n<p>(ii) 設 $E$ 為一事件使得 $\\mathrm{P}(E) \\neq 0$。若 $C$ 與 $E$ 互斥，寫出 $\\mathrm{P}(E)$ 的最大可取值。 （7 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M1",
+   "tags": [
+    "概率",
+    "條件概率"
+   ],
+   "text": "在一樂團中 $\\frac{3}{5}$ 的成員佩戴眼鏡。在男成員當中，有 $\\frac{4}{9}$ 佩戴眼鏡。隨機選出的一名成員是沒有佩戴眼鏡的女性的概率為 $\\frac{3}{20}$。\n\n(a) 已知隨機選出的一名成員沒有佩戴眼鏡，求該成員是女性的概率。\n\n(b) 求隨機選出的一名成員是佩戴眼鏡的女性的概率。 （6 分）",
+   "html": "<p>在一樂團中 $\\frac{3}{5}$ 的成員佩戴眼鏡。在男成員當中，有 $\\frac{4}{9}$ 佩戴眼鏡。隨機選出的一名成員是沒有佩戴眼鏡的女性的概率為 $\\frac{3}{20}$。</p>\n<p>(a) 已知隨機選出的一名成員沒有佩戴眼鏡，求該成員是女性的概率。</p>\n<p>(b) 求隨機選出的一名成員是佩戴眼鏡的女性的概率。 （6 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M1",
+   "tags": [
+    "二項分佈"
+   ],
+   "text": "投擲一枚硬幣，擲得字的概率為 $p$，其中 $0 < p < 1$。當投擲該硬幣 20 次時，擲得 1 次字的概率與擲得 3 次字的概率之比為 $49 : 57$。\n\n(a) 求 $p$。\n\n(b) 投擲該硬幣 $k$ 次。求 $k$ 的最小值使擲得至少 1 次字的概率大於 0.85。 （6 分）",
+   "html": "<p>投擲一枚硬幣，擲得字的概率為 $p$，其中 $0 &lt; p &lt; 1$。當投擲該硬幣 20 次時，擲得 1 次字的概率與擲得 3 次字的概率之比為 $49 : 57$。</p>\n<p>(a) 求 $p$。</p>\n<p>(b) 投擲該硬幣 $k$ 次。求 $k$ 的最小值使擲得至少 1 次字的概率大於 0.85。 （6 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M1",
+   "tags": [
+    "置信區間",
+    "標準差"
+   ],
+   "text": "某校各學生每星期的溫習時間依循一平均值為 $\\mu$ 小時的正態分佈。從該校隨機選取一個 81 名學生的樣本。這些學生每星期的溫習時間之平均值及標準差分別為 13 小時及 1.75 小時。\n\n(a) $\\mu$ 的 $\\beta\\%$ 置信區間的寬度為 0.7。求 $\\beta$。\n\n(b) 已知該樣本中有 36 名男生，且這些男生每星期的溫習時間之平均值及標準差分別為 12.5 小時及 2 小時。求該樣本中女生每星期的溫習時間之標準差。\n\n[提示：樣本標準差為 $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\bar{x}^2\\right)}$。] （6 分）",
+   "html": "<p>某校各學生每星期的溫習時間依循一平均值為 $\\mu$ 小時的正態分佈。從該校隨機選取一個 81 名學生的樣本。這些學生每星期的溫習時間之平均值及標準差分別為 13 小時及 1.75 小時。</p>\n<p>(a) $\\mu$ 的 $\\beta\\%$ 置信區間的寬度為 0.7。求 $\\beta$。</p>\n<p>(b) 已知該樣本中有 36 名男生，且這些男生每星期的溫習時間之平均值及標準差分別為 12.5 小時及 2 小時。求該樣本中女生每星期的溫習時間之標準差。</p>\n<p>[提示：樣本標準差為 $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\bar{x}^2\\right)}$。] （6 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M1",
+   "tags": [
+    "二項式定理",
+    "指數級數"
+   ],
+   "text": "設 $n$ 為一正數。\n\n(a) 依 $x$ 的升冪次序展開 $\\frac{2}{e^{nx}}$ 至含 $x^3$ 的項為止。\n\n(b) 考慮 $(1 + 4x)^m + \\frac{2}{e^{nx}}$ 的展開式，其中 $m$ 為一正整數。已知該展開式中 $x$ 及 $x^2$ 的係數分別為 24 及 980。求該展開式中 $x^3$ 的係數。 （7 分）",
+   "html": "<p>設 $n$ 為一正數。</p>\n<p>(a) 依 $x$ 的升冪次序展開 $\\frac{2}{e^{nx}}$ 至含 $x^3$ 的項為止。</p>\n<p>(b) 考慮 $(1 + 4x)^m + \\frac{2}{e^{nx}}$ 的展開式，其中 $m$ 為一正整數。已知該展開式中 $x$ 及 $x^2$ 的係數分別為 24 及 980。求該展開式中 $x^3$ 的係數。 （7 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M1",
+   "tags": [
+    "對數",
+    "微分法"
+   ],
+   "text": "(a) 設 $e^u = (x^2 + x + e)^{2x+1}$。\n\n(i) 將 $u$ 表為 $\\mathrm{p}(x)\\ln(\\mathrm{q}(x))$ 的形式，其中 $\\mathrm{p}(x)$ 及 $\\mathrm{q}(x)$ 均為多項式。\n\n(ii) 以 $x$ 表 $\\frac{\\mathrm{d}}{\\mathrm{d}x}e^u$。\n\n(b) 曲線 $\\Gamma$ 的方程為 $y = (x^2 + x + e)^{2x+1}$。將 $\\Gamma$ 與 $y$ 軸的交點記為 $H$。求 $\\Gamma$ 在 $H$ 的切線的方程。 （7 分）",
+   "html": "<p>(a) 設 $e^u = (x^2 + x + e)^{2x+1}$。</p>\n<p>(i) 將 $u$ 表為 $\\mathrm{p}(x)\\ln(\\mathrm{q}(x))$ 的形式，其中 $\\mathrm{p}(x)$ 及 $\\mathrm{q}(x)$ 均為多項式。</p>\n<p>(ii) 以 $x$ 表 $\\frac{\\mathrm{d}}{\\mathrm{d}x}e^u$。</p>\n<p>(b) 曲線 $\\Gamma$ 的方程為 $y = (x^2 + x + e)^{2x+1}$。將 $\\Gamma$ 與 $y$ 軸的交點記為 $H$。求 $\\Gamma$ 在 $H$ 的切線的方程。 （7 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M1",
+   "tags": [
+    "微分法",
+    "變化率"
+   ],
+   "text": "某電腦程式調整一長方形數碼圖片的長及闊，使得其對角線的長度維持不變，而其闊以恆速率 $0.5\\text{ cm s}^{-1}$ 減少。初始時，該圖片的長及闊分別為 20 cm 及 15 cm。把該圖片的闊記為 $x\\text{ cm}$。求當 $x = 7$ 時該圖片的面積的變率。 （4 分）",
+   "html": "<p>某電腦程式調整一長方形數碼圖片的長及闊，使得其對角線的長度維持不變，而其闊以恆速率 $0.5\\text{ cm s}^{-1}$ 減少。初始時，該圖片的長及闊分別為 20 cm 及 15 cm。把該圖片的闊記為 $x\\text{ cm}$。求當 $x = 7$ 時該圖片的面積的變率。 （4 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M1",
+   "tags": [
+    "正態分佈",
+    "積分法"
+   ],
+   "text": "(a) 利用第 24 頁的標準正態分佈表，計算 $\\displaystyle\\int_{0}^{0.5} e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x$。\n\n(b) 考慮曲線 $C : y = (2x - 1)e^{\\frac{-x^2}{2}}$，其中 $x \\ge 0$。利用 (a) 的結果，求 $C$、$x$ 軸與 $y$ 軸圍成的區域的面積。 （7 分）",
+   "html": "<p>(a) 利用第 24 頁的標準正態分佈表，計算 $\\displaystyle\\int_{0}^{0.5} e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x$。</p>\n<p>(b) 考慮曲線 $C : y = (2x - 1)e^{\\frac{-x^2}{2}}$，其中 $x \\ge 0$。利用 (a) 的結果，求 $C$、$x$ 軸與 $y$ 軸圍成的區域的面積。 （7 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M1",
+   "tags": [
+    "正態分佈",
+    "期望與方差"
+   ],
+   "text": "某大市場內每個南瓜的重量依循一平均值為 $\\mu\\text{ kg}$ 及標準差為 $\\sigma\\text{ kg}$ 的正態分佈。已知該市場內 30.85% 的南瓜每個重量均多於 5.7 kg，而 78.88% 的南瓜每個重量均介乎 $(\\mu - 1.5)\\text{ kg}$ 與 $(\\mu + 1.5)\\text{ kg}$ 之間。\n\n(a) 求 $\\mu$ 及 $\\sigma$。 （3 分）\n\n(b) 假定在該市場內隨機選取 16 個南瓜。求這些南瓜的平均重量不超過 5.4 kg 的概率。 （2 分）\n\n(c) 下表顯示該市場內的南瓜的等級及價錢。\n\n| 一個南瓜的重量（$W\\text{ kg}$） | $W \\le 3.6$ | $3.6 < W \\le 5.7$ | $W > 5.7$ |\n| :---: | :---: | :---: | :---: |\n| 等級 | C | B | A |\n| 價錢（\\$） | 50 | 80 | 100 |\n\n假定在該市場內隨機選取 8 個南瓜並把這些南瓜放進一手推車內。\n\n(i) 求手推車內該些南瓜價錢的期望值。\n\n(ii) 求手推車內有至少 5 個 B 等級的南瓜及至少 1 個 A 等級的南瓜的概率。 （6 分）",
+   "html": "<p>某大市場內每個南瓜的重量依循一平均值為 $\\mu\\text{ kg}$ 及標準差為 $\\sigma\\text{ kg}$ 的正態分佈。已知該市場內 30.85% 的南瓜每個重量均多於 5.7 kg，而 78.88% 的南瓜每個重量均介乎 $(\\mu - 1.5)\\text{ kg}$ 與 $(\\mu + 1.5)\\text{ kg}$ 之間。</p>\n<p>(a) 求 $\\mu$ 及 $\\sigma$。 （3 分）</p>\n<p>(b) 假定在該市場內隨機選取 16 個南瓜。求這些南瓜的平均重量不超過 5.4 kg 的概率。 （2 分）</p>\n<p>(c) 下表顯示該市場內的南瓜的等級及價錢。</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: center;\">一個南瓜的重量（$W\\text{ kg}$）</th>\n<th style=\"text-align: center;\">$W \\le 3.6$</th>\n<th style=\"text-align: center;\">$3.6 &lt; W \\le 5.7$</th>\n<th style=\"text-align: center;\">$W &gt; 5.7$</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">等級</td>\n<td style=\"text-align: center;\">C</td>\n<td style=\"text-align: center;\">B</td>\n<td style=\"text-align: center;\">A</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">價錢（\\$）</td>\n<td style=\"text-align: center;\">50</td>\n<td style=\"text-align: center;\">80</td>\n<td style=\"text-align: center;\">100</td>\n</tr>\n</tbody>\n</table>\n<p>假定在該市場內隨機選取 8 個南瓜並把這些南瓜放進一手推車內。</p>\n<p>(i) 求手推車內該些南瓜價錢的期望值。</p>\n<p>(ii) 求手推車內有至少 5 個 B 等級的南瓜及至少 1 個 A 等級的南瓜的概率。 （6 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M1",
+   "tags": [
+    "泊松分佈",
+    "條件概率"
+   ],
+   "text": "一派遞員每天均派送貨物。每天派送延誤的數目依循一平均值為 1.6 的泊松分佈。若某天延誤的數目少於 3，則當天稱為*順利*。\n\n(a) 求某天為*順利*的概率。 （2 分）\n\n(b) 求某星期內全部 7 天均為*順利*的概率。 （2 分）\n\n(c) 已知某星期內全部 7 天均為*順利*，求該星期內恰有 10 次延誤的概率。 （4 分）\n\n(d) 已知某星期內有至少 2 天沒有延誤，求該星期內全部 7 天均為*順利*的概率。 （4 分）",
+   "html": "<p>一派遞員每天均派送貨物。每天派送延誤的數目依循一平均值為 1.6 的泊松分佈。若某天延誤的數目少於 3，則當天稱為<em>順利</em>。</p>\n<p>(a) 求某天為<em>順利</em>的概率。 （2 分）</p>\n<p>(b) 求某星期內全部 7 天均為<em>順利</em>的概率。 （2 分）</p>\n<p>(c) 已知某星期內全部 7 天均為<em>順利</em>，求該星期內恰有 10 次延誤的概率。 （4 分）</p>\n<p>(d) 已知某星期內有至少 2 天沒有延誤，求該星期內全部 7 天均為<em>順利</em>的概率。 （4 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M1",
+   "tags": [
+    "對數",
+    "梯形法",
+    "積分法"
+   ],
+   "text": "某天 M 城的累積雨量以每小時 $P\\text{ mm}$ 的速率增加。已知\n\n$$P = a(-t^2 + 10t + 8)e^{bt}\\text{，}$$\n\n其中 $a$ 及 $b$ 均為常數，且 $t$（$0 \\le t \\le 4$）為自當天上午 7 時起計所經過的時數。得知 $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ 為 $t$ 的線性函數，且這線性函數的圖像通過點 $(3, -0.1)$ 及水平軸上的截距為 2.5。\n\n(a) 將 $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ 表為 $t$ 的線性函數。 （1 分）\n\n(b) 求 $a$ 及 $b$ 的真確值。 （3 分）\n\n(c) 利用梯形法則將區間分成 4 個子區間，估計 M 城當天由上午 7 時至上午 11 時的累積雨量。 （2 分）\n\n(d) 同一天 N 城的累積雨量以每小時 $Q\\text{ mm}$ 的速率增加。已知\n\n$$Q = \\frac{16(2t + 5)e^{0.4t}}{4te^{0.4t} + 3}\\text{，}$$\n\n其中 $t$（$0 \\le t \\le 4$）為自當天上午 7 時起計所經過的時數。\n\n(i) 求 $\\displaystyle\\int Q\\,\\mathrm{d}t$。\n\n(ii) 某人宣稱 M 城與 N 城當天由上午 7 時至上午 11 時的累積雨量之和大於 160 mm。你是否同意？解釋你的答案。 （8 分）",
+   "html": "<p>某天 M 城的累積雨量以每小時 $P\\text{ mm}$ 的速率增加。已知</p>\n<p>$$P = a(-t^2 + 10t + 8)e^{bt}\\text{，}$$</p>\n<p>其中 $a$ 及 $b$ 均為常數，且 $t$（$0 \\le t \\le 4$）為自當天上午 7 時起計所經過的時數。得知 $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ 為 $t$ 的線性函數，且這線性函數的圖像通過點 $(3, -0.1)$ 及水平軸上的截距為 2.5。</p>\n<p>(a) 將 $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ 表為 $t$ 的線性函數。 （1 分）</p>\n<p>(b) 求 $a$ 及 $b$ 的真確值。 （3 分）</p>\n<p>(c) 利用梯形法則將區間分成 4 個子區間，估計 M 城當天由上午 7 時至上午 11 時的累積雨量。 （2 分）</p>\n<p>(d) 同一天 N 城的累積雨量以每小時 $Q\\text{ mm}$ 的速率增加。已知</p>\n<p>$$Q = \\frac{16(2t + 5)e^{0.4t}}{4te^{0.4t} + 3}\\text{，}$$</p>\n<p>其中 $t$（$0 \\le t \\le 4$）為自當天上午 7 時起計所經過的時數。</p>\n<p>(i) 求 $\\displaystyle\\int Q\\,\\mathrm{d}t$。</p>\n<p>(ii) 某人宣稱 M 城與 N 城當天由上午 7 時至上午 11 時的累積雨量之和大於 160 mm。你是否同意？解釋你的答案。 （8 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M1",
+   "tags": [
+    "微分方程"
+   ],
+   "text": "設 $R$（以千元為單位）為某網上商店的總營業額。已知\n\n$$\\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\frac{2e^{0.5t} - 5e^{-0.5t}}{2e^{0.5t} + 5e^{-0.5t} - 5} + 2\\text{，}$$\n\n其中 $t$（$t \\ge 0$）為自該商店開張起計所經過的月數。\n\n(a) 該商店的總營業額的最大變率是否超過每月 4 千元？解釋你的答案。 （4 分）\n\n(b) 設 $P$（以千元為單位）為該商店的總盈利。已知\n\n$$\\frac{\\mathrm{d}P}{\\mathrm{d}t} = \\frac{\\mathrm{d}R}{\\mathrm{d}t} - 10(0.8)^{2t+3}\\text{，}$$\n\n其中 $t$（$t \\ge 0$）為自該商店開張起計所經過的月數。\n\n(i) 求自該商店開張起計首 12 個月內該商店的總盈利。\n\n(ii) 估計經過一段很長時間後該商店的總盈利的變率。 （9 分）",
+   "html": "<p>設 $R$（以千元為單位）為某網上商店的總營業額。已知</p>\n<p>$$\\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\frac{2e^{0.5t} - 5e^{-0.5t}}{2e^{0.5t} + 5e^{-0.5t} - 5} + 2\\text{，}$$</p>\n<p>其中 $t$（$t \\ge 0$）為自該商店開張起計所經過的月數。</p>\n<p>(a) 該商店的總營業額的最大變率是否超過每月 4 千元？解釋你的答案。 （4 分）</p>\n<p>(b) 設 $P$（以千元為單位）為該商店的總盈利。已知</p>\n<p>$$\\frac{\\mathrm{d}P}{\\mathrm{d}t} = \\frac{\\mathrm{d}R}{\\mathrm{d}t} - 10(0.8)^{2t+3}\\text{，}$$</p>\n<p>其中 $t$（$t \\ge 0$）為自該商店開張起計所經過的月數。</p>\n<p>(i) 求自該商店開張起計首 12 個月內該商店的總盈利。</p>\n<p>(ii) 估計經過一段很長時間後該商店的總盈利的變率。 （9 分）</p>",
+   "file": "2024_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M1",
+   "tags": [
+    "概率分佈",
+    "期望與方差"
+   ],
+   "text": "設 $k$ 為一常數。一離散隨機變量 $X$ 的概率函數為 $\\mathrm{P}(X = x) = \\frac{kx^3}{3^x}$，其中 $x = 1, 3, 9$。\n\n(a) 求 $k$。\n\n(b) 設 $\\overline{X}$ 為 100 個 $X$ 的獨立隨機觀察的平均值。求 $\\mathrm{E}(\\overline{X})$ 及 $\\mathrm{Var}(\\overline{X})$。 （7 分）",
+   "html": "<p>設 $k$ 為一常數。一離散隨機變量 $X$ 的概率函數為 $\\mathrm{P}(X = x) = \\frac{kx^3}{3^x}$，其中 $x = 1, 3, 9$。</p>\n<p>(a) 求 $k$。</p>\n<p>(b) 設 $\\overline{X}$ 為 100 個 $X$ 的獨立隨機觀察的平均值。求 $\\mathrm{E}(\\overline{X})$ 及 $\\mathrm{Var}(\\overline{X})$。 （7 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M1",
+   "tags": [
+    "二項分佈"
+   ],
+   "text": "設 $Y$ 為一離散隨機變量，其概率函數為 $\\mathrm{P}(Y = y)$，其中 $y = 0, 1, 2, 3$。已知 $Y$ 依循一每次試驗成功的概率為 $p$ 的二項分佈且 $\\mathrm{P}(Y = 0) = 0.027$。\n\n(a) 求 $p$。\n\n(b) 求 $\\mathrm{Var}(3Y - 1)$。 （5 分）",
+   "html": "<p>設 $Y$ 為一離散隨機變量，其概率函數為 $\\mathrm{P}(Y = y)$，其中 $y = 0, 1, 2, 3$。已知 $Y$ 依循一每次試驗成功的概率為 $p$ 的二項分佈且 $\\mathrm{P}(Y = 0) = 0.027$。</p>\n<p>(a) 求 $p$。</p>\n<p>(b) 求 $\\mathrm{Var}(3Y - 1)$。 （5 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M1",
+   "tags": [
+    "置信區間",
+    "標準差"
+   ],
+   "text": "某公園各旅客的逗留時間依循一平均值為 $\\mu$ 小時的概率分佈。從該公園隨機選取一個 49 名旅客的樣本。以該樣本平均值及樣本標準差構作 $\\mu$ 的 95% 置信區間為 $(4.362, 5.538)$。\n\n(a) 求樣本標準差。\n\n(b) 從該公園隨機選取另一個 36 名旅客的樣本。這樣本的樣本平均值及樣本標準差分別為 5 小時及 1.8 小時。把兩樣本合併。以合併樣本構作 $\\mu$ 的 90% 置信區間。\n\n[提示：樣本標準差為 $\\sqrt{\\frac{1}{n - 1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$。] （7 分）",
+   "html": "<p>某公園各旅客的逗留時間依循一平均值為 $\\mu$ 小時的概率分佈。從該公園隨機選取一個 49 名旅客的樣本。以該樣本平均值及樣本標準差構作 $\\mu$ 的 95% 置信區間為 $(4.362, 5.538)$。</p>\n<p>(a) 求樣本標準差。</p>\n<p>(b) 從該公園隨機選取另一個 36 名旅客的樣本。這樣本的樣本平均值及樣本標準差分別為 5 小時及 1.8 小時。把兩樣本合併。以合併樣本構作 $\\mu$ 的 90% 置信區間。</p>\n<p>[提示：樣本標準差為 $\\sqrt{\\frac{1}{n - 1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$。] （7 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M1",
+   "tags": [
+    "概率",
+    "條件概率"
+   ],
+   "text": "設 $A$ 及 $B$ 為兩事件。已知 $\\mathrm{P}(A) = \\mathrm{P}(B \\mid A) + 0.1$ 及 $0.02 + \\mathrm{P}(A \\cap B) \\le 0.4\\mathrm{P}(B \\mid A)$。\n\n(a) 求 $\\mathrm{P}(A)$ 的值的範圍。\n\n(b) $A$ 與 $B$ 是否互斥？解釋你的答案。\n\n(c) 假定 $\\mathrm{P}(A) = 0.25$。若 $A$ 與 $B$ 獨立，求 $\\mathrm{P}(A \\cup B)$。 （6 分）",
+   "html": "<p>設 $A$ 及 $B$ 為兩事件。已知 $\\mathrm{P}(A) = \\mathrm{P}(B \\mid A) + 0.1$ 及 $0.02 + \\mathrm{P}(A \\cap B) \\le 0.4\\mathrm{P}(B \\mid A)$。</p>\n<p>(a) 求 $\\mathrm{P}(A)$ 的值的範圍。</p>\n<p>(b) $A$ 與 $B$ 是否互斥？解釋你的答案。</p>\n<p>(c) 假定 $\\mathrm{P}(A) = 0.25$。若 $A$ 與 $B$ 獨立，求 $\\mathrm{P}(A \\cup B)$。 （6 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M1",
+   "tags": [
+    "微分法",
+    "切線"
+   ],
+   "text": "定義 $\\mathrm{f}(x) = xe^{\\frac{1}{x - 2}}$，其中 $x \\ne 2$。\n\n(a) 求 $\\mathrm{f}'(x)$。\n\n(b) 是否只有一條 $y = \\mathrm{f}(x)$ 的圖像的水平切線？解釋你的答案。 （5 分）",
+   "html": "<p>定義 $\\mathrm{f}(x) = xe^{\\frac{1}{x - 2}}$，其中 $x \\ne 2$。</p>\n<p>(a) 求 $\\mathrm{f}'(x)$。</p>\n<p>(b) 是否只有一條 $y = \\mathrm{f}(x)$ 的圖像的水平切線？解釋你的答案。 （5 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M1",
+   "tags": [
+    "指數級數",
+    "對數"
+   ],
+   "text": "設 $k$ 為一正常數。\n\n(a) 依 $x$ 的升冪次序展開 $e^{\\frac{-kx}{3}}$ 至含 $x^2$ 的項為止。\n\n(b) 設 $y = \\frac{e^{kx}}{125}$。已知在 $\\frac{(2 - x)^4}{\\sqrt[3]{y}}$ 的展開式中 $x^2$ 的係數為 320。\n\n(i) 求 $k$。\n\n(ii) 將 $\\ln y$ 表為 $x$ 的線性函數。求這線性函數的圖像在水平軸上的截距。 （6 分）",
+   "html": "<p>設 $k$ 為一正常數。</p>\n<p>(a) 依 $x$ 的升冪次序展開 $e^{\\frac{-kx}{3}}$ 至含 $x^2$ 的項為止。</p>\n<p>(b) 設 $y = \\frac{e^{kx}}{125}$。已知在 $\\frac{(2 - x)^4}{\\sqrt[3]{y}}$ 的展開式中 $x^2$ 的係數為 320。</p>\n<p>(i) 求 $k$。</p>\n<p>(ii) 將 $\\ln y$ 表為 $x$ 的線性函數。求這線性函數的圖像在水平軸上的截距。 （6 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M1",
+   "tags": [
+    "積分法",
+    "面積"
+   ],
+   "text": "設 $m$ 為一正常數。\n\n(a) 藉考慮 $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\left(x^{m+1}\\ln x\\right)$，以 $m$ 表 $\\int x^m \\ln x\\,\\mathrm{d}x$。\n\n(b) 考慮曲線 $C: y = x^m \\ln x$，其中 $x > 0$。已知 $C$、$x$ 軸與直線 $x = e$ 圍成的區域的面積為 $\\frac{3m + 1}{(m + 1)^2}$。求 $m$ 的真確值。 （6 分）",
+   "html": "<p>設 $m$ 為一正常數。</p>\n<p>(a) 藉考慮 $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\left(x^{m+1}\\ln x\\right)$，以 $m$ 表 $\\int x^m \\ln x\\,\\mathrm{d}x$。</p>\n<p>(b) 考慮曲線 $C: y = x^m \\ln x$，其中 $x &gt; 0$。已知 $C$、$x$ 軸與直線 $x = e$ 圍成的區域的面積為 $\\frac{3m + 1}{(m + 1)^2}$。求 $m$ 的真確值。 （6 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M1",
+   "tags": [
+    "微分法",
+    "極值"
+   ],
+   "text": "考慮曲線 $\\Gamma: y = a(x - 1)^3 + b(x - 1)^2 + cx + 2$，其中 $a$、$b$ 及 $c$ 均為常數。已知 $\\Gamma$ 於 $x = 1$ 處有一極大點。\n\n(a) 求 $c$。\n\n(b) 已知 $\\Gamma$ 的 $y$ 截距為 1 且 $ab = 6$。\n\n(i) 某人宣稱 $a$ 有兩個可取值。你是否同意？解釋你的答案。\n\n(ii) 求 $\\Gamma$ 的其他極值點。 （8 分）",
+   "html": "<p>考慮曲線 $\\Gamma: y = a(x - 1)^3 + b(x - 1)^2 + cx + 2$，其中 $a$、$b$ 及 $c$ 均為常數。已知 $\\Gamma$ 於 $x = 1$ 處有一極大點。</p>\n<p>(a) 求 $c$。</p>\n<p>(b) 已知 $\\Gamma$ 的 $y$ 截距為 1 且 $ab = 6$。</p>\n<p>(i) 某人宣稱 $a$ 有兩個可取值。你是否同意？解釋你的答案。</p>\n<p>(ii) 求 $\\Gamma$ 的其他極值點。 （8 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M1",
+   "tags": [
+    "泊松分佈",
+    "概率"
+   ],
+   "text": "一股票市場內，各公司的股票每分鐘的交易宗數均依循泊松分佈。A 公司的股票在這股票市場內交易，且每分鐘的平均交易宗數為 $\\lambda$ 宗。對 A 公司的股票而言，一分鐘內有 3 宗交易的概率與有 6 宗交易的概率之比為 $15 : 1$。\n\n(a) 求 $\\lambda$。 （2 分）\n\n(b) 求某分鐘內 A 公司的股票有多於 2 宗交易的概率。 （2 分）\n\n(c) B 公司的股票在這股票市場內交易，且每分鐘的平均交易宗數為 4 宗。A 公司的股票與 B 公司的股票每分鐘的交易宗數獨立。\n\n(i) 求某分鐘內 A 公司的股票及 B 公司的股票恰好共有 1 宗交易的概率。\n\n(ii) 求某分鐘內 A 公司的股票及 B 公司的股票至少共有 3 宗交易的概率。\n\n(iii) 已知某分鐘內 A 公司的股票及 B 公司的股票至少共有 3 宗交易，求該分鐘內 B 公司的股票有至多 2 宗交易的概率。 （8 分）",
+   "html": "<p>一股票市場內，各公司的股票每分鐘的交易宗數均依循泊松分佈。A 公司的股票在這股票市場內交易，且每分鐘的平均交易宗數為 $\\lambda$ 宗。對 A 公司的股票而言，一分鐘內有 3 宗交易的概率與有 6 宗交易的概率之比為 $15 : 1$。</p>\n<p>(a) 求 $\\lambda$。 （2 分）</p>\n<p>(b) 求某分鐘內 A 公司的股票有多於 2 宗交易的概率。 （2 分）</p>\n<p>(c) B 公司的股票在這股票市場內交易，且每分鐘的平均交易宗數為 4 宗。A 公司的股票與 B 公司的股票每分鐘的交易宗數獨立。</p>\n<p>(i) 求某分鐘內 A 公司的股票及 B 公司的股票恰好共有 1 宗交易的概率。</p>\n<p>(ii) 求某分鐘內 A 公司的股票及 B 公司的股票至少共有 3 宗交易的概率。</p>\n<p>(iii) 已知某分鐘內 A 公司的股票及 B 公司的股票至少共有 3 宗交易，求該分鐘內 B 公司的股票有至多 2 宗交易的概率。 （8 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M1",
+   "tags": [
+    "正態分佈",
+    "概率"
+   ],
+   "text": "某咖啡店每天所使用的咖啡豆的重量依循一平均值為 $\\mu\\text{ kg}$ 及標準差為 $\\sigma\\text{ kg}$ 的正態分佈。該店某天使用多於 $2\\text{ kg}$ 咖啡豆的概率為 $0.9332$，而該店某天使用少於 $2.2\\text{ kg}$ 咖啡豆的概率為 $0.2266$。若該店某天所使用的咖啡豆的重量介乎 $2\\text{ kg}$ 與 $2.72\\text{ kg}$ 之間，則稱當天為*平常*。\n\n(a) 求 $\\mu$ 的真確值及 $\\sigma$ 的真確值。 （3 分）\n\n(b) 求某天為*平常*的概率。 （2 分）\n\n(c) 文俊為該店的顧客。已知某天為*平常*，文俊於當天光顧該店的概率為 $0.6$。\n\n(i) 求某星期內全部 7 天均為*平常*且文俊於該星期內恰好 3 天光顧該店的概率。\n\n(ii) 設 $p$ 為已知文俊於某天光顧該店，當天為*平常*的概率。\n\n(1) 假定 $p = 0.8$。已知文俊於某天沒有光顧該店，求當天為*平常*的概率。\n\n(2) 某人宣稱 $p$ 的一可取值為 $0.7$。你是否同意？解釋你的答案。 （7 分）",
+   "html": "<p>某咖啡店每天所使用的咖啡豆的重量依循一平均值為 $\\mu\\text{ kg}$ 及標準差為 $\\sigma\\text{ kg}$ 的正態分佈。該店某天使用多於 $2\\text{ kg}$ 咖啡豆的概率為 $0.9332$，而該店某天使用少於 $2.2\\text{ kg}$ 咖啡豆的概率為 $0.2266$。若該店某天所使用的咖啡豆的重量介乎 $2\\text{ kg}$ 與 $2.72\\text{ kg}$ 之間，則稱當天為<em>平常</em>。</p>\n<p>(a) 求 $\\mu$ 的真確值及 $\\sigma$ 的真確值。 （3 分）</p>\n<p>(b) 求某天為<em>平常</em>的概率。 （2 分）</p>\n<p>(c) 文俊為該店的顧客。已知某天為<em>平常</em>，文俊於當天光顧該店的概率為 $0.6$。</p>\n<p>(i) 求某星期內全部 7 天均為<em>平常</em>且文俊於該星期內恰好 3 天光顧該店的概率。</p>\n<p>(ii) 設 $p$ 為已知文俊於某天光顧該店，當天為<em>平常</em>的概率。</p>\n<p>(1) 假定 $p = 0.8$。已知文俊於某天沒有光顧該店，求當天為<em>平常</em>的概率。</p>\n<p>(2) 某人宣稱 $p$ 的一可取值為 $0.7$。你是否同意？解釋你的答案。 （7 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M1",
+   "tags": [
+    "梯形法",
+    "積分法"
+   ],
+   "text": "(a) 利用梯形法則將區間分成 4 個子區間，估計 $\\int_2^6 \\ln(5^t + 1)\\,\\mathrm{d}t$。 （2 分）\n\n(b) 設 $\\mathrm{P}(t)$（以百萬為單位）為某城的人口，其中 $t$（$t \\ge 0$）為自 2025 年初起計所經過的年數。已知 $\\mathrm{P}''(t) = \\frac{1}{5^t + 1}$ 且 $\\mathrm{P}'(0) = 0$。\n\n(i) 利用代換積分法及 $\\frac{1}{u(u - 1)} = \\frac{1}{u - 1} - \\frac{1}{u}$，求 $\\mathrm{P}'(t)$。\n\n(ii) 利用 (a) 的結果，估計該城由 2027 年初至 2030 年終的人口的改變。\n\n(iii) 該城由 2027 年初至 2030 年終的人口的改變是否超過 1.7 百萬？解釋你的答案。 （12 分）",
+   "html": "<p>(a) 利用梯形法則將區間分成 4 個子區間，估計 $\\int_2^6 \\ln(5^t + 1)\\,\\mathrm{d}t$。 （2 分）</p>\n<p>(b) 設 $\\mathrm{P}(t)$（以百萬為單位）為某城的人口，其中 $t$（$t \\ge 0$）為自 2025 年初起計所經過的年數。已知 $\\mathrm{P}''(t) = \\frac{1}{5^t + 1}$ 且 $\\mathrm{P}'(0) = 0$。</p>\n<p>(i) 利用代換積分法及 $\\frac{1}{u(u - 1)} = \\frac{1}{u - 1} - \\frac{1}{u}$，求 $\\mathrm{P}'(t)$。</p>\n<p>(ii) 利用 (a) 的結果，估計該城由 2027 年初至 2030 年終的人口的改變。</p>\n<p>(iii) 該城由 2027 年初至 2030 年終的人口的改變是否超過 1.7 百萬？解釋你的答案。 （12 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M1",
+   "tags": [
+    "微分法",
+    "極值"
+   ],
+   "text": "設 $v\\text{ m}$ 及 $s\\text{ m}$ 分別為某長方形的長及周界。已知該長方形的面積為 $1\\text{ m}^2$。\n\n(a) 藉考慮 $\\frac{\\mathrm{d}s}{\\mathrm{d}v}$，描述並解釋當 $v$ 由 1 增加時 $s$ 如何變化。 （4 分）\n\n(b) 假定 $v = \\sqrt{\\frac{e^{2t} + 8}{e^t + 1}}$，其中 $t$（$t \\ge 0$）為以秒量度的時間。已知當 $t = T$ 時 $v$ 達至其極小值。\n\n(i) 求 $T$ 的真確值及 $v$ 的極小值。\n\n(ii) 某人宣稱當 $t = T$ 時，$s$ 亦達至其極小值。你是否同意？解釋你的答案。\n\n(iii) 求當 $t = 3T$ 時 $s$ 的變率。 （8 分）",
+   "html": "<p>設 $v\\text{ m}$ 及 $s\\text{ m}$ 分別為某長方形的長及周界。已知該長方形的面積為 $1\\text{ m}^2$。</p>\n<p>(a) 藉考慮 $\\frac{\\mathrm{d}s}{\\mathrm{d}v}$，描述並解釋當 $v$ 由 1 增加時 $s$ 如何變化。 （4 分）</p>\n<p>(b) 假定 $v = \\sqrt{\\frac{e^{2t} + 8}{e^t + 1}}$，其中 $t$（$t \\ge 0$）為以秒量度的時間。已知當 $t = T$ 時 $v$ 達至其極小值。</p>\n<p>(i) 求 $T$ 的真確值及 $v$ 的極小值。</p>\n<p>(ii) 某人宣稱當 $t = T$ 時，$s$ 亦達至其極小值。你是否同意？解釋你的答案。</p>\n<p>(iii) 求當 $t = 3T$ 時 $s$ 的變率。 （8 分）</p>",
+   "file": "2025_P1M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M1",
+   "tags": [
+    "離散隨機變量",
+    "期望值與方差"
+   ],
+   "text": "The probability function of a discrete random variable $X$ is given by\n\n$$\n\\mathrm{P}(X = x) = \\begin{cases} m & \\text{for } x = -2, 6 \\\\ \\frac{n}{x} & \\text{for } x = 1, 3 \\\\ 0 & \\text{otherwise} \\end{cases},\n$$\n\nwhere $m$ and $n$ are positive numbers. It is given that $\\mathrm{E}(X) = \\frac{7}{4}$. Find\n\n(a) $m$ and $n$,\n\n(b) $\\mathrm{Var}\\left(\\frac{2X^{2} + 3}{5}\\right)$. (6 marks)",
+   "html": "<p>The probability function of a discrete random variable $X$ is given by</p>\n<p>$$\n\\mathrm{P}(X = x) = \\begin{cases} m &amp; \\text{for } x = -2, 6 \\\\ \\frac{n}{x} &amp; \\text{for } x = 1, 3 \\\\ 0 &amp; \\text{otherwise} \\end{cases},\n$$</p>\n<p>where $m$ and $n$ are positive numbers. It is given that $\\mathrm{E}(X) = \\frac{7}{4}$. Find</p>\n<p>(a) $m$ and $n$,</p>\n<p>(b) $\\mathrm{Var}\\left(\\frac{2X^{2} + 3}{5}\\right)$. (6 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M1",
+   "tags": [
+    "概率",
+    "獨立事件"
+   ],
+   "text": "In a school, some students learn violin. The table below shows the information, where $x$ is a non-negative integer.\n\n| | Learn violin | Do not learn violin |\n| :--- | :---: | :---: |\n| Number of boys | $40$ | $45 - x$ |\n| Number of girls | $x$ | $15$ |\n\nLet $G$ be the event that a randomly selected student is a girl and $V$ be the event that a randomly selected student learns violin. Is it possible that $G$ and $V$ are independent? Explain your answer. (3 marks)",
+   "html": "<p>In a school, some students learn violin. The table below shows the information, where $x$ is a non-negative integer.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\"></th>\n<th style=\"text-align: center;\">Learn violin</th>\n<th style=\"text-align: center;\">Do not learn violin</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">Number of boys</td>\n<td style=\"text-align: center;\">$40$</td>\n<td style=\"text-align: center;\">$45 - x$</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Number of girls</td>\n<td style=\"text-align: center;\">$x$</td>\n<td style=\"text-align: center;\">$15$</td>\n</tr>\n</tbody>\n</table>\n<p>Let $G$ be the event that a randomly selected student is a girl and $V$ be the event that a randomly selected student learns violin. Is it possible that $G$ and $V$ are independent? Explain your answer. (3 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M1",
+   "tags": [
+    "概率",
+    "條件概率"
+   ],
+   "text": "In a company, $35\\%$ of the staff are male, $92\\%$ of the staff are male or degree holders. A staff member is randomly selected from the company. Given that the staff member is a degree holder, the probability that the staff member is a female is $0.72$.\n\n(a) Denote the event that the staff member is a male by $M$, and denote the event that the staff member is a degree holder by $D$. By considering $\\mathrm{P}(M \\cap D)$, find $\\mathrm{P}(D)$.\n\n(b) Given that the staff member is a male, find the probability that the staff member is not a degree holder. (5 marks)",
+   "html": "<p>In a company, $35\\%$ of the staff are male, $92\\%$ of the staff are male or degree holders. A staff member is randomly selected from the company. Given that the staff member is a degree holder, the probability that the staff member is a female is $0.72$.</p>\n<p>(a) Denote the event that the staff member is a male by $M$, and denote the event that the staff member is a degree holder by $D$. By considering $\\mathrm{P}(M \\cap D)$, find $\\mathrm{P}(D)$.</p>\n<p>(b) Given that the staff member is a male, find the probability that the staff member is not a degree holder. (5 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M1",
+   "tags": [
+    "中央極限定理",
+    "樣本均值"
+   ],
+   "text": "To prepare for an examination, John answers questions drawn from a large question bank. For each question drawn, the probability that John answers correctly is $0.8$. In each practice, John answers $16$ questions randomly drawn from the question bank. Denote the number of questions that John answers correctly in each practice by $X$. Let $\\overline{X}$ be the sample mean of $X$ in $64$ practices. Using the central limit theorem,\n\n(a) find the variance of $\\overline{X}$;\n\n(b) write down the probability distribution of $\\overline{X}$, with its mean and variance;\n\n(c) find the probability that $\\overline{X}$ is greater than $12.5$. (5 marks)",
+   "html": "<p>To prepare for an examination, John answers questions drawn from a large question bank. For each question drawn, the probability that John answers correctly is $0.8$. In each practice, John answers $16$ questions randomly drawn from the question bank. Denote the number of questions that John answers correctly in each practice by $X$. Let $\\overline{X}$ be the sample mean of $X$ in $64$ practices. Using the central limit theorem,</p>\n<p>(a) find the variance of $\\overline{X}$;</p>\n<p>(b) write down the probability distribution of $\\overline{X}$, with its mean and variance;</p>\n<p>(c) find the probability that $\\overline{X}$ is greater than $12.5$. (5 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M1",
+   "tags": [
+    "泊松分佈",
+    "概率"
+   ],
+   "text": "In a production line, the number of flaws per $\\mathrm{m}^{2}$ on a cloth produced follows a Poisson distribution with a mean of $0.16$. On a piece of cloth of area $9\\mathrm{~m}^{2}$ produced from the production line, if there are at most $2$ flaws, the cloth is regarded as *acceptable*. Otherwise, the cloth is regarded as *not acceptable*.\n\n(a) Find the standard deviation of the number of flaws on a piece of cloth of area $9\\mathrm{~m}^{2}$ produced from the production line.\n\n(b) There are $n$ pieces of cloth, each of an area of $9\\mathrm{~m}^{2}$, produced from the production line. Find the least value of $n$ so that the probability of having at least $1$ piece of cloth being *not acceptable* is greater than $0.95$. (6 marks)",
+   "html": "<p>In a production line, the number of flaws per $\\mathrm{m}^{2}$ on a cloth produced follows a Poisson distribution with a mean of $0.16$. On a piece of cloth of area $9\\mathrm{~m}^{2}$ produced from the production line, if there are at most $2$ flaws, the cloth is regarded as <em>acceptable</em>. Otherwise, the cloth is regarded as <em>not acceptable</em>.</p>\n<p>(a) Find the standard deviation of the number of flaws on a piece of cloth of area $9\\mathrm{~m}^{2}$ produced from the production line.</p>\n<p>(b) There are $n$ pieces of cloth, each of an area of $9\\mathrm{~m}^{2}$, produced from the production line. Find the least value of $n$ so that the probability of having at least $1$ piece of cloth being <em>not acceptable</em> is greater than $0.95$. (6 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M1",
+   "tags": [
+    "對數與指數",
+    "積分法"
+   ],
+   "text": "Let $y = Ax^{p}$, where $A$ and $p$ are positive constants.\n\n(a) Express $\\ln y$ as a linear function of $\\ln x$.\n\n(b) It is given that the slope of the graph of the linear function obtained in (a) is $2$, and the graph passes through the origin.\n\n(i) Find $A$ and $p$.\n\n(ii) Find $\\int \\frac{x}{(x^{2} + e)\\ln(Ax^{p} + e)}\\,\\mathrm{d}x$. (6 marks)",
+   "html": "<p>Let $y = Ax^{p}$, where $A$ and $p$ are positive constants.</p>\n<p>(a) Express $\\ln y$ as a linear function of $\\ln x$.</p>\n<p>(b) It is given that the slope of the graph of the linear function obtained in (a) is $2$, and the graph passes through the origin.</p>\n<p>(i) Find $A$ and $p$.</p>\n<p>(ii) Find $\\int \\frac{x}{(x^{2} + e)\\ln(Ax^{p} + e)}\\,\\mathrm{d}x$. (6 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M1",
+   "tags": [
+    "二項式定理",
+    "對數與指數"
+   ],
+   "text": "Let $\\alpha$ be a positive constant.\n\n(a) Expand $e^{-\\alpha x}$ in ascending powers of $x$ as far as the term in $x^{2}$.\n\n(b) Consider the expansion of $\\frac{(2 + kx)^{n}}{e^{\\alpha x}}$ in ascending powers of $x$, where $k$ and $n$ are positive integers. It is given that the first $3$ terms in the expansion are $16$, $88x$ and $170x^{2}$ respectively.\n\n(i) Find $n$.\n\n(ii) Find $\\alpha$ and $k$. (6 marks)",
+   "html": "<p>Let $\\alpha$ be a positive constant.</p>\n<p>(a) Expand $e^{-\\alpha x}$ in ascending powers of $x$ as far as the term in $x^{2}$.</p>\n<p>(b) Consider the expansion of $\\frac{(2 + kx)^{n}}{e^{\\alpha x}}$ in ascending powers of $x$, where $k$ and $n$ are positive integers. It is given that the first $3$ terms in the expansion are $16$, $88x$ and $170x^{2}$ respectively.</p>\n<p>(i) Find $n$.</p>\n<p>(ii) Find $\\alpha$ and $k$. (6 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M1",
+   "tags": [
+    "對數與指數",
+    "積分法"
+   ],
+   "text": "Let $\\mathrm{f}(x) = 2^{x} + 2^{2-x}$. Denote the graph of $y = \\mathrm{f}(x)$ by $\\Gamma$.\n\n(a) Find $\\int \\mathrm{f}(x)\\,\\mathrm{d}x$.\n\n(b) Let $A$ be the area of the region bounded by $\\Gamma$, the $x$-axis and the straight lines $L_{1}: x = 1$ and $L_{2}: x = 3$.\n\n(i) Find the exact value of $A$.\n\n(ii) Other than $L_{2}$, there exists another vertical line $L$ such that the area of the region bounded by $\\Gamma$, the $x$-axis, $L_{1}$ and $L$ is also $A$. Find the equation of $L$. (6 marks)",
+   "html": "<p>Let $\\mathrm{f}(x) = 2^{x} + 2^{2-x}$. Denote the graph of $y = \\mathrm{f}(x)$ by $\\Gamma$.</p>\n<p>(a) Find $\\int \\mathrm{f}(x)\\,\\mathrm{d}x$.</p>\n<p>(b) Let $A$ be the area of the region bounded by $\\Gamma$, the $x$-axis and the straight lines $L_{1}: x = 1$ and $L_{2}: x = 3$.</p>\n<p>(i) Find the exact value of $A$.</p>\n<p>(ii) Other than $L_{2}$, there exists another vertical line $L$ such that the area of the region bounded by $\\Gamma$, the $x$-axis, $L_{1}$ and $L$ is also $A$. Find the equation of $L$. (6 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M1",
+   "tags": [
+    "微分法",
+    "切線"
+   ],
+   "text": "Consider the curve $C: y = x^{2}(x^{2} - a)$, where $a$ is a constant.\n\n(a) Suppose that $a > 0$. How many maximum points does $C$ have? Explain your answer.\n\n(b) Suppose that $a = 0$. If the $y$-intercept of a tangent $L$ to $C$ is $-3$, find the equation(s) of $L$. (7 marks)",
+   "html": "<p>Consider the curve $C: y = x^{2}(x^{2} - a)$, where $a$ is a constant.</p>\n<p>(a) Suppose that $a &gt; 0$. How many maximum points does $C$ have? Explain your answer.</p>\n<p>(b) Suppose that $a = 0$. If the $y$-intercept of a tangent $L$ to $C$ is $-3$, find the equation(s) of $L$. (7 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M1",
+   "tags": [
+    "正態分佈",
+    "置信區間",
+    "條件概率"
+   ],
+   "text": "In a factory, the volume of vinegar in a bottle follows a normal distribution with a mean of $\\mu\\mathrm{~mL}$ and a standard deviation of $2\\mathrm{~mL}$.\n\n(a) In a random sample of $100$ bottles, the sample mean of volume of vinegar is $253.8\\mathrm{~mL}$. Another random sample of $21$ bottles is selected. The sum of the volumes of vinegar in these $21$ bottles is $5\\,343\\mathrm{~mL}$.\n\n(i) Using the combined sample of these $121$ bottles, construct a $99\\%$ confidence interval for $\\mu$.\n\n(ii) Another random sample of $n$ bottles is further selected. Find the least value of $n$ such that the width of a constructed $98.5\\%$ confidence interval for $\\mu$ using the combined sample of the $121$ bottles together with these $n$ bottles is less than $0.7$. (6 marks)\n\n(b) Suppose that $\\mu = 254$. If the volume of vinegar in a bottle is less than $250\\mathrm{~mL}$, the bottle of vinegar is regarded as *substandard*. $12$ bottles are randomly selected and are examined one by one.\n\n(i) Find the probability that the volume of vinegar in each of all the $12$ bottles is less than $259\\mathrm{~mL}$.\n\n(ii) Given that the volume of vinegar in each of all the $12$ bottles is less than $259\\mathrm{~mL}$, find the probability that at most $4$ bottles of vinegar are *substandard* and the $8$th bottle examined is the $2$nd *substandard* bottle of vinegar. (6 marks)",
+   "html": "<p>In a factory, the volume of vinegar in a bottle follows a normal distribution with a mean of $\\mu\\mathrm{~mL}$ and a standard deviation of $2\\mathrm{~mL}$.</p>\n<p>(a) In a random sample of $100$ bottles, the sample mean of volume of vinegar is $253.8\\mathrm{~mL}$. Another random sample of $21$ bottles is selected. The sum of the volumes of vinegar in these $21$ bottles is $5\\,343\\mathrm{~mL}$.</p>\n<p>(i) Using the combined sample of these $121$ bottles, construct a $99\\%$ confidence interval for $\\mu$.</p>\n<p>(ii) Another random sample of $n$ bottles is further selected. Find the least value of $n$ such that the width of a constructed $98.5\\%$ confidence interval for $\\mu$ using the combined sample of the $121$ bottles together with these $n$ bottles is less than $0.7$. (6 marks)</p>\n<p>(b) Suppose that $\\mu = 254$. If the volume of vinegar in a bottle is less than $250\\mathrm{~mL}$, the bottle of vinegar is regarded as <em>substandard</em>. $12$ bottles are randomly selected and are examined one by one.</p>\n<p>(i) Find the probability that the volume of vinegar in each of all the $12$ bottles is less than $259\\mathrm{~mL}$.</p>\n<p>(ii) Given that the volume of vinegar in each of all the $12$ bottles is less than $259\\mathrm{~mL}$, find the probability that at most $4$ bottles of vinegar are <em>substandard</em> and the $8$th bottle examined is the $2$nd <em>substandard</em> bottle of vinegar. (6 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M1",
+   "tags": [
+    "泊松分佈",
+    "二項分佈",
+    "條件概率"
+   ],
+   "text": "A shop sells orchids. The number of flowers on a stem of orchid follows a Poisson distribution with a mean of $2.5$. The following table shows the grades of the stems of orchid in the shop.\n\n| Number of flowers on a stem | less than $3$ | $3$, $4$ or $5$ | more than $5$ |\n| :--- | :---: | :---: | :---: |\n| Grade | C | B | A |\n\n(a) Find the probability that a stem of orchid randomly chosen from the shop is of Grade B. (2 marks)\n\n(b) Now $5$ stems of orchid are randomly chosen from the shop. Find the probability that there are at least $3$ stems of Grade C orchid and at least $1$ stem of Grade B orchid. (4 marks)\n\n(c) Now stems of orchid are put into pots. In each pot, there are $5$ stems of orchid randomly chosen from the shop. $3$ pots are randomly chosen.\n\n(i) Find the probability that there are exactly $4$ stems of Grade C orchid and $1$ stem of Grade B orchid in each of the $3$ pots.\n\n(ii) Find the probability that there are altogether at least $11$ stems of Grade C orchid in the $3$ pots.\n\n(iii) Given that there are altogether at least $11$ stems of Grade C orchid in the $3$ pots, find the probability that there is at least $1$ stem of Grade B orchid in each of the $3$ pots. (7 marks)",
+   "html": "<p>A shop sells orchids. The number of flowers on a stem of orchid follows a Poisson distribution with a mean of $2.5$. The following table shows the grades of the stems of orchid in the shop.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">Number of flowers on a stem</th>\n<th style=\"text-align: center;\">less than $3$</th>\n<th style=\"text-align: center;\">$3$, $4$ or $5$</th>\n<th style=\"text-align: center;\">more than $5$</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">Grade</td>\n<td style=\"text-align: center;\">C</td>\n<td style=\"text-align: center;\">B</td>\n<td style=\"text-align: center;\">A</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Find the probability that a stem of orchid randomly chosen from the shop is of Grade B. (2 marks)</p>\n<p>(b) Now $5$ stems of orchid are randomly chosen from the shop. Find the probability that there are at least $3$ stems of Grade C orchid and at least $1$ stem of Grade B orchid. (4 marks)</p>\n<p>(c) Now stems of orchid are put into pots. In each pot, there are $5$ stems of orchid randomly chosen from the shop. $3$ pots are randomly chosen.</p>\n<p>(i) Find the probability that there are exactly $4$ stems of Grade C orchid and $1$ stem of Grade B orchid in each of the $3$ pots.</p>\n<p>(ii) Find the probability that there are altogether at least $11$ stems of Grade C orchid in the $3$ pots.</p>\n<p>(iii) Given that there are altogether at least $11$ stems of Grade C orchid in the $3$ pots, find the probability that there is at least $1$ stem of Grade B orchid in each of the $3$ pots. (7 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M1",
+   "tags": [
+    "梯形法則",
+    "微分法",
+    "積分法"
+   ],
+   "text": "(a) Using the trapezoidal rule with $5$ sub-intervals, estimate $\\int_{0}^{2} \\ln(e^{-3t} + 1)\\,\\mathrm{d}t$. (2 marks)\n\n(b) By considering $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\left(t\\ln(e^{-3t} + 1)\\right)$ and using the result of (a), estimate $\\int_{0}^{2} \\frac{t}{e^{3t} + 1}\\,\\mathrm{d}t$. (4 marks)\n\n(c) Let $\\mathrm{v}(t)$ be the speed (in $\\mathrm{m~s}^{-1}$) of a toy car, where $t$ ($t \\geq 0$) is the time measured in seconds. It is given that $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\mathrm{v}(t) = \\frac{t}{e^{3t} + 1}$ and $\\mathrm{v}(2) = 1$.\n\n(i) Using the result of (b), estimate $\\mathrm{v}(0)$.\n\n(ii) Someone claims that $\\mathrm{v}(0)$ is greater than $0.9$. Do you agree? Explain your answer. (6 marks)",
+   "html": "<p>(a) Using the trapezoidal rule with $5$ sub-intervals, estimate $\\int_{0}^{2} \\ln(e^{-3t} + 1)\\,\\mathrm{d}t$. (2 marks)</p>\n<p>(b) By considering $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\left(t\\ln(e^{-3t} + 1)\\right)$ and using the result of (a), estimate $\\int_{0}^{2} \\frac{t}{e^{3t} + 1}\\,\\mathrm{d}t$. (4 marks)</p>\n<p>(c) Let $\\mathrm{v}(t)$ be the speed (in $\\mathrm{m~s}^{-1}$) of a toy car, where $t$ ($t \\geq 0$) is the time measured in seconds. It is given that $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\mathrm{v}(t) = \\frac{t}{e^{3t} + 1}$ and $\\mathrm{v}(2) = 1$.</p>\n<p>(i) Using the result of (b), estimate $\\mathrm{v}(0)$.</p>\n<p>(ii) Someone claims that $\\mathrm{v}(0)$ is greater than $0.9$. Do you agree? Explain your answer. (6 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 1M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M1",
+   "tags": [
+    "微分法",
+    "變率",
+    "極值"
+   ],
+   "text": "Let $\\alpha$ and $\\beta$ be constants. The temperature $\\theta$ (in $^{\\circ}\\mathrm{C}$) of a substance is modelled by\n\n$$\n\\theta = 7\\alpha^{2} + \\beta + \\frac{2\\alpha}{t + 2} + \\frac{\\beta}{(t + 2)^{2}},\n$$\n\nwhere $t$ ($t \\geq 0$) is the time measured in minutes. It is given that the temperature of the substance is $2\\,^{\\circ}\\mathrm{C}$ after a very long time.\n\n(a) Express the following in terms of $\\alpha$.\n\n(i) $\\beta$\n\n(ii) $\\left.\\frac{\\mathrm{d}^{2}\\theta}{\\mathrm{d}t^{2}}\\right|_{t=3}$ (4 marks)\n\n(b) It is given that $\\theta$ attains its maximum value when $t = 3$.\n\n(i) Using the second derivative test, or otherwise, find $\\alpha$ and $\\beta$.\n\n(ii) For $1 \\leq t \\leq 8$, denote the least value of $\\theta$ by $J$.\n\n(1) Prove that $J = \\frac{19}{9}$.\n\n(2) The volume $V$ (in $\\mathrm{m}^{3}$) of the substance is modelled by $V = \\frac{\\theta}{\\sqrt{2\\theta + 1}}$. Find the rate of change of $V$ when $\\theta = J$. (9 marks)",
+   "html": "<p>Let $\\alpha$ and $\\beta$ be constants. The temperature $\\theta$ (in $^{\\circ}\\mathrm{C}$) of a substance is modelled by</p>\n<p>$$\n\\theta = 7\\alpha^{2} + \\beta + \\frac{2\\alpha}{t + 2} + \\frac{\\beta}{(t + 2)^{2}},\n$$</p>\n<p>where $t$ ($t \\geq 0$) is the time measured in minutes. It is given that the temperature of the substance is $2\\,^{\\circ}\\mathrm{C}$ after a very long time.</p>\n<p>(a) Express the following in terms of $\\alpha$.</p>\n<p>(i) $\\beta$</p>\n<p>(ii) $\\left.\\frac{\\mathrm{d}^{2}\\theta}{\\mathrm{d}t^{2}}\\right|_{t=3}$ (4 marks)</p>\n<p>(b) It is given that $\\theta$ attains its maximum value when $t = 3$.</p>\n<p>(i) Using the second derivative test, or otherwise, find $\\alpha$ and $\\beta$.</p>\n<p>(ii) For $1 \\leq t \\leq 8$, denote the least value of $\\theta$ by $J$.</p>\n<p>(1) Prove that $J = \\frac{19}{9}$.</p>\n<p>(2) The volume $V$ (in $\\mathrm{m}^{3}$) of the substance is modelled by $V = \\frac{\\theta}{\\sqrt{2\\theta + 1}}$. Find the rate of change of $V$ when $\\theta = J$. (9 marks)</p>",
+   "file": "2026_P1M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "設 $O$、$A$ 及 $B$ 為直角坐標平面上的三相異點使得 $\\left|\\overrightarrow{OB}\\right| = \\left|\\overrightarrow{OA}\\right| + \\left|\\overrightarrow{AB}\\right|$，其中 $O$ 為原點。\n\n(a) 描述 $O$、$A$ 與 $B$ 之間的幾何關係。\n\n(b) 假定 $\\overrightarrow{OA} = 3\\mathbf{i} + 4\\mathbf{j}$ 及 $\\left|\\overrightarrow{OB}\\right| = 20$。求 $\\overrightarrow{AB}$。\n\n（3 分）",
+   "html": "<p>設 $O$、$A$ 及 $B$ 為直角坐標平面上的三相異點使得 $\\left|\\overrightarrow{OB}\\right| = \\left|\\overrightarrow{OA}\\right| + \\left|\\overrightarrow{AB}\\right|$，其中 $O$ 為原點。</p>\n<p>(a) 描述 $O$、$A$ 與 $B$ 之間的幾何關係。</p>\n<p>(b) 假定 $\\overrightarrow{OA} = 3\\mathbf{i} + 4\\mathbf{j}$ 及 $\\left|\\overrightarrow{OB}\\right| = 20$。求 $\\overrightarrow{AB}$。</p>\n<p>（3 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "極限",
+    "對數與指數"
+   ],
+   "text": "設 $x > 0$。\n\n(a) 求 $\\lim_{h \\to 0}\\frac{\\sqrt{x+h} - \\sqrt{x}}{h}$。\n\n(b) 從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}e^{\\sqrt{x}}$。\n\n（5 分）",
+   "html": "<p>設 $x &gt; 0$。</p>\n<p>(a) 求 $\\lim_{h \\to 0}\\frac{\\sqrt{x+h} - \\sqrt{x}}{h}$。</p>\n<p>(b) 從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}e^{\\sqrt{x}}$。</p>\n<p>（5 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "設 $m$ 為一正整數。考慮 $\\left(x^{m} - \\frac{2}{x}\\right)^{24}$ 依 $x$ 的降冪次序的展開式。\n\n(a) 求該展開式的首 3 項。\n\n(b) 若該展開式的第 19 項為一常數，求 $m$ 及該展開式中 $x^{60}$ 的係數。\n\n（5 分）",
+   "html": "<p>設 $m$ 為一正整數。考慮 $\\left(x^{m} - \\frac{2}{x}\\right)^{24}$ 依 $x$ 的降冪次序的展開式。</p>\n<p>(a) 求該展開式的首 3 項。</p>\n<p>(b) 若該展開式的第 19 項為一常數，求 $m$ 及該展開式中 $x^{60}$ 的係數。</p>\n<p>（5 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a) 設 $0 < x < \\frac{\\pi}{2}$。證明 $\\csc 2x - \\cot 2x = \\tan x$。\n\n(b) 解方程 $(\\csc 3\\theta - \\cot 3\\theta)(\\csc \\theta - \\cot \\theta) = 1$，其中 $\\frac{\\pi}{6} < \\theta < \\frac{\\pi}{3}$。\n\n（5 分）",
+   "html": "<p>(a) 設 $0 &lt; x &lt; \\frac{\\pi}{2}$。證明 $\\csc 2x - \\cot 2x = \\tan x$。</p>\n<p>(b) 解方程 $(\\csc 3\\theta - \\cot 3\\theta)(\\csc \\theta - \\cot \\theta) = 1$，其中 $\\frac{\\pi}{6} &lt; \\theta &lt; \\frac{\\pi}{3}$。</p>\n<p>（5 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a) 設 $k$ 為一常數。\n\n利用分部積分法，證明 $\\int \\cos(k \\ln x)\\,\\mathrm{d}x = \\frac{x}{1+k^{2}}\\big(\\cos(k \\ln x) + k \\sin(k \\ln x)\\big) + \\text{常數}$。\n\n(b) 利用 (a)，或其他方法，計算 $\\int_{1}^{e} \\sin^{2}(\\pi \\ln x)\\,\\mathrm{d}x$。\n\n（6 分）",
+   "html": "<p>(a) 設 $k$ 為一常數。</p>\n<p>利用分部積分法，證明 $\\int \\cos(k \\ln x)\\,\\mathrm{d}x = \\frac{x}{1+k^{2}}\\big(\\cos(k \\ln x) + k \\sin(k \\ln x)\\big) + \\text{常數}$。</p>\n<p>(b) 利用 (a)，或其他方法，計算 $\\int_{1}^{e} \\sin^{2}(\\pi \\ln x)\\,\\mathrm{d}x$。</p>\n<p>（6 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "考慮實變數 $x, y, z$ 的線性方程組\n\n$$(E): \\begin{cases} 3x + y - 9z = 0 \\\\ 2x + y - 7z = 0 \\end{cases}$$\n\n(a) 解 $(E)$。\n\n(b) 某人宣稱 $(E)$ 有唯一解 $(x, y, z)$ 滿足 $\\sin x + \\cos y - \\cos z = 0$，其中 $0 < z < \\frac{\\pi}{2}$。你是否同意？解釋你的答案。\n\n（6 分）",
+   "html": "<p>考慮實變數 $x, y, z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} 3x + y - 9z = 0 \\\\ 2x + y - 7z = 0 \\end{cases}$$</p>\n<p>(a) 解 $(E)$。</p>\n<p>(b) 某人宣稱 $(E)$ 有唯一解 $(x, y, z)$ 滿足 $\\sin x + \\cos y - \\cos z = 0$，其中 $0 &lt; z &lt; \\frac{\\pi}{2}$。你是否同意？解釋你的答案。</p>\n<p>（6 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "設 $C$ 為曲線 $x^{2}y + 2xy^{2} + 8 = 0$。\n\n(a) 求 $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$，答案以 $x$ 及 $y$ 表示。\n\n(b) 某人宣稱有兩條 $C$ 的切線平行於直線 $x + 2y + 1 = 0$。你是否同意？解釋你的答案。\n\n（6 分）",
+   "html": "<p>設 $C$ 為曲線 $x^{2}y + 2xy^{2} + 8 = 0$。</p>\n<p>(a) 求 $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$，答案以 $x$ 及 $y$ 表示。</p>\n<p>(b) 某人宣稱有兩條 $C$ 的切線平行於直線 $x + 2y + 1 = 0$。你是否同意？解釋你的答案。</p>\n<p>（6 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) 利用數學歸納法，證明對所有正整數 $n$，$\\sum_{r=1}^{n} r(2^{-r}) = 2 - (n+2)(2^{-n})$。\n\n(b) 計算\n\n(i) $\\sum_{r=1000}^{1999} r(2^{-r})$，\n\n(ii) $\\sum_{r=1}^{1000} (2000 - r)2^{r}$。\n\n（7 分）",
+   "html": "<p>(a) 利用數學歸納法，證明對所有正整數 $n$，$\\sum_{r=1}^{n} r(2^{-r}) = 2 - (n+2)(2^{-n})$。</p>\n<p>(b) 計算</p>\n<p>(i) $\\sum_{r=1000}^{1999} r(2^{-r})$，</p>\n<p>(ii) $\\sum_{r=1}^{1000} (2000 - r)2^{r}$。</p>\n<p>（7 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "三角學"
+   ],
+   "text": "兩玩具車 $A$ 及 $B$ 分別以恆速率每秒 $4$ 米及每秒 $1$ 米沿直線向東前進。它們同時從 $O$ 點出發。定點 $C$ 位於 $O$ 以北 $10$ 米。下圖顯示於 $t$ 秒後 $A$ 及 $B$ 的位置。設 $\\angle ACB = \\theta$ 弧度。\n\n![Figure Q09](M2_figs_svg/2024/M2_2024_zh_Q09.svg)\n\n(a) 證明 $\\tan \\theta = \\frac{15t}{2(t^{2} + 25)}$。\n\n(b) 已知當 $t = T$ 時，$\\angle BAC = \\angle ACB$。求\n\n(i) $T$，\n\n(ii) 當 $t = T$ 時 $\\theta$ 的變率。\n\n（7 分）",
+   "html": "<p>兩玩具車 $A$ 及 $B$ 分別以恆速率每秒 $4$ 米及每秒 $1$ 米沿直線向東前進。它們同時從 $O$ 點出發。定點 $C$ 位於 $O$ 以北 $10$ 米。下圖顯示於 $t$ 秒後 $A$ 及 $B$ 的位置。設 $\\angle ACB = \\theta$ 弧度。</p>\n<p><img alt=\"Figure Q09\" src=\"M2_figs_svg/2024/M2_2024_zh_Q09.svg\" /></p>\n<p>(a) 證明 $\\tan \\theta = \\frac{15t}{2(t^{2} + 25)}$。</p>\n<p>(b) 已知當 $t = T$ 時，$\\angle BAC = \\angle ACB$。求</p>\n<p>(i) $T$，</p>\n<p>(ii) 當 $t = T$ 時 $\\theta$ 的變率。</p>\n<p>（7 分）</p>",
+   "file": "2024_P2M_題目中文卷.md",
+   "fig_desc": "兩條自原點 O 出發的垂直射線：向上附箭嘴標為 N，向右附箭嘴標為 E。C 位於射線 ON 上（約五分之四高處），B 與 A 位於射線 OE 上（OB 約為 OA 的四分之一）。CB 與 CA 為虛線，頂點 C 處介乎兩虛線之間的角標為 θ（無直角記號及距離數值）。"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "對所有 $x \\in \\mathbf{R}$，定義 $\\mathrm{f}(x) = \\frac{2(x+2)^{2}}{2x^{2} + 6x + 5}$。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$。\n\n(a) 求 $G$ 的漸近線。 （2 分）\n\n(b) 求 $\\mathrm{f}'(x)$。 （2 分）\n\n(c) 求 $G$ 的極大點及極小點。 （3 分）\n\n(d) 描繪 $G$。 （3 分）\n\n(e) 求 $G$、$x$ 軸與 $y$ 軸圍成的區域的面積。 （3 分）",
+   "html": "<p>對所有 $x \\in \\mathbf{R}$，定義 $\\mathrm{f}(x) = \\frac{2(x+2)^{2}}{2x^{2} + 6x + 5}$。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$。</p>\n<p>(a) 求 $G$ 的漸近線。 （2 分）</p>\n<p>(b) 求 $\\mathrm{f}'(x)$。 （2 分）</p>\n<p>(c) 求 $G$ 的極大點及極小點。 （3 分）</p>\n<p>(d) 描繪 $G$。 （3 分）</p>\n<p>(e) 求 $G$、$x$ 軸與 $y$ 軸圍成的區域的面積。 （3 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a) 設 $a$ 為一非零的常數。利用代換積分法，以 $a$ 表 $\\int \\frac{1}{x^{2} + a^{2}}\\,\\mathrm{d}x$。 （3 分）\n\n(b) 設 $\\mathrm{g}(x)$ 及 $\\mathrm{h}(x)$ 均為定義在 $\\mathbf{R}$ 上的連續函數。已知 $\\mathrm{g}(x)$ 為一偶函數及 $\\mathrm{h}(x)$ 為一奇函數。證明 $\\int_{-c}^{c} \\frac{\\mathrm{g}(x)}{1 + e^{\\mathrm{h}(x)}}\\,\\mathrm{d}x = \\int_{0}^{c} \\mathrm{g}(x)\\,\\mathrm{d}x$，其中 $c$ 為一常數。 （4 分）\n\n(c) 計算 $\\int_{-1}^{1} \\frac{3^{x} + 3^{-x}}{(1 + e^{\\sin^{3} x})(9^{x} + 9^{-x} + 7)}\\,\\mathrm{d}x$。 （5 分）",
+   "html": "<p>(a) 設 $a$ 為一非零的常數。利用代換積分法，以 $a$ 表 $\\int \\frac{1}{x^{2} + a^{2}}\\,\\mathrm{d}x$。 （3 分）</p>\n<p>(b) 設 $\\mathrm{g}(x)$ 及 $\\mathrm{h}(x)$ 均為定義在 $\\mathbf{R}$ 上的連續函數。已知 $\\mathrm{g}(x)$ 為一偶函數及 $\\mathrm{h}(x)$ 為一奇函數。證明 $\\int_{-c}^{c} \\frac{\\mathrm{g}(x)}{1 + e^{\\mathrm{h}(x)}}\\,\\mathrm{d}x = \\int_{0}^{c} \\mathrm{g}(x)\\,\\mathrm{d}x$，其中 $c$ 為一常數。 （4 分）</p>\n<p>(c) 計算 $\\int_{-1}^{1} \\frac{3^{x} + 3^{-x}}{(1 + e^{\\sin^{3} x})(9^{x} + 9^{-x} + 7)}\\,\\mathrm{d}x$。 （5 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "(a) 考慮實變數 $x, y, z$ 的線性方程組\n\n$$(E): \\begin{cases} 2x + z = -2 \\\\ -(2\\lambda + 5)x + \\lambda y = -1 \\\\ (\\lambda + 2)x + y - z = 0 \\end{cases}$$\n\n其中 $\\lambda \\in \\mathbf{R}$。\n\n假設 $(E)$ 有唯一解。\n\n(i) 求 $\\lambda$ 值的範圍。\n\n(ii) 解 $(E)$。\n\n（6 分）\n\n(b) 對任意 $h > 0$，設 $\\mathbf{u} = h\\mathbf{i} + (2h+5)\\mathbf{j} - 2h\\mathbf{k}$。假定向量 $\\mathbf{v}$ 垂直於 $(h+2)\\mathbf{i} + \\mathbf{j} - \\mathbf{k}$ 且 $\\mathbf{u} \\times \\mathbf{v} = \\mu\\mathbf{i} + 2h\\mathbf{j} - \\mathbf{k}$，其中 $\\mu$ 為一實數。\n\n(i) 以 $h$ 表 $\\mathbf{v}$ 及 $\\mu$。\n\n(ii) 是否存在一 $h$ 的值使得以 $\\mathbf{u}$ 及 $\\mathbf{v}$ 為鄰邊的平行四邊形的面積為 $9$？解釋你的答案。\n\n（7 分）",
+   "html": "<p>(a) 考慮實變數 $x, y, z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} 2x + z = -2 \\\\ -(2\\lambda + 5)x + \\lambda y = -1 \\\\ (\\lambda + 2)x + y - z = 0 \\end{cases}$$</p>\n<p>其中 $\\lambda \\in \\mathbf{R}$。</p>\n<p>假設 $(E)$ 有唯一解。</p>\n<p>(i) 求 $\\lambda$ 值的範圍。</p>\n<p>(ii) 解 $(E)$。</p>\n<p>（6 分）</p>\n<p>(b) 對任意 $h &gt; 0$，設 $\\mathbf{u} = h\\mathbf{i} + (2h+5)\\mathbf{j} - 2h\\mathbf{k}$。假定向量 $\\mathbf{v}$ 垂直於 $(h+2)\\mathbf{i} + \\mathbf{j} - \\mathbf{k}$ 且 $\\mathbf{u} \\times \\mathbf{v} = \\mu\\mathbf{i} + 2h\\mathbf{j} - \\mathbf{k}$，其中 $\\mu$ 為一實數。</p>\n<p>(i) 以 $h$ 表 $\\mathbf{v}$ 及 $\\mu$。</p>\n<p>(ii) 是否存在一 $h$ 的值使得以 $\\mathbf{u}$ 及 $\\mathbf{v}$ 為鄰邊的平行四邊形的面積為 $9$？解釋你的答案。</p>\n<p>（7 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2024",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "設 $A = \\begin{pmatrix} -2 & 2 \\\\ 1 & 2 \\end{pmatrix}$ 及 $B = \\begin{pmatrix} 4 & 2 \\\\ 1 & 5 \\end{pmatrix}$。\n\n(a) 計算 $A - 6A^{-1}$ 及 $ABA^{-1}$。 （4 分）\n\n(b) 求 $B^{n}$，其中 $n$ 為一正整數。 （3 分）\n\n(c) 是否存在一正整數 $k$ 使得 $A^{2k}B^{2k}(A^{-1})^{2k} = (ABA^{-1})^{2k}$？解釋你的答案。 （3 分）\n\n(d) 計算 $A^{999}B^{999}(A^{-1})^{999}$。 （2 分）",
+   "html": "<p>設 $A = \\begin{pmatrix} -2 &amp; 2 \\\\ 1 &amp; 2 \\end{pmatrix}$ 及 $B = \\begin{pmatrix} 4 &amp; 2 \\\\ 1 &amp; 5 \\end{pmatrix}$。</p>\n<p>(a) 計算 $A - 6A^{-1}$ 及 $ABA^{-1}$。 （4 分）</p>\n<p>(b) 求 $B^{n}$，其中 $n$ 為一正整數。 （3 分）</p>\n<p>(c) 是否存在一正整數 $k$ 使得 $A^{2k}B^{2k}(A^{-1})^{2k} = (ABA^{-1})^{2k}$？解釋你的答案。 （3 分）</p>\n<p>(d) 計算 $A^{999}B^{999}(A^{-1})^{999}$。 （2 分）</p>",
+   "file": "2024_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "二項式定理"
+   ],
+   "text": "設 $(1+mx)(1+5x)^n = \\sum_{k=0}^{n+1} a_k x^k$，其中 $m$ 為一常數且 $n$ 為一正整數。若 $a_1 = 27$ 且 $a_2 = 285$，求 $m$ 及 $n$。（4 分）",
+   "html": "<p>設 $(1+mx)(1+5x)^n = \\sum_{k=0}^{n+1} a_k x^k$，其中 $m$ 為一常數且 $n$ 為一正整數。若 $a_1 = 27$ 且 $a_2 = 285$，求 $m$ 及 $n$。（4 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "設 $\\mathrm{f}(x) = \\frac{2x}{\\tan x}$，其中 $0 < x < \\frac{\\pi}{2}$。\n\n(a) 證明 $\\mathrm{f}\\left(\\frac{\\pi}{4}+h\\right) - \\mathrm{f}\\left(\\frac{\\pi}{4}\\right) = \\frac{2h - 2h\\tan h - \\pi\\tan h}{1 + \\tan h}$。\n\n(b) 從基本原理求 $\\mathrm{f}'\\left(\\frac{\\pi}{4}\\right)$。（5 分）",
+   "html": "<p>設 $\\mathrm{f}(x) = \\frac{2x}{\\tan x}$，其中 $0 &lt; x &lt; \\frac{\\pi}{2}$。</p>\n<p>(a) 證明 $\\mathrm{f}\\left(\\frac{\\pi}{4}+h\\right) - \\mathrm{f}\\left(\\frac{\\pi}{4}\\right) = \\frac{2h - 2h\\tan h - \\pi\\tan h}{1 + \\tan h}$。</p>\n<p>(b) 從基本原理求 $\\mathrm{f}'\\left(\\frac{\\pi}{4}\\right)$。（5 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "(a) 求常數 $k$ 使得 $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\ln\\left(\\sqrt{x^4+9}-x^2\\right) = \\frac{kx}{\\sqrt{x^4+9}}$。\n\n(b) 在曲線 $\\Gamma$ 上的任意點 $(x, y)$，$\\Gamma$ 的切線的斜率為 $\\frac{4x^3-x}{\\sqrt{x^4+9}}$。已知 $\\Gamma$ 通過點 $(2, 5)$，$\\Gamma$ 是否通過點 $(-2, 5)$？解釋你的答案。（6 分）",
+   "html": "<p>(a) 求常數 $k$ 使得 $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\ln\\left(\\sqrt{x^4+9}-x^2\\right) = \\frac{kx}{\\sqrt{x^4+9}}$。</p>\n<p>(b) 在曲線 $\\Gamma$ 上的任意點 $(x, y)$，$\\Gamma$ 的切線的斜率為 $\\frac{4x^3-x}{\\sqrt{x^4+9}}$。已知 $\\Gamma$ 通過點 $(2, 5)$，$\\Gamma$ 是否通過點 $(-2, 5)$？解釋你的答案。（6 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "設 $C = \\begin{pmatrix} k & 1 \\\\ -1 & 2 \\end{pmatrix}$ 及 $D = \\begin{pmatrix} 2 & k-3 \\\\ k+3 & -4 \\end{pmatrix}$，其中 $k$ 為一實數。求 $k$ 使得 $CD = DC$。（3 分）",
+   "html": "<p>設 $C = \\begin{pmatrix} k &amp; 1 \\\\ -1 &amp; 2 \\end{pmatrix}$ 及 $D = \\begin{pmatrix} 2 &amp; k-3 \\\\ k+3 &amp; -4 \\end{pmatrix}$，其中 $k$ 為一實數。求 $k$ 使得 $CD = DC$。（3 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "數列與級數"
+   ],
+   "text": "(a) 利用數學歸納法，證明對所有正整數 $n$，\n$$\\sum_{k=1}^{n} (-1)^k k^2(k^2 - 1) = \\frac{(-1)^n (n-1)n(n+1)(n+2)}{2}。$$\n\n(b) 利用 (a)，計算 $\\sum_{k=10}^{60} (-1)^k k^2(k^2 - 1)$。（6 分）",
+   "html": "<p>(a) 利用數學歸納法，證明對所有正整數 $n$，\n$$\\sum_{k=1}^{n} (-1)^k k^2(k^2 - 1) = \\frac{(-1)^n (n-1)n(n+1)(n+2)}{2}。$$</p>\n<p>(b) 利用 (a)，計算 $\\sum_{k=10}^{60} (-1)^k k^2(k^2 - 1)$。（6 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "設 $\\frac{\\pi}{2} < x < \\frac{3\\pi}{4}$。\n\n(a) 求一對常數 $h$ 及 $k$ 使得 $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} \\equiv h\\sec x\\csc x + k$。\n\n(b) 解方程 $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} + 6 = 0$。（5 分）",
+   "html": "<p>設 $\\frac{\\pi}{2} &lt; x &lt; \\frac{3\\pi}{4}$。</p>\n<p>(a) 求一對常數 $h$ 及 $k$ 使得 $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} \\equiv h\\sec x\\csc x + k$。</p>\n<p>(b) 解方程 $\\frac{\\sec x + \\tan x}{\\csc x - \\cot x} + \\frac{\\sec x - \\tan x}{\\csc x + \\cot x} + 6 = 0$。（5 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "設 $B = \\begin{pmatrix} 4 & 3 \\\\ 0 & 1 \\end{pmatrix}$ 及 $n$ 為一正整數。定義 $A = B - I$，其中 $I$ 為 $2 \\times 2$ 單位矩陣。\n\n(a) (i) 求 $A^3$。\n\n(ii) 寫出 $A^n$，答案以 $n$ 表達。\n\n(b) 利用 $(I+A)^n = I + \\sum_{k=1}^{n} C_k^n A^k$ 這事實，以 $n$ 表 $B^n$。\n\n(c) 是否存在一正整數 $m$ 使得 $A^m - B^m$ 是奇異？解釋你的答案。（6 分）",
+   "html": "<p>設 $B = \\begin{pmatrix} 4 &amp; 3 \\\\ 0 &amp; 1 \\end{pmatrix}$ 及 $n$ 為一正整數。定義 $A = B - I$，其中 $I$ 為 $2 \\times 2$ 單位矩陣。</p>\n<p>(a) (i) 求 $A^3$。</p>\n<p>(ii) 寫出 $A^n$，答案以 $n$ 表達。</p>\n<p>(b) 利用 $(I+A)^n = I + \\sum_{k=1}^{n} C_k^n A^k$ 這事實，以 $n$ 表 $B^n$。</p>\n<p>(c) 是否存在一正整數 $m$ 使得 $A^m - B^m$ 是奇異？解釋你的答案。（6 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "考慮拋物線 $C: y = x^2 + 4$。$C$ 與 $y$ 軸相交於點 $P$。$Q$ 為 $C$ 上的一動點，其 $x$ 坐標為 $h$，其中 $h > 0$。通過 $Q$ 的垂直線與 $x$ 軸相交於點 $R$。將原點記為 $O$。設 $A$ 為四邊形 $OPQR$ 的面積。\n\n(a) 藉以 $h$ 表 $A$，求 $\\frac{\\mathrm{d}A}{\\mathrm{d}h}$。\n\n(b) 假定 $h = 3 - 2e^{-t}$，其中 $t\\ (t > 0)$ 為以秒量度的時間。某人宣稱 $A$ 的變率只有一個極大值。你是否同意？解釋你的答案。（7 分）",
+   "html": "<p>考慮拋物線 $C: y = x^2 + 4$。$C$ 與 $y$ 軸相交於點 $P$。$Q$ 為 $C$ 上的一動點，其 $x$ 坐標為 $h$，其中 $h &gt; 0$。通過 $Q$ 的垂直線與 $x$ 軸相交於點 $R$。將原點記為 $O$。設 $A$ 為四邊形 $OPQR$ 的面積。</p>\n<p>(a) 藉以 $h$ 表 $A$，求 $\\frac{\\mathrm{d}A}{\\mathrm{d}h}$。</p>\n<p>(b) 假定 $h = 3 - 2e^{-t}$，其中 $t\\ (t &gt; 0)$ 為以秒量度的時間。某人宣稱 $A$ 的變率只有一個極大值。你是否同意？解釋你的答案。（7 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學"
+   ],
+   "text": "(a) 利用代換積分法，證明 $\\int \\frac{1}{(1+x^2)^2}\\,\\mathrm{d}x = \\frac{1}{2}\\tan^{-1} x + \\frac{x}{2(1+x^2)} + \\text{常數}$。\n\n(b) 考慮曲線 $C: y = \\frac{1}{1+3x^2}$。設 $R$ 為 $C$、直線 $x = 1$ 與兩軸圍成的區域。求 $R$ 繞 $x$ 軸旋轉所得的旋轉體的體積。（8 分）",
+   "html": "<p>(a) 利用代換積分法，證明 $\\int \\frac{1}{(1+x^2)^2}\\,\\mathrm{d}x = \\frac{1}{2}\\tan^{-1} x + \\frac{x}{2(1+x^2)} + \\text{常數}$。</p>\n<p>(b) 考慮曲線 $C: y = \\frac{1}{1+3x^2}$。設 $R$ 為 $C$、直線 $x = 1$ 與兩軸圍成的區域。求 $R$ 繞 $x$ 軸旋轉所得的旋轉體的體積。（8 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "積分法"
+   ],
+   "text": "對所有 $x \\in \\mathbf{R}$，定義 $\\mathrm{f}(x) = \\frac{x^3 + 25x}{x^2 + 3}$。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$。\n\n(a) 求 $G$ 的漸近線。（2 分）\n\n(b) $\\mathrm{f}(x)$ 是否一遞增函數？解釋你的答案。（2 分）\n\n(c) 解釋為什麼 $G$ 繞原點旋轉對稱。（1 分）\n\n(d) 求 $G$ 的拐點。（4 分）\n\n(e) 設 $L$ 為通過所有 $G$ 的拐點的直線。求 $G$ 與 $L$ 圍成的區域的面積。（3 分）",
+   "html": "<p>對所有 $x \\in \\mathbf{R}$，定義 $\\mathrm{f}(x) = \\frac{x^3 + 25x}{x^2 + 3}$。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$。</p>\n<p>(a) 求 $G$ 的漸近線。（2 分）</p>\n<p>(b) $\\mathrm{f}(x)$ 是否一遞增函數？解釋你的答案。（2 分）</p>\n<p>(c) 解釋為什麼 $G$ 繞原點旋轉對稱。（1 分）</p>\n<p>(d) 求 $G$ 的拐點。（4 分）</p>\n<p>(e) 設 $L$ 為通過所有 $G$ 的拐點的直線。求 $G$ 與 $L$ 圍成的區域的面積。（3 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a) 設 $m$ 為一正整數。以 $m$ 表 $\\int_{0}^{\\pi} e^{-x}\\sin 2mx\\,\\mathrm{d}x$。（3 分）\n\n(b) (i) 計算 $\\int_{0}^{\\pi} e^{-x}\\sin 5x\\cos 3x\\,\\mathrm{d}x$。\n\n(ii) 計算 $\\int_{0}^{2\\pi} e^{-x}\\sin 5x\\cos 3x\\,\\mathrm{d}x$。（6 分）\n\n(c) 計算 $\\int_{e^{\\frac{-3\\pi}{2}}}^{e^{\\frac{\\pi}{2}}} \\cos(\\ln x^5)\\sin(\\ln x^3)\\,\\mathrm{d}x$。（4 分）",
+   "html": "<p>(a) 設 $m$ 為一正整數。以 $m$ 表 $\\int_{0}^{\\pi} e^{-x}\\sin 2mx\\,\\mathrm{d}x$。（3 分）</p>\n<p>(b) (i) 計算 $\\int_{0}^{\\pi} e^{-x}\\sin 5x\\cos 3x\\,\\mathrm{d}x$。</p>\n<p>(ii) 計算 $\\int_{0}^{2\\pi} e^{-x}\\sin 5x\\cos 3x\\,\\mathrm{d}x$。（6 分）</p>\n<p>(c) 計算 $\\int_{e^{\\frac{-3\\pi}{2}}}^{e^{\\frac{\\pi}{2}}} \\cos(\\ln x^5)\\sin(\\ln x^3)\\,\\mathrm{d}x$。（4 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "矩陣",
+    "聯立方程"
+   ],
+   "text": "考慮實變數 $x, y, z$ 的線性方程組\n$$(E): \\begin{cases} x - (a+1)y + 2z = 1 \\\\ 2x + ay + 7z = 2 \\\\ 4x + (a+6)y + (3a+14)z = b \\end{cases}，$$\n其中 $a, b \\in \\mathbf{R}$。\n\n(a) 假設 $(E)$ 有唯一解。\n\n(i) 求 $a$ 值的範圍。\n\n(ii) 以 $a$ 及 $b$ 表 $y$。（5 分）\n\n(b) 假設 $(E)$ 有無限多個解且 $a > 0$。\n\n(i) 解 $(E)$。\n\n(ii) 設 $k$ 為一實常數。若 $(E)$ 的所有解均滿足 $kx + y + 4kz^2 > 0$，求 $k$ 值的範圍。（7 分）",
+   "html": "<p>考慮實變數 $x, y, z$ 的線性方程組\n$$(E): \\begin{cases} x - (a+1)y + 2z = 1 \\\\ 2x + ay + 7z = 2 \\\\ 4x + (a+6)y + (3a+14)z = b \\end{cases}，$$\n其中 $a, b \\in \\mathbf{R}$。</p>\n<p>(a) 假設 $(E)$ 有唯一解。</p>\n<p>(i) 求 $a$ 值的範圍。</p>\n<p>(ii) 以 $a$ 及 $b$ 表 $y$。（5 分）</p>\n<p>(b) 假設 $(E)$ 有無限多個解且 $a &gt; 0$。</p>\n<p>(i) 解 $(E)$。</p>\n<p>(ii) 設 $k$ 為一實常數。若 $(E)$ 的所有解均滿足 $kx + y + 4kz^2 &gt; 0$，求 $k$ 值的範圍。（7 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2025",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "13",
+   "title": "第 13 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "點 $A$、點 $B$ 及點 $C$ 的位置向量分別為 $\\mathbf{i} - 2\\mathbf{j} + 3\\mathbf{k}$、$-2\\mathbf{i} + 5\\mathbf{j} + 2\\mathbf{k}$ 及 $2\\mathbf{i} - \\mathbf{k}$。將包含 $A$、$B$ 及 $C$ 的平面記為 $\\Pi$。設 $E$ 為點 $D(-2, -6, 2)$ 在 $\\Pi$ 上的投影。已知 $EA$ 的延線與 $BC$ 相交於點 $F$。\n\n(a) 求 $\\overrightarrow{AB} \\times \\overrightarrow{AC}$。（3 分）\n\n(b) 求 $\\overrightarrow{ED}$ 及 $\\overrightarrow{EA}$。（4 分）\n\n(c) 若 $BF:FC = 1:t$，求 $t$。（3 分）\n\n(d) 求角錐體 $ABDF$ 的體積。（3 分）",
+   "html": "<p>點 $A$、點 $B$ 及點 $C$ 的位置向量分別為 $\\mathbf{i} - 2\\mathbf{j} + 3\\mathbf{k}$、$-2\\mathbf{i} + 5\\mathbf{j} + 2\\mathbf{k}$ 及 $2\\mathbf{i} - \\mathbf{k}$。將包含 $A$、$B$ 及 $C$ 的平面記為 $\\Pi$。設 $E$ 為點 $D(-2, -6, 2)$ 在 $\\Pi$ 上的投影。已知 $EA$ 的延線與 $BC$ 相交於點 $F$。</p>\n<p>(a) 求 $\\overrightarrow{AB} \\times \\overrightarrow{AC}$。（3 分）</p>\n<p>(b) 求 $\\overrightarrow{ED}$ 及 $\\overrightarrow{EA}$。（4 分）</p>\n<p>(c) 若 $BF:FC = 1:t$，求 $t$。（3 分）</p>\n<p>(d) 求角錐體 $ABDF$ 的體積。（3 分）</p>",
+   "file": "2025_P2M_題目中文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "1",
+   "title": "第 1 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "對數與指數"
+   ],
+   "text": "Let $\\mathrm{f}(x) = x^{2}\\ln x$, where $x > 0$. Find $\\mathrm{f}'(x)$ from first principles. (4 marks)",
+   "html": "<p>Let $\\mathrm{f}(x) = x^{2}\\ln x$, where $x &gt; 0$. Find $\\mathrm{f}'(x)$ from first principles. (4 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "2",
+   "title": "第 2 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "(a) Using mathematical induction, prove that $\\sum_{k = 1}^{n}\\frac{1}{1 + 2 + 3 + \\cdots + k} = \\frac{2n}{n + 1}$ for all positive integers $n$.\n\n(b) Using (a), evaluate\n$$ \\frac{1}{2 + 4 + 6 + \\cdots + 100} + \\frac{1}{2 + 4 + 6 + \\cdots + 102} + \\frac{1}{2 + 4 + 6 + \\cdots + 104} + \\cdots + \\frac{1}{2 + 4 + 6 + \\cdots + 200}. $$\n(6 marks)",
+   "html": "<p>(a) Using mathematical induction, prove that $\\sum_{k = 1}^{n}\\frac{1}{1 + 2 + 3 + \\cdots + k} = \\frac{2n}{n + 1}$ for all positive integers $n$.</p>\n<p>(b) Using (a), evaluate\n$$ \\frac{1}{2 + 4 + 6 + \\cdots + 100} + \\frac{1}{2 + 4 + 6 + \\cdots + 102} + \\frac{1}{2 + 4 + 6 + \\cdots + 104} + \\cdots + \\frac{1}{2 + 4 + 6 + \\cdots + 200}. $$\n(6 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "3",
+   "title": "第 3 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Consider the system of linear equations in real variables $x, y, z$\n$$ (E): \\begin{cases} px - y + z = 0 \\\\ x + py + 2z = 0 \\\\ 2x - y + qz = 0 \\end{cases}, \\text{ where } p \\text{ and } q \\text{ are real numbers.} $$\nAssume that $(E)$ has non-trivial solutions.\n\n(a) Express $q$ in terms of $p$.\n\n(b) Write down the range of values of $q$.\n\n(c) Suppose that $p = 3$. Solve $(E)$. (6 marks)",
+   "html": "<p>Consider the system of linear equations in real variables $x, y, z$\n$$ (E): \\begin{cases} px - y + z = 0 \\\\ x + py + 2z = 0 \\\\ 2x - y + qz = 0 \\end{cases}, \\text{ where } p \\text{ and } q \\text{ are real numbers.} $$\nAssume that $(E)$ has non-trivial solutions.</p>\n<p>(a) Express $q$ in terms of $p$.</p>\n<p>(b) Write down the range of values of $q$.</p>\n<p>(c) Suppose that $p = 3$. Solve $(E)$. (6 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "4",
+   "title": "第 4 題",
+   "section": "M2",
+   "tags": [
+    "三角學"
+   ],
+   "text": "(a) Prove that $1 - \\cos 2x + \\cos 4x - \\cos 6x = 4\\sin x\\cos 2x\\sin 3x$.\n\n(b) Solve the equation $1 - \\cos 2x + \\cos 4x - \\cos 6x = 4\\cos x\\cos 2x\\cos 3x$, where $0 \\leq x \\leq \\frac{\\pi}{3}$. (6 marks)",
+   "html": "<p>(a) Prove that $1 - \\cos 2x + \\cos 4x - \\cos 6x = 4\\sin x\\cos 2x\\sin 3x$.</p>\n<p>(b) Solve the equation $1 - \\cos 2x + \\cos 4x - \\cos 6x = 4\\cos x\\cos 2x\\cos 3x$, where $0 \\leq x \\leq \\frac{\\pi}{3}$. (6 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "5",
+   "title": "第 5 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "對數與指數"
+   ],
+   "text": "(a) Let $a$ be a constant greater than $1$. Define $\\mathrm{g}(x) = \\frac{x^{2}(a^{x} - a^{2x})}{1 + a^{3x}}$ for all $x \\in \\mathbf{R}$. Is $\\mathrm{g}(x)$ an odd function? Explain your answer.\n\n(b) Using the result of (a), evaluate $\\int_{-2\\,026}^{2\\,026}\\frac{2^{x + 2}x^{2} - 4^{x + 1}x^{2} + 8^{x}}{1 + 8^{x}}\\,\\mathrm{d}x$. (6 marks)",
+   "html": "<p>(a) Let $a$ be a constant greater than $1$. Define $\\mathrm{g}(x) = \\frac{x^{2}(a^{x} - a^{2x})}{1 + a^{3x}}$ for all $x \\in \\mathbf{R}$. Is $\\mathrm{g}(x)$ an odd function? Explain your answer.</p>\n<p>(b) Using the result of (a), evaluate $\\int_{-2\\,026}^{2\\,026}\\frac{2^{x + 2}x^{2} - 4^{x + 1}x^{2} + 8^{x}}{1 + 8^{x}}\\,\\mathrm{d}x$. (6 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "6",
+   "title": "第 6 題",
+   "section": "M2",
+   "tags": [
+    "M2"
+   ],
+   "text": "Let $x$ be a non-zero real number and $n$ be a positive integer.\n\n(a) Prove that $\\left(x + \\frac{1}{x^{2}}\\right)^{n + 2}\\left(x^{2} - \\frac{1}{x}\\right)^{n} = \\frac{(x^{3} + 1)^{2}(x^{6} - 1)^{n}}{x^{3n + 4}}$.\n\n(b) Find the least positive integer $r$ such that the coefficient of $x^{r}$ in the expansion of $\\left(x + \\frac{1}{x^{2}}\\right)^{10}\\left(x^{2} - \\frac{1}{x}\\right)^{8}$ is non-zero. Hence, find this coefficient.\n\n(c) Someone claims that there exists a positive integer $n$ such that there is a non-zero constant term in the expansion of $\\left(x + \\frac{1}{x^{2}}\\right)^{n + 2}\\left(x^{2} - \\frac{1}{x}\\right)^{n}$. Do you agree? Explain your answer. (6 marks)",
+   "html": "<p>Let $x$ be a non-zero real number and $n$ be a positive integer.</p>\n<p>(a) Prove that $\\left(x + \\frac{1}{x^{2}}\\right)^{n + 2}\\left(x^{2} - \\frac{1}{x}\\right)^{n} = \\frac{(x^{3} + 1)^{2}(x^{6} - 1)^{n}}{x^{3n + 4}}$.</p>\n<p>(b) Find the least positive integer $r$ such that the coefficient of $x^{r}$ in the expansion of $\\left(x + \\frac{1}{x^{2}}\\right)^{10}\\left(x^{2} - \\frac{1}{x}\\right)^{8}$ is non-zero. Hence, find this coefficient.</p>\n<p>(c) Someone claims that there exists a positive integer $n$ such that there is a non-zero constant term in the expansion of $\\left(x + \\frac{1}{x^{2}}\\right)^{n + 2}\\left(x^{2} - \\frac{1}{x}\\right)^{n}$. Do you agree? Explain your answer. (6 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "7",
+   "title": "第 7 題",
+   "section": "M2",
+   "tags": [
+    "積分法"
+   ],
+   "text": "(a) Let $a$ be a positive constant.\n    (i) Express $\\int x\\sqrt{x^{2} + a}\\,\\mathrm{d}x$ in terms of $a$.\n    (ii) Prove that $\\int\\left(\\frac{1}{x + \\sqrt{x^{2} + a}}\\right)^{2}\\,\\mathrm{d}x = \\frac{2x^{3}}{3a^{2}} - \\frac{2(x^{2} + a)^{\\frac{3}{2}}}{3a^{2}} + \\frac{x}{a} + C$, where $C$ is a constant.\n\n(b) Define $\\mathrm{f}(x) = \\frac{x}{x^{3} + \\sqrt{x^{6} + 36}}$ for all $x \\geq 0$. Denote the graph of $y = \\mathrm{f}(x)$ by $G$. Let $R$ be the region bounded by $G$, the $x$-axis and the straight line $x = 2$. Find the volume of the solid of revolution generated by revolving $R$ about the $x$-axis. (8 marks)",
+   "html": "<p>(a) Let $a$ be a positive constant.\n    (i) Express $\\int x\\sqrt{x^{2} + a}\\,\\mathrm{d}x$ in terms of $a$.\n    (ii) Prove that $\\int\\left(\\frac{1}{x + \\sqrt{x^{2} + a}}\\right)^{2}\\,\\mathrm{d}x = \\frac{2x^{3}}{3a^{2}} - \\frac{2(x^{2} + a)^{\\frac{3}{2}}}{3a^{2}} + \\frac{x}{a} + C$, where $C$ is a constant.</p>\n<p>(b) Define $\\mathrm{f}(x) = \\frac{x}{x^{3} + \\sqrt{x^{6} + 36}}$ for all $x \\geq 0$. Denote the graph of $y = \\mathrm{f}(x)$ by $G$. Let $R$ be the region bounded by $G$, the $x$-axis and the straight line $x = 2$. Find the volume of the solid of revolution generated by revolving $R$ about the $x$-axis. (8 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "8",
+   "title": "第 8 題",
+   "section": "M2",
+   "tags": [
+    "微分法"
+   ],
+   "text": "Let $\\mathrm{h}(x)$ be a function defined for all real numbers $x \\neq 2$. Denote the graph of $y = \\mathrm{h}(x)$ by $\\Gamma$. At any point $(x, y)$ on $\\Gamma$, the slope of the tangent to $\\Gamma$ is $\\frac{x^{2} + 4x + k}{(x - 2)^{4}}$, where $k$ is a constant. It is given that $\\Gamma$ passes through the point $(3, -9)$.\n\n(a) Express the horizontal asymptote(s) of $\\Gamma$ in terms of $k$.\n\n(b) Prove that $\\Gamma$ has no points of inflexion when $k > 6$.\n\n(c) Someone claims that $\\Gamma$ has two points of inflexion when $k < 6$. Do you agree? Explain your answer. (8 marks)",
+   "html": "<p>Let $\\mathrm{h}(x)$ be a function defined for all real numbers $x \\neq 2$. Denote the graph of $y = \\mathrm{h}(x)$ by $\\Gamma$. At any point $(x, y)$ on $\\Gamma$, the slope of the tangent to $\\Gamma$ is $\\frac{x^{2} + 4x + k}{(x - 2)^{4}}$, where $k$ is a constant. It is given that $\\Gamma$ passes through the point $(3, -9)$.</p>\n<p>(a) Express the horizontal asymptote(s) of $\\Gamma$ in terms of $k$.</p>\n<p>(b) Prove that $\\Gamma$ has no points of inflexion when $k &gt; 6$.</p>\n<p>(c) Someone claims that $\\Gamma$ has two points of inflexion when $k &lt; 6$. Do you agree? Explain your answer. (8 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "9",
+   "title": "第 9 題",
+   "section": "M2",
+   "tags": [
+    "微分法",
+    "積分法",
+    "對數與指數"
+   ],
+   "text": "The figure shows the curve $C: y = xe^{-x}$. Denote the origin by $O$.\n\n![Figure Q09](M2_figs_svg/2026/M2_2026_en_Q09.svg)\n\n(a) Find the maximum point of $C$. (2 marks)\n\n(b) Let $E$ be a moving point on $C$ with $h$ as its $x$-coordinate, where $h > 0$. The tangent to $C$ at $E$ cuts the $y$-axis at the point $F$. Denote the area of $\\triangle OEF$ by $\\alpha$ square units, and denote the area of the region bounded by $C$ and $OE$ by $\\beta$ square units.\n    (i) Find the greatest value of $\\alpha$.\n    (ii) Prove that $\\beta = 1 - \\frac{1}{2}(h^{2} + 2h + 2)e^{-h}$.\n    (iii) It is given that $h = \\ln(t + 2)$, where $t$ ($t \\geq 0$) is the time measured in seconds. When $t = T$, the rate of change of $\\alpha$ is equal to the rate of change of $\\beta$. Find the rate of change of $\\alpha$ when $t = T$. (11 marks)",
+   "html": "<p>The figure shows the curve $C: y = xe^{-x}$. Denote the origin by $O$.</p>\n<p><img alt=\"Figure Q09\" src=\"M2_figs_svg/2026/M2_2026_en_Q09.svg\" /></p>\n<p>(a) Find the maximum point of $C$. (2 marks)</p>\n<p>(b) Let $E$ be a moving point on $C$ with $h$ as its $x$-coordinate, where $h &gt; 0$. The tangent to $C$ at $E$ cuts the $y$-axis at the point $F$. Denote the area of $\\triangle OEF$ by $\\alpha$ square units, and denote the area of the region bounded by $C$ and $OE$ by $\\beta$ square units.\n    (i) Find the greatest value of $\\alpha$.\n    (ii) Prove that $\\beta = 1 - \\frac{1}{2}(h^{2} + 2h + 2)e^{-h}$.\n    (iii) It is given that $h = \\ln(t + 2)$, where $t$ ($t \\geq 0$) is the time measured in seconds. When $t = T$, the rate of change of $\\alpha$ is equal to the rate of change of $\\beta$. Find the rate of change of $\\alpha$ when $t = T$. (11 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md",
+   "fig_desc": "Cartesian coordinate axes with horizontal x-axis (arrow right) and vertical y-axis (arrow up) meeting at origin O. Smooth curve C: y = xe^(-x) passes through O from slightly below the x-axis in Q3, rises to a single global maximum in Q1, and decays asymptotically toward the positive x-axis from above. No grid, ticks, dashed lines, or coordinates."
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "10",
+   "title": "第 10 題",
+   "section": "M2",
+   "tags": [
+    "積分法",
+    "三角學",
+    "對數與指數"
+   ],
+   "text": "(a) Using integration by parts, evaluate $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos 2x\\ln(\\tan x)\\,\\mathrm{d}x$. (2 marks)\n\n(b) Prove that $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos^{2} x\\ln(\\tan x)\\,\\mathrm{d}x = -\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\sin^{2} x\\ln(\\tan x)\\,\\mathrm{d}x$. Hence, evaluate $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos^{2} x\\ln(\\tan x)\\,\\mathrm{d}x$. (4 marks)\n\n(c) Express $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos^{2} x\\ln(k\\tan x)\\,\\mathrm{d}x$ in terms of $k$, where $k$ is a positive constant. (3 marks)\n\n(d) Evaluate $\\int_{0}^{\\ln 3}\\frac{xe^{x}}{(e^{2x} + 3)^{2}}\\,\\mathrm{d}x$. (3 marks)",
+   "html": "<p>(a) Using integration by parts, evaluate $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos 2x\\ln(\\tan x)\\,\\mathrm{d}x$. (2 marks)</p>\n<p>(b) Prove that $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos^{2} x\\ln(\\tan x)\\,\\mathrm{d}x = -\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\sin^{2} x\\ln(\\tan x)\\,\\mathrm{d}x$. Hence, evaluate $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos^{2} x\\ln(\\tan x)\\,\\mathrm{d}x$. (4 marks)</p>\n<p>(c) Express $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}}\\cos^{2} x\\ln(k\\tan x)\\,\\mathrm{d}x$ in terms of $k$, where $k$ is a positive constant. (3 marks)</p>\n<p>(d) Evaluate $\\int_{0}^{\\ln 3}\\frac{xe^{x}}{(e^{2x} + 3)^{2}}\\,\\mathrm{d}x$. (3 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "11",
+   "title": "第 11 題",
+   "section": "M2",
+   "tags": [
+    "矩陣"
+   ],
+   "text": "Define $A = \\begin{pmatrix} 1 & -2 \\\\ 3 & -4 \\end{pmatrix}$. Let $\\lambda_{1}$ and $\\lambda_{2}$ ($\\lambda_{1} \\geq \\lambda_{2}$) be the roots of the equation $\\det(xI - A) = 0$, where $I$ is the $2 \\times 2$ identity matrix.\n\n(a) Find $\\lambda_{1}$ and $\\lambda_{2}$. (2 marks)\n\n(b) Define $D = \\begin{pmatrix} \\lambda_{1} & 0 \\\\ 0 & \\lambda_{2} \\end{pmatrix}$. Let $P = \\begin{pmatrix} 1 & \\alpha \\\\ \\beta & 3 \\end{pmatrix}$, where $\\alpha$ and $\\beta$ are constants. It is given that $AP = PD$.\n    (i) Find $P$ and evaluate $P^{-1}$.\n    (ii) Let $B = A^{n} - 10A - 12I$, where $n$ is a positive integer. Suppose that $B$ is singular. Find $n$. Hence, evaluate $B + B^{2} + B^{3} + \\cdots + B^{10}$. (10 marks)",
+   "html": "<p>Define $A = \\begin{pmatrix} 1 &amp; -2 \\\\ 3 &amp; -4 \\end{pmatrix}$. Let $\\lambda_{1}$ and $\\lambda_{2}$ ($\\lambda_{1} \\geq \\lambda_{2}$) be the roots of the equation $\\det(xI - A) = 0$, where $I$ is the $2 \\times 2$ identity matrix.</p>\n<p>(a) Find $\\lambda_{1}$ and $\\lambda_{2}$. (2 marks)</p>\n<p>(b) Define $D = \\begin{pmatrix} \\lambda_{1} &amp; 0 \\\\ 0 &amp; \\lambda_{2} \\end{pmatrix}$. Let $P = \\begin{pmatrix} 1 &amp; \\alpha \\\\ \\beta &amp; 3 \\end{pmatrix}$, where $\\alpha$ and $\\beta$ are constants. It is given that $AP = PD$.\n    (i) Find $P$ and evaluate $P^{-1}$.\n    (ii) Let $B = A^{n} - 10A - 12I$, where $n$ is a positive integer. Suppose that $B$ is singular. Find $n$. Hence, evaluate $B + B^{2} + B^{3} + \\cdots + B^{10}$. (10 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
+  },
+  {
+   "subject": "數學",
+   "year": "2026",
+   "paper": "Paper 2M",
+   "type": "題目",
+   "qno": "12",
+   "title": "第 12 題",
+   "section": "M2",
+   "tags": [
+    "向量"
+   ],
+   "text": "The position vectors of the points $P$, $Q$ and $R$ are $\\mathbf{i} + 2\\mathbf{j} + 3\\mathbf{k}$, $-\\mathbf{i} - 2\\mathbf{j} - 3\\mathbf{k}$ and $7\\mathbf{i} - 2\\mathbf{j} + \\mathbf{k}$ respectively. Let $O$ be the origin.\n\n(a) Prove that $\\triangle PQR$ is an isosceles triangle. (2 marks)\n\n(b) Let $M$ be the mid-point of $QR$ and $X$ be a point lying on $PM$ such that $PX:XM = \\lambda:1$. Express $\\overrightarrow{OX}$ in terms of $\\lambda$. (3 marks)\n\n(c) Denote the circumcircle of $\\triangle PQR$ by $S$ and let $B$ be the region bounded by $S$. Let $V$ be the point $(-1, 5, 2)$.\n    (i) Find the position vector of the centre of $S$.\n    (ii) Find the volume of the circular cone with vertex $V$ and base $B$.\n    (iii) Let $Z$ be a point with position vector $\\overrightarrow{OV} + k\\overrightarrow{OR}$, where $k$ is a constant. Someone claims that the volume of the circular cone with vertex $Z$ and base $B$ is independent of $k$. Do you agree? Explain your answer. (8 marks)",
+   "html": "<p>The position vectors of the points $P$, $Q$ and $R$ are $\\mathbf{i} + 2\\mathbf{j} + 3\\mathbf{k}$, $-\\mathbf{i} - 2\\mathbf{j} - 3\\mathbf{k}$ and $7\\mathbf{i} - 2\\mathbf{j} + \\mathbf{k}$ respectively. Let $O$ be the origin.</p>\n<p>(a) Prove that $\\triangle PQR$ is an isosceles triangle. (2 marks)</p>\n<p>(b) Let $M$ be the mid-point of $QR$ and $X$ be a point lying on $PM$ such that $PX:XM = \\lambda:1$. Express $\\overrightarrow{OX}$ in terms of $\\lambda$. (3 marks)</p>\n<p>(c) Denote the circumcircle of $\\triangle PQR$ by $S$ and let $B$ be the region bounded by $S$. Let $V$ be the point $(-1, 5, 2)$.\n    (i) Find the position vector of the centre of $S$.\n    (ii) Find the volume of the circular cone with vertex $V$ and base $B$.\n    (iii) Let $Z$ be a point with position vector $\\overrightarrow{OV} + k\\overrightarrow{OR}$, where $k$ is a constant. Someone claims that the volume of the circular cone with vertex $Z$ and base $B$ is independent of $k$. Do you agree? Explain your answer. (8 marks)</p>",
+   "file": "2026_P2M_題目英文卷.md"
   }
  ]
 };

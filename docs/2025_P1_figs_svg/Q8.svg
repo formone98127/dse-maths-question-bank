@@ -215,4 +215,8 @@ z
    <rect x="7.2" y="7.2" width="397.6" height="416.2375"/>
   </clipPath>
  </defs>
+
+ <g id="dsepaper-hk-wm" pointer-events="none" aria-hidden="true">
+  <text x="403.760" y="422.025" text-anchor="end" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" font-size="18.540" font-weight="700" fill="#3d8bfd" fill-opacity="0.28">hkdse.exampaper.cloud</text>
+ </g>
 </svg>

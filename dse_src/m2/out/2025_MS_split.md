@@ -260,8 +260,8 @@ $= \frac{17}{65} (1 - e^{-\pi}) + e^{-\pi} \int_{0}^{\pi} e^{-u} \sin 5u \cos 3u
 $= \frac{17}{65} (1 - e^{-\pi}) + e^{-\pi} \left( \frac{17}{65} (1 - e^{-\pi}) \right)$
 $= \frac{17}{65} (1 - e^{-2\pi})$
 (c) Let $\ln x = \frac{\pi}{2} - u$.
-$$\int_{e}^{\frac{\pi}{2}} \cos(\ln x^5) \sin(\ln x^3) \, dx$$
-$= \int_{e}^{\frac{\pi}{2}} \cos(5 \ln x) \sin(3 \ln x) \, dx$
+$$\int_{e^{\frac{-3\pi}{2}}}^{e^{\frac{\pi}{2}}} \cos(\ln x^5) \sin(\ln x^3) \, dx$$
+$= \int_{e^{\frac{-3\pi}{2}}}^{e^{\frac{\pi}{2}}} \cos(5 \ln x) \sin(3 \ln x) \, dx$
 $= -\int_{2\pi}^{0} e^{\frac{\pi}{2}-u} \cos\left(\frac{5\pi}{2}-5u\right) \sin\left(\frac{3\pi}{2}-3u\right) \, du$
 $= -e^{\frac{\pi}{2}} \int_{0}^{2\pi} e^{-u} \sin 5u \cos 3u \, du$
 $= -\left(e^{\frac{\pi}{2}}\right)\left(\frac{17}{65}\left(1-e^{-2\pi}\right)\right)$

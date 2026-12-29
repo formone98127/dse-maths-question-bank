@@ -357,8 +357,8 @@ footer { text-align:center; color:var(--mut); font-size:11.5px; padding:4px 0 12
   <p style="margin:0;font-size:13px;">其他科目（化學／物理／生物／經濟等）提供 <a href="/hub/">Past Paper PDF 免費下載</a>。</p>
 </details>
 
-<script src="hub/papers.js?v=202612061400"></script>
-<script src="data.js?v=202612250230"></script>
+<script src="hub/papers.js?v=202612290826"></script>
+<script src="data.js?v=202612290830"></script>
 <script src="answers.js?v=202612250200"></script>
 <script>
 const QS = window.QB.questions;
@@ -405,7 +405,7 @@ const SUBJ_SID = { '數學': 'math', '數學（必修部分）': 'math', '經濟
                    '中國歷史': 'chist', '資訊及通訊科技': 'ict', '旅遊與款待': 'toursm' };
 function papersPdfFor(q) {
   const subs = (window.PAPERS || {}).subjects || {};
-  const sid = SUBJ_SID[q.subject] || 'math';
+  const sid = q.paper === 'Paper 1M' ? 'm1' : q.paper === 'Paper 2M' ? 'm2' : (SUBJ_SID[q.subject] || 'math');
   const subj = subs[sid];
   if (!subj) return null;
   const wantP = String(q.paper || '').match(/1A|1B|[12]/i);

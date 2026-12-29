@@ -1,5 +1,5 @@
 window.QB = {
- "generated": "2026-12-24 restore",
+ "generated": "2026-12-29 08:22",
  "count": 3981,
  "questions": [
   {
@@ -12159,8 +12159,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "$OAB$ is a triangle. $P$ is the mid-point of $OA$. $Q$ is a point lying on $AB$ such that $AQ:QB = 1:2$ while $R$ is a point lying on $OB$ such that $OR:RB = 3:1$. $PR$ and $OQ$ intersect at $C$.\n(a) (i) Let $t$ be a constant such that $PC:CR = t:(1-t)$. By expressing $\\overrightarrow{OQ}$ in terms of $\\overrightarrow{OA}$ and $\\overrightarrow{OB}$, find the value of $t$.\n(ii) Find $CQ:OQ$. (7 marks)\n(b) Suppose that $\\overrightarrow{OA} = 20i - 6j - 12k$, $\\overrightarrow{OB} = 16i - 16j$ and $\\overrightarrow{OD} = i + 3j - 6k$, where $O$ is the origin. Find\n(i) the area of $\\Delta OAB$,\n(ii) the volume of the tetrahedron $ABCD$. (5 marks)",
-   "html": "<p>$OAB$ is a triangle. $P$ is the mid-point of $OA$. $Q$ is a point lying on $AB$ such that $AQ:QB = 1:2$ while $R$ is a point lying on $OB$ such that $OR:RB = 3:1$. $PR$ and $OQ$ intersect at $C$. (a) (i) Let $t$ be a constant such that $PC:CR = t:(1-t)$. By expressing $\\overrightarrow{OQ}$ in terms of $\\overrightarrow{OA}$ and $\\overrightarrow{OB}$, find the value of $t$. (ii) Find $CQ:OQ$. (7 marks) (b) Suppose that $\\overrightarrow{OA} = 20i - 6j - 12k$, $\\overrightarrow{OB} = 16i - 16j$ and $\\overrightarrow{OD} = i + 3j - 6k$, where $O$ is the origin. Find (i) the area of $\\Delta OAB$, (ii) the volume of the tetrahedron $ABCD$. (5 marks)</p>",
+   "text": "$OAB$ is a triangle. $P$ is the mid-point of $OA$. $Q$ is a point lying on $AB$ such that $AQ:QB = 1:2$ while $R$ is a point lying on $OB$ such that $OR:RB = 3:1$. $PR$ and $OQ$ intersect at $C$.\n(a) (i) Let $t$ be a constant such that $PC:CR = t:(1-t)$. By expressing $\\overrightarrow{OQ}$ in terms of $\\overrightarrow{OA}$ and $\\overrightarrow{OB}$, find the value of $t$.\n(ii) Find $CQ:OQ$. (7 marks)\n(b) Suppose that $\\overrightarrow{OA} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$, $\\overrightarrow{OB} = 16\\mathbf{i} - 16\\mathbf{j}$ and $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$, where $O$ is the origin. Find\n(i) the area of $\\Delta OAB$,\n(ii) the volume of the tetrahedron $ABCD$. (5 marks)",
+   "html": "<p>$OAB$ is a triangle. $P$ is the mid-point of $OA$. $Q$ is a point lying on $AB$ such that $AQ:QB = 1:2$ while $R$ is a point lying on $OB$ such that $OR:RB = 3:1$. $PR$ and $OQ$ intersect at $C$.\n(a) (i) Let $t$ be a constant such that $PC:CR = t:(1-t)$. By expressing $\\overrightarrow{OQ}$ in terms of $\\overrightarrow{OA}$ and $\\overrightarrow{OB}$, find the value of $t$.\n(ii) Find $CQ:OQ$. (7 marks)\n(b) Suppose that $\\overrightarrow{OA} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$, $\\overrightarrow{OB} = 16\\mathbf{i} - 16\\mathbf{j}$ and $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$, where $O$ is the origin. Find\n(i) the area of $\\Delta OAB$,\n(ii) the volume of the tetrahedron $ABCD$. (5 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12175,7 +12175,7 @@ window.QB = {
     "矩陣"
    ],
    "text": "(a) Let $\\lambda$ and $\\mu$ be real numbers such that $\\mu - \\lambda \\neq 2$. Denote the $2 \\times 2$ identity matrix by $I$.\nDefine $A = \\frac{1}{\\lambda - \\mu + 2}(I - \\mu I + M)$ and $B = \\frac{1}{\\lambda - \\mu + 2}(I + \\lambda I - M)$, where\n$$M = \\begin{pmatrix}\n\\lambda & 1 \\\\\n\\lambda - \\mu + 1 & \\mu\n\\end{pmatrix}.$$\n(i) Evaluate $AB$, $BA$ and $A + B$.\n(ii) Prove that $A^2 = A$ and $B^2 = B$.\n(iii) Prove that $M^n = (\\lambda + 1)^n A + (\\mu - 1)^n B$ for all positive integers $n$.\n(8 marks)\n(b) Using (a), or otherwise, evaluate $\\begin{pmatrix} 4 & 2 \\\\ 0 & 6 \\end{pmatrix}^{315}$.\n(4 marks)",
-   "html": "<p>(a) Let $\\lambda$ and $\\mu$ be real numbers such that $\\mu - \\lambda \\neq 2$. Denote the $2 \\times 2$ identity matrix by $I$. Define $A = \\frac{1}{\\lambda - \\mu + 2}(I - \\mu I + M)$ and $B = \\frac{1}{\\lambda - \\mu + 2}(I + \\lambda I - M)$, where $$M = \\begin{pmatrix} \\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{pmatrix}.$$ (i) Evaluate $AB$, $BA$ and $A + B$. (ii) Prove that $A^2 = A$ and $B^2 = B$. (iii) Prove that $M^n = (\\lambda + 1)^n A + (\\mu - 1)^n B$ for all positive integers $n$. (8 marks) (b) Using (a), or otherwise, evaluate $\\begin{pmatrix} 4 & 2 \\\\ 0 & 6 \\end{pmatrix}^{315}$. (4 marks)</p>",
+   "html": "<p>(a) Let $\\lambda$ and $\\mu$ be real numbers such that $\\mu - \\lambda \\neq 2$. Denote the $2 \\times 2$ identity matrix by $I$.\nDefine $A = \\frac{1}{\\lambda - \\mu + 2}(I - \\mu I + M)$ and $B = \\frac{1}{\\lambda - \\mu + 2}(I + \\lambda I - M)$, where\n$$M = \\begin{pmatrix}\n\\lambda &amp; 1 \\\\\n\\lambda - \\mu + 1 &amp; \\mu\n\\end{pmatrix}.$$\n(i) Evaluate $AB$, $BA$ and $A + B$.\n(ii) Prove that $A^2 = A$ and $B^2 = B$.\n(iii) Prove that $M^n = (\\lambda + 1)^n A + (\\mu - 1)^n B$ for all positive integers $n$.\n(8 marks)\n(b) Using (a), or otherwise, evaluate $\\begin{pmatrix} 4 &amp; 2 \\\\ 0 &amp; 6 \\end{pmatrix}^{315}$.\n(4 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12189,8 +12189,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "(a) In the figure, the curve $\\Gamma$ consists of the curve $AB$, the line segments $BC$ and $CO$, where $O$ is the origin, $B$ lies in the first quadrant and $C$ lies on the $x$-axis. The equations of $AB$ and $BC$ are $x^2 - 4y + 8 = 0$ and $3x + y - 9 = 0$ respectively.\n(i) Find the coordinates of $B$.\n(ii) Let $h$ be the $y$-coordinate of $A$, where $h > 3$. A cup is formed by revolving $\\Gamma$ about the $y$-axis. Prove that the capacity of the cup is $\\pi(2h^2 - 8h + 25)$.\n(7 marks)\n(b) A cup described in (a)(ii) is placed on a horizontal table. The radii of the base and the lip of the cup are 3 cm and 6 cm respectively.\n(i) Find the capacity of the cup.\n(ii) Water is poured into the cup at a constant rate of $24\\pi \\text{ cm}^3/\\text{s}$. Find the rate of change of the depth of water when the volume of water in the cup is $35\\pi \\text{ cm}^3$.\n(6 marks)",
-   "html": "<p>(a) In the figure, the curve $\\Gamma$ consists of the curve $AB$, the line segments $BC$ and $CO$, where $O$ is the origin, $B$ lies in the first quadrant and $C$ lies on the $x$-axis. The equations of $AB$ and $BC$ are $x^2 - 4y + 8 = 0$ and $3x + y - 9 = 0$ respectively. (i) Find the coordinates of $B$. (ii) Let $h$ be the $y$-coordinate of $A$, where $h > 3$. A cup is formed by revolving $\\Gamma$ about the $y$-axis. Prove that the capacity of the cup is $\\pi(2h^2 - 8h + 25)$. (7 marks) (b) A cup described in (a)(ii) is placed on a horizontal table. The radii of the base and the lip of the cup are 3 cm and 6 cm respectively. (i) Find the capacity of the cup. (ii) Water is poured into the cup at a constant rate of $24\\pi \\text{ cm}^3/\\text{s}$. Find the rate of change of the depth of water when the volume of water in the cup is $35\\pi \\text{ cm}^3$. (6 marks)</p>\n<figure><img src=\"/M2_figs/2015_Q12.png\" alt=\"2015 M2 Q12 curve Γ figure\" loading=\"lazy\"><figcaption>Original diagram (curve Γ)</figcaption></figure>",
+   "text": "(a) In the figure, the curve $\\Gamma$ consists of the curve $AB$, the line segments $BC$ and $CO$, where $O$ is the origin, $B$ lies in the first quadrant and $C$ lies on the $x$-axis. The equations of $AB$ and $BC$ are $x^2 - 4y + 8 = 0$ and $3x + y - 9 = 0$ respectively.\n(i) Find the coordinates of $B$.\n(ii) Let $h$ be the $y$-coordinate of $A$, where $h > 3$. A cup is formed by revolving $\\Gamma$ about the $y$-axis. Prove that the capacity of the cup is $\\pi(2h^2 - 8h + 25)$.\n(7 marks)\n(b) A cup described in (a)(ii) is placed on a horizontal table. The radii of the base and the lip of the cup are 3 cm and 6 cm respectively.\n(i) Find the capacity of the cup.\n(ii) Water is poured into the cup at a constant rate of $24\\pi \\text{ cm}^3/\\text{s}$. Find the rate of change of the depth of water when the volume of water in the cup is $35\\pi \\text{ cm}^3$.\n(6 marks)\n\n![Figure](M2_figs_svg/2015/M2_2015_en_Q12.svg)",
+   "html": "<p>(a) In the figure, the curve $\\Gamma$ consists of the curve $AB$, the line segments $BC$ and $CO$, where $O$ is the origin, $B$ lies in the first quadrant and $C$ lies on the $x$-axis. The equations of $AB$ and $BC$ are $x^2 - 4y + 8 = 0$ and $3x + y - 9 = 0$ respectively.\n(i) Find the coordinates of $B$.\n(ii) Let $h$ be the $y$-coordinate of $A$, where $h &gt; 3$. A cup is formed by revolving $\\Gamma$ about the $y$-axis. Prove that the capacity of the cup is $\\pi(2h^2 - 8h + 25)$.\n(7 marks)\n(b) A cup described in (a)(ii) is placed on a horizontal table. The radii of the base and the lip of the cup are 3 cm and 6 cm respectively.\n(i) Find the capacity of the cup.\n(ii) Water is poured into the cup at a constant rate of $24\\pi \\text{ cm}^3/\\text{s}$. Find the rate of change of the depth of water when the volume of water in the cup is $35\\pi \\text{ cm}^3$.\n(6 marks)</p>\n<p><img alt=\"Figure\" src=\"M2_figs_svg/2015/M2_2015_en_Q12.svg\" /></p>",
    "file": "2015_P1_題目英文卷.md",
    "fig_desc": "A Cartesian graph in the first quadrant with x-axis and y-axis meeting at origin O. A piecewise boundary runs from point C on the positive x-axis up-left along a straight line segment to vertex B in the first quadrant, and then up-right along a concave-up curve segment from B to point A higher in the first quadrant. No coordinates or equations are printed on the diagram."
   },
@@ -12207,7 +12207,7 @@ window.QB = {
     "三角學"
    ],
    "text": "Let $y = x \\sin x + \\cos x$.\n(a) Find $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$.\n(b) Let $k$ be a constant such that $x \\frac{d^2y}{dx^2} + k \\frac{dy}{dx} + xy = 0$ for all real values of $x$. Find the value of $k$.\n(5 marks)",
-   "html": "<p>Let $y = x \\sin x + \\cos x$. (a) Find $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$. (b) Let $k$ be a constant such that $x \\frac{d^2y}{dx^2} + k \\frac{dy}{dx} + xy = 0$ for all real values of $x$. Find the value of $k$. (5 marks)</p>",
+   "html": "<p>Let $y = x \\sin x + \\cos x$.\n(a) Find $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$.\n(b) Let $k$ be a constant such that $x \\frac{d^2y}{dx^2} + k \\frac{dy}{dx} + xy = 0$ for all real values of $x$. Find the value of $k$.\n(5 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12223,7 +12223,7 @@ window.QB = {
     "對數與指數"
    ],
    "text": "(a) Find $\\int \\frac{1}{e^{2u}} du$.\n(b) Using integration by substitution, evaluate $\\int_1^9 \\frac{1}{\\sqrt{x}e^{2\\sqrt{x}}} dx$.\n(7 marks)",
-   "html": "<p>(a) Find $\\int \\frac{1}{e^{2u}} du$. (b) Using integration by substitution, evaluate $\\int_1^9 \\frac{1}{\\sqrt{x}e^{2\\sqrt{x}}} dx$. (7 marks)</p>",
+   "html": "<p>(a) Find $\\int \\frac{1}{e^{2u}} du$.\n(b) Using integration by substitution, evaluate $\\int_1^9 \\frac{1}{\\sqrt{x}e^{2\\sqrt{x}}} dx$.\n(7 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12239,7 +12239,7 @@ window.QB = {
     "對數與指數"
    ],
    "text": "(a) Using integration by parts, find $\\int x^2 \\ln x \\, dx$.\n(b) At any point $(x, y)$ on the curve $\\Gamma$, the slope of the tangent to $\\Gamma$ is $9x^2 \\ln x$. It is given that $\\Gamma$ passes through the point $(1, 4)$. Find the equation of $\\Gamma$.\n(7 marks)",
-   "html": "<p>(a) Using integration by parts, find $\\int x^2 \\ln x \\, dx$. (b) At any point $(x, y)$ on the curve $\\Gamma$, the slope of the tangent to $\\Gamma$ is $9x^2 \\ln x$. It is given that $\\Gamma$ passes through the point $(1, 4)$. Find the equation of $\\Gamma$. (7 marks)</p>",
+   "html": "<p>(a) Using integration by parts, find $\\int x^2 \\ln x \\, dx$.\n(b) At any point $(x, y)$ on the curve $\\Gamma$, the slope of the tangent to $\\Gamma$ is $9x^2 \\ln x$. It is given that $\\Gamma$ passes through the point $(1, 4)$. Find the equation of $\\Gamma$.\n(7 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12255,7 +12255,7 @@ window.QB = {
     "聯立方程"
    ],
    "text": "Solve the following systems of linear equations in real variables $x, y, z$:\n(a) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases};$$\n(b) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases},$$ where $k$ is a real constant.\n(6 marks)",
-   "html": "<p>Solve the following systems of linear equations in real variables $x, y, z$: (a) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases};$$ (b) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases},$$ where $k$ is a real constant. (6 marks)</p>",
+   "html": "<p>Solve the following systems of linear equations in real variables $x, y, z$:\n(a) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases};$$\n(b) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases},$$ where $k$ is a real constant.\n(6 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12270,7 +12270,7 @@ window.QB = {
     "矩陣"
    ],
    "text": "(a) Let $M$ be a $3 \\times 3$ real matrix such that $M^T = -M$, where $M^T$ is the transpose of $M$.\nProve that $|M| = 0$.\n(b) Let $A = \\begin{pmatrix} -1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{pmatrix}$, where $a$ and $b$ are real numbers. Denote the $3 \\times 3$ identity matrix by $I$.\n(i) Using (a), or otherwise, prove that $|A + I| = 0$.\n(ii) Someone claims that $A^3 + I$ is a singular matrix. Do you agree? Explain your answer.\n(6 marks)",
-   "html": "<p>(a) Let $M$ be a $3 \\times 3$ real matrix such that $M^T = -M$, where $M^T$ is the transpose of $M$. Prove that $|M| = 0$. (b) Let $A = \\begin{pmatrix} -1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{pmatrix}$, where $a$ and $b$ are real numbers. Denote the $3 \\times 3$ identity matrix by $I$. (i) Using (a), or otherwise, prove that $|A + I| = 0$. (ii) Someone claims that $A^3 + I$ is a singular matrix. Do you agree? Explain your answer. (6 marks)</p>",
+   "html": "<p>(a) Let $M$ be a $3 \\times 3$ real matrix such that $M^T = -M$, where $M^T$ is the transpose of $M$.\nProve that $|M| = 0$.\n(b) Let $A = \\begin{pmatrix} -1 &amp; a &amp; b \\\\ -a &amp; -1 &amp; -8 \\\\ -b &amp; 8 &amp; -1 \\end{pmatrix}$, where $a$ and $b$ are real numbers. Denote the $3 \\times 3$ identity matrix by $I$.\n(i) Using (a), or otherwise, prove that $|A + I| = 0$.\n(ii) Someone claims that $A^3 + I$ is a singular matrix. Do you agree? Explain your answer.\n(6 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12285,7 +12285,7 @@ window.QB = {
     "三角學"
    ],
    "text": "(a) Prove that $\\sin^2 x \\cos^2 x = \\frac{1 - \\cos 4x}{8}$.\n(b) Let $f(x) = \\sin^4 x + \\cos^4 x$.\n(i) Express $f(x)$ in the form $A \\cos Bx + C$, where $A, B$ and $C$ are constants.\n(ii) Solve the equation $8f(x) = 7$, where $0 \\leq x \\leq \\frac{\\pi}{2}$.\n(7 marks)",
-   "html": "<p>(a) Prove that $\\sin^2 x \\cos^2 x = \\frac{1 - \\cos 4x}{8}$. (b) Let $f(x) = \\sin^4 x + \\cos^4 x$. (i) Express $f(x)$ in the form $A \\cos Bx + C$, where $A, B$ and $C$ are constants. (ii) Solve the equation $8f(x) = 7$, where $0 \\leq x \\leq \\frac{\\pi}{2}$. (7 marks)</p>",
+   "html": "<p>(a) Prove that $\\sin^2 x \\cos^2 x = \\frac{1 - \\cos 4x}{8}$.\n(b) Let $f(x) = \\sin^4 x + \\cos^4 x$.\n(i) Express $f(x)$ in the form $A \\cos Bx + C$, where $A, B$ and $C$ are constants.\n(ii) Solve the equation $8f(x) = 7$, where $0 \\leq x \\leq \\frac{\\pi}{2}$.\n(7 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12300,7 +12300,7 @@ window.QB = {
     "三角學"
    ],
    "text": "(a) Using mathematical induction, prove that $\\sin \\frac{x}{2} \\sum_{k=1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n+1)x}{2}$ for all positive integers $n$.\n(b) Using (a), evaluate $\\sum_{k=1}^{567} \\cos \\frac{k\\pi}{7}$.\n(8 marks)",
-   "html": "<p>(a) Using mathematical induction, prove that $\\sin \\frac{x}{2} \\sum_{k=1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n+1)x}{2}$ for all positive integers $n$. (b) Using (a), evaluate $\\sum_{k=1}^{567} \\cos \\frac{k\\pi}{7}$. (8 marks)</p>",
+   "html": "<p>(a) Using mathematical induction, prove that $\\sin \\frac{x}{2} \\sum_{k=1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n+1)x}{2}$ for all positive integers $n$.\n(b) Using (a), evaluate $\\sum_{k=1}^{567} \\cos \\frac{k\\pi}{7}$.\n(8 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -12316,7 +12316,7 @@ window.QB = {
     "積分法"
    ],
    "text": "Define $f(x) = \\frac{x^2 + 12}{x - 2}$ for all $x \\neq 2$.\n(a) Find $f'(x)$. (2 marks)\n(b) Prove that the maximum value and the minimum value of $f(x)$ are $-4$ and $12$ respectively. (4 marks)\n(c) Find the asymptote(s) of the graph of $y = f(x)$. (3 marks)\n(d) Find the area of the region bounded by the graph of $y = f(x)$ and the horizontal line $y = 14$. (4 marks)",
-   "html": "<p>Define $f(x) = \\frac{x^2 + 12}{x - 2}$ for all $x \\neq 2$. (a) Find $f'(x)$. (2 marks) (b) Prove that the maximum value and the minimum value of $f(x)$ are $-4$ and $12$ respectively. (4 marks) (c) Find the asymptote(s) of the graph of $y = f(x)$. (3 marks) (d) Find the area of the region bounded by the graph of $y = f(x)$ and the horizontal line $y = 14$. (4 marks)</p>",
+   "html": "<p>Define $f(x) = \\frac{x^2 + 12}{x - 2}$ for all $x \\neq 2$.\n(a) Find $f'(x)$. (2 marks)\n(b) Prove that the maximum value and the minimum value of $f(x)$ are $-4$ and $12$ respectively. (4 marks)\n(c) Find the asymptote(s) of the graph of $y = f(x)$. (3 marks)\n(d) Find the area of the region bounded by the graph of $y = f(x)$ and the horizontal line $y = 14$. (4 marks)</p>",
    "file": "2015_P1_題目英文卷.md"
   },
   {
@@ -37251,13 +37251,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "1",
-   "title": "第 1 題",
+   "title": "甲部(1) 第 1 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "代數化簡"
    ],
-   "text": "化簡 $\\frac{2}{4h-7} - \\frac{3}{6h-5}$ (3分)",
-   "html": "<p>化簡 $\\frac{2}{4h-7} - \\frac{3}{6h-5}$ (3分)</p>",
+   "text": "化簡 $\\frac{2}{4h-7} - \\frac{3}{6h-5}$。（3 分）",
+   "html": "<p>化簡 $\\frac{2}{4h-7} - \\frac{3}{6h-5}$。（3 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37266,7 +37266,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "1",
-   "title": "第 1 題",
+   "title": "甲部(1) 第 1 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "代數化簡"
@@ -37282,13 +37282,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "10",
-   "title": "第 10 題",
+   "title": "甲部(2) 第 10 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "變分"
    ],
-   "text": "已知 $g(x)$ 的一部分為常數，而另一部分則隨 $x$ 正變。假定 $g(-3)=-21$ 及 $g(7)=9$。\n   (a) 求 $g(x)$。（3 分）\n   (b) 設 $h(x)=xg(x)+k$，其中 $k$ 為一實常數。若方程 $h(x)=0$ 所有的根均為實數，求 $k$ 值的範圍。（3 分）",
-   "html": "<p>已知 $g(x)$ 的一部分為常數，而另一部分則隨 $x$ 正變。假定 $g(-3)=-21$ 及 $g(7)=9$。\n   (a) 求 $g(x)$。（3 分）\n   (b) 設 $h(x)=xg(x)+k$，其中 $k$ 為一實常數。若方程 $h(x)=0$ 所有的根均為實數，求 $k$ 值的範圍。（3 分）</p>",
+   "text": "已知 $g(x)$ 的一部分為常數，而另一部分則隨 $x$ 正變。假定 $g(-3) = -21$ 及 $g(7) = 9$。\n\n(a) 求 $g(x)$。（3 分）\n\n(b) 設 $h(x) = xg(x) + k$，其中 $k$ 為一實常數。若方程 $h(x) = 0$ 所有的根均為實數，求 $k$ 值的範圍。（3 分）",
+   "html": "<p>已知 $g(x)$ 的一部分為常數，而另一部分則隨 $x$ 正變。假定 $g(-3) = -21$ 及 $g(7) = 9$。</p>\n<p>(a) 求 $g(x)$。（3 分）</p>\n<p>(b) 設 $h(x) = xg(x) + k$，其中 $k$ 為一實常數。若方程 $h(x) = 0$ 所有的根均為實數，求 $k$ 值的範圍。（3 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37297,7 +37297,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "10",
-   "title": "第 10 題",
+   "title": "甲部(2) 第 10 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "變分"
@@ -37313,14 +37313,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "11",
-   "title": "第 11 題",
+   "title": "甲部(2) 第 11 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "統計",
     "幹葉圖"
    ],
-   "text": "下面的幹葉圖顯示一群研究員在某月內用於閱讀期刊的時數的分佈。\n   | 幹（十位） | 葉（個位） |\n   | --- | --- |\n   | 2 | 0 0 1 a a a 8 8 9 9 |\n   | 3 | 0 0 2 3 4 4 4 7 9 |\n   | 4 | 0 b |\n\n   該分佈的平均值為 30。\n   (a) 求 $a$ 及 $b$。（3 分）\n   (b) 寫出該分佈的最小可取分佈域。（1 分）\n   (c) 求該分佈的最大可取四分位數間距。（3 分）",
-   "html": "<p>下面的幹葉圖顯示一群研究員在某月內用於閱讀期刊的時數的分佈。\n   | 幹（十位） | 葉（個位） |\n   | --- | --- |\n   | 2 | 0 0 1 a a a 8 8 9 9 |\n   | 3 | 0 0 2 3 4 4 4 7 9 |\n   | 4 | 0 b |</p>\n<p>該分佈的平均值為 30。\n   (a) 求 $a$ 及 $b$。（3 分）\n   (b) 寫出該分佈的最小可取分佈域。（1 分）\n   (c) 求該分佈的最大可取四分位數間距。（3 分）</p>",
+   "text": "下面的幹葉圖顯示一群研究員在某月內用於閱讀期刊的時數的分佈。\n\n| 幹（十位） | 葉（個位） |\n| --- | --- |\n| 2 | 0 0 1 $a$ $a$ $a$ 8 8 9 9 |\n| 3 | 0 0 2 3 4 4 7 9 |\n| 4 | 0 $b$ |\n\n該分佈的平均值為 30。\n\n(a) 求 $a$ 及 $b$。（3 分）\n\n(b) 寫出該分佈的最小可取分佈域。（1 分）\n\n(c) 求該分佈的最大可取四分位數間距。（3 分）",
+   "html": "<p>下面的幹葉圖顯示一群研究員在某月內用於閱讀期刊的時數的分佈。</p>\n<table>\n<thead>\n<tr>\n<th>幹（十位）</th>\n<th>葉（個位）</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>0 0 1 $a$ $a$ $a$ 8 8 9 9</td>\n</tr>\n<tr>\n<td>3</td>\n<td>0 0 2 3 4 4 7 9</td>\n</tr>\n<tr>\n<td>4</td>\n<td>0 $b$</td>\n</tr>\n</tbody>\n</table>\n<p>該分佈的平均值為 30。</p>\n<p>(a) 求 $a$ 及 $b$。（3 分）</p>\n<p>(b) 寫出該分佈的最小可取分佈域。（1 分）</p>\n<p>(c) 求該分佈的最大可取四分位數間距。（3 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37329,14 +37329,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "11",
-   "title": "第 11 題",
+   "title": "甲部(2) 第 11 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "統計",
     "幹葉圖"
    ],
    "text": "The stem-and-leaf diagram below shows the distribution of the numbers of hours spent on reading journals in a month by a group of researchers.\n\n| Stem (tens) | Leaf (units) |\n|-------------|--------------|\n| 2           | 0 0 1 a a a 8 8 9 9 |\n| 3           | 0 0 2 3 4 4 7 9     |\n| 4           | 0 b          |\n\nThe mean of the distribution is 30.\n\n(a) Find \\( a \\) and \\( b \\). (3 marks)\n\n(b) Write down the least possible range of the distribution. (1 mark)\n\n(c) Find the greatest possible inter-quartile range of the distribution. (3 marks)",
-   "html": "<p>The stem-and-leaf diagram below shows the distribution of the numbers of hours spent on reading journals in a month by a group of researchers.</p>\n<table>\n<thead>\n<tr>\n<th>Stem (tens)</th>\n<th>Leaf (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>0 0 1 a a a 8 8 9 9</td>\n</tr>\n<tr>\n<td>3</td>\n<td>0 0 2 3 4 4 7 9</td>\n</tr>\n<tr>\n<td>4</td>\n<td>0 b</td>\n</tr>\n</tbody>\n</table>\n<p>The mean of the distribution is 30.</p>\n<p>(a) Find ( a ) and ( b ). (3 marks)</p>\n<p>(b) Write down the least possible range of the distribution. (1 mark)</p>\n<p>(c) Find the greatest possible inter-quartile range of the distribution. (3 marks)</p>",
+   "html": "<p>The stem-and-leaf diagram below shows the distribution of the numbers of hours spent on reading journals in a month by a group of researchers.</p>\n<table>\n<thead>\n<tr>\n<th>Stem (tens)</th>\n<th>Leaf (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>0 0 1 a a a 8 8 9 9</td>\n</tr>\n<tr>\n<td>3</td>\n<td>0 0 2 3 4 4 7 9</td>\n</tr>\n<tr>\n<td>4</td>\n<td>0 b</td>\n</tr>\n</tbody>\n</table>\n<p>The mean of the distribution is 30.</p>\n<p>(a) Find \\( a \\) and \\( b \\). (3 marks)</p>\n<p>(b) Write down the least possible range of the distribution. (1 mark)</p>\n<p>(c) Find the greatest possible inter-quartile range of the distribution. (3 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "（a）Very good. Most candidates were able to use the mean of the distribution to find the values of a and b.\n\n（b）Good. About 65% of the candidates were able to write down the least possible range of the distribution.\n\n（c）Good. Many candidates were able to find the greatest possible inter-quartile range of the distribution. Some candidates wrongly gave the least possible inter-quartile range of the distribution as the answer"
   },
@@ -37346,14 +37346,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "12",
-   "title": "第 12 題",
+   "title": "甲部(2) 第 12 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "直線方程",
     "坐標幾何"
    ],
-   "text": "將原點記為 $O$.\n\n(a) $A$ 及 $B$ 均為正 $x$ 軸上的點使得 $A$ 的 $x$ 坐標大於 $B$ 的 $x$ 坐標。通過 $B$ 的垂直線與直線 $y = mx$ 相交於點 $C$ 使得 $AB = BC$，其中 $m$ 為一正常數。設 $D$ 為一點使得 $ABCD$ 為一正方形。以 $m$ 表 $OD$ 的斜率。（3 分）\n\n(b) 點 $M$ 及點 $N$ 的坐標分別為 $(6, 5)$ 及 $(10, 0)$。設 $P$ 及 $Q$ 分別為 $OM$ 及 $MN$ 上的點，而 $R$ 及 $S$ 均為 $x$ 軸上的點。若四邊形 $PQRS$ 為一正方形，求 $P$ 的 $x$ 坐標。（4 分）",
-   "html": "<p>將原點記為 $O$.</p>\n<p>(a) $A$ 及 $B$ 均為正 $x$ 軸上的點使得 $A$ 的 $x$ 坐標大於 $B$ 的 $x$ 坐標。通過 $B$ 的垂直線與直線 $y = mx$ 相交於點 $C$ 使得 $AB = BC$，其中 $m$ 為一正常數。設 $D$ 為一點使得 $ABCD$ 為一正方形。以 $m$ 表 $OD$ 的斜率。（3 分）</p>\n<p>(b) 點 $M$ 及點 $N$ 的坐標分別為 $(6, 5)$ 及 $(10, 0)$。設 $P$ 及 $Q$ 分別為 $OM$ 及 $MN$ 上的點，而 $R$ 及 $S$ 均為 $x$ 軸上的點。若四邊形 $PQRS$ 為一正方形，求 $P$ 的 $x$ 坐標。（4 分）</p>",
+   "text": "將原點記為 $O$。\n\n(a) $A$ 及 $B$ 均為正 $x$ 軸上的點使得 $A$ 的 $x$ 坐標大於 $B$ 的 $x$ 坐標。通過 $B$ 的垂直線與直線 $y = mx$ 相交於點 $C$ 使得 $AB = BC$，其中 $m$ 為一正常數。設 $D$ 為一點使得 $ABCD$ 為一正方形。以 $m$ 表 $OD$ 的斜率。（3 分）\n\n(b) 點 $M$ 及點 $N$ 的坐標分別為 $(6, 5)$ 及 $(10, 0)$。設 $P$ 及 $Q$ 分別為 $OM$ 及 $MN$ 上的點，而 $R$ 及 $S$ 均為 $x$ 軸上的點。若四邊形 $PQRS$ 為一正方形，求 $P$ 的 $x$ 坐標。（4 分）",
+   "html": "<p>將原點記為 $O$。</p>\n<p>(a) $A$ 及 $B$ 均為正 $x$ 軸上的點使得 $A$ 的 $x$ 坐標大於 $B$ 的 $x$ 坐標。通過 $B$ 的垂直線與直線 $y = mx$ 相交於點 $C$ 使得 $AB = BC$，其中 $m$ 為一正常數。設 $D$ 為一點使得 $ABCD$ 為一正方形。以 $m$ 表 $OD$ 的斜率。（3 分）</p>\n<p>(b) 點 $M$ 及點 $N$ 的坐標分別為 $(6, 5)$ 及 $(10, 0)$。設 $P$ 及 $Q$ 分別為 $OM$ 及 $MN$ 上的點，而 $R$ 及 $S$ 均為 $x$ 軸上的點。若四邊形 $PQRS$ 為一正方形，求 $P$ 的 $x$ 坐標。（4 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37362,14 +37362,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "12",
-   "title": "第 12 題",
+   "title": "甲部(2) 第 12 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "直線方程",
     "坐標幾何"
    ],
    "text": "Denote the origin by \\( O \\).\n\n(a) \\( A \\) and \\( B \\) are points lying on the positive \\( x \\)-axis such that the \\( x \\)-coordinate of \\( A \\) is greater than the \\( x \\)-coordinate of \\( B \\). A vertical line which passes through \\( B \\) cuts the straight line \\( y = mx \\) at the point \\( C \\) such that \\( AB = BC \\), where \\( m \\) is a positive constant. Let \\( D \\) be a point such that \\( ABCD \\) is a square. Express the slope of \\( OD \\) in terms of \\( m \\). (3 marks)\n\n(b) The coordinates of the points \\( M \\) and \\( N \\) are \\( (6, 5) \\) and \\( (10, 0) \\) respectively. Let \\( P \\) and \\( Q \\) be points lying on \\( OM \\) and \\( MN \\) respectively while \\( R \\) and \\( S \\) be points lying on the \\( x \\)-axis. If the quadrilateral \\( PQRS \\) is a square, find the \\( x \\)-coordinate of \\( P \\). (4 marks)",
-   "html": "<p>Denote the origin by ( O ).</p>\n<p>(a) ( A ) and ( B ) are points lying on the positive ( x )-axis such that the ( x )-coordinate of ( A ) is greater than the ( x )-coordinate of ( B ). A vertical line which passes through ( B ) cuts the straight line ( y = mx ) at the point ( C ) such that ( AB = BC ), where ( m ) is a positive constant. Let ( D ) be a point such that ( ABCD ) is a square. Express the slope of ( OD ) in terms of ( m ). (3 marks)</p>\n<p>(b) The coordinates of the points ( M ) and ( N ) are ( (6, 5) ) and ( (10, 0) ) respectively. Let ( P ) and ( Q ) be points lying on ( OM ) and ( MN ) respectively while ( R ) and ( S ) be points lying on the ( x )-axis. If the quadrilateral ( PQRS ) is a square, find the ( x )-coordinate of ( P ). (4 marks)</p>",
+   "html": "<p>Denote the origin by \\( O \\).</p>\n<p>(a) \\( A \\) and \\( B \\) are points lying on the positive \\( x \\)-axis such that the \\( x \\)-coordinate of \\( A \\) is greater than the \\( x \\)-coordinate of \\( B \\). A vertical line which passes through \\( B \\) cuts the straight line \\( y = mx \\) at the point \\( C \\) such that \\( AB = BC \\), where \\( m \\) is a positive constant. Let \\( D \\) be a point such that \\( ABCD \\) is a square. Express the slope of \\( OD \\) in terms of \\( m \\). (3 marks)</p>\n<p>(b) The coordinates of the points \\( M \\) and \\( N \\) are \\( (6, 5) \\) and \\( (10, 0) \\) respectively. Let \\( P \\) and \\( Q \\) be points lying on \\( OM \\) and \\( MN \\) respectively while \\( R \\) and \\( S \\) be points lying on the \\( x \\)-axis. If the quadrilateral \\( PQRS \\) is a square, find the \\( x \\)-coordinate of \\( P \\). (4 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "（a）Poor. Most candidates wrongly thought that OD was perpendicular to OC, and hence they were unable to express correctly the slope of OD in terms of m.\n\n（b）Poor. Most candidates wrongly thought that P was the mid-point of OM, and hence they were unable to find correctly the x-coordinate of P"
   },
@@ -37379,14 +37379,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "13",
-   "title": "第 13 題",
+   "title": "甲部(2) 第 13 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "立體圖形",
     "求積法"
    ],
-   "text": "某實心直立角錐體的底為一正方形，其邊長為 $64\\text{ cm}$。該角錐體的高為 $24\\text{ cm}$。將該角錐體以一平行於其底的平面分成一平截頭體 $X$ 及一角錐體 $Y$。已知 $Y$ 的高為 $18\\text{ cm}$。\n\n(a) 求 $X$ 的體積。 (3 分)\n\n(b) 另一實心直立角錐體的底為一正方形。將這角錐體以一平行於其底的平面分成一平截頭體 $Z$ 及一角錐體。$Z$ 的高及總表面面積分別為 $3\\text{ cm}$ 及 $960\\text{ cm}^2$。$X$ 與 $Z$ 是否相似？試解釋你的答案。 (4 分)",
-   "html": "<p>某實心直立角錐體的底為一正方形，其邊長為 $64\\text{ cm}$。該角錐體的高為 $24\\text{ cm}$。將該角錐體以一平行於其底的平面分成一平截頭體 $X$ 及一角錐體 $Y$。已知 $Y$ 的高為 $18\\text{ cm}$。</p>\n<p>(a) 求 $X$ 的體積。 (3 分)</p>\n<p>(b) 另一實心直立角錐體的底為一正方形。將這角錐體以一平行於其底的平面分成一平截頭體 $Z$ 及一角錐體。$Z$ 的高及總表面面積分別為 $3\\text{ cm}$ 及 $960\\text{ cm}^2$。$X$ 與 $Z$ 是否相似？試解釋你的答案。 (4 分)</p>",
+   "text": "某實心直立角錐體的底為一正方形，其邊長為 $64\\text{ cm}$。該角錐體的高為 $24\\text{ cm}$。將該角錐體以一平行於其底的平面分成一平截頭體 $X$ 及一角錐體 $Y$。已知 $Y$ 的高為 $18\\text{ cm}$。\n\n(a) 求 $X$ 的體積。（3 分）\n\n(b) 另一實心直立角錐體的底為一正方形。將這角錐體以一平行於其底的平面分成一平截頭體 $Z$ 及一角錐體。$Z$ 的高及總表面面積分別為 $3\\text{ cm}$ 及 $960\\text{ cm}^2$。$X$ 與 $Z$ 是否相似？試解釋你的答案。（4 分）",
+   "html": "<p>某實心直立角錐體的底為一正方形，其邊長為 $64\\text{ cm}$。該角錐體的高為 $24\\text{ cm}$。將該角錐體以一平行於其底的平面分成一平截頭體 $X$ 及一角錐體 $Y$。已知 $Y$ 的高為 $18\\text{ cm}$。</p>\n<p>(a) 求 $X$ 的體積。（3 分）</p>\n<p>(b) 另一實心直立角錐體的底為一正方形。將這角錐體以一平行於其底的平面分成一平截頭體 $Z$ 及一角錐體。$Z$ 的高及總表面面積分別為 $3\\text{ cm}$ 及 $960\\text{ cm}^2$。$X$ 與 $Z$ 是否相似？試解釋你的答案。（4 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37395,14 +37395,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "13",
-   "title": "第 13 題",
+   "title": "甲部(2) 第 13 題",
    "section": "Paper 1　甲部(2)",
    "tags": [
     "立體圖形",
     "求積法"
    ],
    "text": "The base of a solid right pyramid is a square of side 64 cm. The height of the pyramid is 24 cm. The pyramid is divided into a frustum \\( X \\) and a pyramid \\( Y \\) by a plane which is parallel to its base. It is given that the height of \\( Y \\) is 18 cm.\n\n(a) Find the volume of \\( X \\). (3 marks)\n\n(b) The base of another solid right pyramid is a square. This pyramid is divided into a frustum \\( Z \\) and a pyramid by a plane which is parallel to its base. The height and the total surface area of \\( Z \\) are 3 cm and \\( 960 \\, \\text{cm}^2 \\) respectively. Are \\( X \\) and \\( Z \\) similar? Explain your answer. (4 marks)",
-   "html": "<p>The base of a solid right pyramid is a square of side 64 cm. The height of the pyramid is 24 cm. The pyramid is divided into a frustum ( X ) and a pyramid ( Y ) by a plane which is parallel to its base. It is given that the height of ( Y ) is 18 cm.</p>\n<p>(a) Find the volume of ( X ). (3 marks)</p>\n<p>(b) The base of another solid right pyramid is a square. This pyramid is divided into a frustum ( Z ) and a pyramid by a plane which is parallel to its base. The height and the total surface area of ( Z ) are 3 cm and ( 960 \\, \\text{cm}^2 ) respectively. Are ( X ) and ( Z ) similar? Explain your answer. (4 marks)</p>",
+   "html": "<p>The base of a solid right pyramid is a square of side 64 cm. The height of the pyramid is 24 cm. The pyramid is divided into a frustum \\( X \\) and a pyramid \\( Y \\) by a plane which is parallel to its base. It is given that the height of \\( Y \\) is 18 cm.</p>\n<p>(a) Find the volume of \\( X \\). (3 marks)</p>\n<p>(b) The base of another solid right pyramid is a square. This pyramid is divided into a frustum \\( Z \\) and a pyramid by a plane which is parallel to its base. The height and the total surface area of \\( Z \\) are 3 cm and \\( 960 \\, \\text{cm}^2 \\) respectively. Are \\( X \\) and \\( Z \\) similar? Explain your answer. (4 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "（a）Good. Many candidates were able to find the volume of X. Some candidates confused the volume of a pyramid with the volume of a prism.\n\n（b）Fair. Many candidates found difficulty in calculating the total surface area of X, and hence they were unable to explain correctly why X and Z are not similar"
   },
@@ -37412,13 +37412,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "14",
-   "title": "第 14 題",
-   "section": "Paper 1　乙部",
+   "title": "甲部(2) 第 14 題",
+   "section": "Paper 1　甲部(2)",
    "tags": [
     "多項式"
    ],
-   "text": "設 $F(x) = (6x^2 + x + p)(qx^2 + rx - 10)$，其中 $p$、$q$ 及 $r$ 均為常數。$F(x)$ 的常數項為 40。\n(a) 寫出 $p$ 的值。 (1 分)\n\n(b) 當 $F(x)$ 除以 $x + 1$ 時，餘數為 -12。已知 $x - 2$ 為 $F(x)$ 的因式。\n(i) 求 $q$ 及 $r$。 (7 分)\n(ii) 方程 $F(x) = 0$ 有多少個無理根？試解釋你的答案。",
-   "html": "<p>設 $F(x) = (6x^2 + x + p)(qx^2 + rx - 10)$，其中 $p$、$q$ 及 $r$ 均為常數。$F(x)$ 的常數項為 40。\n(a) 寫出 $p$ 的值。 (1 分)</p>\n<p>(b) 當 $F(x)$ 除以 $x + 1$ 時，餘數為 -12。已知 $x - 2$ 為 $F(x)$ 的因式。\n(i) 求 $q$ 及 $r$。 (7 分)\n(ii) 方程 $F(x) = 0$ 有多少個無理根？試解釋你的答案。</p>",
+   "text": "設 $F(x) = (6x^2 + x + p)(qx^2 + rx - 10)$，其中 $p$、$q$ 及 $r$ 均為常數。$F(x)$ 的常數項為 40。\n\n(a) 寫出 $p$ 的值。（1 分）\n\n(b) 當 $F(x)$ 除以 $x + 1$ 時，餘數為 $-12$。已知 $x - 2$ 為 $F(x)$ 的因式。\n\n(i) 求 $q$ 及 $r$。\n\n(ii) 方程 $F(x) = 0$ 有多少個無理根？試解釋你的答案。（7 分）",
+   "html": "<p>設 $F(x) = (6x^2 + x + p)(qx^2 + rx - 10)$，其中 $p$、$q$ 及 $r$ 均為常數。$F(x)$ 的常數項為 40。</p>\n<p>(a) 寫出 $p$ 的值。（1 分）</p>\n<p>(b) 當 $F(x)$ 除以 $x + 1$ 時，餘數為 $-12$。已知 $x - 2$ 為 $F(x)$ 的因式。</p>\n<p>(i) 求 $q$ 及 $r$。</p>\n<p>(ii) 方程 $F(x) = 0$ 有多少個無理根？試解釋你的答案。（7 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37427,13 +37427,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "14",
-   "title": "第 14 題",
-   "section": "Paper 1　乙部",
+   "title": "甲部(2) 第 14 題",
+   "section": "Paper 1　甲部(2)",
    "tags": [
     "多項式"
    ],
-   "text": "Let \\( F(x) = (6x^2 + x + p)(qx^2 + rx - 10) \\), where \\( p \\), \\( q \\), and \\( r \\) are constants. The constant term of \\( F(x) \\) is 40.\n(a) Write down the value of \\( p \\). (1 mark)\n(b) When \\( F(x) \\) is divided by \\( x + 1 \\), the remainder is \\(-12\\). It is given that \\( x - 2 \\) is a factor of \\( F(x) \\).\n(i) Find \\( q \\) and \\( r \\). (3 marks)\n(ii) How many irrational roots does the equation \\( F(x) = 0 \\) have? Explain your answer. (7 marks)",
-   "html": "<p>Let ( F(x) = (6x^2 + x + p)(qx^2 + rx - 10) ), where ( p ), ( q ), and ( r ) are constants. The constant term of ( F(x) ) is 40.\n(a) Write down the value of ( p ). (1 mark)\n(b) When ( F(x) ) is divided by ( x + 1 ), the remainder is (-12). It is given that ( x - 2 ) is a factor of ( F(x) ).\n(i) Find ( q ) and ( r ). (3 marks)\n(ii) How many irrational roots does the equation ( F(x) = 0 ) have? Explain your answer. (7 marks)</p>",
+   "text": "Let \\( F(x) = (6x^2 + x + p)(qx^2 + rx - 10) \\), where \\( p \\), \\( q \\) and \\( r \\) are constants. The constant term of \\( F(x) \\) is 40.\n(a) Write down the value of \\( p \\). (1 mark)\n(b) When \\( F(x) \\) is divided by \\( x + 1 \\), the remainder is \\(-12\\). It is given that \\( x - 2 \\) is a factor of \\( F(x) \\).\n(i) Find \\( q \\) and \\( r \\).\n(ii) How many irrational roots does the equation \\( F(x) = 0 \\) have? Explain your answer.\n(7 marks)",
+   "html": "<p>Let \\( F(x) = (6x^2 + x + p)(qx^2 + rx - 10) \\), where \\( p \\), \\( q \\) and \\( r \\) are constants. The constant term of \\( F(x) \\) is 40.\n(a) Write down the value of \\( p \\). (1 mark)\n(b) When \\( F(x) \\) is divided by \\( x + 1 \\), the remainder is \\(-12\\). It is given that \\( x - 2 \\) is a factor of \\( F(x) \\).\n(i) Find \\( q \\) and \\( r \\).\n(ii) How many irrational roots does the equation \\( F(x) = 0 \\) have? Explain your answer.\n(7 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "Good. Over 60% of the candidates were able to write down the value of p. Some candidates were not aware that -10p=40.Good. Many candidates were able to find the values of q and r. Some candidates overlooked that F(-1)=-12 and F(2)=0.Fair. Many candidates confused irrational roots with imaginary roots"
   },
@@ -37443,7 +37443,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "15",
-   "title": "第 15 題",
+   "title": "乙部 第 15 題",
    "section": "Paper 1　乙部",
    "tags": [
     "對數",
@@ -37459,7 +37459,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "15",
-   "title": "第 15 題",
+   "title": "乙部 第 15 題",
    "section": "Paper 1　乙部",
    "tags": [
     "對數",
@@ -37476,7 +37476,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "16",
-   "title": "第 16 題",
+   "title": "乙部 第 16 題",
    "section": "Paper 1　乙部",
    "tags": [
     "概率"
@@ -37491,7 +37491,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "16",
-   "title": "第 16 題",
+   "title": "乙部 第 16 題",
    "section": "Paper 1　乙部",
    "tags": [
     "概率"
@@ -37507,14 +37507,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "17",
-   "title": "第 17 題",
+   "title": "乙部 第 17 題",
    "section": "Paper 1　乙部",
    "tags": [
     "直線方程",
     "軌跡"
    ],
-   "text": "點 $Q$ 及點 $R$ 的坐標分別為 $(10,-1)$ 及 $(-4,-9)$。\n\n(a) 設 $P$ 為直角坐標平面上的一動點使得 $PQ=PR$。將 $P$ 的軌跡記為 $\\Gamma$。\n\n(i) 描述 $\\Gamma$ 與 $QR$ 之間的幾何關係。\n\n(ii) 求 $\\Gamma$ 的方程。（3 分）\n\n(b) 設 $C$ 為通過 $Q$、$R$ 及點 $(4,3)$ 的圓。\n\n(i) 求 $C$ 的方程。\n\n(ii) 點 $U$ 的坐標為 $(10,4)$。現知 $U$ 位於 $C$ 以外。$UV$ 及 $UW$ 分別為 $C$ 在點 $V$ 及點 $W$ 的切線。$\\Delta UVW$ 的外接圓的面積是否大於 100？試解釋你的答案。（5 分）",
-   "html": "<p>點 $Q$ 及點 $R$ 的坐標分別為 $(10,-1)$ 及 $(-4,-9)$。</p>\n<p>(a) 設 $P$ 為直角坐標平面上的一動點使得 $PQ=PR$。將 $P$ 的軌跡記為 $\\Gamma$。</p>\n<p>(i) 描述 $\\Gamma$ 與 $QR$ 之間的幾何關係。</p>\n<p>(ii) 求 $\\Gamma$ 的方程。（3 分）</p>\n<p>(b) 設 $C$ 為通過 $Q$、$R$ 及點 $(4,3)$ 的圓。</p>\n<p>(i) 求 $C$ 的方程。</p>\n<p>(ii) 點 $U$ 的坐標為 $(10,4)$。現知 $U$ 位於 $C$ 以外。$UV$ 及 $UW$ 分別為 $C$ 在點 $V$ 及點 $W$ 的切線。$\\Delta UVW$ 的外接圓的面積是否大於 100？試解釋你的答案。（5 分）</p>",
+   "text": "點 $Q$ 及點 $R$ 的坐標分別為 $(10, -1)$ 及 $(-4, -9)$。\n\n(a) 設 $P$ 為直角坐標平面上的一動點使得 $PQ = PR$。將 $P$ 的軌跡記為 $\\Gamma$。\n\n(i) 描述 $\\Gamma$ 與 $QR$ 之間的幾何關係。\n\n(ii) 求 $\\Gamma$ 的方程。（3 分）\n\n(b) 設 $C$ 為通過 $Q$、$R$ 及點 $(4, 3)$ 的圓。\n\n(i) 求 $C$ 的方程。\n\n(ii) 點 $U$ 的坐標為 $(10, 4)$。現知 $U$ 位於 $C$ 以外。$UV$ 及 $UW$ 分別為 $C$ 在點 $V$ 及點 $W$ 的切線。$\\triangle UVW$ 的外接圓的面積是否大於 100？試解釋你的答案。（5 分）",
+   "html": "<p>點 $Q$ 及點 $R$ 的坐標分別為 $(10, -1)$ 及 $(-4, -9)$。</p>\n<p>(a) 設 $P$ 為直角坐標平面上的一動點使得 $PQ = PR$。將 $P$ 的軌跡記為 $\\Gamma$。</p>\n<p>(i) 描述 $\\Gamma$ 與 $QR$ 之間的幾何關係。</p>\n<p>(ii) 求 $\\Gamma$ 的方程。（3 分）</p>\n<p>(b) 設 $C$ 為通過 $Q$、$R$ 及點 $(4, 3)$ 的圓。</p>\n<p>(i) 求 $C$ 的方程。</p>\n<p>(ii) 點 $U$ 的坐標為 $(10, 4)$。現知 $U$ 位於 $C$ 以外。$UV$ 及 $UW$ 分別為 $C$ 在點 $V$ 及點 $W$ 的切線。$\\triangle UVW$ 的外接圓的面積是否大於 100？試解釋你的答案。（5 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37523,14 +37523,14 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "17",
-   "title": "第 17 題",
+   "title": "乙部 第 17 題",
    "section": "Paper 1　乙部",
    "tags": [
     "直線方程",
     "軌跡"
    ],
    "text": "The coordinates of the points \\( Q \\) and \\( R \\) are \\( (10, -1) \\) and \\( (-4, -9) \\) respectively.\n\n(a) Let \\( P \\) be a moving point in the rectangular coordinate plane such that \\( PQ = PR \\). Denote the locus of \\( P \\) by \\( \\Gamma \\).\n\n(i) Describe the geometric relationship between \\( \\Gamma \\) and \\( QR \\).\n\n(ii) Find the equation of \\( \\Gamma \\).\n\n(3 marks)\n\n(b) Let \\( C \\) be the circle which passes through \\( Q \\), \\( R \\) and the point \\( (4, 3) \\).\n\n(i) Find the equation of \\( C \\).\n\n(ii) The coordinates of the point \\( U \\) are \\( (10, 4) \\). It is found that \\( U \\) lies outside \\( C \\). \\( UV \\) and \\( UW \\) are the tangents to \\( C \\) at the points \\( V \\) and \\( W \\) respectively. Is the area of the circumcircle of \\( \\triangle UVW \\) greater than 100? Explain your answer.\n\n(5 marks)",
-   "html": "<p>The coordinates of the points ( Q ) and ( R ) are ( (10, -1) ) and ( (-4, -9) ) respectively.</p>\n<p>(a) Let ( P ) be a moving point in the rectangular coordinate plane such that ( PQ = PR ). Denote the locus of ( P ) by ( \\Gamma ).</p>\n<p>(i) Describe the geometric relationship between ( \\Gamma ) and ( QR ).</p>\n<p>(ii) Find the equation of ( \\Gamma ).</p>\n<p>(3 marks)</p>\n<p>(b) Let ( C ) be the circle which passes through ( Q ), ( R ) and the point ( (4, 3) ).</p>\n<p>(i) Find the equation of ( C ).</p>\n<p>(ii) The coordinates of the point ( U ) are ( (10, 4) ). It is found that ( U ) lies outside ( C ). ( UV ) and ( UW ) are the tangents to ( C ) at the points ( V ) and ( W ) respectively. Is the area of the circumcircle of ( \\triangle UVW ) greater than 100? Explain your answer.</p>\n<p>(5 marks)</p>",
+   "html": "<p>The coordinates of the points \\( Q \\) and \\( R \\) are \\( (10, -1) \\) and \\( (-4, -9) \\) respectively.</p>\n<p>(a) Let \\( P \\) be a moving point in the rectangular coordinate plane such that \\( PQ = PR \\). Denote the locus of \\( P \\) by \\( \\Gamma \\).</p>\n<p>(i) Describe the geometric relationship between \\( \\Gamma \\) and \\( QR \\).</p>\n<p>(ii) Find the equation of \\( \\Gamma \\).</p>\n<p>(3 marks)</p>\n<p>(b) Let \\( C \\) be the circle which passes through \\( Q \\), \\( R \\) and the point \\( (4, 3) \\).</p>\n<p>(i) Find the equation of \\( C \\).</p>\n<p>(ii) The coordinates of the point \\( U \\) are \\( (10, 4) \\). It is found that \\( U \\) lies outside \\( C \\). \\( UV \\) and \\( UW \\) are the tangents to \\( C \\) at the points \\( V \\) and \\( W \\) respectively. Is the area of the circumcircle of \\( \\triangle UVW \\) greater than 100? Explain your answer.</p>\n<p>(5 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "Very good. Most candidates were able to describe the geometric relationship between Γ and QR. A small number of the candidates wrongly thought that Γ was the angle bisector of QR.Good. Many candidates were able to use the result of (a)(i) to find the equation of Γ .Fair. Many candidates were not aware that the centre of C is the point of intersection of Γ and the perpendicular bisector of RS , and hence they were unable to find the equation of C.Poor. Most candidates were not aware that GU is a diameter of the circumcircle of ΔUVW , and hence they were unable to conclude that the area of the circumcircle of ΔUVW is greater than 100"
   },
@@ -37540,16 +37540,16 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "18",
-   "title": "第 18 題",
+   "title": "乙部 第 18 題",
    "section": "Paper 1　乙部",
    "tags": [
     "平面幾何",
     "求積法"
    ],
-   "text": "(a) $PQRS$ 為四邊形金屬薄片，其中 $PQ=12\\text{ cm}$、$PS=10\\text{ cm}$、$QR=13\\text{ cm}$、$\\angle QPS=82^\\circ$ 及 $\\angle QRS=65^\\circ$。求\n\n(i) $QS$ 的長度。\n\n(ii) $\\angle RQS$。\n\n(4 分)\n\n(b) 現將 (a) 中所描述的金屬片 $PQRS$ 沿 $QS$ 搭起（見圖 2）。已知平面 $PQS$ 與平面 $QRS$ 間的交角為 $80^\\circ$。\n\n![Figure Q18 as printed](2024P1_zh_figs/Q18.png)\n\n\n\n(i) 求由 $R$ 至平面 $PQS$ 的最短距離。\n\n(ii) 設 $X$ 為平面 $QRS$ 上的任意點。某人宣稱 $P$ 與 $X$ 間的距離超過 $8\\text{ cm}$。該宣稱是否正確？試解釋你的答案。\n\n(4 分)",
-   "html": "<p>(a) $PQRS$ 為四邊形金屬薄片，其中 $PQ=12\\text{ cm}$、$PS=10\\text{ cm}$、$QR=13\\text{ cm}$、$\\angle QPS=82^\\circ$ 及 $\\angle QRS=65^\\circ$。求</p>\n<p>(i) $QS$ 的長度。</p>\n<p>(ii) $\\angle RQS$。</p>\n<p>(4 分)</p>\n<p>(b) 現將 (a) 中所描述的金屬片 $PQRS$ 沿 $QS$ 搭起（見圖 2）。已知平面 $PQS$ 與平面 $QRS$ 間的交角為 $80^\\circ$。</p>\n<p><img alt=\"Figure Q18 as printed\" src=\"2024P1_zh_figs/Q18.png\" /></p>\n<p>(i) 求由 $R$ 至平面 $PQS$ 的最短距離。</p>\n<p>(ii) 設 $X$ 為平面 $QRS$ 上的任意點。某人宣稱 $P$ 與 $X$ 間的距離超過 $8\\text{ cm}$。該宣稱是否正確？試解釋你的答案。</p>\n<p>(4 分)</p>",
+   "text": "(a) $PQRS$ 為四邊形金屬薄片，其中 $PQ = 12\\text{ cm}$、$PS = 10\\text{ cm}$、$QR = 13\\text{ cm}$、$\\angle QPS = 82^\\circ$ 及 $\\angle QRS = 65^\\circ$。求\n\n(i) $QS$ 的長度，\n\n(ii) $\\angle RQS$。（4 分）\n\n(b) 現將 (a) 中所描述的金屬片 $PQRS$ 沿 $QS$ 摺起（見圖 2）。已知平面 $PQS$ 與平面 $QRS$ 間的交角為 $80^\\circ$。\n\n![Figure Q18 as printed](2024P1_figs_svg/2024P1_zh_Q18.svg)\n\n(i) 求由 $R$ 至平面 $PQS$ 的最短距離。\n\n(ii) 設 $X$ 為平面 $QRS$ 上的任意點。某人宣稱 $P$ 與 $X$ 間的距離超過 $8\\text{ cm}$。該宣稱是否正確？試解釋你的答案。（4 分）",
+   "html": "<p>(a) $PQRS$ 為四邊形金屬薄片，其中 $PQ = 12\\text{ cm}$、$PS = 10\\text{ cm}$、$QR = 13\\text{ cm}$、$\\angle QPS = 82^\\circ$ 及 $\\angle QRS = 65^\\circ$。求</p>\n<p>(i) $QS$ 的長度，</p>\n<p>(ii) $\\angle RQS$。（4 分）</p>\n<p>(b) 現將 (a) 中所描述的金屬片 $PQRS$ 沿 $QS$ 摺起（見圖 2）。已知平面 $PQS$ 與平面 $QRS$ 間的交角為 $80^\\circ$。</p>\n<p><img alt=\"Figure Q18 as printed\" src=\"2024P1_figs_svg/2024P1_zh_Q18.svg\" /></p>\n<p>(i) 求由 $R$ 至平面 $PQS$ 的最短距離。</p>\n<p>(ii) 設 $X$ 為平面 $QRS$ 上的任意點。某人宣稱 $P$ 與 $X$ 間的距離超過 $8\\text{ cm}$。該宣稱是否正確？試解釋你的答案。（4 分）</p>",
    "file": "2024_P1_題目中文卷.md",
-   "fig_desc": "四面體 PQRS（圖 2）：P 在最左、Q 在左下、R 在中上、S 在最右。實線邊為 PQ、QR、RS、QS 及位於 QR 左側的 PS；在 QR 後方的 PS 部分為虛線。"
+   "fig_desc": "沿 QS 摺起的四邊形金屬薄片 PQRS（圖 2）：P 在最左、Q 在左下、R 在中上、S 在最右。實線為 PQ、QR、RS、QS 及位於 QR 左側的 PS；在 QR 後方的 PS 部分為虛線；沒有畫出 PR。"
   },
   {
    "subject": "數學",
@@ -37557,17 +37557,17 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "18",
-   "title": "第 18 題",
+   "title": "乙部 第 18 題",
    "section": "Paper 1　乙部",
    "tags": [
     "平面幾何",
     "求積法"
    ],
-   "text": "(a) PQRS is a thin quadrilateral metal sheet, where PQ = 12 cm, PS = 10 cm, QR = 13 cm, ∠QPS = 82° and ∠QRS = 65°. Find\n(i) the length of QS,\n(ii) ∠RQS.\n\n(4 marks)\n\n(b) The metal sheet PQRS described in (a) is now folded along QS (see Figure 2). It is given that the angle between the plane PQS and the plane QRS is 80°.\n\n\n\n![Figure Q18](2024P1_figs/Q18.png)\n\n\n(i) Find the shortest distance from R to the plane PQS.\n\n(ii) Let X be any point lying on the plane QRS. Someone claims that the distance between P and X exceeds 8 cm. Is the claim correct? Explain your answer.\n\n(4 marks)",
-   "html": "<p>(a) PQRS is a thin quadrilateral metal sheet, where PQ = 12 cm, PS = 10 cm, QR = 13 cm, ∠QPS = 82° and ∠QRS = 65°. Find\n(i) the length of QS,\n(ii) ∠RQS.</p>\n<p>(4 marks)</p>\n<p>(b) The metal sheet PQRS described in (a) is now folded along QS (see Figure 2). It is given that the angle between the plane PQS and the plane QRS is 80°.</p>\n<p><img alt=\"Figure Q18\" src=\"2024P1_figs/Q18.png\" /></p>\n<p>(i) Find the shortest distance from R to the plane PQS.</p>\n<p>(ii) Let X be any point lying on the plane QRS. Someone claims that the distance between P and X exceeds 8 cm. Is the claim correct? Explain your answer.</p>\n<p>(4 marks)</p>",
+   "text": "(a) PQRS is a thin quadrilateral metal sheet, where PQ = 12 cm, PS = 10 cm, QR = 13 cm, ∠QPS = 82° and ∠QRS = 65°. Find\n(i) the length of QS,\n(ii) ∠RQS.\n\n(4 marks)\n\n(b) The metal sheet PQRS described in (a) is now folded along QS (see Figure 2). It is given that the angle between the plane PQS and the plane QRS is 80°.\n\n\n\n![Figure Q18](2024P1_figs_svg/2024P1_en_Q18.svg)\n\n\n(i) Find the shortest distance from R to the plane PQS.\n\n(ii) Let X be any point lying on the plane QRS. Someone claims that the distance between P and X exceeds 8 cm. Is the claim correct? Explain your answer.\n\n(4 marks)",
+   "html": "<p>(a) PQRS is a thin quadrilateral metal sheet, where PQ = 12 cm, PS = 10 cm, QR = 13 cm, ∠QPS = 82° and ∠QRS = 65°. Find\n(i) the length of QS,\n(ii) ∠RQS.</p>\n<p>(4 marks)</p>\n<p>(b) The metal sheet PQRS described in (a) is now folded along QS (see Figure 2). It is given that the angle between the plane PQS and the plane QRS is 80°.</p>\n<p><img alt=\"Figure Q18\" src=\"2024P1_figs_svg/2024P1_en_Q18.svg\" /></p>\n<p>(i) Find the shortest distance from R to the plane PQS.</p>\n<p>(ii) Let X be any point lying on the plane QRS. Someone claims that the distance between P and X exceeds 8 cm. Is the claim correct? Explain your answer.</p>\n<p>(4 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "Good. Over half of the candidates were able to find the length of QS.Good. Many candidates were able to find ∠RQS . Some candidates confused ∠RQS with ∠QSR .Fair. Many candidates wrongly thought that PR was perpendicular to the plane PQS , and hence they were unable to find the shortest distance from R to the plane PQS.Poor. Most candidates were not aware that the distance between P and X is at least the shortest distance from P to the plane QRS , and hence they were unable to conclude that the distance between P and X exceeds 8 cm",
-   "fig_desc": "Tetrahedron PQRS (Figure 2): vertex P far left, Q bottom-left, R top-middle, S far right. Solid outer edges are PQ, QR, RS, and QS; the segment of PS to the left of QR is solid, while the segment behind QR is dashed."
+   "fig_desc": "Folded quadrilateral metal sheet PQRS along QS (Figure 2): vertex P far left, Q bottom-left, R top-middle, S far right. Solid edges are PQ, QR, RS, QS, and the portion of PS to the left of QR; the portion of PS behind QR is dashed; PR is not drawn."
   },
   {
    "subject": "數學",
@@ -37575,13 +37575,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "19",
-   "title": "第 19 題",
+   "title": "乙部 第 19 題",
    "section": "Paper 1　乙部",
    "tags": [
     "二次函數"
    ],
-   "text": "設 $f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n$，其中 $m$ 及 $n$ 均為實常數使得 $mn < 0$。將 $y = f(x)$ 的圖像的頂點記為 $P$。\n\n(a) 利用配方法，以 $m$ 及 $n$ 表 $P$ 的坐標。 (2 分)\n\n(b) 描述 $f(x)$ 變換為 $f\\left(\\frac{x}{5}\\right) + 7$ 所表示的幾何意義。 (2 分)\n\n(c) 將 $y = f\\left(\\frac{x}{5}\\right) + 7$ 的圖像的頂點記為 $Q$。設 $(a_1, b_1)$ 及 $(a_2, b_2)$ 分別為 $P$ 及 $Q$ 的坐標。已知 $a_1, 1 + n, a_2$ 為一等差數列及 $b_1, 4 - m, b_2$ 為一等比數列。\n\n(i) 求 $P$ 及 $Q$ 的坐標。 (8 分)\n\n(ii) 點 $R$ 及點 $S$ 的坐標分別為 $(3t + 27, t)$ 及 $(3t + 3, 2t - 3)$，其中 $t$ 為一實數。$PQRS$ 有沒有可能為一菱形？試解釋你的答案。 (8 分)",
-   "html": "<p>設 $f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n$，其中 $m$ 及 $n$ 均為實常數使得 $mn &lt; 0$。將 $y = f(x)$ 的圖像的頂點記為 $P$。</p>\n<p>(a) 利用配方法，以 $m$ 及 $n$ 表 $P$ 的坐標。 (2 分)</p>\n<p>(b) 描述 $f(x)$ 變換為 $f\\left(\\frac{x}{5}\\right) + 7$ 所表示的幾何意義。 (2 分)</p>\n<p>(c) 將 $y = f\\left(\\frac{x}{5}\\right) + 7$ 的圖像的頂點記為 $Q$。設 $(a_1, b_1)$ 及 $(a_2, b_2)$ 分別為 $P$ 及 $Q$ 的坐標。已知 $a_1, 1 + n, a_2$ 為一等差數列及 $b_1, 4 - m, b_2$ 為一等比數列。</p>\n<p>(i) 求 $P$ 及 $Q$ 的坐標。 (8 分)</p>\n<p>(ii) 點 $R$ 及點 $S$ 的坐標分別為 $(3t + 27, t)$ 及 $(3t + 3, 2t - 3)$，其中 $t$ 為一實數。$PQRS$ 有沒有可能為一菱形？試解釋你的答案。 (8 分)</p>",
+   "text": "設 $f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n$，其中 $m$ 及 $n$ 均為實常數使得 $mn < 0$。將 $y = f(x)$ 的圖像的頂點記為 $P$。\n\n(a) 利用配方法，以 $m$ 及 $n$ 表 $P$ 的坐標。（2 分）\n\n(b) 描述 $f(x)$ 變換為 $f\\left(\\frac{x}{5}\\right) + 7$ 所表示的幾何意義。（2 分）\n\n(c) 將 $y = f\\left(\\frac{x}{5}\\right) + 7$ 的圖像的頂點記為 $Q$。設 $(a_1, b_1)$ 及 $(a_2, b_2)$ 分別為 $P$ 及 $Q$ 的坐標。已知 $a_1, 1 + n, a_2$ 為一等差數列及 $b_1, 4 - m, b_2$ 為一等比數列。\n\n(i) 求 $P$ 及 $Q$ 的坐標。\n\n(ii) 點 $R$ 及點 $S$ 的坐標分別為 $(3t + 27, t)$ 及 $(3t + 3, 2t - 3)$，其中 $t$ 為一實數。$PQRS$ 有沒有可能為一菱形？試解釋你的答案。（8 分）",
+   "html": "<p>設 $f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n$，其中 $m$ 及 $n$ 均為實常數使得 $mn < 0$。將 $y = f(x)$ 的圖像的頂點記為 $P$。</p>\n<p>(a) 利用配方法，以 $m$ 及 $n$ 表 $P$ 的坐標。（2 分）</p>\n<p>(b) 描述 $f(x)$ 變換為 $f\\left(\\frac{x}{5}\\right) + 7$ 所表示的幾何意義。（2 分）</p>\n<p>(c) 將 $y = f\\left(\\frac{x}{5}\\right) + 7$ 的圖像的頂點記為 $Q$。設 $(a_1, b_1)$ 及 $(a_2, b_2)$ 分別為 $P$ 及 $Q$ 的坐標。已知 $a_1, 1 + n, a_2$ 為一等差數列及 $b_1, 4 - m, b_2$ 為一等比數列。</p>\n<p>(i) 求 $P$ 及 $Q$ 的坐標。</p>\n<p>(ii) 點 $R$ 及點 $S$ 的坐標分別為 $(3t + 27, t)$ 及 $(3t + 3, 2t - 3)$，其中 $t$ 為一實數。$PQRS$ 有沒有可能為一菱形？試解釋你的答案。（8 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37590,13 +37590,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "19",
-   "title": "第 19 題",
+   "title": "乙部 第 19 題",
    "section": "Paper 1　乙部",
    "tags": [
     "二次函數"
    ],
-   "text": "Let \\( f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n \\), where \\( m \\) and \\( n \\) are real constants such that \\( mn < 0 \\). Denote the vertex of the graph of \\( y = f(x) \\) by \\( P \\).\n\n(a) Using the method of completing the square, express the coordinates of \\( P \\) in terms of \\( m \\) and \\( n \\). (2 marks)\n\n(b) Describe the geometric meaning represented by transforming \\( f(x) \\) to \\( f\\left(\\frac{x}{5}\\right) + 7 \\). (2 marks)\n\n(c) Denote the vertex of the graph of \\( y = f\\left(\\frac{x}{5}\\right) + 7 \\) by \\( Q \\). Let \\( (a_1, b_1) \\) and \\( (a_2, b_2) \\) be the coordinates of \\( P \\) and \\( Q \\) respectively. It is given that \\( a_1, 1 + n, a_2 \\) is an arithmetic sequence and \\( b_1, 4 - m, b_2 \\) is a geometric sequence.\n\n(i) Find the coordinates of \\( P \\) and \\( Q \\). (4 marks)\n\n(ii) The coordinates of the points \\( R \\) and \\( S \\) are \\( (3t + 27, t) \\) and \\( (3t + 3, 2t - 3) \\) respectively, where \\( t \\) is a real number. Is it possible that \\( PQRS \\) is a rhombus? Explain your answer. (8 marks)",
-   "html": "<p>Let ( f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n ), where ( m ) and ( n ) are real constants such that ( mn &lt; 0 ). Denote the vertex of the graph of ( y = f(x) ) by ( P ).</p>\n<p>(a) Using the method of completing the square, express the coordinates of ( P ) in terms of ( m ) and ( n ). (2 marks)</p>\n<p>(b) Describe the geometric meaning represented by transforming ( f(x) ) to ( f\\left(\\frac{x}{5}\\right) + 7 ). (2 marks)</p>\n<p>(c) Denote the vertex of the graph of ( y = f\\left(\\frac{x}{5}\\right) + 7 ) by ( Q ). Let ( (a_1, b_1) ) and ( (a_2, b_2) ) be the coordinates of ( P ) and ( Q ) respectively. It is given that ( a_1, 1 + n, a_2 ) is an arithmetic sequence and ( b_1, 4 - m, b_2 ) is a geometric sequence.</p>\n<p>(i) Find the coordinates of ( P ) and ( Q ). (4 marks)</p>\n<p>(ii) The coordinates of the points ( R ) and ( S ) are ( (3t + 27, t) ) and ( (3t + 3, 2t - 3) ) respectively, where ( t ) is a real number. Is it possible that ( PQRS ) is a rhombus? Explain your answer. (8 marks)</p>",
+   "text": "Let \\( f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n \\), where \\( m \\) and \\( n \\) are real constants such that \\( mn < 0 \\). Denote the vertex of the graph of \\( y = f(x) \\) by \\( P \\).\n\n(a) Using the method of completing the square, express the coordinates of \\( P \\) in terms of \\( m \\) and \\( n \\). (2 marks)\n\n(b) Describe the geometric meaning represented by transforming \\( f(x) \\) to \\( f\\left(\\frac{x}{5}\\right) + 7 \\). (2 marks)\n\n(c) Denote the vertex of the graph of \\( y = f\\left(\\frac{x}{5}\\right) + 7 \\) by \\( Q \\). Let \\( (a_1, b_1) \\) and \\( (a_2, b_2) \\) be the coordinates of \\( P \\) and \\( Q \\) respectively. It is given that \\( a_1, 1 + n, a_2 \\) is an arithmetic sequence and \\( b_1, 4 - m, b_2 \\) is a geometric sequence.\n\n(i) Find the coordinates of \\( P \\) and \\( Q \\).\n\n(ii) The coordinates of the points \\( R \\) and \\( S \\) are \\( (3t + 27, t) \\) and \\( (3t + 3, 2t - 3) \\) respectively, where \\( t \\) is a real number. Is it possible that \\( PQRS \\) is a rhombus? Explain your answer.\n\n(8 marks)",
+   "html": "<p>Let \\( f(x) = 2x^2 + 4mx + 8x + 2m^2 + 8m + n \\), where \\( m \\) and \\( n \\) are real constants such that \\( mn < 0 \\). Denote the vertex of the graph of \\( y = f(x) \\) by \\( P \\).</p>\n<p>(a) Using the method of completing the square, express the coordinates of \\( P \\) in terms of \\( m \\) and \\( n \\). (2 marks)</p>\n<p>(b) Describe the geometric meaning represented by transforming \\( f(x) \\) to \\( f\\left(\\frac{x}{5}\\right) + 7 \\). (2 marks)</p>\n<p>(c) Denote the vertex of the graph of \\( y = f\\left(\\frac{x}{5}\\right) + 7 \\) by \\( Q \\). Let \\( (a_1, b_1) \\) and \\( (a_2, b_2) \\) be the coordinates of \\( P \\) and \\( Q \\) respectively. It is given that \\( a_1, 1 + n, a_2 \\) is an arithmetic sequence and \\( b_1, 4 - m, b_2 \\) is a geometric sequence.</p>\n<p>(i) Find the coordinates of \\( P \\) and \\( Q \\).</p>\n<p>(ii) The coordinates of the points \\( R \\) and \\( S \\) are \\( (3t + 27, t) \\) and \\( (3t + 3, 2t - 3) \\) respectively, where \\( t \\) is a real number. Is it possible that \\( PQRS \\) is a rhombus? Explain your answer.</p>\n<p>(8 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "Fair. Over half of the candidates were unable to use the method of completing the square to express the coordinates of P in terms of m and n .Fair. Many candidates wrongly thought that transforming f(x) to f(x/5)+7 represented the enlargement of 5 times of the original along the y-axis and the downward translation of 7 units.Poor. Most candidates were unable to express the coordinates of Q in terms of m and n , and hence they were unable to find the coordinates of P and Q .Poor. Most candidates were unable to find the coordinates of P and Q , and hence they were unable to explain correctly why it is possible that PQRS is a rhombus"
   },
@@ -37606,13 +37606,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "2",
-   "title": "第 2 題",
+   "title": "甲部(1) 第 2 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "主項變換"
    ],
-   "text": "令 $x$ 成為公式 $\\frac{Ax+C}{B} = 3x$ 的主項。 (3分)",
-   "html": "<p>令 $x$ 成為公式 $\\frac{Ax+C}{B} = 3x$ 的主項。 (3分)</p>",
+   "text": "令 $x$ 成為公式 $\\frac{Ax+C}{B} = 3x$ 的主項。（3 分）",
+   "html": "<p>令 $x$ 成為公式 $\\frac{Ax+C}{B} = 3x$ 的主項。（3 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37621,7 +37621,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "2",
-   "title": "第 2 題",
+   "title": "甲部(1) 第 2 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "主項變換"
@@ -37637,13 +37637,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "3",
-   "title": "第 3 題",
+   "title": "甲部(1) 第 3 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "因式分解"
    ],
-   "text": "因式分解\n   (a) $6r^2 - 13rs - 28s^2$ (3分)\n   (b) $4r - 14s + 6r^2 - 13rs - 28s^2$ (3分)",
-   "html": "<p>因式分解\n   (a) $6r^2 - 13rs - 28s^2$ (3分)\n   (b) $4r - 14s + 6r^2 - 13rs - 28s^2$ (3分)</p>",
+   "text": "因式分解\n\n(a) $6r^2 - 13rs - 28s^2$，\n\n(b) $4r - 14s + 6r^2 - 13rs - 28s^2$。（3 分）",
+   "html": "<p>因式分解</p>\n<p>(a) $6r^2 - 13rs - 28s^2$，</p>\n<p>(b) $4r - 14s + 6r^2 - 13rs - 28s^2$。（3 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37652,7 +37652,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "3",
-   "title": "第 3 題",
+   "title": "甲部(1) 第 3 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "因式分解"
@@ -37668,13 +37668,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "4",
-   "title": "第 4 題",
+   "title": "甲部(1) 第 4 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "一元一次不等式"
    ],
-   "text": "(a) 求同時滿足 $\\frac{5x+7}{4} - 1 < 2x$ 及 $3x + 9 \\geq 0$ 的 $x$ 值的範圍。 (4分)\n   (b) 寫出同時滿足 (a) 的不等式的最小整數。 (4分)",
-   "html": "<p>(a) 求同時滿足 $\\frac{5x+7}{4} - 1 &lt; 2x$ 及 $3x + 9 \\geq 0$ 的 $x$ 值的範圍。 (4分)\n   (b) 寫出同時滿足 (a) 的不等式的最小整數。 (4分)</p>",
+   "text": "(a) 求同時滿足 $\\frac{5x+7}{4} - 1 < 2x$ 及 $3x + 9 \\geq 0$ 的 $x$ 值的範圍。\n\n(b) 寫出同時滿足 (a) 的不等式的最小整數。（4 分）",
+   "html": "<p>(a) 求同時滿足 $\\frac{5x+7}{4} - 1 < 2x$ 及 $3x + 9 \\geq 0$ 的 $x$ 值的範圍。</p>\n<p>(b) 寫出同時滿足 (a) 的不等式的最小整數。（4 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37683,13 +37683,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "4",
-   "title": "第 4 題",
+   "title": "甲部(1) 第 4 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "一元一次不等式"
    ],
    "text": "(a) Find the range of values of $x$ which satisfy both $\\frac{5x+7}{4} - 1 < 2x$ and $3x + 9 \\geq 0$.\n(b) Write down the least integer satisfying both inequalities in (a).\n(4 marks)",
-   "html": "<p>(a) Find the range of values of $x$ which satisfy both $\\frac{5x+7}{4} - 1 &lt; 2x$ and $3x + 9 \\geq 0$.\n(b) Write down the least integer satisfying both inequalities in (a).\n(4 marks)</p>",
+   "html": "<p>(a) Find the range of values of $x$ which satisfy both $\\frac{5x+7}{4} - 1 < 2x$ and $3x + 9 \\geq 0$.\n(b) Write down the least integer satisfying both inequalities in (a).\n(4 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "（a）Very good. Most candidates were able to solve the given compound inequality.\n\n（b）Good. About 65% of the candidates were able to write down the least integer satisfying the given compound inequality"
   },
@@ -37699,13 +37699,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "5",
-   "title": "第 5 題",
+   "title": "甲部(1) 第 5 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "比率與比例"
    ],
-   "text": "設 $a$、$b$ 及 $c$ 均為非零的數使得 $5a=6c$ 及 $\\frac{2b+7c}{b+c}=4$。求 $\\frac{5a+8b}{2b+3c}$。（4 分）",
-   "html": "<p>設 $a$、$b$ 及 $c$ 均為非零的數使得 $5a=6c$ 及 $\\frac{2b+7c}{b+c}=4$。求 $\\frac{5a+8b}{2b+3c}$。（4 分）</p>",
+   "text": "設 $a$、$b$ 及 $c$ 均為非零的數使得 $5a = 6c$ 及 $\\frac{2b+7c}{b+c} = 4$。求 $\\frac{5a+8b}{2b+3c}$。（4 分）",
+   "html": "<p>設 $a$、$b$ 及 $c$ 均為非零的數使得 $5a = 6c$ 及 $\\frac{2b+7c}{b+c} = 4$。求 $\\frac{5a+8b}{2b+3c}$。（4 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37714,13 +37714,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "5",
-   "title": "第 5 題",
+   "title": "甲部(1) 第 5 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "比率與比例"
    ],
    "text": "Let \\( a \\), \\( b \\) and \\( c \\) be non-zero numbers such that \\( 5a = 6c \\) and \\( \\frac{2b + 7c}{b + c} = 4 \\). Find \\( \\frac{5a + 8b}{2b + 3c} \\). (4 marks)",
-   "html": "<p>Let ( a ), ( b ) and ( c ) be non-zero numbers such that ( 5a = 6c ) and ( \\frac{2b + 7c}{b + c} = 4 ). Find ( \\frac{5a + 8b}{2b + 3c} ). (4 marks)</p>",
+   "html": "<p>Let \\( a \\), \\( b \\) and \\( c \\) be non-zero numbers such that \\( 5a = 6c \\) and \\( \\frac{2b + 7c}{b + c} = 4 \\). Find \\( \\frac{5a + 8b}{2b + 3c} \\). (4 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "Very good. Most candidates were able to find the value of the given expression. A small number of the candidates wrongly thought that a:c=5:6"
   },
@@ -37730,13 +37730,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "6",
-   "title": "第 6 題",
+   "title": "甲部(1) 第 6 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "百分數"
    ],
-   "text": "某計算機的標價較其成本高 $40\\%$。該計算機以其標價七五折售出並獲利 $\\$13$。求該計算機的標價。（4 分）",
-   "html": "<p>某計算機的標價較其成本高 $40\\%$。該計算機以其標價七五折售出並獲利 $\\$13$。求該計算機的標價。（4 分）</p>",
+   "text": "某計算機的標價較其成本高 $40\\%$。該計算機以其標價七五折售出並獲利 \\$13。求該計算機的標價。（4 分）",
+   "html": "<p>某計算機的標價較其成本高 $40\\%$。該計算機以其標價七五折售出並獲利 \\$13。求該計算機的標價。（4 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37745,7 +37745,7 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "6",
-   "title": "第 6 題",
+   "title": "甲部(1) 第 6 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "百分數"
@@ -37761,13 +37761,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "7",
-   "title": "第 7 題",
+   "title": "甲部(1) 第 7 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "坐標幾何"
    ],
-   "text": "在某極坐標系中，$O$ 為極點。點 $P$、點 $Q$ 及點 $R$ 的極坐標分別為 $(11,59^\\circ)$、$(60,149^\\circ)$ 及 $(144,239^\\circ)$。\n\n(a) 求 $\\angle POQ$。（4 分）\n\n(b) $P$、$O$ 與 $R$ 是否共線？試解釋你的答案。（4 分）\n\n(c) 求 $\\triangle PQR$ 的周界。（4 分）",
-   "html": "<p>在某極坐標系中，$O$ 為極點。點 $P$、點 $Q$ 及點 $R$ 的極坐標分別為 $(11,59^\\circ)$、$(60,149^\\circ)$ 及 $(144,239^\\circ)$。</p>\n<p>(a) 求 $\\angle POQ$。（4 分）</p>\n<p>(b) $P$、$O$ 與 $R$ 是否共線？試解釋你的答案。（4 分）</p>\n<p>(c) 求 $\\triangle PQR$ 的周界。（4 分）</p>",
+   "text": "在某極坐標系中，$O$ 為極點。點 $P$、點 $Q$ 及點 $R$ 的極坐標分別為 $(11, 59^\\circ)$、$(60, 149^\\circ)$ 及 $(144, 239^\\circ)$。\n\n(a) 求 $\\angle POQ$。\n\n(b) $P$、$O$ 與 $R$ 是否共線？試解釋你的答案。\n\n(c) 求 $\\triangle PQR$ 的周界。（4 分）",
+   "html": "<p>在某極坐標系中，$O$ 為極點。點 $P$、點 $Q$ 及點 $R$ 的極坐標分別為 $(11, 59^\\circ)$、$(60, 149^\\circ)$ 及 $(144, 239^\\circ)$。</p>\n<p>(a) 求 $\\angle POQ$。</p>\n<p>(b) $P$、$O$ 與 $R$ 是否共線？試解釋你的答案。</p>\n<p>(c) 求 $\\triangle PQR$ 的周界。（4 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37776,13 +37776,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "7",
-   "title": "第 7 題",
+   "title": "甲部(1) 第 7 題",
    "section": "Paper 1　甲部(1)",
    "tags": [
     "坐標幾何"
    ],
    "text": "In a polar coordinate system, \\( O \\) is the pole. The polar coordinates of the points \\( P \\), \\( Q \\) and \\( R \\) are \\( (11, 59^\\circ) \\), \\( (60, 149^\\circ) \\) and \\( (144, 239^\\circ) \\) respectively.\n(a) Find \\( \\angle POQ \\).\n(b) Are \\( P \\), \\( O \\) and \\( R \\) collinear? Explain your answer.\n(c) Find the perimeter of \\( \\triangle PQR \\).\n(4 marks)",
-   "html": "<p>In a polar coordinate system, ( O ) is the pole. The polar coordinates of the points ( P ), ( Q ) and ( R ) are ( (11, 59^\\circ) ), ( (60, 149^\\circ) ) and ( (144, 239^\\circ) ) respectively.\n(a) Find ( \\angle POQ ).\n(b) Are ( P ), ( O ) and ( R ) collinear? Explain your answer.\n(c) Find the perimeter of ( \\triangle PQR ).\n(4 marks)</p>",
+   "html": "<p>In a polar coordinate system, \\( O \\) is the pole. The polar coordinates of the points \\( P \\), \\( Q \\) and \\( R \\) are \\( (11, 59^\\circ) \\), \\( (60, 149^\\circ) \\) and \\( (144, 239^\\circ) \\) respectively.\n(a) Find \\( \\angle POQ \\).\n(b) Are \\( P \\), \\( O \\) and \\( R \\) collinear? Explain your answer.\n(c) Find the perimeter of \\( \\triangle PQR \\).\n(4 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "（a）Very good. Over 80% of the candidates were able to find $\\angle POQ$.\n\n（b）Good. About half of the candidates were able to conclude that P, O and R are collinear with reasonable explanation.\n\n（c）Good. Many candidates were able to find the perimeter of $\\Delta PQR$. Some candidates wrongly gave the area of $\\Delta PQR$ as the answer"
   },
@@ -37792,13 +37792,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "8",
-   "title": "第 8 題",
-   "section": "Paper 1　甲部(2)",
+   "title": "甲部(1) 第 8 題",
+   "section": "Paper 1　甲部(1)",
    "tags": [
     "平面幾何"
    ],
-   "text": "圖 1 中，$E$ 為 $AC$ 與 $BD$ 的交點。已知 $\\angle ACB = \\angle ADB = 90^\\circ$ 及 $AD = BC$。\n   \n\n![Figure Q8](2024P1_zh_figs/Q08.png)\n\n\n   (a) 證明 $\\triangle ABC \\cong \\triangle BAD$。\n\n   (b) 若 $AD = 12\\, \\text{cm}$ 及 $DE = 9\\, \\text{cm}$，求五邊形 $ABCDE$ 的面積。（5 分）",
-   "html": "<p>圖 1 中，$E$ 為 $AC$ 與 $BD$ 的交點。已知 $\\angle ACB = \\angle ADB = 90^\\circ$ 及 $AD = BC$。</p>\n<p><img alt=\"Figure Q8\" src=\"2024P1_zh_figs/Q08.png\" /></p>\n<p>(a) 證明 $\\triangle ABC \\cong \\triangle BAD$。</p>\n<p>(b) 若 $AD = 12\\, \\text{cm}$ 及 $DE = 9\\, \\text{cm}$，求五邊形 $ABCDE$ 的面積。（5 分）</p>",
+   "text": "圖 1 中，$E$ 為 $AC$ 與 $BD$ 的交點。已知 $\\angle ACB = \\angle ADB = 90^\\circ$ 及 $AD = BC$。\n\n![Figure Q8](2024P1_figs_svg/2024P1_zh_Q08.svg)\n\n(a) 證明 $\\triangle ABC \\cong \\triangle BAD$。\n\n(b) 若 $AD = 12\\,\\text{cm}$ 及 $DE = 9\\,\\text{cm}$，求五邊形 $ABCED$ 的面積。（5 分）",
+   "html": "<p>圖 1 中，$E$ 為 $AC$ 與 $BD$ 的交點。已知 $\\angle ACB = \\angle ADB = 90^\\circ$ 及 $AD = BC$。</p>\n<p><img alt=\"Figure Q8\" src=\"2024P1_figs_svg/2024P1_zh_Q08.svg\" /></p>\n<p>(a) 證明 $\\triangle ABC \\cong \\triangle BAD$。</p>\n<p>(b) 若 $AD = 12\\,\\text{cm}$ 及 $DE = 9\\,\\text{cm}$，求五邊形 $ABCED$ 的面積。（5 分）</p>",
    "file": "2024_P1_題目中文卷.md",
    "fig_desc": "兩個共用水平底邊 AB（A 左下、B 右下）的重疊三角形 △ABD 及 △ABC，頂點 D 在左上、C 在右上。線段 AC 與 BD 相交於點 E。"
   },
@@ -37808,16 +37808,16 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "8",
-   "title": "第 8 題",
-   "section": "Paper 1　甲部(2)",
+   "title": "甲部(1) 第 8 題",
+   "section": "Paper 1　甲部(1)",
    "tags": [
     "平面幾何"
    ],
-   "text": "In Figure 1, \\( E \\) is the point of intersection of \\( AC \\) and \\( BD \\). It is given that \\( \\angle ACB = \\angle ADB = 90^\\circ \\) and \\( AD = BC \\).\n\n\n\n![Figure Q8](2024P1_figs/Q08.png)\n\n\n(a) Prove that \\( \\triangle ABC \\cong \\triangle BAD \\).\n\n(b) If \\( AD = 12 \\, \\text{cm} \\) and \\( DE = 9 \\, \\text{cm} \\), find the area of the pentagon \\( ABCED \\). (5 marks)",
-   "html": "<p>In Figure 1, ( E ) is the point of intersection of ( AC ) and ( BD ). It is given that ( \\angle ACB = \\angle ADB = 90^\\circ ) and ( AD = BC ).</p>\n<p><img alt=\"Figure Q8\" src=\"2024P1_figs/Q08.png\" /></p>\n<p>(a) Prove that ( \\triangle ABC \\cong \\triangle BAD ).</p>\n<p>(b) If ( AD = 12 \\, \\text{cm} ) and ( DE = 9 \\, \\text{cm} ), find the area of the pentagon ( ABCED ). (5 marks)</p>",
+   "text": "In Figure 1, \\( E \\) is the point of intersection of \\( AC \\) and \\( BD \\). It is given that \\( \\angle ACB = \\angle ADB = 90^\\circ \\) and \\( AD = BC \\).\n\n\n\n![Figure Q8](2024P1_figs_svg/2024P1_en_Q08.svg)\n\n\n(a) Prove that \\( \\triangle ABC \\cong \\triangle BAD \\).\n\n(b) If \\( AD = 12 \\, \\text{cm} \\) and \\( DE = 9 \\, \\text{cm} \\), find the area of the pentagon \\( ABCED \\). (5 marks)",
+   "html": "<p>In Figure 1, \\( E \\) is the point of intersection of \\( AC \\) and \\( BD \\). It is given that \\( \\angle ACB = \\angle ADB = 90^\\circ \\) and \\( AD = BC \\).</p>\n<p><img alt=\"Figure Q8\" src=\"2024P1_figs_svg/2024P1_en_Q08.svg\" /></p>\n<p>(a) Prove that \\( \\triangle ABC \\cong \\triangle BAD \\).</p>\n<p>(b) If \\( AD = 12 \\, \\text{cm} \\) and \\( DE = 9 \\, \\text{cm} \\), find the area of the pentagon \\( ABCED \\). (5 marks)</p>",
    "file": "2024_P1_題目英文卷.md",
    "report": "（a）Good. Many candidates were able to give a complete proof. Some candidates were not aware that AB is the common side of $\\Delta ABC$ and $\\Delta BAD$.\n\n（b）Very good. Most candidates were able to find the area of the pentagon $ABCED$",
-   "fig_desc": "Two overlapping triangles △ABD and △ABC sharing horizontal base AB (A bottom-left, B bottom-right), with vertices D (top-left) and C (top-right). Diagonals AC and BD intersect at point E."
+   "fig_desc": "Two overlapping triangles △ABD and △ABC sharing horizontal base AB (A bottom-left, B bottom-right), with vertices D (top-left) and C (top-right). Segments AC and BD intersect at point E. No right-angle marks are printed."
   },
   {
    "subject": "數學",
@@ -37825,13 +37825,13 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "9",
-   "title": "第 9 題",
-   "section": "Paper 1　甲部(2)",
+   "title": "甲部(1) 第 9 題",
+   "section": "Paper 1　甲部(1)",
    "tags": [
     "統計"
    ],
-   "text": "下表顯示某群主婦擁有鑰匙的數目的分佈。\n   | 鑰匙的數目 | 3 | 4 | 5 | 6 | 7 | 8 |\n   | --- | --- | --- | --- | --- | --- | --- |\n   | 主婦人數 | 10 | 9 | 4 | 3 | 4 | $k$ |\n\n   若從該群中隨機選出一名主婦，則她擁有多於 6 條鑰匙的概率為 $\\frac{5}{18}$。\n\n   (a) 求 $k$。\n\n   (b) 寫出該分佈的平均值、眾數及中位數。（5 分）",
-   "html": "<p>下表顯示某群主婦擁有鑰匙的數目的分佈。\n   | 鑰匙的數目 | 3 | 4 | 5 | 6 | 7 | 8 |\n   | --- | --- | --- | --- | --- | --- | --- |\n   | 主婦人數 | 10 | 9 | 4 | 3 | 4 | $k$ |</p>\n<p>若從該群中隨機選出一名主婦，則她擁有多於 6 條鑰匙的概率為 $\\frac{5}{18}$。</p>\n<p>(a) 求 $k$。</p>\n<p>(b) 寫出該分佈的平均值、眾數及中位數。（5 分）</p>",
+   "text": "下表顯示某群主婦擁有鑰匙的數目的分佈。\n\n| 鑰匙的數目 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- |\n| 主婦人數 | 10 | 9 | 4 | 3 | 4 | $k$ |\n\n若從該群中隨機選出一名主婦，則她擁有多於 6 條鑰匙的概率為 $\\frac{5}{18}$。\n\n(a) 求 $k$。\n\n(b) 寫出該分佈的平均值、眾數及中位數。（5 分）",
+   "html": "<p>下表顯示某群主婦擁有鑰匙的數目的分佈。</p>\n<table>\n<thead>\n<tr>\n<th>鑰匙的數目</th>\n<th>3</th>\n<th>4</th>\n<th>5</th>\n<th>6</th>\n<th>7</th>\n<th>8</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>主婦人數</td>\n<td>10</td>\n<td>9</td>\n<td>4</td>\n<td>3</td>\n<td>4</td>\n<td>$k$</td>\n</tr>\n</tbody>\n</table>\n<p>若從該群中隨機選出一名主婦，則她擁有多於 6 條鑰匙的概率為 $\\frac{5}{18}$。</p>\n<p>(a) 求 $k$。</p>\n<p>(b) 寫出該分佈的平均值、眾數及中位數。（5 分）</p>",
    "file": "2024_P1_題目中文卷.md"
   },
   {
@@ -37840,8 +37840,8 @@ window.QB = {
    "paper": "Paper 1",
    "type": "題目",
    "qno": "9",
-   "title": "第 9 題",
-   "section": "Paper 1　甲部(2)",
+   "title": "甲部(1) 第 9 題",
+   "section": "Paper 1　甲部(1)",
    "tags": [
     "統計"
    ],
@@ -38722,8 +38722,8 @@ window.QB = {
     "圓柱",
     "圓錐"
    ],
-   "text": "The ratio of the height of a right circular cylinder to the height of a right circular cone is $32:15$ while the ratio of the volume of the cylinder to the volume of the cone is $10:9$. If the base radius of the circular cylinder is $25 \\text{ cm}$, then the base radius of the circular cone is\n\n- A. $20 \\text{ cm}$.\n- B. $24 \\text{ cm}$.\n- C. $48 \\text{ cm}$.\n- D. $60 \\text{ cm}$.",
-   "html": "<p>The ratio of the height of a right circular cylinder to the height of a right circular cone is $32:15$ while the ratio of the volume of the cylinder to the volume of the cone is $10:9$. If the base radius of the circular cylinder is $25 \\text{ cm}$, then the base radius of the circular cone is</p>\n<ul>\n<li>A. $20 \\text{ cm}$.</li>\n<li>B. $24 \\text{ cm}$.</li>\n<li>C. $48 \\text{ cm}$.</li>\n<li>D. $60 \\text{ cm}$.</li>\n</ul>",
+   "text": "The ratio of the height of a right circular cylinder to the height of a right circular cone is $32:15$ while the ratio of the volume of the circular cylinder to the volume of the circular cone is $10:9$. If the base radius of the circular cylinder is $25 \\text{ cm}$, then the base radius of the circular cone is\n\n- A. $20 \\text{ cm}$.\n- B. $24 \\text{ cm}$.\n- C. $48 \\text{ cm}$.\n- D. $60 \\text{ cm}$.",
+   "html": "<p>The ratio of the height of a right circular cylinder to the height of a right circular cone is $32:15$ while the ratio of the volume of the circular cylinder to the volume of the circular cone is $10:9$. If the base radius of the circular cylinder is $25 \\text{ cm}$, then the base radius of the circular cone is</p>\n<ul>\n<li>A. $20 \\text{ cm}$.</li>\n<li>B. $24 \\text{ cm}$.</li>\n<li>C. $48 \\text{ cm}$.</li>\n<li>D. $60 \\text{ cm}$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "D"
   },
@@ -38739,8 +38739,8 @@ window.QB = {
     "平面幾何",
     "相似三角形"
    ],
-   "text": "圖中，$ABCD$ 為一正方形。設 $M$ 為 $BC$ 的中點。$E$ 為 $AD$ 上的一點使得 $AE:ED=3:1$ 。$F$ 為 $BC$ 的延線上的一點使得 $EF//AM$ 。$CD$ 與 $EF$ 相交於點 $G$ 而 $AM$ 與 $BG$ 相交於點 $H$ 。若 $\\Delta BMH$ 的面積為 $4\\,\\text{cm}^2$ ，則梯形 $AEGH$ 的面積為\n\n\n![Figure Q17 (as printed)](2024P2_zh_figs/Q17.png)\n\n- A. $12\\,\\text{cm}^2$\n- B. $33\\,\\text{cm}^2$\n- C. $39\\,\\text{cm}^2$\n- D. $45\\,\\text{cm}^2$",
-   "html": "<p>圖中，$ABCD$ 為一正方形。設 $M$ 為 $BC$ 的中點。$E$ 為 $AD$ 上的一點使得 $AE:ED=3:1$ 。$F$ 為 $BC$ 的延線上的一點使得 $EF//AM$ 。$CD$ 與 $EF$ 相交於點 $G$ 而 $AM$ 與 $BG$ 相交於點 $H$ 。若 $\\Delta BMH$ 的面積為 $4\\,\\text{cm}^2$ ，則梯形 $AEGH$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2024P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12\\,\\text{cm}^2$</li>\n<li>B. $33\\,\\text{cm}^2$</li>\n<li>C. $39\\,\\text{cm}^2$</li>\n<li>D. $45\\,\\text{cm}^2$</li>\n</ul>",
+   "text": "圖中，$ABCD$ 為一正方形。設 $M$ 為 $BC$ 的中點。$E$ 為 $AD$ 上的一點使得 $AE:ED=3:1$ 。$F$ 為 $BC$ 的延線上的一點使得 $EF//AM$ 。$CD$ 與 $EF$ 相交於點 $G$ 而 $AM$ 與 $BG$ 相交於點 $H$ 。若 $\\Delta BMH$ 的面積為 $4\\,\\text{cm}^2$ ，則梯形 $AEGH$ 的面積為\n\n\n![Figure Q17 (as printed)](2024P2_figs_svg/2024P2_zh_Q17.svg)\n\n- A. $12\\,\\text{cm}^2$\n- B. $33\\,\\text{cm}^2$\n- C. $39\\,\\text{cm}^2$\n- D. $45\\,\\text{cm}^2$",
+   "html": "<p>圖中，$ABCD$ 為一正方形。設 $M$ 為 $BC$ 的中點。$E$ 為 $AD$ 上的一點使得 $AE:ED=3:1$ 。$F$ 為 $BC$ 的延線上的一點使得 $EF//AM$ 。$CD$ 與 $EF$ 相交於點 $G$ 而 $AM$ 與 $BG$ 相交於點 $H$ 。若 $\\Delta BMH$ 的面積為 $4\\,\\text{cm}^2$ ，則梯形 $AEGH$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q17.svg\" /></p>\n<ul>\n<li>A. $12\\,\\text{cm}^2$</li>\n<li>B. $33\\,\\text{cm}^2$</li>\n<li>C. $39\\,\\text{cm}^2$</li>\n<li>D. $45\\,\\text{cm}^2$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "C",
    "fig_desc": "正方形 ABCD（A 左上、D 右上、B 左下、C 右下）。E 位於 AD、G 位於 CD、M 位於 BC，BC 過 C 延長至 F 使 E–G–F 共線。線段 AM 與 BG 相交於內部點 H。"
@@ -38757,8 +38757,8 @@ window.QB = {
     "平面幾何",
     "相似三角形"
    ],
-   "text": "In the figure, $ABCD$ is a square. Let $M$ be the mid-point of $BC$. $E$ is a point lying on $AD$ such that $AE:ED=3:1$. $F$ is a point lying on $BC$ produced such that $EF \\parallel AM$. $CD$ and $EF$ intersect at the point $G$ while $AM$ and $BG$ intersect at the point $H$. If the area of $\\triangle BMH$ is $4 \\text{ cm}^2$, then the area of the trapezium $AEGH$ is\n\n\n![Figure Q17 (as printed)](2024P2_figs/Q17.png)\n\n- A. $12 \\text{ cm}^2$.\n- B. $33 \\text{ cm}^2$.\n- C. $39 \\text{ cm}^2$.\n- D. $45 \\text{ cm}^2$.",
-   "html": "<p>In the figure, $ABCD$ is a square. Let $M$ be the mid-point of $BC$. $E$ is a point lying on $AD$ such that $AE:ED=3:1$. $F$ is a point lying on $BC$ produced such that $EF \\parallel AM$. $CD$ and $EF$ intersect at the point $G$ while $AM$ and $BG$ intersect at the point $H$. If the area of $\\triangle BMH$ is $4 \\text{ cm}^2$, then the area of the trapezium $AEGH$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2024P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $12 \\text{ cm}^2$.</li>\n<li>B. $33 \\text{ cm}^2$.</li>\n<li>C. $39 \\text{ cm}^2$.</li>\n<li>D. $45 \\text{ cm}^2$.</li>\n</ul>",
+   "text": "In the figure, $ABCD$ is a square. Let $M$ be the mid-point of $BC$. $E$ is a point lying on $AD$ such that $AE:ED=3:1$. $F$ is a point lying on $BC$ produced such that $EF \\parallel AM$. $CD$ and $EF$ intersect at the point $G$ while $AM$ and $BG$ intersect at the point $H$. If the area of $\\triangle BMH$ is $4 \\text{ cm}^2$, then the area of the trapezium $AEGH$ is\n\n\n![Figure Q17 (as printed)](2024P2_figs_svg/2024P2_en_Q17.svg)\n\n- A. $12 \\text{ cm}^2$.\n- B. $33 \\text{ cm}^2$.\n- C. $39 \\text{ cm}^2$.\n- D. $45 \\text{ cm}^2$.",
+   "html": "<p>In the figure, $ABCD$ is a square. Let $M$ be the mid-point of $BC$. $E$ is a point lying on $AD$ such that $AE:ED=3:1$. $F$ is a point lying on $BC$ produced such that $EF \\parallel AM$. $CD$ and $EF$ intersect at the point $G$ while $AM$ and $BG$ intersect at the point $H$. If the area of $\\triangle BMH$ is $4 \\text{ cm}^2$, then the area of the trapezium $AEGH$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q17.svg\" /></p>\n<ul>\n<li>A. $12 \\text{ cm}^2$.</li>\n<li>B. $33 \\text{ cm}^2$.</li>\n<li>C. $39 \\text{ cm}^2$.</li>\n<li>D. $45 \\text{ cm}^2$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "C",
    "fig_desc": "Square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). Point E lies on AD, G on CD, M on BC; BC is extended past C to F so E–G–F are collinear. Segment AM intersects diagonal-like segment BG at point H."
@@ -38776,8 +38776,8 @@ window.QB = {
     "畢氏定理",
     "四邊形"
    ],
-   "text": "圖中，$ABC$ 為一直線。已知 $AD=37\\,\\text{cm}$ ，$BC=5\\,\\text{cm}$ ，$BD=12\\,\\text{cm}$ ，$CD=13\\,\\text{cm}$ 及 $CE=9\\,\\text{cm}$ 。若 $\\angle ACE=90^\\circ$ ，求四邊形 $ADCE$ 的周界。\n\n\n![Figure Q18 (as printed)](2024P2_zh_figs/Q18.png)\n\n- A. $76\\,\\text{cm}$\n- B. $90\\,\\text{cm}$\n- C. $100\\,\\text{cm}$\n- D. $180\\,\\text{cm}$",
-   "html": "<p>圖中，$ABC$ 為一直線。已知 $AD=37\\,\\text{cm}$ ，$BC=5\\,\\text{cm}$ ，$BD=12\\,\\text{cm}$ ，$CD=13\\,\\text{cm}$ 及 $CE=9\\,\\text{cm}$ 。若 $\\angle ACE=90^\\circ$ ，求四邊形 $ADCE$ 的周界。</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2024P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $76\\,\\text{cm}$</li>\n<li>B. $90\\,\\text{cm}$</li>\n<li>C. $100\\,\\text{cm}$</li>\n<li>D. $180\\,\\text{cm}$</li>\n</ul>",
+   "text": "圖中，$ABC$ 為一直線。已知 $AD=37\\,\\text{cm}$ ，$BC=5\\,\\text{cm}$ ，$BD=12\\,\\text{cm}$ ，$CD=13\\,\\text{cm}$ 及 $CE=9\\,\\text{cm}$ 。若 $\\angle ACE=90^\\circ$ ，求四邊形 $ADCE$ 的周界。\n\n\n![Figure Q18 (as printed)](2024P2_figs_svg/2024P2_zh_Q18.svg)\n\n- A. $76\\,\\text{cm}$\n- B. $90\\,\\text{cm}$\n- C. $100\\,\\text{cm}$\n- D. $180\\,\\text{cm}$",
+   "html": "<p>圖中，$ABC$ 為一直線。已知 $AD=37\\,\\text{cm}$ ，$BC=5\\,\\text{cm}$ ，$BD=12\\,\\text{cm}$ ，$CD=13\\,\\text{cm}$ 及 $CE=9\\,\\text{cm}$ 。若 $\\angle ACE=90^\\circ$ ，求四邊形 $ADCE$ 的周界。</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q18.svg\" /></p>\n<ul>\n<li>A. $76\\,\\text{cm}$</li>\n<li>B. $90\\,\\text{cm}$</li>\n<li>C. $100\\,\\text{cm}$</li>\n<li>D. $180\\,\\text{cm}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "C",
    "fig_desc": "共用水平線 CBA（C 最左、B 靠近 C、A 最右）的兩個三角形：點 D 位於 B 正上方（垂直線段 DB），構成 △CDA 及 △BDA；點 E 位於 C 正下方（垂直線段 CE），構成 △CEA。"
@@ -38795,8 +38795,8 @@ window.QB = {
     "畢氏定理",
     "四邊形"
    ],
-   "text": "In the figure, $ABC$ is a straight line. It is given that $AD=37 \\text{ cm}$, $BC=5 \\text{ cm}$, $BD=12 \\text{ cm}$, $CD=13 \\text{ cm}$ and $CE=9 \\text{ cm}$. If $\\angle ACE=90^\\circ$, find the perimeter of the quadrilateral $ADCE$.\n\n\n![Figure Q18 (as printed)](2024P2_figs/Q18.png)\n\n- A. $76 \\text{ cm}$\n- B. $90 \\text{ cm}$\n- C. $100 \\text{ cm}$\n- D. $180 \\text{ cm}$",
-   "html": "<p>In the figure, $ABC$ is a straight line. It is given that $AD=37 \\text{ cm}$, $BC=5 \\text{ cm}$, $BD=12 \\text{ cm}$, $CD=13 \\text{ cm}$ and $CE=9 \\text{ cm}$. If $\\angle ACE=90^\\circ$, find the perimeter of the quadrilateral $ADCE$.</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2024P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $76 \\text{ cm}$</li>\n<li>B. $90 \\text{ cm}$</li>\n<li>C. $100 \\text{ cm}$</li>\n<li>D. $180 \\text{ cm}$</li>\n</ul>",
+   "text": "In the figure, $ABC$ is a straight line. It is given that $AD=37 \\text{ cm}$, $BC=5 \\text{ cm}$, $BD=12 \\text{ cm}$, $CD=13 \\text{ cm}$ and $CE=9 \\text{ cm}$. If $\\angle ACE=90^\\circ$, find the perimeter of the quadrilateral $ADCE$.\n\n\n![Figure Q18 (as printed)](2024P2_figs_svg/2024P2_en_Q18.svg)\n\n- A. $76 \\text{ cm}$\n- B. $90 \\text{ cm}$\n- C. $100 \\text{ cm}$\n- D. $180 \\text{ cm}$",
+   "html": "<p>In the figure, $ABC$ is a straight line. It is given that $AD=37 \\text{ cm}$, $BC=5 \\text{ cm}$, $BD=12 \\text{ cm}$, $CD=13 \\text{ cm}$ and $CE=9 \\text{ cm}$. If $\\angle ACE=90^\\circ$, find the perimeter of the quadrilateral $ADCE$.</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q18.svg\" /></p>\n<ul>\n<li>A. $76 \\text{ cm}$</li>\n<li>B. $90 \\text{ cm}$</li>\n<li>C. $100 \\text{ cm}$</li>\n<li>D. $180 \\text{ cm}$</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "C",
    "fig_desc": "Two triangles sharing horizontal line CBA (C far left, B near C, A far right). Point D lies above B (vertical segment DB) forming △CDA and △BDA; point E lies directly below C (vertical segment CE) forming △CEA."
@@ -38813,8 +38813,8 @@ window.QB = {
     "平行線",
     "角"
    ],
-   "text": "根據圖中所示，下列何者必為正確？\n\n\n![Figure Q19 (as printed)](2024P2_zh_figs/Q19.png)\n\n- A. $p+q-r=90^\\circ$\n- B. $p-r+s=180^\\circ$\n- C. $p+q-r+s=270^\\circ$\n- D. $p+q+r-s=540^\\circ$",
-   "html": "<p>根據圖中所示，下列何者必為正確？</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2024P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. $p+q-r=90^\\circ$</li>\n<li>B. $p-r+s=180^\\circ$</li>\n<li>C. $p+q-r+s=270^\\circ$</li>\n<li>D. $p+q+r-s=540^\\circ$</li>\n</ul>",
+   "text": "根據圖中所示，下列何者必為正確？\n\n\n![Figure Q19 (as printed)](2024P2_figs_svg/2024P2_zh_Q19.svg)\n\n- A. $p+q-r=90^\\circ$\n- B. $p-r+s=180^\\circ$\n- C. $p+q-r+s=270^\\circ$\n- D. $p+q+r-s=540^\\circ$",
+   "html": "<p>根據圖中所示，下列何者必為正確？</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q19.svg\" /></p>\n<ul>\n<li>A. $p+q-r=90^\\circ$</li>\n<li>B. $p-r+s=180^\\circ$</li>\n<li>C. $p+q-r+s=270^\\circ$</li>\n<li>D. $p+q+r-s=540^\\circ$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "D",
    "fig_desc": "兩條向右的平行射線（附箭頭）之間的折線。由上至下標示四個角：頂端外優角 p、向左凸出的內角 q、向右凸出的外優角 r 及底端鈍內角 s。"
@@ -38831,8 +38831,8 @@ window.QB = {
     "平行線",
     "角"
    ],
-   "text": "According to the figure, which of the following must be true?\n\n\n![Figure Q19 (as printed)](2024P2_figs/Q19.png)\n\n- A. $p+q-r=90^\\circ$\n- B. $p-r+s=180^\\circ$\n- C. $p+q-r+s=270^\\circ$\n- D. $p+q+r-s=540^\\circ$",
-   "html": "<p>According to the figure, which of the following must be true?</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2024P2_figs/Q19.png\" /></p>\n<ul>\n<li>A. $p+q-r=90^\\circ$</li>\n<li>B. $p-r+s=180^\\circ$</li>\n<li>C. $p+q-r+s=270^\\circ$</li>\n<li>D. $p+q+r-s=540^\\circ$</li>\n</ul>",
+   "text": "According to the figure, which of the following must be true?\n\n\n![Figure Q19 (as printed)](2024P2_figs_svg/2024P2_en_Q19.svg)\n\n- A. $p+q-r=90^\\circ$\n- B. $p-r+s=180^\\circ$\n- C. $p+q-r+s=270^\\circ$\n- D. $p+q+r-s=540^\\circ$",
+   "html": "<p>According to the figure, which of the following must be true?</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q19.svg\" /></p>\n<ul>\n<li>A. $p+q-r=90^\\circ$</li>\n<li>B. $p-r+s=180^\\circ$</li>\n<li>C. $p+q-r+s=270^\\circ$</li>\n<li>D. $p+q+r-s=540^\\circ$</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "D",
    "fig_desc": "Zigzag transversal between two parallel rays pointing right (arrow marks on top and bottom rays). Marked angles from top to bottom: exterior reflex angle p at top vertex, interior angle q pointing left, exterior reflex angle r pointing right, obtuse interior angle s at bottom vertex. Image also shows clipped text and options on the left."
@@ -38916,8 +38916,8 @@ window.QB = {
     "全等三角形",
     "相似三角形"
    ],
-   "text": "圖中，$ABCD$ 為一菱形。將 $AC$ 與 $BD$ 的交點記為 $E$。設 $F$ 為一點使得 $BH//EF$ 且 $CFHG$ 為一長方形，其中 $G$ 及 $H$ 分別為 $AC$ 的延線及 $BC$ 的延線上的點。將 $CD$ 與 $EF$ 的交點記為 $I$。下列何者必為正確？\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\Delta ADE \\cong \\Delta HCF$\n\n\n![Figure Q21 (as printed)](2024P2_zh_figs/Q21.png)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
-   "html": "<p>圖中，$ABCD$ 為一菱形。將 $AC$ 與 $BD$ 的交點記為 $E$。設 $F$ 為一點使得 $BH//EF$ 且 $CFHG$ 為一長方形，其中 $G$ 及 $H$ 分別為 $AC$ 的延線及 $BC$ 的延線上的點。將 $CD$ 與 $EF$ 的交點記為 $I$。下列何者必為正確？\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\Delta ADE \\cong \\Delta HCF$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2024P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "text": "圖中，$ABCD$ 為一菱形。將 $AC$ 與 $BD$ 的交點記為 $E$。設 $F$ 為一點使得 $BH//EF$ 且 $CFHG$ 為一長方形，其中 $G$ 及 $H$ 分別為 $AC$ 的延線及 $BC$ 的延線上的點。將 $CD$ 與 $EF$ 的交點記為 $I$。下列何者必為正確？\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\Delta ADE \\cong \\Delta HCF$\n\n\n![Figure Q21 (as printed)](2024P2_figs_svg/2024P2_zh_Q21.svg)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>圖中，$ABCD$ 為一菱形。將 $AC$ 與 $BD$ 的交點記為 $E$。設 $F$ 為一點使得 $BH//EF$ 且 $CFHG$ 為一長方形，其中 $G$ 及 $H$ 分別為 $AC$ 的延線及 $BC$ 的延線上的點。將 $CD$ 與 $EF$ 的交點記為 $I$。下列何者必為正確？\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\Delta ADE \\cong \\Delta HCF$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q21.svg\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "B",
    "fig_desc": "平行四邊形 ABCD（D 左上、C 右上、A 左下、B 右下），對角線 AC 與 BD 相交於 E。右側以頂點 C 外接四邊形 CFHG（F 左上、H 右上、G 右下），繪有對角線 CH；線段 EF 與邊 DC 相交於點 I。"
@@ -38935,8 +38935,8 @@ window.QB = {
     "全等三角形",
     "相似三角形"
    ],
-   "text": "In the figure, $ABCD$ is a rhombus. Denote the point of intersection of $AC$ and $BD$ by $E$. Let $F$ be a point such that $BH \\parallel EF$ and $CFHG$ is a rectangle, where $G$ and $H$ are points lying on $AC$ produced and $BC$ produced respectively. Denote the point of intersection of $CD$ and $EF$ by $I$. Which of the following must be true?\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\triangle ADE \\equiv \\triangle HCF$\n\n\n![Figure Q21 (as printed)](2024P2_figs/Q21.png)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
-   "html": "<p>In the figure, $ABCD$ is a rhombus. Denote the point of intersection of $AC$ and $BD$ by $E$. Let $F$ be a point such that $BH \\parallel EF$ and $CFHG$ is a rectangle, where $G$ and $H$ are points lying on $AC$ produced and $BC$ produced respectively. Denote the point of intersection of $CD$ and $EF$ by $I$. Which of the following must be true?\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\triangle ADE \\equiv \\triangle HCF$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2024P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
+   "text": "In the figure, $ABCD$ is a rhombus. Denote the point of intersection of $AC$ and $BD$ by $E$. Let $F$ be a point such that $BH \\parallel EF$ and $CFHG$ is a rectangle, where $G$ and $H$ are points lying on $AC$ produced and $BC$ produced respectively. Denote the point of intersection of $CD$ and $EF$ by $I$. Which of the following must be true?\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\triangle ADE \\equiv \\triangle HCF$\n\n\n![Figure Q21 (as printed)](2024P2_figs_svg/2024P2_en_Q21.svg)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
+   "html": "<p>In the figure, $ABCD$ is a rhombus. Denote the point of intersection of $AC$ and $BD$ by $E$. Let $F$ be a point such that $BH \\parallel EF$ and $CFHG$ is a rectangle, where $G$ and $H$ are points lying on $AC$ produced and $BC$ produced respectively. Denote the point of intersection of $CD$ and $EF$ by $I$. Which of the following must be true?\nI. $CI=FI$\nII. $\\angle ABE=\\angle GCH$\nIII. $\\triangle ADE \\equiv \\triangle HCF$</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q21.svg\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "B",
    "report": "In Item 21, many candidates were not aware that $\\angle ABE$ and $\\angle GCH$ are complementary angles. Many candidates wrongly thought that $\\angle ABE = \\angle GCH$, and hence wrongly gave Option D as the answer",
@@ -38954,8 +38954,8 @@ window.QB = {
     "圓的性質",
     "圓周角"
    ],
-   "text": "圖中，$ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE = 46^\\circ$ 及 $\\angle DBE = 16^\\circ$，則 $\\angle APD =$\n\n\n![Figure Q22 (as printed)](2024P2_zh_figs/Q22.png)\n\n- A. $104^\\circ$\n- B. $108^\\circ$\n- C. $120^\\circ$\n- D. $135^\\circ$",
-   "html": "<p>圖中，$ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE = 46^\\circ$ 及 $\\angle DBE = 16^\\circ$，則 $\\angle APD =$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2024P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $104^\\circ$</li>\n<li>B. $108^\\circ$</li>\n<li>C. $120^\\circ$</li>\n<li>D. $135^\\circ$</li>\n</ul>",
+   "text": "圖中，$ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE = 46^\\circ$ 及 $\\angle DBE = 16^\\circ$，則 $\\angle APD =$\n\n\n![Figure Q22 (as printed)](2024P2_figs_svg/2024P2_zh_Q22.svg)\n\n- A. $104^\\circ$\n- B. $108^\\circ$\n- C. $120^\\circ$\n- D. $135^\\circ$",
+   "html": "<p>圖中，$ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE = 46^\\circ$ 及 $\\angle DBE = 16^\\circ$，則 $\\angle APD =$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q22.svg\" /></p>\n<ul>\n<li>A. $104^\\circ$</li>\n<li>B. $108^\\circ$</li>\n<li>C. $120^\\circ$</li>\n<li>D. $135^\\circ$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "B",
    "fig_desc": "圓周上有 A（右上）、B（右中）、C（左下）、D（左下偏上）及 E（左中）五點。繪有弦 AB、AC、EB 及 DB，AC 與 DB 相交於點 P，∠DPA 處標有角弧。"
@@ -38972,8 +38972,8 @@ window.QB = {
     "圓的性質",
     "圓周角"
    ],
-   "text": "In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE=46^\\circ$ and $\\angle DBE=16^\\circ$, then $\\angle APD=$\n\n\n![Figure Q22 (as printed)](2024P2_figs/Q22.png)\n\n- A. $104^\\circ$.\n- B. $108^\\circ$.\n- C. $120^\\circ$.\n- D. $135^\\circ$.",
-   "html": "<p>In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE=46^\\circ$ and $\\angle DBE=16^\\circ$, then $\\angle APD=$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2024P2_figs/Q22.png\" /></p>\n<ul>\n<li>A. $104^\\circ$.</li>\n<li>B. $108^\\circ$.</li>\n<li>C. $120^\\circ$.</li>\n<li>D. $135^\\circ$.</li>\n</ul>",
+   "text": "In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE=46^\\circ$ and $\\angle DBE=16^\\circ$, then $\\angle APD=$\n\n\n![Figure Q22 (as printed)](2024P2_figs_svg/2024P2_en_Q22.svg)\n\n- A. $104^\\circ$.\n- B. $108^\\circ$.\n- C. $120^\\circ$.\n- D. $135^\\circ$.",
+   "html": "<p>In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE=46^\\circ$ and $\\angle DBE=16^\\circ$, then $\\angle APD=$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q22.svg\" /></p>\n<ul>\n<li>A. $104^\\circ$.</li>\n<li>B. $108^\\circ$.</li>\n<li>C. $120^\\circ$.</li>\n<li>D. $135^\\circ$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "B",
    "fig_desc": "Circle with points A (top-right), B (middle-right), C (bottom-left), D (lower-left), and E (middle-left). Chords AB, AC, EB, and DB are drawn; AC and DB intersect at point P, with an unmarked angle arc at ∠DPA."
@@ -38989,8 +38989,8 @@ window.QB = {
    "tags": [
     "三角比"
    ],
-   "text": "圖中，$ABC$ 為一直線。$\\frac{BC}{AD} =$\n\n\n![Figure Q23 (as printed)](2024P2_zh_figs/Q23.png)\n\n- A. $\\frac{\\sin \\theta}{\\tan \\phi}$\n- B. $\\frac{\\tan \\phi}{\\sin \\theta}$\n- C. $\\frac{\\cos \\theta}{\\tan \\phi}$\n- D. $\\frac{\\tan \\phi}{\\cos \\theta}$",
-   "html": "<p>圖中，$ABC$ 為一直線。$\\frac{BC}{AD} =$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2024P2_zh_figs/Q23.png\" /></p>\n<ul>\n<li>A. $\\frac{\\sin \\theta}{\\tan \\phi}$</li>\n<li>B. $\\frac{\\tan \\phi}{\\sin \\theta}$</li>\n<li>C. $\\frac{\\cos \\theta}{\\tan \\phi}$</li>\n<li>D. $\\frac{\\tan \\phi}{\\cos \\theta}$</li>\n</ul>",
+   "text": "圖中，$ABC$ 為一直線。$\\frac{BC}{AD} =$\n\n\n![Figure Q23 (as printed)](2024P2_figs_svg/2024P2_zh_Q23.svg)\n\n- A. $\\frac{\\sin \\theta}{\\tan \\phi}$\n- B. $\\frac{\\tan \\phi}{\\sin \\theta}$\n- C. $\\frac{\\cos \\theta}{\\tan \\phi}$\n- D. $\\frac{\\tan \\phi}{\\cos \\theta}$",
+   "html": "<p>圖中，$ABC$ 為一直線。$\\frac{BC}{AD} =$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q23.svg\" /></p>\n<ul>\n<li>A. $\\frac{\\sin \\theta}{\\tan \\phi}$</li>\n<li>B. $\\frac{\\tan \\phi}{\\sin \\theta}$</li>\n<li>C. $\\frac{\\cos \\theta}{\\tan \\phi}$</li>\n<li>D. $\\frac{\\tan \\phi}{\\cos \\theta}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "A",
    "fig_desc": "直角三角形 ACD（底邊 ABC 水平，C 處標直角，頂點 D 在右上）。點 B 位於 AC 上並連接 DB。標示角：∠DAC = θ、∠DBC = φ。"
@@ -39006,8 +39006,8 @@ window.QB = {
    "tags": [
     "三角比"
    ],
-   "text": "In the figure, $ABC$ is a straight line. $\\dfrac{BC}{AD}=$\n\n\n![Figure Q23 (as printed)](2024P2_figs/Q23.png)\n\n- A. $\\dfrac{\\sin\\theta}{\\tan\\phi}$.\n- B. $\\dfrac{\\tan\\phi}{\\sin\\theta}$.\n- C. $\\dfrac{\\cos\\theta}{\\tan\\phi}$.\n- D. $\\dfrac{\\tan\\phi}{\\cos\\theta}$.",
-   "html": "<p>In the figure, $ABC$ is a straight line. $\\dfrac{BC}{AD}=$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2024P2_figs/Q23.png\" /></p>\n<ul>\n<li>A. $\\dfrac{\\sin\\theta}{\\tan\\phi}$.</li>\n<li>B. $\\dfrac{\\tan\\phi}{\\sin\\theta}$.</li>\n<li>C. $\\dfrac{\\cos\\theta}{\\tan\\phi}$.</li>\n<li>D. $\\dfrac{\\tan\\phi}{\\cos\\theta}$.</li>\n</ul>",
+   "text": "In the figure, $ABC$ is a straight line. $\\dfrac{BC}{AD}=$\n\n\n![Figure Q23 (as printed)](2024P2_figs_svg/2024P2_en_Q23.svg)\n\n- A. $\\dfrac{\\sin\\theta}{\\tan\\phi}$.\n- B. $\\dfrac{\\tan\\phi}{\\sin\\theta}$.\n- C. $\\dfrac{\\cos\\theta}{\\tan\\phi}$.\n- D. $\\dfrac{\\tan\\phi}{\\cos\\theta}$.",
+   "html": "<p>In the figure, $ABC$ is a straight line. $\\dfrac{BC}{AD}=$</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q23.svg\" /></p>\n<ul>\n<li>A. $\\dfrac{\\sin\\theta}{\\tan\\phi}$.</li>\n<li>B. $\\dfrac{\\tan\\phi}{\\sin\\theta}$.</li>\n<li>C. $\\dfrac{\\cos\\theta}{\\tan\\phi}$.</li>\n<li>D. $\\dfrac{\\tan\\phi}{\\cos\\theta}$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "A",
    "fig_desc": "Right-angled triangle ACD (horizontal base ABC, right-angle mark at C, vertex D at top-right). Point B lies on AC between A and C; segment DB is drawn. Marked angles: ∠DAC = θ, ∠DBC = φ. Image also prints the stem snippet and options A–D on the left."
@@ -39142,8 +39142,8 @@ window.QB = {
    "tags": [
     "圓的方程"
    ],
-   "text": "Denote the circle $3x^2+3y^2-6x+12y-4=0$ by $C$. Which of the following are true?\nI. The origin lies inside $C$.\nII. The circumference of $C$ is less than 16.\nIII. The perpendicular distance from the centre of $C$ to the x-axis is 2.\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
-   "html": "<p>Denote the circle $3x^2+3y^2-6x+12y-4=0$ by $C$. Which of the following are true?\nI. The origin lies inside $C$.\nII. The circumference of $C$ is less than 16.\nIII. The perpendicular distance from the centre of $C$ to the x-axis is 2.</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
+   "text": "Denote the circle $3x^2+3y^2-6x+12y-4=0$ by $C$. Which of the following are true?\nI. The origin lies inside $C$.\nII. The circumference of $C$ is less than 16.\nIII. The perpendicular distance from the centre of $C$ to the $x$-axis is 2.\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
+   "html": "<p>Denote the circle $3x^2+3y^2-6x+12y-4=0$ by $C$. Which of the following are true?\nI. The origin lies inside $C$.\nII. The circumference of $C$ is less than 16.\nIII. The perpendicular distance from the centre of $C$ to the $x$-axis is 2.</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "D"
   },
@@ -39192,8 +39192,8 @@ window.QB = {
     "框線圖",
     "四分位數"
    ],
-   "text": "下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。\n\n![image](2024P2_figs/Q29.png)\n\n\n![Figure Q29 (as printed)](2024P2_zh_figs/Q29.png)\n\n- A. 248\n- B. 275\n- C. 336\n- D. 360",
-   "html": "<p>下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。</p>\n<p><img alt=\"image\" src=\"2024P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. 248</li>\n<li>B. 275</li>\n<li>C. 336</li>\n<li>D. 360</li>\n</ul>",
+   "text": "下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。\n\n\n![Figure Q29 (as printed)](2024P2_figs_svg/2024P2_zh_Q29.svg)\n\n- A. 248\n- B. 275\n- C. 336\n- D. 360",
+   "html": "<p>下面的框線圖顯示一群小童在某遊戲中所獲代幣的數目的分佈。若該分佈的分佈域為其四分位數間距的三倍，求 $m$。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q29.svg\" /></p>\n<ul>\n<li>A. 248</li>\n<li>B. 275</li>\n<li>C. 336</li>\n<li>D. 360</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "B",
    "fig_desc": "水平箱形圖（由 2024P2_figs/Q29.png 顯示，橫軸為代幣數目）：最小值 = 136，下四分位數 = 163，中位數 = 224，上四分位數 = m，最大值 = 472。（註：額外引用的 2024P2_zh_figs/Q29.png 屬誤裁圖，僅顯示選項 B. 2/3、C. 7/15。）"
@@ -39211,8 +39211,8 @@ window.QB = {
     "框線圖",
     "四分位數"
    ],
-   "text": "The box-and-whisker diagram below shows the distribution of the numbers of tokens got by a group of children in a game. If the range of the distribution is the triple of its inter-quartile range, find $m$.\n\n\n![Figure Q29 (as printed)](2024P2_figs/Q29.png)\n\n- A. 248\n- B. 275\n- C. 336\n- D. 360",
-   "html": "<p>The box-and-whisker diagram below shows the distribution of the numbers of tokens got by a group of children in a game. If the range of the distribution is the triple of its inter-quartile range, find $m$.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2024P2_figs/Q29.png\" /></p>\n<ul>\n<li>A. 248</li>\n<li>B. 275</li>\n<li>C. 336</li>\n<li>D. 360</li>\n</ul>",
+   "text": "The box-and-whisker diagram below shows the distribution of the numbers of tokens got by a group of children in a game. If the range of the distribution is the triple of its inter-quartile range, find $m$.\n\n\n![Figure Q29 (as printed)](2024P2_figs_svg/2024P2_en_Q29.svg)\n\n- A. 248\n- B. 275\n- C. 336\n- D. 360",
+   "html": "<p>The box-and-whisker diagram below shows the distribution of the numbers of tokens got by a group of children in a game. If the range of the distribution is the triple of its inter-quartile range, find $m$.</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q29.svg\" /></p>\n<ul>\n<li>A. 248</li>\n<li>B. 275</li>\n<li>C. 336</li>\n<li>D. 360</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "B",
    "fig_desc": "Horizontal box-and-whisker diagram with axis \"Number of tokens\". Left whisker end = 136, lower quartile = 163, median = 224, upper quartile = m, right whisker end = 472."
@@ -39228,8 +39228,8 @@ window.QB = {
    "tags": [
     "主項變換"
    ],
-   "text": "若 $k = \\frac{5}{2m} + n$ 則 $m =$\n\n- A. $\\frac{5}{2(k - n)}$\n- B. $\\frac{5}{2(n - k)}$\n- C. $\\frac{2(k - n)}{5}$\n- D. $\\frac{2(n - k)}{5}$",
-   "html": "<p>若 $k = \\frac{5}{2m} + n$ 則 $m =$</p>\n<ul>\n<li>A. $\\frac{5}{2(k - n)}$</li>\n<li>B. $\\frac{5}{2(n - k)}$</li>\n<li>C. $\\frac{2(k - n)}{5}$</li>\n<li>D. $\\frac{2(n - k)}{5}$</li>\n</ul>",
+   "text": "若 $k = \\frac{5}{2m} + n$，則 $m =$\n\n- A. $\\frac{5}{2(k - n)}$\n- B. $\\frac{5}{2(n - k)}$\n- C. $\\frac{2(k - n)}{5}$\n- D. $\\frac{2(n - k)}{5}$",
+   "html": "<p>若 $k = \\frac{5}{2m} + n$，則 $m =$</p>\n<ul>\n<li>A. $\\frac{5}{2(k - n)}$</li>\n<li>B. $\\frac{5}{2(n - k)}$</li>\n<li>C. $\\frac{2(k - n)}{5}$</li>\n<li>D. $\\frac{2(n - k)}{5}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "A"
   },
@@ -39262,8 +39262,8 @@ window.QB = {
     "標準差",
     "中位數"
    ],
-   "text": "考慮以下正整數：\n\n5   5   5   6   9   9   11   13   m   n\n\n設 $p$、$q$ 及 $r$ 分別為以上正整數的標準差、眾數及中位數。若以上正整數的平均值為 7，則下列何者必為正確？\nI. $p > 3$\nII. $q = 5$\nIII. $r < 7$\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
-   "html": "<p>考慮以下正整數：</p>\n<p>5   5   5   6   9   9   11   13   m   n</p>\n<p>設 $p$、$q$ 及 $r$ 分別為以上正整數的標準差、眾數及中位數。若以上正整數的平均值為 7，則下列何者必為正確？\nI. $p &gt; 3$\nII. $q = 5$\nIII. $r &lt; 7$</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "text": "考慮以下正整數：\n\n5   5   5   6   9   9   11   13   $m$   $n$\n\n設 $p$、$q$ 及 $r$ 分別為以上正整數的標準差、眾數及中位數。若以上正整數的平均值為 7，則下列何者必為正確？\nI. $p > 3$\nII. $q = 5$\nIII. $r < 7$\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>考慮以下正整數：</p>\n<p>5   5   5   6   9   9   11   13   $m$   $n$</p>\n<p>設 $p$、$q$ 及 $r$ 分別為以上正整數的標準差、眾數及中位數。若以上正整數的平均值為 7，則下列何者必為正確？\nI. $p > 3$\nII. $q = 5$\nIII. $r < 7$</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "D"
   },
@@ -39281,7 +39281,7 @@ window.QB = {
     "中位數"
    ],
    "text": "Consider the following positive integers:\n\n5   5   5   6   9   9   11   13   $m$   $n$\n\nLet $p$, $q$ and $r$ be the standard deviation, the mode and the median of the above positive integers respectively. If the mean of the above positive integers is 7, which of the following must be true?\nI. $p>3$\nII. $q=5$\nIII. $r<7$\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
-   "html": "<p>Consider the following positive integers:</p>\n<p>5   5   5   6   9   9   11   13   $m$   $n$</p>\n<p>Let $p$, $q$ and $r$ be the standard deviation, the mode and the median of the above positive integers respectively. If the mean of the above positive integers is 7, which of the following must be true?\nI. $p&gt;3$\nII. $q=5$\nIII. $r&lt;7$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
+   "html": "<p>Consider the following positive integers:</p>\n<p>5   5   5   6   9   9   11   13   $m$   $n$</p>\n<p>Let $p$, $q$ and $r$ be the standard deviation, the mode and the median of the above positive integers respectively. If the mean of the above positive integers is 7, which of the following must be true?\nI. $p>3$\nII. $q=5$\nIII. $r<7$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "D"
   },
@@ -39297,8 +39297,8 @@ window.QB = {
     "指數定律",
     "H.C.F."
    ],
-   "text": "$u^{2} v^{3} w \\cdot u^{3} v w^{2}$ 及 $u^{2} v^{3} w^{4}$ 的 H.C.F. 為\n\n- A. $u v w$\n- B. $u^{2} v w$\n- C. $u^{2} v^{3} w^{4}$\n- D. $u^{3} v^{3} w^{4}$",
-   "html": "<p>$u^{2} v^{3} w \\cdot u^{3} v w^{2}$ 及 $u^{2} v^{3} w^{4}$ 的 H.C.F. 為</p>\n<ul>\n<li>A. $u v w$</li>\n<li>B. $u^{2} v w$</li>\n<li>C. $u^{2} v^{3} w^{4}$</li>\n<li>D. $u^{3} v^{3} w^{4}$</li>\n</ul>",
+   "text": "$u^{2} v^{3} w$、$u^{3} v w^{2}$ 及 $u^{2} v^{3} w^{4}$ 的 H.C.F. 為\n\n- A. $u v w$\n- B. $u^{2} v w$\n- C. $u^{2} v^{3} w^{4}$\n- D. $u^{3} v^{3} w^{4}$",
+   "html": "<p>$u^{2} v^{3} w$、$u^{3} v w^{2}$ 及 $u^{2} v^{3} w^{4}$ 的 H.C.F. 為</p>\n<ul>\n<li>A. $u v w$</li>\n<li>B. $u^{2} v w$</li>\n<li>C. $u^{2} v^{3} w^{4}$</li>\n<li>D. $u^{3} v^{3} w^{4}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "B"
   },
@@ -39399,8 +39399,8 @@ window.QB = {
     "函數與圖像",
     "線性關係"
    ],
-   "text": "圖中的圖像顯示 $y^3$ 與 $\\sqrt{x}$ 之間的線性關係。若 $x=36$，則 $y=$\n\n\n![Figure Q34 (as printed)](2024P2_zh_figs/Q34.png)\n\n- A. $-64$\n- B. $-16$\n- C. $-8$\n- D. $-4$",
-   "html": "<p>圖中的圖像顯示 $y^3$ 與 $\\sqrt{x}$ 之間的線性關係。若 $x=36$，則 $y=$</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2024P2_zh_figs/Q34.png\" /></p>\n<ul>\n<li>A. $-64$</li>\n<li>B. $-16$</li>\n<li>C. $-8$</li>\n<li>D. $-4$</li>\n</ul>",
+   "text": "圖中的圖像顯示 $y^3$ 與 $\\sqrt{x}$ 之間的線性關係。若 $x=36$，則 $y=$\n\n\n![Figure Q34 (as printed)](2024P2_figs_svg/2024P2_zh_Q34.svg)\n\n- A. $-64$\n- B. $-16$\n- C. $-8$\n- D. $-4$",
+   "html": "<p>圖中的圖像顯示 $y^3$ 與 $\\sqrt{x}$ 之間的線性關係。若 $x=36$，則 $y=$</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q34.svg\" /></p>\n<ul>\n<li>A. $-64$</li>\n<li>B. $-16$</li>\n<li>C. $-8$</li>\n<li>D. $-4$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "D",
    "fig_desc": "以 √x 為橫軸、y³ 為縱軸（原點 O）的線性圖像。直線向下傾斜，y³ 截距為 32，√x 截距為 2。"
@@ -39417,8 +39417,8 @@ window.QB = {
     "函數與圖像",
     "線性關係"
    ],
-   "text": "The graph in the figure shows the linear relation between $y^3$ and $\\sqrt{x}$. If $x=36$, then $y=$\n\n\n![Figure Q34 (as printed)](2024P2_figs/Q34.png)\n\n- A. $-64$.\n- B. $-16$.\n- C. $-8$.\n- D. $-4$.",
-   "html": "<p>The graph in the figure shows the linear relation between $y^3$ and $\\sqrt{x}$. If $x=36$, then $y=$</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2024P2_figs/Q34.png\" /></p>\n<ul>\n<li>A. $-64$.</li>\n<li>B. $-16$.</li>\n<li>C. $-8$.</li>\n<li>D. $-4$.</li>\n</ul>",
+   "text": "The graph in the figure shows the linear relation between $y^3$ and $\\sqrt{x}$. If $x=36$, then $y=$\n\n\n![Figure Q34 (as printed)](2024P2_figs_svg/2024P2_en_Q34.svg)\n\n- A. $-64$.\n- B. $-16$.\n- C. $-8$.\n- D. $-4$.",
+   "html": "<p>The graph in the figure shows the linear relation between $y^3$ and $\\sqrt{x}$. If $x=36$, then $y=$</p>\n<p><img alt=\"Figure Q34 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q34.svg\" /></p>\n<ul>\n<li>A. $-64$.</li>\n<li>B. $-16$.</li>\n<li>C. $-8$.</li>\n<li>D. $-4$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "D",
    "fig_desc": "Linear graph with vertical axis y³ and horizontal axis √x (origin O). Straight line slopes downward crossing the y³-axis at 32 and the √x-axis at 2."
@@ -39434,8 +39434,8 @@ window.QB = {
    "tags": [
     "複數"
    ],
-   "text": "設 $z=(a-5)i+\\frac{(a+2)i}{2+i}$，若 $a$ 及 $z$ 均為實數，則 $a-z=$\n\n- A. $2$\n- B. $3$\n- C. $4$\n- D. $5$",
-   "html": "<p>設 $z=(a-5)i+\\frac{(a+2)i}{2+i}$，若 $a$ 及 $z$ 均為實數，則 $a-z=$</p>\n<ul>\n<li>A. $2$</li>\n<li>B. $3$</li>\n<li>C. $4$</li>\n<li>D. $5$</li>\n</ul>",
+   "text": "設 $z=(a-5)i+\\frac{(a+2)i}{2+i}$。若 $a$ 及 $z$ 均為實數，則 $a-z=$\n\n- A. $2$\n- B. $3$\n- C. $4$\n- D. $5$",
+   "html": "<p>設 $z=(a-5)i+\\frac{(a+2)i}{2+i}$。若 $a$ 及 $z$ 均為實數，則 $a-z=$</p>\n<ul>\n<li>A. $2$</li>\n<li>B. $3$</li>\n<li>C. $4$</li>\n<li>D. $5$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "A"
   },
@@ -39537,8 +39537,8 @@ window.QB = {
     "圓的性質",
     "切線"
    ],
-   "text": "圖中，$T A$ 為圓 $A B C D E$ 在點 $A$ 的切線。$B C$ 的延線與 $E D$ 的延線相交於點 $P$ 。若 $\\angle A C B=43^{\\circ}$ ，$\\angle D A T=55^{\\circ}$ 及 $\\angle C P D=29^{\\circ}$ ，則 $\\angle C B E=$\n\n\n![Figure Q38 (as printed)](2024P2_zh_figs/Q38.png)\n\n- A. $64^{\\circ}$\n- B. $69^{\\circ}$\n- C. $72^{\\circ}$\n- D. $78^{\\circ}$",
-   "html": "<p>圖中，$T A$ 為圓 $A B C D E$ 在點 $A$ 的切線。$B C$ 的延線與 $E D$ 的延線相交於點 $P$ 。若 $\\angle A C B=43^{\\circ}$ ，$\\angle D A T=55^{\\circ}$ 及 $\\angle C P D=29^{\\circ}$ ，則 $\\angle C B E=$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2024P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $64^{\\circ}$</li>\n<li>B. $69^{\\circ}$</li>\n<li>C. $72^{\\circ}$</li>\n<li>D. $78^{\\circ}$</li>\n</ul>",
+   "text": "圖中，$T A$ 為圓 $A B C D E$ 在點 $A$ 的切線。$B C$ 的延線與 $E D$ 的延線相交於點 $P$ 。若 $\\angle A C B=43^{\\circ}$ ，$\\angle D A T=55^{\\circ}$ 及 $\\angle C P D=29^{\\circ}$ ，則 $\\angle C B E=$\n\n\n![Figure Q38 (as printed)](2024P2_figs_svg/2024P2_zh_Q38.svg)\n\n- A. $64^{\\circ}$\n- B. $69^{\\circ}$\n- C. $72^{\\circ}$\n- D. $78^{\\circ}$",
+   "html": "<p>圖中，$T A$ 為圓 $A B C D E$ 在點 $A$ 的切線。$B C$ 的延線與 $E D$ 的延線相交於點 $P$ 。若 $\\angle A C B=43^{\\circ}$ ，$\\angle D A T=55^{\\circ}$ 及 $\\angle C P D=29^{\\circ}$ ，則 $\\angle C B E=$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q38.svg\" /></p>\n<ul>\n<li>A. $64^{\\circ}$</li>\n<li>B. $69^{\\circ}$</li>\n<li>C. $72^{\\circ}$</li>\n<li>D. $78^{\\circ}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "B",
    "fig_desc": "圓周上有 A（右）、B（右下）、C（左下）、D（左上）及 E（頂）五點。將弦 ED 及 BC 向左延長相交於圓外一點 P；繪有弦 AC、AD 及 EB；切線 AT 由 A 向左上方伸出。∠CBE 處標有角弧。"
@@ -39555,8 +39555,8 @@ window.QB = {
     "圓的性質",
     "切線"
    ],
-   "text": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB=43^\\circ$, $\\angle DAT=55^\\circ$ and $\\angle CPD=29^\\circ$, then $\\angle CBE=$\n\n\n![Figure Q38 (as printed)](2024P2_figs/Q38.png)\n\n- A. $64^\\circ$.\n- B. $69^\\circ$.\n- C. $72^\\circ$.\n- D. $78^\\circ$.",
-   "html": "<p>In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB=43^\\circ$, $\\angle DAT=55^\\circ$ and $\\angle CPD=29^\\circ$, then $\\angle CBE=$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2024P2_figs/Q38.png\" /></p>\n<ul>\n<li>A. $64^\\circ$.</li>\n<li>B. $69^\\circ$.</li>\n<li>C. $72^\\circ$.</li>\n<li>D. $78^\\circ$.</li>\n</ul>",
+   "text": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB=43^\\circ$, $\\angle DAT=55^\\circ$ and $\\angle CPD=29^\\circ$, then $\\angle CBE=$\n\n\n![Figure Q38 (as printed)](2024P2_figs_svg/2024P2_en_Q38.svg)\n\n- A. $64^\\circ$.\n- B. $69^\\circ$.\n- C. $72^\\circ$.\n- D. $78^\\circ$.",
+   "html": "<p>In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB=43^\\circ$, $\\angle DAT=55^\\circ$ and $\\angle CPD=29^\\circ$, then $\\angle CBE=$</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q38.svg\" /></p>\n<ul>\n<li>A. $64^\\circ$.</li>\n<li>B. $69^\\circ$.</li>\n<li>C. $72^\\circ$.</li>\n<li>D. $78^\\circ$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "B",
    "fig_desc": "Circle with points A (right), B (bottom-right), C (bottom-left), D (upper-left), and E (top). Chords ED and BC are extended left to meet at external point P. Chords AC, AD, and EB are drawn; tangent AT extends up-left from A. Angle ∠CBE is marked with an angle arc."
@@ -39574,7 +39574,7 @@ window.QB = {
     "三角恆等式"
    ],
    "text": "當 $0^{\\circ}<\\theta \\leq 360^{\\circ}$ 時，方程 $4 \\cos ^{2} \\theta-3 \\cos \\theta-1=0$ 有多少個根？\n\n- A. 3\n- B. 4\n- C. 5\n- D. 6",
-   "html": "<p>當 $0^{\\circ}&lt;\\theta \\leq 360^{\\circ}$ 時，方程 $4 \\cos ^{2} \\theta-3 \\cos \\theta-1=0$ 有多少個根？</p>\n<ul>\n<li>A. 3</li>\n<li>B. 4</li>\n<li>C. 5</li>\n<li>D. 6</li>\n</ul>",
+   "html": "<p>當 $0^{\\circ}<\\theta \\leq 360^{\\circ}$ 時，方程 $4 \\cos ^{2} \\theta-3 \\cos \\theta-1=0$ 有多少個根？</p>\n<ul>\n<li>A. 3</li>\n<li>B. 4</li>\n<li>C. 5</li>\n<li>D. 6</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "A"
   },
@@ -39591,7 +39591,7 @@ window.QB = {
     "三角恆等式"
    ],
    "text": "For $0^\\circ<\\theta\\le360^\\circ$, how many roots does the equation $4\\cos^2\\theta-3\\cos\\theta-1=0$ have?\n\n- A. $3$\n- B. $4$\n- C. $5$\n- D. $6$",
-   "html": "<p>For $0^\\circ&lt;\\theta\\le360^\\circ$, how many roots does the equation $4\\cos^2\\theta-3\\cos\\theta-1=0$ have?</p>\n<ul>\n<li>A. $3$</li>\n<li>B. $4$</li>\n<li>C. $5$</li>\n<li>D. $6$</li>\n</ul>",
+   "html": "<p>For $0^\\circ<\\theta\\le360^\\circ$, how many roots does the equation $4\\cos^2\\theta-3\\cos\\theta-1=0$ have?</p>\n<ul>\n<li>A. $3$</li>\n<li>B. $4$</li>\n<li>C. $5$</li>\n<li>D. $6$</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "A"
   },
@@ -39606,8 +39606,8 @@ window.QB = {
    "tags": [
     "近似與誤差"
    ],
-   "text": "$\\sqrt{333}=$\n\n- A. 18 (準確至最接近的整數)。\n- B. 18.24 (準確至二位小數)。\n- C. 18.248 (準確至三位有效數字)。\n- D. 18.2482 (準確至四位小數)。",
-   "html": "<p>$\\sqrt{333}=$</p>\n<ul>\n<li>A. 18 (準確至最接近的整數)。</li>\n<li>B. 18.24 (準確至二位小數)。</li>\n<li>C. 18.248 (準確至三位有效數字)。</li>\n<li>D. 18.2482 (準確至四位小數)。</li>\n</ul>",
+   "text": "$\\sqrt{333}=$\n\n- A. 18（準確至最接近的整數）。\n- B. 18.24（準確至二位小數）。\n- C. 18.248（準確至三位有效數字）。\n- D. 18.2482（準確至四位小數）。",
+   "html": "<p>$\\sqrt{333}=$</p>\n<ul>\n<li>A. 18（準確至最接近的整數）。</li>\n<li>B. 18.24（準確至二位小數）。</li>\n<li>C. 18.248（準確至三位有效數字）。</li>\n<li>D. 18.2482（準確至四位小數）。</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "A"
   },
@@ -39639,8 +39639,8 @@ window.QB = {
     "立體幾何",
     "三角比"
    ],
-   "text": "圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。已知 $\\angle PQR = 90^\\circ$，$\\angle QPS = 30^\\circ$ 及 $\\angle QRS = 45^\\circ$，則 $\\cos \\angle PRS =$\n\n\n![Figure Q40 (as printed)](2024P2_zh_figs/Q40.png)\n\n- A. $\\frac{1}{2}$\n- B. $\\frac{3}{4}$\n- C. $\\frac{\\sqrt{2}}{4}$\n- D. $\\frac{\\sqrt{3}}{6}$",
-   "html": "<p>圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。已知 $\\angle PQR = 90^\\circ$，$\\angle QPS = 30^\\circ$ 及 $\\angle QRS = 45^\\circ$，則 $\\cos \\angle PRS =$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2024P2_zh_figs/Q40.png\" /></p>\n<ul>\n<li>A. $\\frac{1}{2}$</li>\n<li>B. $\\frac{3}{4}$</li>\n<li>C. $\\frac{\\sqrt{2}}{4}$</li>\n<li>D. $\\frac{\\sqrt{3}}{6}$</li>\n</ul>",
+   "text": "圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。已知 $Q$ 鉛垂於 $S$ 之下。若 $\\angle PQR = 90^\\circ$、$\\angle QPS = 30^\\circ$ 及 $\\angle QRS = 45^\\circ$，則 $\\cos \\angle PRS =$\n\n\n![Figure Q40 (as printed)](2024P2_figs_svg/2024P2_zh_Q40.svg)\n\n- A. $\\frac{1}{2}$\n- B. $\\frac{3}{4}$\n- C. $\\frac{\\sqrt{2}}{4}$\n- D. $\\frac{\\sqrt{3}}{6}$",
+   "html": "<p>圖中，四面體 $PQRS$ 的底 $PQR$ 在水平地面上。已知 $Q$ 鉛垂於 $S$ 之下。若 $\\angle PQR = 90^\\circ$、$\\angle QPS = 30^\\circ$ 及 $\\angle QRS = 45^\\circ$，則 $\\cos \\angle PRS =$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2024P2_figs_svg/2024P2_zh_Q40.svg\" /></p>\n<ul>\n<li>A. $\\frac{1}{2}$</li>\n<li>B. $\\frac{3}{4}$</li>\n<li>C. $\\frac{\\sqrt{2}}{4}$</li>\n<li>D. $\\frac{\\sqrt{3}}{6}$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "C",
    "fig_desc": "四面體 PQRS，頂點 S 位於三角形底面 PQR 上方（R 左下、P 右下、Q 後方內部）。外邊 SR、SP、RP 為實線；後方隱藏棱 SQ、RQ、PQ 為點線。"
@@ -39657,8 +39657,8 @@ window.QB = {
     "立體幾何",
     "三角比"
    ],
-   "text": "In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on the horizontal ground. It is given that $Q$ is vertically below $S$. If $\\angle PQR=90^\\circ$, $\\angle QPS=30^\\circ$ and $\\angle QRS=45^\\circ$, then $\\cos\\angle PRS=$\n\n\n![Figure Q40 (as printed)](2024P2_figs/Q40.png)\n\n- A. $\\dfrac{1}{2}$.\n- B. $\\dfrac{3}{4}$.\n- C. $\\dfrac{\\sqrt{2}}{4}$.\n- D. $\\dfrac{\\sqrt{3}}{6}$.",
-   "html": "<p>In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on the horizontal ground. It is given that $Q$ is vertically below $S$. If $\\angle PQR=90^\\circ$, $\\angle QPS=30^\\circ$ and $\\angle QRS=45^\\circ$, then $\\cos\\angle PRS=$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2024P2_figs/Q40.png\" /></p>\n<ul>\n<li>A. $\\dfrac{1}{2}$.</li>\n<li>B. $\\dfrac{3}{4}$.</li>\n<li>C. $\\dfrac{\\sqrt{2}}{4}$.</li>\n<li>D. $\\dfrac{\\sqrt{3}}{6}$.</li>\n</ul>",
+   "text": "In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on the horizontal ground. It is given that $Q$ is vertically below $S$. If $\\angle PQR=90^\\circ$, $\\angle QPS=30^\\circ$ and $\\angle QRS=45^\\circ$, then $\\cos\\angle PRS=$\n\n\n![Figure Q40 (as printed)](2024P2_figs_svg/2024P2_en_Q40.svg)\n\n- A. $\\dfrac{1}{2}$.\n- B. $\\dfrac{3}{4}$.\n- C. $\\dfrac{\\sqrt{2}}{4}$.\n- D. $\\dfrac{\\sqrt{3}}{6}$.",
+   "html": "<p>In the figure, the base $PQR$ of the tetrahedron $PQRS$ lies on the horizontal ground. It is given that $Q$ is vertically below $S$. If $\\angle PQR=90^\\circ$, $\\angle QPS=30^\\circ$ and $\\angle QRS=45^\\circ$, then $\\cos\\angle PRS=$</p>\n<p><img alt=\"Figure Q40 (as printed)\" src=\"2024P2_figs_svg/2024P2_en_Q40.svg\" /></p>\n<ul>\n<li>A. $\\dfrac{1}{2}$.</li>\n<li>B. $\\dfrac{3}{4}$.</li>\n<li>C. $\\dfrac{\\sqrt{2}}{4}$.</li>\n<li>D. $\\dfrac{\\sqrt{3}}{6}$.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "C",
    "fig_desc": "Tetrahedron PQRS with apex S above triangular base PQR (R bottom-left, P bottom-right, Q rear inside). Solid outer edges are SR, SP, RP; hidden interior edges SQ, RQ, PQ are dotted."
@@ -39675,8 +39675,8 @@ window.QB = {
     "三角形的心",
     "幾何中心"
    ],
-   "text": "設 $G$、$H$、$I$ 及 $J$ 分別為 $\\Delta PQR$ 的形心、重心、內心及外心。若 $\\angle PQR = \\angle PRQ = 22^\\circ$，則下列何者正確？\nI. $G$ 位於 $\\Delta PQR$ 以內。\nII. $H$ 位於 $\\Delta PQR$ 以外。\nIII. $I$、$J$ 與 $Q$ 共線。\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
-   "html": "<p>設 $G$、$H$、$I$ 及 $J$ 分別為 $\\Delta PQR$ 的形心、重心、內心及外心。若 $\\angle PQR = \\angle PRQ = 22^\\circ$，則下列何者正確？\nI. $G$ 位於 $\\Delta PQR$ 以內。\nII. $H$ 位於 $\\Delta PQR$ 以外。\nIII. $I$、$J$ 與 $Q$ 共線。</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "text": "設 $G$、$H$、$I$ 及 $J$ 分別為 $\\Delta PQR$ 的形心、垂心、內心及外心。若 $\\angle PQR = \\angle PRQ = 22^\\circ$，則下列何者正確？\nI. $G$ 位於 $\\Delta PQR$ 以內。\nII. $H$ 位於 $\\Delta PQR$ 以外。\nIII. $I$、$J$ 與 $Q$ 共線。\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>設 $G$、$H$、$I$ 及 $J$ 分別為 $\\Delta PQR$ 的形心、垂心、內心及外心。若 $\\angle PQR = \\angle PRQ = 22^\\circ$，則下列何者正確？\nI. $G$ 位於 $\\Delta PQR$ 以內。\nII. $H$ 位於 $\\Delta PQR$ 以外。\nIII. $I$、$J$ 與 $Q$ 共線。</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "A"
   },
@@ -39843,8 +39843,8 @@ window.QB = {
    "tags": [
     "聯立方程"
    ],
-   "text": "2 個蘋果和 3 個檸檬的價錢為 $38。若 3 個蘋果和 2 個檸檬的價錢為 $47，則 4 個蘋果和 7 個檸檬的價錢為\n\n- A. $78。\n- B. $80。\n- C. $82。\n- D. $84。",
-   "html": "<p>2 個蘋果和 3 個檸檬的價錢為 $38。若 3 個蘋果和 2 個檸檬的價錢為 $47，則 4 個蘋果和 7 個檸檬的價錢為</p>\n<ul>\n<li>A. $78。</li>\n<li>B. $80。</li>\n<li>C. $82。</li>\n<li>D. $84。</li>\n</ul>",
+   "text": "2 個蘋果和 3 個檸檬的價錢為 \\$38。若 3 個蘋果和 2 個檸檬的價錢為 \\$47，則 4 個蘋果和 7 個檸檬的價錢為\n\n- A. \\$78。\n- B. \\$80。\n- C. \\$82。\n- D. \\$84。",
+   "html": "<p>2 個蘋果和 3 個檸檬的價錢為 \\$38。若 3 個蘋果和 2 個檸檬的價錢為 \\$47，則 4 個蘋果和 7 個檸檬的價錢為</p>\n<ul>\n<li>A. \\$78。</li>\n<li>B. \\$80。</li>\n<li>C. \\$82。</li>\n<li>D. \\$84。</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "B"
   },
@@ -39859,8 +39859,8 @@ window.QB = {
    "tags": [
     "聯立方程"
    ],
-   "text": "The price of 2 apples and 3 lemons is $\\$38$. If the price of 3 apples and 2 lemons is $\\$47$, then the price of 4 apples and 7 lemons is\n\n- A. $\\$78$.\n- B. $\\$80$.\n- C. $\\$82$.\n- D. $\\$84$.",
-   "html": "<p>The price of 2 apples and 3 lemons is $\\$38$. If the price of 3 apples and 2 lemons is $\\$47$, then the price of 4 apples and 7 lemons is</p>\n<ul>\n<li>A. $\\$78$.</li>\n<li>B. $\\$80$.</li>\n<li>C. $\\$82$.</li>\n<li>D. $\\$84$.</li>\n</ul>",
+   "text": "The price of 2 apples and 3 lemons is \\$38. If the price of 3 apples and 2 lemons is \\$47, then the price of 4 apples and 7 lemons is\n\n- A. \\$78.\n- B. \\$80.\n- C. \\$82.\n- D. \\$84.",
+   "html": "<p>The price of 2 apples and 3 lemons is \\$38. If the price of 3 apples and 2 lemons is \\$47, then the price of 4 apples and 7 lemons is</p>\n<ul>\n<li>A. \\$78.</li>\n<li>B. \\$80.</li>\n<li>C. \\$82.</li>\n<li>D. \\$84.</li>\n</ul>",
    "file": "2024_P2_題目英文卷.md",
    "answer": "B"
   },
@@ -39876,8 +39876,8 @@ window.QB = {
     "恆等式",
     "比較係數"
    ],
-   "text": "若 $a$、$b$ 及 $c$ 均為非零的常數使得 $4x^2 + 2ax + 3a = x(4x + b) + 2c$，則 $a:b:c=$\n\n- A. $2:4:3$。\n- B. $3:4:2$。\n- C. $4:6:3$。\n- D. $6:4:3$。",
-   "html": "<p>若 $a$、$b$ 及 $c$ 均為非零的常數使得 $4x^2 + 2ax + 3a = x(4x + b) + 2c$，則 $a:b:c=$</p>\n<ul>\n<li>A. $2:4:3$。</li>\n<li>B. $3:4:2$。</li>\n<li>C. $4:6:3$。</li>\n<li>D. $6:4:3$。</li>\n</ul>",
+   "text": "若 $a$、$b$ 及 $c$ 均為非零的常數使得 $4x^2 + 2ax + 3a \\equiv x(4x + b) + 2c$，則 $a:b:c=$\n\n- A. $2:4:3$。\n- B. $3:4:2$。\n- C. $4:6:3$。\n- D. $6:4:3$。",
+   "html": "<p>若 $a$、$b$ 及 $c$ 均為非零的常數使得 $4x^2 + 2ax + 3a \\equiv x(4x + b) + 2c$，則 $a:b:c=$</p>\n<ul>\n<li>A. $2:4:3$。</li>\n<li>B. $3:4:2$。</li>\n<li>C. $4:6:3$。</li>\n<li>D. $6:4:3$。</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "A"
   },
@@ -39942,8 +39942,8 @@ window.QB = {
     "二次函數",
     "函數與圖像"
    ],
-   "text": "設 $ g(x) = (x+1)(x+a) $，其中 $ a $ 為一常數。若 $ g(1) = g(2) $，則 $ g(a) = $\n\n- A. $-4$\n- B. $0$\n- C. $12$\n- D. $24$",
-   "html": "<p>設 $ g(x) = (x+1)(x+a) $，其中 $ a $ 為一常數。若 $ g(1) = g(2) $，則 $ g(a) = $</p>\n<ul>\n<li>A. $-4$</li>\n<li>B. $0$</li>\n<li>C. $12$</li>\n<li>D. $24$</li>\n</ul>",
+   "text": "設 $g(x) = (x+1)(x+a)$，其中 $a$ 為一常數。若 $g(1) = g(2)$，則 $g(a) =$\n\n- A. $-4$\n- B. $0$\n- C. $12$\n- D. $24$",
+   "html": "<p>設 $g(x) = (x+1)(x+a)$，其中 $a$ 為一常數。若 $g(1) = g(2)$，則 $g(a) =$</p>\n<ul>\n<li>A. $-4$</li>\n<li>B. $0$</li>\n<li>C. $12$</li>\n<li>D. $24$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "D"
   },
@@ -39976,8 +39976,8 @@ window.QB = {
     "餘式定理",
     "因式定理"
    ],
-   "text": "設 $ f(x) = x^3 + kx^2 + 5x + 10 $，其中 $ k $ 為一常數。若 $ f(x) $ 可被 $ x + k $ 整除，求當 $ f(x) $ 除以 $ x + 1 $ 時的餘數。\n\n- A. $-2$\n- B. $2$\n- C. $6$\n- D. $18$",
-   "html": "<p>設 $ f(x) = x^3 + kx^2 + 5x + 10 $，其中 $ k $ 為一常數。若 $ f(x) $ 可被 $ x + k $ 整除，求當 $ f(x) $ 除以 $ x + 1 $ 時的餘數。</p>\n<ul>\n<li>A. $-2$</li>\n<li>B. $2$</li>\n<li>C. $6$</li>\n<li>D. $18$</li>\n</ul>",
+   "text": "設 $f(x) = x^3 + kx^2 + 5x + 10$，其中 $k$ 為一常數。若 $f(x)$ 可被 $x + k$ 整除，求當 $f(x)$ 除以 $x + 1$ 時的餘數。\n\n- A. $-2$\n- B. $2$\n- C. $6$\n- D. $18$",
+   "html": "<p>設 $f(x) = x^3 + kx^2 + 5x + 10$，其中 $k$ 為一常數。若 $f(x)$ 可被 $x + k$ 整除，求當 $f(x)$ 除以 $x + 1$ 時的餘數。</p>\n<ul>\n<li>A. $-2$</li>\n<li>B. $2$</li>\n<li>C. $6$</li>\n<li>D. $18$</li>\n</ul>",
    "file": "2024_P2_題目中文卷.md",
    "answer": "C"
   },
@@ -62623,8 +62623,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "Find $\\frac{\\mathrm{d}}{\\mathrm{d}x} (\\sin 2x)$ from first principles. (4 marks)",
-   "html": "<p>Find $\\frac{\\mathrm{d}}{\\mathrm{d}x} (\\sin 2x)$ from first principles. (4 marks)</p>",
+   "text": "Find $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ from first principles. (4 marks)",
+   "html": "<p>Find $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ from first principles. (4 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62638,8 +62638,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "Suppose the coefficients of  $x$  and  $x^{2}$  in the expansion of  $(1 + ax)^{n}$  are  $-20$  and 180 respectively. Find the values of  $a$  and  $n$ . (4 marks)",
-   "html": "<p>Suppose the coefficients of  $x$  and  $x^{2}$  in the expansion of  $(1 + ax)^{n}$  are  $-20$  and 180 respectively. Find the values of  $a$  and  $n$ .</p>\n<p>(4 marks)</p>",
+   "text": "Suppose the coefficients of $x$ and $x^{2}$ in the expansion of $(1 + ax)^{n}$ are $-20$ and $180$ respectively. Find the values of $a$ and $n$. (4 marks)",
+   "html": "<p>Suppose the coefficients of $x$ and $x^{2}$ in the expansion of $(1 + ax)^{n}$ are $-20$ and $180$ respectively. Find the values of $a$ and $n$. (4 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62653,8 +62653,8 @@ window.QB = {
    "tags": [
     "數列與級數"
    ],
-   "text": "Prove, by mathematical induction, that for all positive integers  $n$ , $$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}. $$ (5 marks)",
-   "html": "<p>Prove, by mathematical induction, that for all positive integers  $n$ ,</p>\n<p>$$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}. $$</p>\n<p>(5 marks)</p>",
+   "text": "Prove, by mathematical induction, that for all positive integers $n$,\n\n$$1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\cdots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}.$$\n\n(5 marks)",
+   "html": "<p>Prove, by mathematical induction, that for all positive integers $n$,</p>\n<p>$$1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\cdots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}.$$</p>\n<p>(5 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62668,8 +62668,8 @@ window.QB = {
    "tags": [
     "對數與指數"
    ],
-   "text": "The slope at any point  $(x, y)$  of a curve is given by  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$ . It is given that the curve passes through the point  $(1, e)$ . (a) Find the equation of the curve. (b) Find the equation of tangent to the curve at the point where the curve cuts the  $y$ -axis. (5 marks)",
-   "html": "<p>The slope at any point  $(x, y)$  of a curve is given by  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$ . It is given that the curve passes through the point  $(1, e)$ .</p>\n<p>(a) Find the equation of the curve.</p>\n<p>(b) Find the equation of tangent to the curve at the point where the curve cuts the  $y$ -axis.</p>\n<p>(5 marks)</p>",
+   "text": "The slope at any point $(x, y)$ of a curve is given by $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$. It is given that the curve passes through the point $(1, e)$.\n\n(a) Find the equation of the curve.\n\n(b) Find the equation of tangent to the curve at the point where the curve cuts the $y$-axis.\n\n(5 marks)",
+   "html": "<p>The slope at any point $(x, y)$ of a curve is given by $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$. It is given that the curve passes through the point $(1, e)$.</p>\n<p>(a) Find the equation of the curve.</p>\n<p>(b) Find the equation of tangent to the curve at the point where the curve cuts the $y$-axis.</p>\n<p>(5 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62683,8 +62683,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "Consider a continuous function $\\mathbf{f}(x) = \\frac{3 - 3x^2}{3 + x^2}$. It is given that <table><tr><td>x</td><td>x &lt; -1</td><td>-1</td><td>-1 &lt; x &lt; 0</td><td>0</td><td>0 &lt; x &lt; 1</td><td>1</td><td>x &gt; 1</td></tr><tr><td>f'(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f\"(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table> ('+' and '-' denote 'positive value' and 'negative value' respectively.) (a) Find all the maximum and/or minimum point(s) and point(s) of inflexion. (b) Find the asymptote(s) of the graph of $y = \\mathbf{f}(x)$. (c) Sketch the graph of $y = \\mathbf{f}(x)$ on page 7. (6 marks)",
-   "html": "<p>Consider a continuous function $\\mathbf{f}(x) = \\frac{3 - 3x^2}{3 + x^2}$. It is given that</p>\n<p><table><tr><td>x</td><td>x &lt; -1</td><td>-1</td><td>-1 &lt; x &lt; 0</td><td>0</td><td>0 &lt; x &lt; 1</td><td>1</td><td>x &gt; 1</td></tr><tr><td>f'(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f\"(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table></p>\n<p>('+' and '-' denote 'positive value' and 'negative value' respectively.)</p>\n<p>(a) Find all the maximum and/or minimum point(s) and point(s) of inflexion.</p>\n<p>(b) Find the asymptote(s) of the graph of $y = \\mathbf{f}(x)$.</p>\n<p>(c) Sketch the graph of $y = \\mathbf{f}(x)$ on page 7. (6 marks)</p>",
+   "text": "Consider a continuous function $\\mathrm{f}(x) = \\frac{3 - 3x^2}{3 + x^2}$. It is given that\n\n<table><tr><td><i>x</i></td><td><i>x</i> &lt; −1</td><td>−1</td><td>−1 &lt; <i>x</i> &lt; 0</td><td>0</td><td>0 &lt; <i>x</i> &lt; 1</td><td>1</td><td><i>x</i> &gt; 1</td></tr><tr><td>f'(<i>x</i>)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td></tr><tr><td>f''(<i>x</i>)</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td><td>0</td><td>+</td></tr></table>\n\n('+' and '−' denote 'positive value' and 'negative value' respectively.)\n\n(a) Find all the maximum and/or minimum point(s) and point(s) of inflexion.\n\n(b) Find the asymptote(s) of the graph of $y = \\mathrm{f}(x)$.\n\n(c) Sketch the graph of $y = \\mathrm{f}(x)$ on page 7.\n\n(6 marks)",
+   "html": "<p>Consider a continuous function $\\mathrm{f}(x) = \\frac{3 - 3x^2}{3 + x^2}$. It is given that</p>\n<table><tr><td><i>x</i></td><td><i>x</i> &lt; −1</td><td>−1</td><td>−1 &lt; <i>x</i> &lt; 0</td><td>0</td><td>0 &lt; <i>x</i> &lt; 1</td><td>1</td><td><i>x</i> &gt; 1</td></tr><tr><td>f'(<i>x</i>)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td></tr><tr><td>f''(<i>x</i>)</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td><td>0</td><td>+</td></tr></table>\n\n<p>('+' and '−' denote 'positive value' and 'negative value' respectively.)</p>\n<p>(a) Find all the maximum and/or minimum point(s) and point(s) of inflexion.</p>\n<p>(b) Find the asymptote(s) of the graph of $y = \\mathrm{f}(x)$.</p>\n<p>(c) Sketch the graph of $y = \\mathrm{f}(x)$ on page 7.</p>\n<p>(6 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62698,8 +62698,8 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "[附圖] Figure 1 shows the shaded region with boundaries  $C: y = \\frac{- x^{2}}{2} + 2x + 4$ ,  $L_{1}: y = 4$  and  $L_{2}: x = 5$ . It is given that  $C$  intersects  $L_{1}$  at  $(0, 4)$  and  $(4, 4)$ . (a) Find the area of the shaded region. (b) Find the volume of solid of revolution when the shaded region is revolved about  $L_{1}$ . (6 marks)",
-   "html": "<img src=\"M2_figs/2013/q6_1.jpg\" alt=\"DSE 2013 M2 Q6 figure\">\n<p>Figure 1 shows the shaded region with boundaries  $C: y = \\frac{- x^{2}}{2} + 2x + 4$ ,  $L_{1}: y = 4$  and  $L_{2}: x = 5$ . It is given that  $C$  intersects  $L_{1}$  at  $(0, 4)$  and  $(4, 4)$ .</p>\n<p>(a) Find the area of the shaded region.</p>\n<p>(b) Find the volume of solid of revolution when the shaded region is revolved about  $L_{1}$ .</p>\n<p>(6 marks)</p>",
+   "text": "Figure 1 shows the shaded region with boundaries $C: y = \\frac{-x^{2}}{2} + 2x + 4$, $L_{1}: y = 4$ and $L_{2}: x = 5$. It is given that $C$ intersects $L_{1}$ at $(0, 4)$ and $(4, 4)$.\n\n(a) Find the area of the shaded region.\n\n(b) Find the volume of solid of revolution when the shaded region is revolved about $L_{1}$.\n\n(6 marks)\n\n![Figure Q6_1](M2_figs_svg/2013/M2_2013_en_Q06.svg)",
+   "html": "<p>Figure 1 shows the shaded region with boundaries $C: y = \\frac{-x^{2}}{2} + 2x + 4$, $L_{1}: y = 4$ and $L_{2}: x = 5$. It is given that $C$ intersects $L_{1}$ at $(0, 4)$ and $(4, 4)$.</p>\n<p>(a) Find the area of the shaded region.</p>\n<p>(b) Find the volume of solid of revolution when the shaded region is revolved about $L_{1}$.</p>\n<p>(6 marks)</p>\n<p><img alt=\"Figure Q6_1\" src=\"M2_figs_svg/2013/M2_2013_en_Q06.svg\" /></p>",
    "file": "2013_P2M_題目英文卷.md",
    "fig_desc": "A Cartesian graph with origin O showing a downward-opening parabola C crossing the positive y-axis, a horizontal line L1 passing through that y-intercept (cutting C again further right in the first quadrant), and a vertical line L2 further to the right crossing both L1 and the descending right branch of C (extending to the positive x-axis). Two diagonally hatched shaded regions are bounded by C, L1, and L2: the larger upper arch lying between C and L1 (above L1), and a smaller right-curved region lying below L1, above C, and to the left of L2."
   },
@@ -62714,8 +62714,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a) Prove the identity tan  $x = \\frac{\\sin 2x}{1 + \\cos 2x}$ . (b) Using (a), prove the identity tan  $y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ . (5 marks)",
-   "html": "<p>(a) Prove the identity tan  $x = \\frac{\\sin 2x}{1 + \\cos 2x}$ .</p>\n<p>(b) Using (a), prove the identity tan  $y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ .</p>\n<p>(5 marks)</p>",
+   "text": "(a) Prove the identity $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$.\n\n(b) Using (a), prove the identity $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$.\n\n(5 marks)",
+   "html": "<p>(a) Prove the identity $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$.</p>\n<p>(b) Using (a), prove the identity $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$.</p>\n<p>(5 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62729,8 +62729,8 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "Let  $M$  be the matrix  $\\left( \\begin{array}{lll}1 & k & 0\\\\ 0 & 1 & 1\\\\ k & 0 & 0 \\end{array} \\right)$ , where  $k \\neq 0$ . (a) Find  $M^{-1}$ . (b) If  $M\\left( \\begin{array}{c}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{c}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , find the value of  $k$ . (5 marks)",
-   "html": "<p>Let  $M$  be the matrix  $\\left( \\begin{array}{lll}1 & k & 0\\\\ 0 & 1 & 1\\\\ k & 0 & 0 \\end{array} \\right)$ , where  $k \\neq 0$ .</p>\n<p>(a) Find  $M^{-1}$ .</p>\n<p>(b) If  $M\\left( \\begin{array}{c}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{c}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , find the value of  $k$ .</p>\n<p>(5 marks)</p>",
+   "text": "Let $M$ be the matrix $\\begin{pmatrix} 1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{pmatrix}$, where $k \\neq 0$.\n\n(a) Find $M^{-1}$.\n\n(b) If $M\\begin{pmatrix} x \\\\ 1 \\\\ z \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$, find the value of $k$.\n\n(5 marks)",
+   "html": "<p>Let $M$ be the matrix $\\begin{pmatrix} 1 &amp; k &amp; 0 \\\\ 0 &amp; 1 &amp; 1 \\\\ k &amp; 0 &amp; 0 \\end{pmatrix}$, where $k \\neq 0$.</p>\n<p>(a) Find $M^{-1}$.</p>\n<p>(b) If $M\\begin{pmatrix} x \\\\ 1 \\\\ z \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$, find the value of $k$.</p>\n<p>(5 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62745,8 +62745,8 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "Consider the following system of linear equations in $x, y$ and $z$ $$ (E) \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases}, \\text{ where } a \\text{ and } b \\text{ are real numbers.} $$ It is given that $(E)$ has infinitely many solutions. (a) Find the values of $a$ and $b$. (b) Solve $(E)$. (5 marks)",
-   "html": "<p>Consider the following system of linear equations in $x, y$ and $z$</p>\n<p>$$ (E) \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases}, \\text{ where } a \\text{ and } b \\text{ are real numbers.} $$</p>\n<p>It is given that $(E)$ has infinitely many solutions.</p>\n<p>(a) Find the values of $a$ and $b$.</p>\n<p>(b) Solve $(E)$.</p>\n<p>(5 marks)</p>",
+   "text": "Consider the following system of linear equations in $x$, $y$ and $z$\n\n$$(E) \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases},$$\n\nwhere $a$ and $b$ are real numbers.\n\nIt is given that $(E)$ has infinitely many solutions.\n\n(a) Find the values of $a$ and $b$.\n\n(b) Solve $(E)$.\n\n(5 marks)",
+   "html": "<p>Consider the following system of linear equations in $x$, $y$ and $z$</p>\n<p>$$(E) \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases},$$</p>\n<p>where $a$ and $b$ are real numbers.</p>\n<p>It is given that $(E)$ has infinitely many solutions.</p>\n<p>(a) Find the values of $a$ and $b$.</p>\n<p>(b) Solve $(E)$.</p>\n<p>(5 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62760,8 +62760,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "[附圖] Let $\\overrightarrow{OA} = 2\\mathbf{i}$ and $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ . $M$ is the mid- point of $OA$ and $N$ lies on $AB$ such that $BN:NA = k:1$ . $BM$ intersects $ON$ at $P$ (see Figure 2). (a) Express $\\overrightarrow{ON}$ in terms of $k$ . (b) If $A, N, P$ and $M$ are concyclic, find the value of $k$ . (5 marks)",
-   "html": "<img src=\"M2_figs/2013/q10_1.jpg\" alt=\"DSE 2013 M2 Q10 figure\">\n<p>Let  $\\overrightarrow{OA} = 2\\mathbf{i}$  and  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ .  $M$  is the mid- point of  $OA$  and  $N$  lies on  $AB$  such that  $BN:NA = k:1$ .  $BM$  intersects  $ON$  at  $P$  (see Figure 2).</p>\n<p>(a) Express  $\\overrightarrow{ON}$  in terms of  $k$ .</p>\n<p>(b) If  $A, N, P$  and  $M$  are concyclic, find the value of  $k$ .</p>\n<p>(5 marks)</p>",
+   "text": "Let $\\overrightarrow{OA} = 2\\mathbf{i}$ and $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$. $M$ is the mid-point of $OA$ and $N$ lies on $AB$ such that $BN : NA = k : 1$. $BM$ intersects $ON$ at $P$ (see Figure 2).\n\n(a) Express $\\overrightarrow{ON}$ in terms of $k$.\n\n(b) If $A$, $N$, $P$ and $M$ are concyclic, find the value of $k$.\n\n(5 marks)\n\n![Figure Q10_1](M2_figs_svg/2013/M2_2013_en_Q10.svg)",
+   "html": "<p>Let $\\overrightarrow{OA} = 2\\mathbf{i}$ and $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$. $M$ is the mid-point of $OA$ and $N$ lies on $AB$ such that $BN : NA = k : 1$. $BM$ intersects $ON$ at $P$ (see Figure 2).</p>\n<p>(a) Express $\\overrightarrow{ON}$ in terms of $k$.</p>\n<p>(b) If $A$, $N$, $P$ and $M$ are concyclic, find the value of $k$.</p>\n<p>(5 marks)</p>\n<p><img alt=\"Figure Q10_1\" src=\"M2_figs_svg/2013/M2_2013_en_Q10.svg\" /></p>",
    "file": "2013_P2M_題目英文卷.md",
    "fig_desc": "A triangle OAB with horizontal base OA (O at bottom-left, A at bottom-right) and vertex B at the top. M is marked on OA near its midpoint, and N is marked on side AB slightly below its midpoint. Line segments BM and ON are drawn and intersect at interior point P."
   },
@@ -62778,8 +62778,8 @@ window.QB = {
     "三角學",
     "對數與指數"
    ],
-   "text": "(a) Let  $0< \\theta < \\frac{\\pi}{2}$  . By finding  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  , or otherwise, show that  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  where  $c$  is any constant. (2 marks) (b) (i) Using (a) and a suitable substitution, show that  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^2 - 1}} = \\ln (u + \\sqrt{u^2 - 1}) + C$  for  $u > 1$ . (ii) Using (b)(i), show that  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^4 + 4x^2 + 3}} \\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ . (5 marks) (c) Let  $t = \\tan \\phi$ . Show that  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^2}$ . Hence evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{\\tan \\phi}{\\sqrt{1 + 2\\cos^2 \\phi}} \\mathrm{d}\\phi$ . (5 marks)",
-   "html": "<p>(a) Let  $0< \\theta < \\frac{\\pi}{2}$  . By finding  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  , or otherwise, show that  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  where  $c$  is any constant.</p>\n<p>(2 marks)</p>\n<p>(b) (i) Using (a) and a suitable substitution, show that  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^2 - 1}} = \\ln (u + \\sqrt{u^2 - 1}) + C$  for  $u > 1$ .</p>\n<p>(ii) Using (b)(i), show that  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^4 + 4x^2 + 3}} \\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ .</p>\n<p>(5 marks)</p>\n<p>(c) Let  $t = \\tan \\phi$ . Show that  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^2}$ .</p>\n<p>Hence evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{\\tan \\phi}{\\sqrt{1 + 2\\cos^2 \\phi}} \\mathrm{d}\\phi$ .</p>\n<p>(5 marks)</p>",
+   "text": "(a) Let $0 < \\theta < \\frac{\\pi}{2}$. By finding $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln(\\sec \\theta + \\tan \\theta)$, or otherwise, show that $\\int \\sec \\theta \\,\\mathrm{d}\\theta = \\ln(\\sec \\theta + \\tan \\theta) + C$, where $C$ is any constant. (2 marks)\n\n(b) (i) Using (a) and a suitable substitution, show that $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^2 - 1}} = \\ln(u + \\sqrt{u^2 - 1}) + C$ for $u > 1$.\n\n(ii) Using (b)(i), show that $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^4 + 4x^2 + 3}} \\,\\mathrm{d}x = \\ln(6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$. (5 marks)\n\n(c) Let $t = \\tan \\phi$. Show that $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^2}$.\n\nHence evaluate $\\int_{0}^{\\frac{\\pi}{4}} \\frac{\\tan \\phi}{\\sqrt{1 + 2\\cos^2 \\phi}} \\,\\mathrm{d}\\phi$. (5 marks)",
+   "html": "<p>(a) Let $0 &lt; \\theta &lt; \\frac{\\pi}{2}$. By finding $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln(\\sec \\theta + \\tan \\theta)$, or otherwise, show that $\\int \\sec \\theta \\,\\mathrm{d}\\theta = \\ln(\\sec \\theta + \\tan \\theta) + C$, where $C$ is any constant. (2 marks)</p>\n<p>(b) (i) Using (a) and a suitable substitution, show that $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^2 - 1}} = \\ln(u + \\sqrt{u^2 - 1}) + C$ for $u &gt; 1$.</p>\n<p>(ii) Using (b)(i), show that $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^4 + 4x^2 + 3}} \\,\\mathrm{d}x = \\ln(6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$. (5 marks)</p>\n<p>(c) Let $t = \\tan \\phi$. Show that $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^2}$.</p>\n<p>Hence evaluate $\\int_{0}^{\\frac{\\pi}{4}} \\frac{\\tan \\phi}{\\sqrt{1 + 2\\cos^2 \\phi}} \\,\\mathrm{d}\\phi$. (5 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62794,8 +62794,8 @@ window.QB = {
     "微分法",
     "三角學"
    ],
-   "text": "[附圖] [附圖] In Figure 3, the distance between two houses  $A$  and  $B$  lying on a straight river bank is  $40 \\mathrm{m}$ . The width of the river is always  $30 \\mathrm{m}$ . In the beginning, Mike stands at the starting point  $P$  in the opposite bank which is  $30 \\mathrm{m}$  from  $A$ . Mike's wife, situated at  $A$ , is watching him running along the bank for  $x \\mathrm{m}$  at a constant speed of  $7 \\mathrm{m} \\mathrm{s}^{- 1}$  to point  $Q$  and then swimming at a constant speed of  $1.4 \\mathrm{m} \\mathrm{s}^{- 1}$  along a straight path to reach  $B$ . (a) Let  $T$  seconds be the time that Mike travels from  $P$  to  $B$ . (i) Express  $T$  in terms of  $x$ . (ii) When  $T$  is minimum, show that  $x$  satisfies the equation  $2x^{2} - 160x + 3125 = 0$ . Hence show that  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{m}$ . (6 marks) (b) In Figure 4, Mike is swimming from  $Q$  to  $B$  with  $QB$  equal to the value mentioned in (a)(ii). Let  $\\angle MAB = \\alpha$  and  $\\angle ABM = \\beta$ , where  $M$  is the position of Mike. (i) By finding  $\\sin \\beta$  and  $\\cos \\beta$ , show that  $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$ . (ii) Find the rate of change of  $\\alpha$  when  $\\alpha = 0.2$  radian. Correct your answer to 4 decimal places. (7 marks)",
-   "html": "<img src=\"M2_figs/2013/q12_1.jpg\" alt=\"DSE 2013 M2 Q12 figure\">\n<img src=\"M2_figs/2013/q12_2.jpg\" alt=\"DSE 2013 M2 Q12 figure\">\n<p>In Figure 3, the distance between two houses  $A$  and  $B$  lying on a straight river bank is  $40 \\mathrm{m}$ . The width of the river is always  $30 \\mathrm{m}$ . In the beginning, Mike stands at the starting point  $P$  in the opposite bank which is  $30 \\mathrm{m}$  from  $A$ . Mike's wife, situated at  $A$ , is watching him running along the bank for  $x \\mathrm{m}$  at a constant speed of  $7 \\mathrm{m} \\mathrm{s}^{- 1}$  to point  $Q$  and then swimming at a constant speed of  $1.4 \\mathrm{m} \\mathrm{s}^{- 1}$  along a straight path to reach  $B$ .</p>\n<p>(a) Let  $T$  seconds be the time that Mike travels from  $P$  to  $B$ .</p>\n<p>(i) Express  $T$  in terms of  $x$ .</p>\n<p>(ii) When  $T$  is minimum, show that  $x$  satisfies the equation  $2x^{2} - 160x + 3125 = 0$ .</p>\n<p>Hence show that  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{m}$ .</p>\n<p>(6 marks)</p>\n<p>(b) In Figure 4, Mike is swimming from  $Q$  to  $B$  with  $QB$  equal to the value mentioned in (a)(ii). Let  $\\angle MAB = \\alpha$  and  $\\angle ABM = \\beta$ , where  $M$  is the position of Mike.</p>\n<p>(i) By finding  $\\sin \\beta$  and  $\\cos \\beta$ , show that  $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$ .</p>\n<p>(ii) Find the rate of change of  $\\alpha$  when  $\\alpha = 0.2$  radian. Correct your answer to 4 decimal places.</p>\n<p>(7 marks)</p>",
+   "text": "In Figure 3, the distance between two houses $A$ and $B$ lying on a straight river bank is $40\\mathrm{m}$. The width of the river is always $30\\mathrm{m}$. In the beginning, Mike stands at the starting point $P$ in the opposite bank which is $30\\mathrm{m}$ from $A$. Mike's wife, situated at $A$, is watching him running along the bank for $x\\mathrm{m}$ at a constant speed of $7\\mathrm{m}\\,\\mathrm{s}^{-1}$ to point $Q$ and then swimming at a constant speed of $1.4\\mathrm{m}\\,\\mathrm{s}^{-1}$ along a straight path to reach $B$.\n\n(a) Let $T$ seconds be the time that Mike travels from $P$ to $B$.\n\n(i) Express $T$ in terms of $x$.\n\n(ii) When $T$ is minimum, show that $x$ satisfies the equation $2x^{2} - 160x + 3125 = 0$.\n\nHence show that $QB = \\frac{25\\sqrt{6}}{2}\\mathrm{m}$. (6 marks)\n\n(b) In Figure 4, Mike is swimming from $Q$ to $B$ with $QB$ equal to the value mentioned in (a)(ii). Let $\\angle MAB = \\alpha$ and $\\angle ABM = \\beta$, where $M$ is the position of Mike.\n\n(i) By finding $\\sin \\beta$ and $\\cos \\beta$, show that $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$.\n\n(ii) Find the rate of change of $\\alpha$ when $\\alpha = 0.2$ radian. Correct your answer to 4 decimal places. (7 marks)\n\n![Figure Q12_1](M2_figs_svg/2013/M2_2013_en_Q12_1.svg)\n\n![Figure Q12_2](M2_figs_svg/2013/M2_2013_en_Q12_2.svg)",
+   "html": "<p>In Figure 3, the distance between two houses $A$ and $B$ lying on a straight river bank is $40\\mathrm{m}$. The width of the river is always $30\\mathrm{m}$. In the beginning, Mike stands at the starting point $P$ in the opposite bank which is $30\\mathrm{m}$ from $A$. Mike's wife, situated at $A$, is watching him running along the bank for $x\\mathrm{m}$ at a constant speed of $7\\mathrm{m}\\,\\mathrm{s}^{-1}$ to point $Q$ and then swimming at a constant speed of $1.4\\mathrm{m}\\,\\mathrm{s}^{-1}$ along a straight path to reach $B$.</p>\n<p>(a) Let $T$ seconds be the time that Mike travels from $P$ to $B$.</p>\n<p>(i) Express $T$ in terms of $x$.</p>\n<p>(ii) When $T$ is minimum, show that $x$ satisfies the equation $2x^{2} - 160x + 3125 = 0$.</p>\n<p>Hence show that $QB = \\frac{25\\sqrt{6}}{2}\\mathrm{m}$. (6 marks)</p>\n<p>(b) In Figure 4, Mike is swimming from $Q$ to $B$ with $QB$ equal to the value mentioned in (a)(ii). Let $\\angle MAB = \\alpha$ and $\\angle ABM = \\beta$, where $M$ is the position of Mike.</p>\n<p>(i) By finding $\\sin \\beta$ and $\\cos \\beta$, show that $MB = \\frac{200 \\tan \\alpha}{\\tan \\alpha + 2\\sqrt{6}}$.</p>\n<p>(ii) Find the rate of change of $\\alpha$ when $\\alpha = 0.2$ radian. Correct your answer to 4 decimal places. (7 marks)</p>\n<p><img alt=\"Figure Q12_1\" src=\"M2_figs_svg/2013/M2_2013_en_Q12_1.svg\" /></p>\n<p><img alt=\"Figure Q12_2\" src=\"M2_figs_svg/2013/M2_2013_en_Q12_2.svg\" /></p>",
    "file": "2013_P2M_題目英文卷.md",
    "fig_desc": "Two figures depicting a horizontal river of uniform width 30 m (vertical double-headed arrow on the left) filled with wavy water texture. Two small house icons labeled A (left) and B (right) stand on the upper bank separated by 40 m (horizontal double-headed arrow above). Figure 3 shows starting point P directly opposite A on the lower bank; a bold horizontal arrow runs rightward along the lower bank from P to Q (labeled x m), followed by a bold straight arrow swimming across the river from Q to B. Figure 4 shows point Q on the lower bank with a bold straight arrow pointing to B, a point M marked along segment QB, and a dashed line from A to M. At the upper bank, angle MAB is labeled alpha (between AB and dashed AM) and angle ABM is labeled beta (between AB and arrow QB)."
   },
@@ -62810,8 +62810,8 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "For any matrix $M = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, define $\\operatorname{tr}(M) = a + d$. Let $A$ and $B$ be $2 \\times 2$ matrices such that $BAB^{-1} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 3 \\end{pmatrix}$. (a) (i) For any matrix $N = \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix}$, prove that $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$. (ii) Show that $\\operatorname{tr}(A) = 4$. (iii) Find the value of $|A|$. (6 marks) (b) Let $C = \\begin{pmatrix} p & q \\\\ r & s \\end{pmatrix}$. It is given that $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_1\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_2\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and distinct scalars $\\lambda_1$ and $\\lambda_2$. (i) Prove that $\\begin{vmatrix} p - \\lambda_1 & q \\\\ r & s - \\lambda_1 \\end{vmatrix} = 0$ and $\\begin{vmatrix} p - \\lambda_2 & q \\\\ r & s - \\lambda_2 \\end{vmatrix} = 0$. (ii) Prove that $\\lambda_1$ and $\\lambda_2$ are the roots of the equation $\\lambda^2 - \\operatorname{tr}(C) \\cdot \\lambda + |C| = 0$. (5 marks) (c) Find the two values of $\\lambda$ such that $A\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$. (2 marks)",
-   "html": "<p>For any matrix $M = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, define $\\operatorname{tr}(M) = a + d$.</p>\n<p>Let $A$ and $B$ be $2 \\times 2$ matrices such that $BAB^{-1} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 3 \\end{pmatrix}$.</p>\n<p>(a) (i) For any matrix $N = \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix}$, prove that $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$.</p>\n<p>(ii) Show that $\\operatorname{tr}(A) = 4$.</p>\n<p>(iii) Find the value of $|A|$.</p>\n<p>(6 marks)</p>\n<p>(b) Let $C = \\begin{pmatrix} p & q \\\\ r & s \\end{pmatrix}$. It is given that $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_1\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_2\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and distinct scalars $\\lambda_1$ and $\\lambda_2$.</p>\n<p>(i) Prove that $\\begin{vmatrix} p - \\lambda_1 & q \\\\ r & s - \\lambda_1 \\end{vmatrix} = 0$ and $\\begin{vmatrix} p - \\lambda_2 & q \\\\ r & s - \\lambda_2 \\end{vmatrix} = 0$.</p>\n<p>(ii) Prove that $\\lambda_1$ and $\\lambda_2$ are the roots of the equation $\\lambda^2 - \\operatorname{tr}(C) \\cdot \\lambda + |C| = 0$.</p>\n<p>(5 marks)</p>\n<p>(c) Find the two values of $\\lambda$ such that $A\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$.</p>\n<p>(2 marks)</p>",
+   "text": "For any matrix $M = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, define $\\operatorname{tr}(M) = a + d$.\n\nLet $A$ and $B$ be $2 \\times 2$ matrices such that $BAB^{-1} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 3 \\end{pmatrix}$.\n\n(a) (i) For any matrix $N = \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix}$, prove that $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$.\n\n(ii) Show that $\\operatorname{tr}(A) = 4$.\n\n(iii) Find the value of $|A|$. (6 marks)\n\n(b) Let $C = \\begin{pmatrix} p & q \\\\ r & s \\end{pmatrix}$. It is given that $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_1\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_2\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and distinct scalars $\\lambda_1$ and $\\lambda_2$.\n\n(i) Prove that $\\begin{vmatrix} p - \\lambda_1 & q \\\\ r & s - \\lambda_1 \\end{vmatrix} = 0$ and $\\begin{vmatrix} p - \\lambda_2 & q \\\\ r & s - \\lambda_2 \\end{vmatrix} = 0$.\n\n(ii) Prove that $\\lambda_1$ and $\\lambda_2$ are the roots of the equation $\\lambda^2 - \\operatorname{tr}(C) \\cdot \\lambda + |C| = 0$. (5 marks)\n\n(c) Find the two values of $\\lambda$ such that $A\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$. (2 marks)",
+   "html": "<p>For any matrix $M = \\begin{pmatrix} a &amp; b \\\\ c &amp; d \\end{pmatrix}$, define $\\operatorname{tr}(M) = a + d$.</p>\n<p>Let $A$ and $B$ be $2 \\times 2$ matrices such that $BAB^{-1} = \\begin{pmatrix} 1 &amp; 0 \\\\ 0 &amp; 3 \\end{pmatrix}$.</p>\n<p>(a) (i) For any matrix $N = \\begin{pmatrix} e &amp; f \\\\ g &amp; h \\end{pmatrix}$, prove that $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$.</p>\n<p>(ii) Show that $\\operatorname{tr}(A) = 4$.</p>\n<p>(iii) Find the value of $|A|$. (6 marks)</p>\n<p>(b) Let $C = \\begin{pmatrix} p &amp; q \\\\ r &amp; s \\end{pmatrix}$. It is given that $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_1\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_2\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ and distinct scalars $\\lambda_1$ and $\\lambda_2$.</p>\n<p>(i) Prove that $\\begin{vmatrix} p - \\lambda_1 &amp; q \\\\ r &amp; s - \\lambda_1 \\end{vmatrix} = 0$ and $\\begin{vmatrix} p - \\lambda_2 &amp; q \\\\ r &amp; s - \\lambda_2 \\end{vmatrix} = 0$.</p>\n<p>(ii) Prove that $\\lambda_1$ and $\\lambda_2$ are the roots of the equation $\\lambda^2 - \\operatorname{tr}(C) \\cdot \\lambda + |C| = 0$. (5 marks)</p>\n<p>(c) Find the two values of $\\lambda$ such that $A\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ for some non-zero matrices $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$. (2 marks)</p>",
    "file": "2013_P2M_題目英文卷.md"
   },
   {
@@ -62825,8 +62825,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "[附圖] Figure 5 shows a fixed tetrahedron $OABC$ with $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$. $P$ is a variable point such that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$. Let $D$ be the fixed point such that $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$. Let $\\overrightarrow{OA} = \\mathbf{a}$, $\\overrightarrow{OB} = \\mathbf{b}$, $\\overrightarrow{OC} = \\mathbf{c}$, $\\overrightarrow{OP} = \\mathbf{p}$ and $\\overrightarrow{OD} = \\mathbf{d}$. (a) (i) Show that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$. (ii) Using (a)(i), show that $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$. (iii) Show that $|\\mathbf{p} - \\mathbf{d}| = |\\mathbf{d}|$. Hence show that $P$ lies on the sphere centred at $D$ with fixed radius. (8 marks) (b) (i) Alice claims that $O$ lies on the sphere mentioned in (a)(iii). Do you agree? Explain your answer. (ii) Suppose $P_1, P_2$ and $P_3$ are three distinct points on the sphere in (a)(iii) such that $\\overrightarrow{DP_1} \\times \\overrightarrow{DP_2} = \\overrightarrow{DP_2} \\times \\overrightarrow{DP_3}$. Alice claims that the radius of the circle passing through $P_1, P_2$ and $P_3$ is $OD$. Do you agree? Explain your answer. (4 marks)",
-   "html": "<img src=\"M2_figs/2013/q14_1.jpg\" alt=\"DSE 2013 M2 Q14 figure\">\n<p>Figure 5 shows a fixed tetrahedron $OABC$ with $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$. $P$ is a variable point such that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$. Let $D$ be the fixed point such that $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$. Let $\\overrightarrow{OA} = \\mathbf{a}$, $\\overrightarrow{OB} = \\mathbf{b}$, $\\overrightarrow{OC} = \\mathbf{c}$, $\\overrightarrow{OP} = \\mathbf{p}$ and $\\overrightarrow{OD} = \\mathbf{d}$.</p>\n<p>(a) (i) Show that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$.</p>\n<p>(ii) Using (a)(i), show that $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$.</p>\n<p>(iii) Show that $|\\mathbf{p} - \\mathbf{d}| = |\\mathbf{d}|$.</p>\n<p>Hence show that $P$ lies on the sphere centred at $D$ with fixed radius.</p>\n<p>(8 marks)</p>\n<p>(b) (i) Alice claims that $O$ lies on the sphere mentioned in (a)(iii). Do you agree? Explain your answer.</p>\n<p>(ii) Suppose $P_1, P_2$ and $P_3$ are three distinct points on the sphere in (a)(iii) such that $\\overrightarrow{DP_1} \\times \\overrightarrow{DP_2} = \\overrightarrow{DP_2} \\times \\overrightarrow{DP_3}$. Alice claims that the radius of the circle passing through $P_1, P_2$ and $P_3$ is $OD$. Do you agree? Explain your answer.</p>\n<p>(4 marks)</p>",
+   "text": "Figure 5 shows a fixed tetrahedron $OABC$ with $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$. $P$ is a variable point such that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$. Let $D$ be the fixed point such that $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$. Let $\\overrightarrow{OA} = \\mathbf{a}$, $\\overrightarrow{OB} = \\mathbf{b}$, $\\overrightarrow{OC} = \\mathbf{c}$, $\\overrightarrow{OP} = \\mathbf{p}$ and $\\overrightarrow{OD} = \\mathbf{d}$.\n\n(a) (i) Show that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$.\n\n(ii) Using (a)(i), show that $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$.\n\n(iii) Show that $|\\mathbf{p} - \\mathbf{d}| = |\\mathbf{d}|$.\n\nHence show that $P$ lies on the sphere centred at $D$ with fixed radius. (8 marks)\n\n(b) (i) Alice claims that $O$ lies on the sphere mentioned in (a)(iii). Do you agree? Explain your answer.\n\n(ii) Suppose $P_1$, $P_2$ and $P_3$ are three distinct points on the sphere in (a)(iii) such that $\\overrightarrow{DP_1} \\times \\overrightarrow{DP_2} = \\overrightarrow{DP_2} \\times \\overrightarrow{DP_3}$. Alice claims that the radius of the circle passing through $P_1$, $P_2$ and $P_3$ is $OD$. Do you agree? Explain your answer. (4 marks)\n\n![Figure Q14_1](M2_figs_svg/2013/M2_2013_en_Q14.svg)",
+   "html": "<p>Figure 5 shows a fixed tetrahedron $OABC$ with $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$. $P$ is a variable point such that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$. Let $D$ be the fixed point such that $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$. Let $\\overrightarrow{OA} = \\mathbf{a}$, $\\overrightarrow{OB} = \\mathbf{b}$, $\\overrightarrow{OC} = \\mathbf{c}$, $\\overrightarrow{OP} = \\mathbf{p}$ and $\\overrightarrow{OD} = \\mathbf{d}$.</p>\n<p>(a) (i) Show that $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$.</p>\n<p>(ii) Using (a)(i), show that $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$.</p>\n<p>(iii) Show that $|\\mathbf{p} - \\mathbf{d}| = |\\mathbf{d}|$.</p>\n<p>Hence show that $P$ lies on the sphere centred at $D$ with fixed radius. (8 marks)</p>\n<p>(b) (i) Alice claims that $O$ lies on the sphere mentioned in (a)(iii). Do you agree? Explain your answer.</p>\n<p>(ii) Suppose $P_1$, $P_2$ and $P_3$ are three distinct points on the sphere in (a)(iii) such that $\\overrightarrow{DP_1} \\times \\overrightarrow{DP_2} = \\overrightarrow{DP_2} \\times \\overrightarrow{DP_3}$. Alice claims that the radius of the circle passing through $P_1$, $P_2$ and $P_3$ is $OD$. Do you agree? Explain your answer. (4 marks)</p>\n<p><img alt=\"Figure Q14_1\" src=\"M2_figs_svg/2013/M2_2013_en_Q14.svg\" /></p>",
    "file": "2013_P2M_題目英文卷.md",
    "fig_desc": "A 3D perspective diagram of a tetrahedron OABC. Solid edges form the front triangular face ABC (A at the top, B at bottom-left, C at bottom-right). Inside the triangle, three dashed edges OA, OB, and OC meet at the hidden back vertex O, with three small dotted right-angle marks around O indicating mutually perpendicular edges OA, OB, and OC. A standalone dot labeled P floats in space to the upper right outside face ABC."
   },
@@ -62841,8 +62841,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "In the expansion of  $(1 - 4x)^2 (1 + x)^n$ , the coefficient of  $x$  is 1. (a) Find the value of  $n$ (b) Find the coefficient of  $x^2$ (4 marks)",
-   "html": "<p>In the expansion of  $(1 - 4x)^2 (1 + x)^n$ , the coefficient of  $x$  is 1.</p>\n<p>(a) Find the value of  $n$</p>\n<p>(b) Find the coefficient of  $x^2$</p>\n<p>(4 marks)</p>",
+   "text": "In the expansion of $(1 - 4x)^2 (1 + x)^n$, the coefficient of $x$ is $1$. (a) Find the value of $n$. (b) Find the coefficient of $x^2$. (4 marks)",
+   "html": "<p>In the expansion of $(1 - 4x)^2 (1 + x)^n$, the coefficient of $x$ is $1$. (a) Find the value of $n$. (b) Find the coefficient of $x^2$. (4 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62856,8 +62856,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "Consider the curve  $C: y = x^3 - 3x$ . (a) Find  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  from first principles. (b) Find the range of  $x$  where  $C$  is decreasing. (5 marks)",
-   "html": "<p>Consider the curve  $C: y = x^3 - 3x$ .</p>\n<p>(a) Find  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  from first principles.</p>\n<p>(b) Find the range of  $x$  where  $C$  is decreasing.</p>\n<p>(5 marks)</p>",
+   "text": "Consider the curve $C: y = x^3 - 3x$. (a) Find $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$ from first principles. (b) Find the range of $x$ where $C$ is decreasing. (5 marks)",
+   "html": "<p>Consider the curve $C: y = x^3 - 3x$. (a) Find $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$ from first principles. (b) Find the range of $x$ where $C$ is decreasing. (5 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62871,8 +62871,8 @@ window.QB = {
    "tags": [
     "對數與指數"
    ],
-   "text": "Find the equation of tangent to the curve  $x \\ln y + y = 2$  at the point where the curve cuts the  $y$ -axis. (5 marks)",
-   "html": "<p>Find the equation of tangent to the curve  $x \\ln y + y = 2$  at the point where the curve cuts the  $y$ -axis.</p>\n<p>(5 marks)</p>",
+   "text": "Find the equation of tangent to the curve $x \\ln y + y = 2$ at the point where the curve cuts the $y$-axis. (5 marks)",
+   "html": "<p>Find the equation of tangent to the curve $x \\ln y + y = 2$ at the point where the curve cuts the $y$-axis. (5 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62886,8 +62886,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "Let  $x = 2y + \\sin y$ . Find  $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$  in terms of  $y$ . (3 marks)",
-   "html": "<p>Let  $x = 2y + \\sin y$ . Find  $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$  in terms of  $y$ .</p>\n<p>(3 marks)</p>",
+   "text": "Let $x = 2y + \\sin y$. Find $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$ in terms of $y$. (3 marks)",
+   "html": "<p>Let $x = 2y + \\sin y$. Find $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$ in terms of $y$. (3 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62901,8 +62901,8 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "(a) Find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , where  $x < 9$ . (b) Using integration by substitution, find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , where  $-3 < x < 3$ . (6 marks)",
-   "html": "<p>(a) Find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , where  $x < 9$ .</p>\n<p>(b) Using integration by substitution, find  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , where  $-3 < x < 3$ .</p>\n<p>(6 marks)</p>",
+   "text": "(a) Find $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$, where $x < 9$. (b) Using integration by substitution, find $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$, where $-3 < x < 3$. (6 marks)",
+   "html": "<p>(a) Find $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$, where $x &lt; 9$. (b) Using integration by substitution, find $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$, where $-3 &lt; x &lt; 3$. (6 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62917,8 +62917,8 @@ window.QB = {
     "積分法",
     "對數與指數"
    ],
-   "text": "(a) Find $\\int x e^{-x} \\mathrm{d}x$ . (b) [附圖] Figure 1 shows the shaded region bounded by the curve $y = x e^{- x}$ and the straight line $y = \\frac{x}{e}$ . Find the area of the shaded region. (6 marks) [附圖] [附圖]",
-   "html": "<p>(a) Find  $\\int x e^{-x} \\mathrm{d}x$ .</p>\n<p>(b)</p>\n<img src=\"M2_figs/2014/q6_1.jpg\" alt=\"DSE 2014 M2 Q6 figure\">\n<p>Figure 1 shows the shaded region bounded by the curve  $y = x e^{- x}$  and the straight line  $y = \\frac{x}{e}$ . Find the area of the shaded region.</p>\n<p>(6 marks)</p>",
+   "text": "(a) Find $\\int x e^{-x}\\,\\mathrm{d}x$. (b) Figure 1 shows the shaded region bounded by the curve $y = x e^{-x}$ and the straight line $y = \\frac{x}{e}$. Find the area of the shaded region. (6 marks)\n\n![Figure Q6_1](M2_figs_svg/2014/M2_2014_en_Q06.svg)",
+   "html": "<p>(a) Find $\\int x e^{-x}\\,\\mathrm{d}x$. (b) Figure 1 shows the shaded region bounded by the curve $y = x e^{-x}$ and the straight line $y = \\frac{x}{e}$. Find the area of the shaded region. (6 marks)</p>\n<p><img alt=\"Figure Q6_1\" src=\"M2_figs_svg/2014/M2_2014_en_Q06.svg\" /></p>",
    "file": "2014_P2M_題目英文卷.md",
    "fig_desc": "A Cartesian graph with x-axis and y-axis meeting at origin O. A curve labeled y = x e^(-x) starts at O, rises steeply to a single peak in the first quadrant, and slopes gently downward to the right. A straight line through O labeled y = x/e crosses the curve again in the first quadrant just to the left of the curve's peak. The lens-shaped region enclosed between the curve (upper boundary) and the straight line (lower boundary) from O to that intersection point is shaded with diagonal hatching."
   },
@@ -62934,7 +62934,7 @@ window.QB = {
     "矩陣"
    ],
    "text": "Let $A = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}$. (a) Prove, by mathematical induction, that for all positive integers $n$, $A^{n+1} = 2^n A$. (b) Using the result of (a), Willy proceeds in the following way: $$ \\boxed{ \\begin{array}{l} A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$ Explain why Willy arrives at a wrong conclusion. (7 marks)",
-   "html": "<p>Let $A = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}$.</p>\n<p>(a) Prove, by mathematical induction, that for all positive integers $n$, $A^{n+1} = 2^n A$.</p>\n<p>(b) Using the result of (a), Willy proceeds in the following way:</p>\n<p>$$ \\boxed{ \\begin{array}{l} A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$</p>\n<p>Explain why Willy arrives at a wrong conclusion.</p>\n<p>(7 marks)</p>",
+   "html": "<p>Let $A = \\begin{pmatrix} 1 &amp; 0 &amp; 1 \\\\ 0 &amp; 2 &amp; 0 \\\\ 1 &amp; 0 &amp; 1 \\end{pmatrix}$. (a) Prove, by mathematical induction, that for all positive integers $n$, $A^{n+1} = 2^n A$. (b) Using the result of (a), Willy proceeds in the following way: $$ \\boxed{ \\begin{array}{l} A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$ Explain why Willy arrives at a wrong conclusion. (7 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62948,8 +62948,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "Let  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$ ,  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  and  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$ . (a) Find  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$ . Hence find the volume of tetrahedron OPQR. (b) Find the acute angle between the plane OPQ and the line OR, correct to the nearest  $0.1^{\\circ}$ . (8 marks)",
-   "html": "<p>Let  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$ ,  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  and  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$ .</p>\n<p>(a) Find  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$ .</p>\n<p>Hence find the volume of tetrahedron OPQR.</p>\n<p>(b) Find the acute angle between the plane OPQ and the line OR, correct to the nearest  $0.1^{\\circ}$ .</p>\n<p>(8 marks)</p>",
+   "text": "Let $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$, $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ and $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$. (a) Find $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$. Hence find the volume of tetrahedron $OPQR$. (b) Find the acute angle between the plane $OPQ$ and the line $OR$, correct to the nearest $0.1^{\\circ}$. (8 marks)",
+   "html": "<p>Let $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$, $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ and $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$. (a) Find $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$. Hence find the volume of tetrahedron $OPQR$. (b) Find the acute angle between the plane $OPQ$ and the line $OR$, correct to the nearest $0.1^{\\circ}$. (8 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62964,8 +62964,8 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "(a) Solve the system of linear equations $$ \\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}. $$ (b) In a store, the prices of each of small, medium and large marbles are \\$0.5, \\$3 and \\$5 respectively. Aubrey plans to spend all \\$100 for exactly 100 marbles, which include $m$ small marbles, $n$ medium marbles and $k$ large marbles. Aubrey claims that there is only one set of combination of $m, n$ and $k$. Do you agree? Explain your answer. (6 marks)",
-   "html": "<p>(a) Solve the system of linear equations</p>\n<p>$$ \\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}. $$</p>\n<p>(b) In a store, the prices of each of small, medium and large marbles are \\$0.5, \\$3 and \\$5 respectively. Aubrey plans to spend all \\$100 for exactly 100 marbles, which include $m$ small marbles, $n$ medium marbles and $k$ large marbles.</p>\n<p>Aubrey claims that there is only one set of combination of $m, n$ and $k$. Do you agree? Explain your answer.</p>\n<p>(6 marks)</p>",
+   "text": "(a) Solve the system of linear equations $$ \\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}. $$ (b) In a store, the prices of each of small, medium and large marbles are \\$0.5, \\$3 and \\$5 respectively. Aubrey plans to spend all \\$100 for exactly 100 marbles, which include $m$ small marbles, $n$ medium marbles and $k$ large marbles. Aubrey claims that there is only one set of combination of $m$, $n$ and $k$. Do you agree? Explain your answer. (6 marks)",
+   "html": "<p>(a) Solve the system of linear equations $$ \\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}. $$ (b) In a store, the prices of each of small, medium and large marbles are \\$0.5, \\$3 and \\$5 respectively. Aubrey plans to spend all \\$100 for exactly 100 marbles, which include $m$ small marbles, $n$ medium marbles and $k$ large marbles. Aubrey claims that there is only one set of combination of $m$, $n$ and $k$. Do you agree? Explain your answer. (6 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -62979,8 +62979,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "[附圖] Thomas has a bookcase of dimensions $100\\mathrm{cm} \\times 24\\mathrm{cm} \\times 192\\mathrm{cm}$ at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle $ABCD$ be the side-view of the bookcase and $HK$ be the side-view of the ladder, so that $AB = 24\\mathrm{cm}$ and $BC = 192\\mathrm{cm}$ (see Figure 2). Let $\\angle HKD = \\theta$. (a) Find the length of $HK$ in terms of $\\theta$. (1 mark) (b) Prove that the shortest length of the ladder is $120\\sqrt{5}\\mathrm{cm}$. (5 marks) (c) [附圖] Suppose the length of the ladder is $270\\mathrm{cm}$. Suddenly, the ladder slides down so that the end of the ladder, $K$, moves towards $E$ (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let $x\\mathrm{cm}$ and $y\\mathrm{cm}$ be the horizontal distances from $H$ and $K$ respectively to the wall. (i) When $CK = 160\\mathrm{cm}$, the rate of change of $\\theta$ is $-0.1\\mathrm{rad}\\,\\mathrm{s}^{-1}$. Find the rate of change of $x$ at this moment, correct to 4 significant figures. (ii) Thomas claims that $K$ is moving towards $E$ at a speed faster than the horizontal speed $H$ is leaving the wall. Do you agree? Explain your answer. (6 marks)",
-   "html": "<img src=\"M2_figs/2014/q10_1.jpg\" alt=\"DSE 2014 M2 Q10 figure\">\n<p>Thomas has a bookcase of dimensions $100\\mathrm{cm} \\times 24\\mathrm{cm} \\times 192\\mathrm{cm}$ at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle $ABCD$ be the side-view of the bookcase and $HK$ be the side-view of the ladder, so that $AB = 24\\mathrm{cm}$ and $BC = 192\\mathrm{cm}$ (see Figure 2). Let $\\angle HKD = \\theta$.</p>\n<p>(a) Find the length of $HK$ in terms of $\\theta$.</p>\n<p>(1 mark)</p>\n<p>(b) Prove that the shortest length of the ladder is $120\\sqrt{5}\\mathrm{cm}$.</p>\n<p>(5 marks)</p>\n<p>(c)</p>\n<img src=\"M2_figs/2014/q10_2.jpg\" alt=\"DSE 2014 M2 Q10 figure\">\n<p>Suppose the length of the ladder is $270\\mathrm{cm}$. Suddenly, the ladder slides down so that the end of the ladder, $K$, moves towards $E$ (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let $x\\mathrm{cm}$ and $y\\mathrm{cm}$ be the horizontal distances from $H$ and $K$ respectively to the wall.</p>\n<p>(i) When $CK = 160\\mathrm{cm}$, the rate of change of $\\theta$ is $-0.1\\mathrm{rad}\\,\\mathrm{s}^{-1}$. Find the rate of change of $x$ at this moment, correct to 4 significant figures.</p>\n<p>(ii) Thomas claims that $K$ is moving towards $E$ at a speed faster than the horizontal speed $H$ is leaving the wall. Do you agree? Explain your answer.</p>\n<p>(6 marks)</p>",
+   "text": "Thomas has a bookcase of dimensions $100\\,\\mathrm{cm} \\times 24\\,\\mathrm{cm} \\times 192\\,\\mathrm{cm}$ at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle $ABCD$ be the side-view of the bookcase and $HK$ be the side-view of the ladder, so that $AB = 24\\,\\mathrm{cm}$ and $BC = 192\\,\\mathrm{cm}$ (see Figure 2). Let $\\angle HKD = \\theta$. (a) Find the length of $HK$ in terms of $\\theta$. (1 mark) (b) Prove that the shortest length of the ladder is $120\\sqrt{5}\\,\\mathrm{cm}$. (5 marks) (c) Suppose the length of the ladder is $270\\,\\mathrm{cm}$. Suddenly, the ladder slides down so that the end of the ladder, $K$, moves towards $E$ (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let $x\\,\\mathrm{cm}$ and $y\\,\\mathrm{cm}$ be the horizontal distances from $H$ and $K$ respectively to the wall. (i) When $CK = 160\\,\\mathrm{cm}$, the rate of change of $\\theta$ is $-0.1\\,\\mathrm{rad}\\,\\mathrm{s}^{-1}$. Find the rate of change of $x$ at this moment, correct to 4 significant figures. (ii) Thomas claims that $K$ is moving towards $E$ at a speed faster than the horizontal speed $H$ is leaving the wall. Do you agree? Explain your answer. (6 marks)\n\n![Figure Q10_1](M2_figs_svg/2014/M2_2014_en_Q10_1.svg)\n\n![Figure Q10_2](M2_figs_svg/2014/M2_2014_en_Q10_2.svg)",
+   "html": "<p>Thomas has a bookcase of dimensions $100\\,\\mathrm{cm} \\times 24\\,\\mathrm{cm} \\times 192\\,\\mathrm{cm}$ at the corner in his room. He wants to hang a decoration on the wall above the bookcase. Therefore, he finds a ladder to climb up. Initially, the ladder touches the wall, the edge of the top of the bookcase and the floor at the same time. Let rectangle $ABCD$ be the side-view of the bookcase and $HK$ be the side-view of the ladder, so that $AB = 24\\,\\mathrm{cm}$ and $BC = 192\\,\\mathrm{cm}$ (see Figure 2). Let $\\angle HKD = \\theta$. (a) Find the length of $HK$ in terms of $\\theta$. (1 mark) (b) Prove that the shortest length of the ladder is $120\\sqrt{5}\\,\\mathrm{cm}$. (5 marks) (c) Suppose the length of the ladder is $270\\,\\mathrm{cm}$. Suddenly, the ladder slides down so that the end of the ladder, $K$, moves towards $E$ (see Figure 3). The ladder touches the edge of the top of the bookcase and the floor at the same time. Let $x\\,\\mathrm{cm}$ and $y\\,\\mathrm{cm}$ be the horizontal distances from $H$ and $K$ respectively to the wall. (i) When $CK = 160\\,\\mathrm{cm}$, the rate of change of $\\theta$ is $-0.1\\,\\mathrm{rad}\\,\\mathrm{s}^{-1}$. Find the rate of change of $x$ at this moment, correct to 4 significant figures. (ii) Thomas claims that $K$ is moving towards $E$ at a speed faster than the horizontal speed $H$ is leaving the wall. Do you agree? Explain your answer. (6 marks)</p>\n<p><img alt=\"Figure Q10_1\" src=\"M2_figs_svg/2014/M2_2014_en_Q10_1.svg\" /></p>\n<p><img alt=\"Figure Q10_2\" src=\"M2_figs_svg/2014/M2_2014_en_Q10_2.svg\" /></p>",
    "file": "2014_P2M_題目英文卷.md",
    "fig_desc": "Two side-view diagrams of a tall narrow diagonally shaded rectangular bookcase ABCD standing against a vertical wall (left edge AD) on a horizontal floor (bottom edge through D and C), with top-right corner B. Figure 2 shows a bold ladder segment HK leaning straight across corner B, with top end H resting on the vertical wall above A and bottom end K resting on the floor to the right of C; the acute angle HKD at K is labeled theta. Figure 3 shows the same bookcase and horizontal floor extended rightward to E, after the ladder has slid downward so that bottom end K is farther right along CE, the ladder still passes across top-right corner B, and top end H has moved away from the wall above AB."
   },
@@ -62995,8 +62995,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "[附圖] In Figure 4, $C$ and $D$ are points on $OB$ and $OA$ respectively such that $AD:DO = OC:CB = t:1 - t$, where $0 < t < 1$. $BD$ and $AC$ intersect at $E$ such that $AE:EC = m:1$ and $BE:ED = n:1$, where $m$ and $n$ are positive. Let $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$. (a) (i) By considering $\\Delta OAC$, express $\\overrightarrow{OE}$ in terms of $m, t, \\mathbf{a}$ and $\\mathbf{b}$. (ii) By considering $\\Delta OBD$, express $\\overrightarrow{OE}$ in terms of $n, t, \\mathbf{a}$ and $\\mathbf{b}$. (iii) Show that $m = \\frac{t}{(1 - t)^2}$ and $n = \\frac{1 - t}{t^2}$. (iv) Chris claims that \"if $m = n$, then $E$ is the centroid of $\\Delta OAB$\". Do you agree? Explain your answer. (9 marks) (b) It is given that $OA = 1$ and $OB = 2$. Francis claims that \"if $AC$ is perpendicular to $OB$, then $BD$ is always perpendicular to $OA$\". Do you agree? Explain your answer. (4 marks)",
-   "html": "<img src=\"M2_figs/2014/q11_1.jpg\" alt=\"DSE 2014 M2 Q11 figure\">\n<p>In Figure 4, $C$ and $D$ are points on $OB$ and $OA$ respectively such that $AD:DO = OC:CB = t:1 - t$, where $0 &lt; t &lt; 1$. $BD$ and $AC$ intersect at $E$ such that $AE:EC = m:1$ and $BE:ED = n:1$, where $m$ and $n$ are positive. Let $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$.</p>\n<p>(a) (i) By considering $\\Delta OAC$, express $\\overrightarrow{OE}$ in terms of $m, t, \\mathbf{a}$ and $\\mathbf{b}$.</p>\n<p>(ii) By considering $\\Delta OBD$, express $\\overrightarrow{OE}$ in terms of $n, t, \\mathbf{a}$ and $\\mathbf{b}$.</p>\n<p>(iii) Show that $m = \\frac{t}{(1 - t)^2}$ and $n = \\frac{1 - t}{t^2}$.</p>\n<p>(iv) Chris claims that</p>\n<p>\"if $m = n$, then $E$ is the centroid of $\\Delta OAB$\".</p>\n<p>Do you agree? Explain your answer.</p>\n<p>(9 marks)</p>\n<p>(b) It is given that $OA = 1$ and $OB = 2$. Francis claims that</p>\n<p>\"if $AC$ is perpendicular to $OB$, then $BD$ is always perpendicular to $OA$\".</p>\n<p>Do you agree? Explain your answer.</p>\n<p>(4 marks)</p>",
+   "text": "In Figure 4, $C$ and $D$ are points on $OB$ and $OA$ respectively such that $AD : DO = OC : CB = t : 1 - t$, where $0 < t < 1$. $BD$ and $AC$ intersect at $E$ such that $AE : EC = m : 1$ and $BE : ED = n : 1$, where $m$ and $n$ are positive. Let $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$. (a) (i) By considering $\\Delta OAC$, express $\\overrightarrow{OE}$ in terms of $m$, $t$, $\\mathbf{a}$ and $\\mathbf{b}$. (ii) By considering $\\Delta OBD$, express $\\overrightarrow{OE}$ in terms of $n$, $t$, $\\mathbf{a}$ and $\\mathbf{b}$. (iii) Show that $m = \\frac{t}{(1 - t)^2}$ and $n = \\frac{1 - t}{t^2}$. (iv) Chris claims that \"if $m = n$, then $E$ is the centroid of $\\Delta OAB$\". Do you agree? Explain your answer. (9 marks) (b) It is given that $OA = 1$ and $OB = 2$. Francis claims that \"if $AC$ is perpendicular to $OB$, then $BD$ is always perpendicular to $OA$\". Do you agree? Explain your answer. (4 marks)\n\n![Figure Q11_1](M2_figs_svg/2014/M2_2014_en_Q11.svg)",
+   "html": "<p>In Figure 4, $C$ and $D$ are points on $OB$ and $OA$ respectively such that $AD : DO = OC : CB = t : 1 - t$, where $0 &lt; t &lt; 1$. $BD$ and $AC$ intersect at $E$ such that $AE : EC = m : 1$ and $BE : ED = n : 1$, where $m$ and $n$ are positive. Let $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$. (a) (i) By considering $\\Delta OAC$, express $\\overrightarrow{OE}$ in terms of $m$, $t$, $\\mathbf{a}$ and $\\mathbf{b}$. (ii) By considering $\\Delta OBD$, express $\\overrightarrow{OE}$ in terms of $n$, $t$, $\\mathbf{a}$ and $\\mathbf{b}$. (iii) Show that $m = \\frac{t}{(1 - t)^2}$ and $n = \\frac{1 - t}{t^2}$. (iv) Chris claims that \"if $m = n$, then $E$ is the centroid of $\\Delta OAB$\". Do you agree? Explain your answer. (9 marks) (b) It is given that $OA = 1$ and $OB = 2$. Francis claims that \"if $AC$ is perpendicular to $OB$, then $BD$ is always perpendicular to $OA$\". Do you agree? Explain your answer. (4 marks)</p>\n<p><img alt=\"Figure Q11_1\" src=\"M2_figs_svg/2014/M2_2014_en_Q11.svg\" /></p>",
    "file": "2014_P2M_題目英文卷.md",
    "fig_desc": "A triangle OAB with horizontal base OB (O at bottom-left, B at bottom-right) and apex A positioned upper-left of center. Point D lies on side OA closer to A than to O, and point C lies on base OB closer to O than to B. Line segments AC and BD are drawn inside the triangle and intersect at point E."
   },
@@ -63012,8 +63012,8 @@ window.QB = {
     "矩陣",
     "數列與級數"
    ],
-   "text": "Let  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  and  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , where  $k$  and  $p$  are real numbers and  $p \\neq -1$ . (a) (i) Find  $A^{-1}$  in terms of  $p$ . (ii) Show that  $A^{-1}M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$ . (iii) Suppose  $p = k$ . Using (ii), find  $M^n$  in terms of  $k$  and  $n$ , where  $n$  is a positive integer. (8 marks) (b) A sequence is defined by $$ x_{1} = 0, x_{2} = 1 \\text{and} x_{n} = x_{n - 1} + 2x_{n - 2} \\text{for} n = 3, 4, 5, \\ldots . $$ It is known that this sequence can be expressed in the matrix form  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$ . Using the result of (a)(iii), express  $x_{n}$  in terms of  $n$ . (3 marks)",
-   "html": "<p>Let  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  and  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , where  $k$  and  $p$  are real numbers and  $p \\neq -1$ .</p>\n<p>(a) (i) Find  $A^{-1}$  in terms of  $p$ .</p>\n<p>(ii) Show that  $A^{-1}M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$ .</p>\n<p>(iii) Suppose  $p = k$ . Using (ii), find  $M^n$  in terms of  $k$  and  $n$ , where  $n$  is a positive integer.</p>\n<p>(8 marks)</p>\n<p>(b) A sequence is defined by</p>\n<p>$$ x_{1} = 0, x_{2} = 1 \\text{and} x_{n} = x_{n - 1} + 2x_{n - 2} \\text{for} n = 3, 4, 5, \\ldots . $$</p>\n<p>It is known that this sequence can be expressed in the matrix form  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$ .</p>\n<p>Using the result of (a)(iii), express  $x_{n}$  in terms of  $n$ .</p>\n<p>(3 marks)</p>",
+   "text": "Let $M = \\begin{pmatrix} k - 1 & k \\\\ 1 & 0 \\end{pmatrix}$ and $A = \\begin{pmatrix} 1 & p \\\\ -1 & 1 \\end{pmatrix}$, where $k$ and $p$ are real numbers and $p \\neq -1$. (a) (i) Find $A^{-1}$ in terms of $p$. (ii) Show that $A^{-1}MA = \\begin{pmatrix} -1 & k - p \\\\ 0 & k \\end{pmatrix}$. (iii) Suppose $p = k$. Using (ii), find $M^n$ in terms of $k$ and $n$, where $n$ is a positive integer. (8 marks) (b) A sequence is defined by $$ x_1 = 0, \\quad x_2 = 1 \\quad \\text{and} \\quad x_n = x_{n-1} + 2x_{n-2} \\quad \\text{for } n = 3, 4, 5, \\ldots . $$ It is known that this sequence can be expressed in the matrix form $\\begin{pmatrix} x_n \\\\ x_{n-1} \\end{pmatrix} = \\begin{pmatrix} 1 & 2 \\\\ 1 & 0 \\end{pmatrix}\\begin{pmatrix} x_{n-1} \\\\ x_{n-2} \\end{pmatrix}$. Using the result of (a)(iii), express $x_n$ in terms of $n$. (3 marks)",
+   "html": "<p>Let $M = \\begin{pmatrix} k - 1 &amp; k \\\\ 1 &amp; 0 \\end{pmatrix}$ and $A = \\begin{pmatrix} 1 &amp; p \\\\ -1 &amp; 1 \\end{pmatrix}$, where $k$ and $p$ are real numbers and $p \\neq -1$. (a) (i) Find $A^{-1}$ in terms of $p$. (ii) Show that $A^{-1}MA = \\begin{pmatrix} -1 &amp; k - p \\\\ 0 &amp; k \\end{pmatrix}$. (iii) Suppose $p = k$. Using (ii), find $M^n$ in terms of $k$ and $n$, where $n$ is a positive integer. (8 marks) (b) A sequence is defined by $$ x_1 = 0, \\quad x_2 = 1 \\quad \\text{and} \\quad x_n = x_{n-1} + 2x_{n-2} \\quad \\text{for } n = 3, 4, 5, \\ldots . $$ It is known that this sequence can be expressed in the matrix form $\\begin{pmatrix} x_n \\\\ x_{n-1} \\end{pmatrix} = \\begin{pmatrix} 1 &amp; 2 \\\\ 1 &amp; 0 \\end{pmatrix}\\begin{pmatrix} x_{n-1} \\\\ x_{n-2} \\end{pmatrix}$. Using the result of (a)(iii), express $x_n$ in terms of $n$. (3 marks)</p>",
    "file": "2014_P2M_題目英文卷.md"
   },
   {
@@ -63028,8 +63028,8 @@ window.QB = {
     "積分法",
     "三角學"
    ],
-   "text": "(a) Prove that $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$. (2 marks) (b) Show that $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x\\,\\mathrm{d}x = \\frac{n\\pi}{16}$, where $n$ is a positive integer. (4 marks) (c) Let $\\mathbf{f}(x)$ be a continuous function such that $\\mathbf{f}(k - x) = \\mathbf{f}(x)$, where $k$ is a constant. Show that $\\int_{0}^{k} x \\mathbf{f}(x)\\,\\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathbf{f}(x)\\,\\mathrm{d}x$. (4 marks) (d) [附圖] Figure 5 shows the shaded region bounded by the curve $y = \\cos^2 x \\sin^4 x$ and the $x$-axis, where $\\pi \\leq x \\leq 2\\pi$. Find the volume of the solid of revolution when the shaded region is revolved about the $y$-axis. (4 marks)",
-   "html": "<p>(a) Prove that $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$.</p>\n<p>(2 marks)</p>\n<p>(b) Show that $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x\\,\\mathrm{d}x = \\frac{n\\pi}{16}$, where $n$ is a positive integer.</p>\n<p>(4 marks)</p>\n<p>(c) Let $\\mathbf{f}(x)$ be a continuous function such that $\\mathbf{f}(k - x) = \\mathbf{f}(x)$, where $k$ is a constant.</p>\n<p>Show that $\\int_{0}^{k} x \\mathbf{f}(x)\\,\\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathbf{f}(x)\\,\\mathrm{d}x$.</p>\n<p>(4 marks)</p>\n<p>(d)</p>\n<img src=\"M2_figs/2014/q13_1.jpg\" alt=\"DSE 2014 M2 Q13 figure\">\n<p>Figure 5 shows the shaded region bounded by the curve $y = \\cos^2 x \\sin^4 x$ and the $x$-axis, where $\\pi \\leq x \\leq 2\\pi$. Find the volume of the solid of revolution when the shaded region is revolved about the $y$-axis.</p>\n<p>(4 marks)</p>",
+   "text": "(a) Prove that $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$. (2 marks) (b) Show that $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x\\,\\mathrm{d}x = \\frac{n\\pi}{16}$, where $n$ is a positive integer. (4 marks) (c) Let $\\mathrm{f}(x)$ be a continuous function such that $\\mathrm{f}(k - x) = \\mathrm{f}(x)$, where $k$ is a constant. Show that $\\int_{0}^{k} x\\,\\mathrm{f}(x)\\,\\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathrm{f}(x)\\,\\mathrm{d}x$. (4 marks) (d) Figure 5 shows the shaded region bounded by the curve $y = \\cos^2 x \\sin^4 x$ and the $x$-axis, where $\\pi \\leq x \\leq 2\\pi$. Find the volume of the solid of revolution when the shaded region is revolved about the $y$-axis. (4 marks)\n\n![Figure Q13_1](M2_figs_svg/2014/M2_2014_en_Q13.svg)",
+   "html": "<p>(a) Prove that $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$. (2 marks) (b) Show that $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x\\,\\mathrm{d}x = \\frac{n\\pi}{16}$, where $n$ is a positive integer. (4 marks) (c) Let $\\mathrm{f}(x)$ be a continuous function such that $\\mathrm{f}(k - x) = \\mathrm{f}(x)$, where $k$ is a constant. Show that $\\int_{0}^{k} x\\,\\mathrm{f}(x)\\,\\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathrm{f}(x)\\,\\mathrm{d}x$. (4 marks) (d) Figure 5 shows the shaded region bounded by the curve $y = \\cos^2 x \\sin^4 x$ and the $x$-axis, where $\\pi \\leq x \\leq 2\\pi$. Find the volume of the solid of revolution when the shaded region is revolved about the $y$-axis. (4 marks)</p>\n<p><img alt=\"Figure Q13_1\" src=\"M2_figs_svg/2014/M2_2014_en_Q13.svg\" /></p>",
    "file": "2014_P2M_題目英文卷.md",
    "fig_desc": "A Cartesian graph with x-axis and y-axis meeting at origin O. On the positive x-axis interval from pi to 2 pi, the curve labeled y = cos^2 x sin^4 x forms two symmetric bell-shaped humps touching the x-axis at pi, 3 pi/2 (midpoint), and 2 pi. Both humps above the x-axis are shaded with diagonal hatching. A curved 3D ribbon arrow wraps around the positive y-axis indicating revolution of the shaded region about the y-axis."
   },
@@ -63044,8 +63044,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "Expand $(5 + x)^4$ . Hence, find the constant term in the expansion of $(5 + x)^4\\left(1 - \\frac{2}{x}\\right)^3$ . (5 marks)",
-   "html": "<p>Expand $(5 + x)^4$ . Hence, find the constant term in the expansion of $(5 + x)^4\\left(1 - \\frac{2}{x}\\right)^3$ . (5 marks)</p>",
+   "text": "Expand $(5 + x)^4$. Hence, find the constant term in the expansion of $(5 + x)^4\\left(1 - \\frac{2}{x}\\right)^3$. (5 marks)",
+   "html": "<p>Expand $(5 + x)^4$. Hence, find the constant term in the expansion of $(5 + x)^4\\left(1 - \\frac{2}{x}\\right)^3$. (5 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63059,8 +63059,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "Prove that $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x+h}} = \\frac{h}{(x+h)\\sqrt{x} + x\\sqrt{x+h}}$ . Hence, find $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ from first principles. (5 marks)",
-   "html": "<p>Prove that $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x+h}} = \\frac{h}{(x+h)\\sqrt{x} + x\\sqrt{x+h}}$ . Hence, find $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ from first principles. (5 marks)</p>",
+   "text": "Prove that $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x+h}} = \\frac{h}{(x+h)\\sqrt{x} + x\\sqrt{x+h}}$. Hence, find $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ from first principles. (5 marks)",
+   "html": "<p>Prove that $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x+h}} = \\frac{h}{(x+h)\\sqrt{x} + x\\sqrt{x+h}}$. Hence, find $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ from first principles. (5 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63075,8 +63075,8 @@ window.QB = {
     "微分法",
     "對數與指數"
    ],
-   "text": "Consider the curve  $C: y = 2e^{x}$ , where  $x > 0$ . It is given that  $P$  is a point lying on  $C$ . The horizontal line which passes through  $P$  cuts the  $y$ -axis at the point  $Q$ . Let  $O$  be the origin. Denote the  $x$ -coordinate of  $P$  by  $u$ . (a) Express the area of  $\\Delta OPQ$  in terms of  $u$ . (b) If  $P$  moves along  $C$  such that  $OQ$  increases at a constant rate of 6 units per second, find the rate of change of the area of  $\\Delta OPQ$  when  $u = 4$ . (5 marks)",
-   "html": "<p>Consider the curve  $C: y = 2e^{x}$ , where  $x > 0$ . It is given that  $P$  is a point lying on  $C$ . The horizontal line which passes through  $P$  cuts the  $y$ -axis at the point  $Q$ . Let  $O$  be the origin. Denote the  $x$ -coordinate of  $P$  by  $u$ .</p>\n<p>(a) Express the area of  $\\Delta OPQ$  in terms of  $u$ .</p>\n<p>(b) If  $P$  moves along  $C$  such that  $OQ$  increases at a constant rate of 6 units per second, find the rate of change of the area of  $\\Delta OPQ$  when  $u = 4$ .</p>\n<p>(5 marks)</p>",
+   "text": "Consider the curve $C: y = 2e^{x}$, where $x > 0$. It is given that $P$ is a point lying on $C$. The horizontal line which passes through $P$ cuts the $y$-axis at the point $Q$. Let $O$ be the origin. Denote the $x$-coordinate of $P$ by $u$.\n\n(a) Express the area of $\\Delta OPQ$ in terms of $u$.\n\n(b) If $P$ moves along $C$ such that $OQ$ increases at a constant rate of 6 units per second, find the rate of change of the area of $\\Delta OPQ$ when $u = 4$. (5 marks)",
+   "html": "<p>Consider the curve $C: y = 2e^{x}$, where $x &gt; 0$. It is given that $P$ is a point lying on $C$. The horizontal line which passes through $P$ cuts the $y$-axis at the point $Q$. Let $O$ be the origin. Denote the $x$-coordinate of $P$ by $u$.</p>\n<p>(a) Express the area of $\\Delta OPQ$ in terms of $u$.</p>\n<p>(b) If $P$ moves along $C$ such that $OQ$ increases at a constant rate of 6 units per second, find the rate of change of the area of $\\Delta OPQ$ when $u = 4$. (5 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63090,8 +63090,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "Define  $f(x) = \\frac{2x^2 + x + 1}{x - 1}$  for all  $x \\neq 1$ . Denote the graph of  $y = f(x)$  by  $G$ . Find (a) the asymptote(s) of  $G$ , (b) the slope of the normal to  $G$  at the point (2,11). (7 marks)",
-   "html": "<p>Define  $f(x) = \\frac{2x^2 + x + 1}{x - 1}$  for all  $x \\neq 1$ . Denote the graph of  $y = f(x)$  by  $G$ . Find</p>\n<p>(a) the asymptote(s) of  $G$ ,</p>\n<p>(b) the slope of the normal to  $G$  at the point (2,11).</p>\n<p>(7 marks)</p>",
+   "text": "Define $\\mathrm{f}(x) = \\frac{2x^2 + x + 1}{x - 1}$ for all $x \\neq 1$. Denote the graph of $y = \\mathrm{f}(x)$ by $G$. Find\n\n(a) the asymptote(s) of $G$,\n\n(b) the slope of the normal to $G$ at the point $(2, 11)$. (7 marks)",
+   "html": "<p>Define $\\mathrm{f}(x) = \\frac{2x^2 + x + 1}{x - 1}$ for all $x \\neq 1$. Denote the graph of $y = \\mathrm{f}(x)$ by $G$. Find</p>\n<p>(a) the asymptote(s) of $G$,</p>\n<p>(b) the slope of the normal to $G$ at the point $(2, 11)$. (7 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63105,8 +63105,8 @@ window.QB = {
    "tags": [
     "數列與級數"
    ],
-   "text": "(a) Using mathematical induction, prove that $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ for all positive integers $n$. (b) Using (a), evaluate $\\sum_{k = 3}^{333}(-1)^{k + 1}k^{2}$. (6 marks)",
-   "html": "<p>(a) Using mathematical induction, prove that $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ for all positive integers $n$.</p>\n<p>(b) Using (a), evaluate $\\sum_{k = 3}^{333}(-1)^{k + 1}k^{2}$.</p>\n<p>(6 marks)</p>",
+   "text": "(a) Using mathematical induction, prove that $\\sum_{k=1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ for all positive integers $n$.\n\n(b) Using (a), evaluate $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$. (6 marks)",
+   "html": "<p>(a) Using mathematical induction, prove that $\\sum_{k=1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ for all positive integers $n$.</p>\n<p>(b) Using (a), evaluate $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$. (6 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63120,8 +63120,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a) Prove that  $x + 1$  is a factor of  $4x^{3} + 2x^{2} - 3x - 1$ . (b) Express  $\\cos 3\\theta$  in terms of  $\\cos \\theta$ . (c) Using the results of (a) and (b), prove that  $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$ . (6 marks)",
-   "html": "<p>(a) Prove that  $x + 1$  is a factor of  $4x^{3} + 2x^{2} - 3x - 1$ .</p>\n<p>(b) Express  $\\cos 3\\theta$  in terms of  $\\cos \\theta$ .</p>\n<p>(c) Using the results of (a) and (b), prove that  $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$ .</p>\n<p>(6 marks)</p>",
+   "text": "(a) Prove that $x + 1$ is a factor of $4x^{3} + 2x^{2} - 3x - 1$.\n\n(b) Express $\\cos 3\\theta$ in terms of $\\cos \\theta$.\n\n(c) Using the results of (a) and (b), prove that $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$. (6 marks)",
+   "html": "<p>(a) Prove that $x + 1$ is a factor of $4x^{3} + 2x^{2} - 3x - 1$.</p>\n<p>(b) Express $\\cos 3\\theta$ in terms of $\\cos \\theta$.</p>\n<p>(c) Using the results of (a) and (b), prove that $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$. (6 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63135,8 +63135,8 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "(a) Using integration by substitution, find  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{d}t$ . (b) Consider the curve  $\\Gamma : y = 4x^{2} - 4x$ , where  $1 \\leq x \\leq 4$ . Let  $R$  be the region bounded by  $\\Gamma$ , the straight line  $y = 48$  and the two axes. Find the volume of the solid of revolution generated by revolving  $R$  about the  $y$ -axis. (8 marks)",
-   "html": "<p>(a) Using integration by substitution, find  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{d}t$ .</p>\n<p>(b) Consider the curve  $\\Gamma : y = 4x^{2} - 4x$ , where  $1 \\leq x \\leq 4$ . Let  $R$  be the region bounded by  $\\Gamma$ , the straight line  $y = 48$  and the two axes. Find the volume of the solid of revolution generated by revolving  $R$  about the  $y$ -axis.</p>\n<p>(8 marks)</p>",
+   "text": "(a) Using integration by substitution, find $\\int (1 + \\sqrt{t + 1})^{2} \\, \\mathrm{d}t$.\n\n(b) Consider the curve $\\Gamma: y = 4x^{2} - 4x$, where $1 \\leq x \\leq 4$. Let $R$ be the region bounded by $\\Gamma$, the straight line $y = 48$ and the two axes. Find the volume of the solid of revolution generated by revolving $R$ about the $y$-axis. (8 marks)",
+   "html": "<p>(a) Using integration by substitution, find $\\int (1 + \\sqrt{t + 1})^{2} \\, \\mathrm{d}t$.</p>\n<p>(b) Consider the curve $\\Gamma: y = 4x^{2} - 4x$, where $1 \\leq x \\leq 4$. Let $R$ be the region bounded by $\\Gamma$, the straight line $y = 48$ and the two axes. Find the volume of the solid of revolution generated by revolving $R$ about the $y$-axis. (8 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63151,8 +63151,8 @@ window.QB = {
     "矩陣",
     "數列與級數"
    ],
-   "text": "Let $n$ be a positive integer. (a) Define $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ . Evaluate (i) $A^{2}$ (ii) $A^{n}$ (iii) $(A^{-1})^{n}$ (b) Evaluate (i) $\\sum_{k = 0}^{n - 1} 2^{k}$ (ii) $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$ . (8 marks)",
-   "html": "<p>Let  $n$  be a positive integer.</p>\n<p>(a) Define  $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ . Evaluate</p>\n<p>(i)  $A^{2}$</p>\n<p>(ii)  $A^{n}$</p>\n<p>(iii)  $(A^{-1})^{n}$</p>\n<p>(b) Evaluate</p>\n<p>(i)  $\\sum_{k = 0}^{n - 1} 2^{k}$</p>\n<p>(ii)  $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$ .</p>\n<p>(8 marks)</p>",
+   "text": "Let $n$ be a positive integer.\n\n(a) Define $A = \\begin{pmatrix} 1 & 0 \\\\ 1 & 1 \\end{pmatrix}$. Evaluate\n\n(i) $A^{2}$,\n\n(ii) $A^{n}$,\n\n(iii) $(A^{-1})^{n}$.\n\n(b) Evaluate\n\n(i) $\\sum_{k=0}^{n-1} 2^{k}$,\n\n(ii) $\\begin{pmatrix} 1 & 0 \\\\ 1 & 2 \\end{pmatrix}^{n}$. (8 marks)",
+   "html": "<p>Let $n$ be a positive integer.</p>\n<p>(a) Define $A = \\begin{pmatrix} 1 &amp; 0 \\\\ 1 &amp; 1 \\end{pmatrix}$. Evaluate</p>\n<p>(i) $A^{2}$,</p>\n<p>(ii) $A^{n}$,</p>\n<p>(iii) $(A^{-1})^{n}$.</p>\n<p>(b) Evaluate</p>\n<p>(i) $\\sum_{k=0}^{n-1} 2^{k}$,</p>\n<p>(ii) $\\begin{pmatrix} 1 &amp; 0 \\\\ 1 &amp; 2 \\end{pmatrix}^{n}$. (8 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63167,8 +63167,8 @@ window.QB = {
     "微分法",
     "積分法"
    ],
-   "text": "Let  $a$  and  $b$  be constants. Define  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  for all real numbers  $x$ . Denote the curve  $y = \\mathbf{f}(x)$  by  $C$ . It is given that  $P(-1,10)$  is a turning point of  $C$ . (a) Find  $a$  and  $b$ . (3 marks) (b) Is  $P$  a maximum point of  $C$ ? Explain your answer. (2 marks) (c) Find the minimum values of  $\\mathbf{f}(x)$ . (2 marks) (d) Find the point(s) of inflexion of  $C$ . (2 marks) (e) Let  $L$  be the tangent to  $C$  at  $P$ . Find the area of the region bounded by  $C$  and  $L$ . (4 marks)",
-   "html": "<p>Let  $a$  and  $b$  be constants. Define  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  for all real numbers  $x$ . Denote the curve  $y = \\mathbf{f}(x)$  by  $C$ . It is given that  $P(-1,10)$  is a turning point of  $C$ .</p>\n<p>(a) Find  $a$  and  $b$ . (3 marks)</p>\n<p>(b) Is  $P$  a maximum point of  $C$ ? Explain your answer. (2 marks)</p>\n<p>(c) Find the minimum values of  $\\mathbf{f}(x)$ . (2 marks)</p>\n<p>(d) Find the point(s) of inflexion of  $C$ . (2 marks)</p>\n<p>(e) Let  $L$  be the tangent to  $C$  at  $P$ . Find the area of the region bounded by  $C$  and  $L$ . (4 marks)</p>",
+   "text": "Let $a$ and $b$ be constants. Define $\\mathrm{f}(x) = x^{3} + ax^{2} + bx + 5$ for all real numbers $x$. Denote the curve $y = \\mathrm{f}(x)$ by $C$. It is given that $P(-1, 10)$ is a turning point of $C$.\n\n(a) Find $a$ and $b$. (3 marks)\n\n(b) Is $P$ a maximum point of $C$? Explain your answer. (2 marks)\n\n(c) Find the minimum value(s) of $\\mathrm{f}(x)$. (2 marks)\n\n(d) Find the point(s) of inflexion of $C$. (2 marks)\n\n(e) Let $L$ be the tangent to $C$ at $P$. Find the area of the region bounded by $C$ and $L$. (4 marks)",
+   "html": "<p>Let $a$ and $b$ be constants. Define $\\mathrm{f}(x) = x^{3} + ax^{2} + bx + 5$ for all real numbers $x$. Denote the curve $y = \\mathrm{f}(x)$ by $C$. It is given that $P(-1, 10)$ is a turning point of $C$.</p>\n<p>(a) Find $a$ and $b$. (3 marks)</p>\n<p>(b) Is $P$ a maximum point of $C$? Explain your answer. (2 marks)</p>\n<p>(c) Find the minimum value(s) of $\\mathrm{f}(x)$. (2 marks)</p>\n<p>(d) Find the point(s) of inflexion of $C$. (2 marks)</p>\n<p>(e) Let $L$ be the tangent to $C$ at $P$. Find the area of the region bounded by $C$ and $L$. (4 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63184,8 +63184,8 @@ window.QB = {
     "三角學",
     "對數與指數"
    ],
-   "text": "(a) Let  $\\mathbf{f}(x)$  be a continuous function defined on the interval  $[0, a]$ , where  $a$  is a positive constant. Prove that  $\\int_{0}^{a} \\mathbf{f}(x) \\mathrm{d}x = \\int_{0}^{a} \\mathbf{f}(a - x) \\mathrm{d}x$ . (3 marks) (b) Prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln \\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$ . (3 marks) (c) Using (b), prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$ . (3 marks) (d) Using integration by parts, evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\mathrm{d}x$ . (3 marks)",
-   "html": "<p>(a) Let  $\\mathbf{f}(x)$  be a continuous function defined on the interval  $[0, a]$ , where  $a$  is a positive constant. Prove that  $\\int_{0}^{a} \\mathbf{f}(x) \\mathrm{d}x = \\int_{0}^{a} \\mathbf{f}(a - x) \\mathrm{d}x$ . (3 marks)</p>\n<p>(b) Prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln \\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$ . (3 marks)</p>\n<p>(c) Using (b), prove that  $\\int_{0}^{\\frac{\\pi}{4}} \\ln (1 + \\tan x) \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$ . (3 marks)</p>\n<p>(d) Using integration by parts, evaluate  $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\mathrm{d}x$ . (3 marks)</p>",
+   "text": "(a) Let $\\mathrm{f}(x)$ be a continuous function defined on the interval $[0, a]$, where $a$ is a positive constant. Prove that $\\int_{0}^{a} \\mathrm{f}(x) \\, \\mathrm{d}x = \\int_{0}^{a} \\mathrm{f}(a - x) \\, \\mathrm{d}x$. (3 marks)\n\n(b) Prove that $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln\\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$. (3 marks)\n\n(c) Using (b), prove that $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$. (3 marks)\n\n(d) Using integration by parts, evaluate $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\, \\mathrm{d}x$. (3 marks)",
+   "html": "<p>(a) Let $\\mathrm{f}(x)$ be a continuous function defined on the interval $[0, a]$, where $a$ is a positive constant. Prove that $\\int_{0}^{a} \\mathrm{f}(x) \\, \\mathrm{d}x = \\int_{0}^{a} \\mathrm{f}(a - x) \\, \\mathrm{d}x$. (3 marks)</p>\n<p>(b) Prove that $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln\\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$. (3 marks)</p>\n<p>(c) Using (b), prove that $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$. (3 marks)</p>\n<p>(d) Using integration by parts, evaluate $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\, \\mathrm{d}x$. (3 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63200,8 +63200,8 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "(a) Consider the system of linear equations in real variables $x, y, z$ $$ (E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases}, \\text{ where } a \\text{ and } b \\text{ are real numbers.} $$ (i) Assume that $(E)$ has a unique solution. (1) Prove that $a \\neq -2$ and $a \\neq -12$. (2) Solve $(E)$. (ii) Assume that $a = -2$ and $(E)$ is consistent. (1) Find $b$. (2) Solve $(E)$. (9 marks) (b) Is there a real solution of the system of linear equations $$ \\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases} $$ satisfying $x^{2} + y^{2} - 6z^{2} > 14$? Explain your answer. (3 marks)",
-   "html": "<p>(a) Consider the system of linear equations in real variables $x, y, z$</p>\n<p>$$ (E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases}, \\text{ where } a \\text{ and } b \\text{ are real numbers.} $$</p>\n<p>(i) Assume that $(E)$ has a unique solution.</p>\n<p>(1) Prove that $a \\neq -2$ and $a \\neq -12$.</p>\n<p>(2) Solve $(E)$.</p>\n<p>(ii) Assume that $a = -2$ and $(E)$ is consistent.</p>\n<p>(1) Find $b$.</p>\n<p>(2) Solve $(E)$.</p>\n<p>(9 marks)</p>\n<p>(b) Is there a real solution of the system of linear equations</p>\n<p>$$ \\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases} $$</p>\n<p>satisfying $x^{2} + y^{2} - 6z^{2} &gt; 14$? Explain your answer.</p>\n<p>(3 marks)</p>",
+   "text": "(a) Consider the system of linear equations in real variables $x, y, z$\n\n$$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases}, \\text{ where } a \\text{ and } b \\text{ are real numbers.}$$\n\n(i) Assume that $(E)$ has a unique solution.\n\n(1) Prove that $a \\neq -2$ and $a \\neq -12$.\n\n(2) Solve $(E)$.\n\n(ii) Assume that $a = -2$ and $(E)$ is consistent.\n\n(1) Find $b$.\n\n(2) Solve $(E)$. (9 marks)\n\n(b) Is there a real solution of the system of linear equations\n\n$$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$\n\nsatisfying $x^{2} + y^{2} - 6z^{2} > 14$? Explain your answer. (3 marks)",
+   "html": "<p>(a) Consider the system of linear equations in real variables $x, y, z$</p>\n<p>$$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases}, \\text{ where } a \\text{ and } b \\text{ are real numbers.}$$</p>\n<p>(i) Assume that $(E)$ has a unique solution.</p>\n<p>(1) Prove that $a \\neq -2$ and $a \\neq -12$.</p>\n<p>(2) Solve $(E)$.</p>\n<p>(ii) Assume that $a = -2$ and $(E)$ is consistent.</p>\n<p>(1) Find $b$.</p>\n<p>(2) Solve $(E)$. (9 marks)</p>\n<p>(b) Is there a real solution of the system of linear equations</p>\n<p>$$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$</p>\n<p>satisfying $x^{2} + y^{2} - 6z^{2} &gt; 14$? Explain your answer. (3 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63215,8 +63215,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "Let $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$, $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ and $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$, where $t$ is a constant and $O$ is the origin. It is given that $P$ is equidistant from $A$ and $B$. (a) Find $t$. (3 marks) (b) Let $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ and $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$. Denote the plane which contains $A$, $B$ and $C$ by $\\Pi$. (i) Find a unit vector which is perpendicular to $\\Pi$. (ii) Find the angle between $CD$ and $\\Pi$. (iii) It is given that $E$ is a point lying on $\\Pi$ such that $\\overrightarrow{DE}$ is perpendicular to $\\Pi$. Let $F$ be a point such that $\\overrightarrow{PF} = \\overrightarrow{PA} + \\overrightarrow{PB} + \\overrightarrow{PC}$. Describe the geometric relationship between $D$, $E$ and $F$. Explain your answer. (10 marks)",
-   "html": "<p>Let $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$, $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ and $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$, where $t$ is a constant and $O$ is the origin. It is given that $P$ is equidistant from $A$ and $B$.</p>\n<p>(a) Find $t$.</p>\n<p>(3 marks)</p>\n<p>(b) Let $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ and $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$. Denote the plane which contains $A$, $B$ and $C$ by $\\Pi$.</p>\n<p>(i) Find a unit vector which is perpendicular to $\\Pi$.</p>\n<p>(ii) Find the angle between $CD$ and $\\Pi$.</p>\n<p>(iii) It is given that $E$ is a point lying on $\\Pi$ such that $\\overrightarrow{DE}$ is perpendicular to $\\Pi$. Let $F$ be a point such that $\\overrightarrow{PF} = \\overrightarrow{PA} + \\overrightarrow{PB} + \\overrightarrow{PC}$. Describe the geometric relationship between $D$, $E$ and $F$. Explain your answer.</p>\n<p>(10 marks)</p>",
+   "text": "Let $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$, $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ and $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$, where $t$ is a constant and $O$ is the origin. It is given that $P$ is equidistant from $A$ and $B$.\n\n(a) Find $t$. (3 marks)\n\n(b) Let $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ and $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$. Denote the plane which contains $A$, $B$ and $C$ by $\\Pi$.\n\n(i) Find a unit vector which is perpendicular to $\\Pi$.\n\n(ii) Find the angle between $CD$ and $\\Pi$.\n\n(iii) It is given that $E$ is a point lying on $\\Pi$ such that $\\overrightarrow{DE}$ is perpendicular to $\\Pi$. Let $F$ be a point such that $\\overrightarrow{PF} = \\overrightarrow{PA} + \\overrightarrow{PB} + \\overrightarrow{PC}$. Describe the geometric relationship between $D$, $E$ and $F$. Explain your answer. (10 marks)",
+   "html": "<p>Let $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$, $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ and $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$, where $t$ is a constant and $O$ is the origin. It is given that $P$ is equidistant from $A$ and $B$.</p>\n<p>(a) Find $t$. (3 marks)</p>\n<p>(b) Let $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ and $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$. Denote the plane which contains $A$, $B$ and $C$ by $\\Pi$.</p>\n<p>(i) Find a unit vector which is perpendicular to $\\Pi$.</p>\n<p>(ii) Find the angle between $CD$ and $\\Pi$.</p>\n<p>(iii) It is given that $E$ is a point lying on $\\Pi$ such that $\\overrightarrow{DE}$ is perpendicular to $\\Pi$. Let $F$ be a point such that $\\overrightarrow{PF} = \\overrightarrow{PA} + \\overrightarrow{PB} + \\overrightarrow{PC}$. Describe the geometric relationship between $D$, $E$ and $F$. Explain your answer. (10 marks)</p>",
    "file": "2016_P2M_題目英文卷.md"
   },
   {
@@ -63231,8 +63231,8 @@ window.QB = {
     "微分法",
     "三角學"
    ],
-   "text": "Find  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$  from first principles. (5 marks)",
-   "html": "<p>Find  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$  from first principles.</p>\n<p>(5 marks)</p>",
+   "text": "Find $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ from first principles. (5 marks)",
+   "html": "<p>Find $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ from first principles. (5 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63247,7 +63247,7 @@ window.QB = {
     "二項式定理"
    ],
    "text": "Let $(1 + ax)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$ and $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$, where $a$ and $b$ are constants. It is given that $\\lambda_{2}:\\mu_{7} = 7:4$ and $\\lambda_{1} + \\mu_{8} + 6 = 0$. Find $a$. (5 marks)",
-   "html": "<p>Let $(1 + ax)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$ and $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$, where $a$ and $b$ are constants. It is given that $\\lambda_{2}:\\mu_{7} = 7:4$ and $\\lambda_{1} + \\mu_{8} + 6 = 0$. Find $a$.</p>\n<p>(5 marks)</p>",
+   "html": "<p>Let $(1 + ax)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$ and $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$, where $a$ and $b$ are constants. It is given that $\\lambda_{2}:\\mu_{7} = 7:4$ and $\\lambda_{1} + \\mu_{8} + 6 = 0$. Find $a$. (5 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63261,8 +63261,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "$P$  is a point lying on  $AB$  such that  $AP:PB = 3:2$ . Let  $\\overrightarrow{OA} = \\mathbf{a}$  and  $\\overrightarrow{OB} = \\mathbf{b}$ , where  $O$  is the origin. (a) Express  $\\overrightarrow{OP}$  in terms of  $\\mathbf{a}$  and  $\\mathbf{b}$ . (b) It is given that  $|\\mathbf{a}| = 45$ ,  $|\\mathbf{b}| = 20$  and  $\\cos \\angle AOB = \\frac{1}{4}$ . Find (i)  $\\mathbf{a} \\cdot \\mathbf{b}$ , (ii)  $\\left|\\overrightarrow{OP}\\right|$ . (5 marks)",
-   "html": "<p>$P$  is a point lying on  $AB$  such that  $AP:PB = 3:2$ . Let  $\\overrightarrow{OA} = \\mathbf{a}$  and  $\\overrightarrow{OB} = \\mathbf{b}$ , where  $O$  is the origin.</p>\n<p>(a) Express  $\\overrightarrow{OP}$  in terms of  $\\mathbf{a}$  and  $\\mathbf{b}$ .</p>\n<p>(b) It is given that  $|\\mathbf{a}| = 45$ ,  $|\\mathbf{b}| = 20$  and  $\\cos \\angle AOB = \\frac{1}{4}$ . Find</p>\n<p>(i)  $\\mathbf{a} \\cdot \\mathbf{b}$ ,</p>\n<p>(ii)  $\\left|\\overrightarrow{OP}\\right|$ .</p>\n<p>(5 marks)</p>",
+   "text": "$P$ is a point lying on $AB$ such that $AP:PB = 3:2$. Let $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$, where $O$ is the origin. (a) Express $\\overrightarrow{OP}$ in terms of $\\mathbf{a}$ and $\\mathbf{b}$. (b) It is given that $|\\mathbf{a}| = 45$, $|\\mathbf{b}| = 20$ and $\\cos \\angle AOB = \\frac{1}{4}$. Find (i) $\\mathbf{a} \\cdot \\mathbf{b}$, (ii) $\\left|\\overrightarrow{OP}\\right|$. (5 marks)",
+   "html": "<p>$P$ is a point lying on $AB$ such that $AP:PB = 3:2$. Let $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$, where $O$ is the origin. (a) Express $\\overrightarrow{OP}$ in terms of $\\mathbf{a}$ and $\\mathbf{b}$. (b) It is given that $|\\mathbf{a}| = 45$, $|\\mathbf{b}| = 20$ and $\\cos \\angle AOB = \\frac{1}{4}$. Find (i) $\\mathbf{a} \\cdot \\mathbf{b}$, (ii) $\\left|\\overrightarrow{OP}\\right|$. (5 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63277,8 +63277,8 @@ window.QB = {
     "積分法",
     "對數與指數"
    ],
-   "text": "(a) Using integration by parts, find  $\\int x^{2}e^{-x} \\mathrm{d}x$ . (b) Find the area of the region bounded by the graph of  $y = x^{2}e^{-x}$ , the  $x$ -axis and the straight line  $x = 6$ . (6 marks)",
-   "html": "<p>(a) Using integration by parts, find  $\\int x^{2}e^{-x} \\mathrm{d}x$ .</p>\n<p>(b) Find the area of the region bounded by the graph of  $y = x^{2}e^{-x}$ , the  $x$ -axis and the straight line  $x = 6$ .</p>\n<p>(6 marks)</p>",
+   "text": "(a) Using integration by parts, find $\\int x^{2}e^{-x}\\,\\mathrm{d}x$. (b) Find the area of the region bounded by the graph of $y = x^{2}e^{-x}$, the $x$-axis and the straight line $x = 6$. (6 marks)",
+   "html": "<p>(a) Using integration by parts, find $\\int x^{2}e^{-x}\\,\\mathrm{d}x$. (b) Find the area of the region bounded by the graph of $y = x^{2}e^{-x}$, the $x$-axis and the straight line $x = 6$. (6 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63294,7 +63294,7 @@ window.QB = {
     "聯立方程"
    ],
    "text": "Consider the following system of linear equations in real variables $x, y, z$ $$ (E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases}, \\text{ where } h, k \\in \\mathbf{R}. $$ (a) Assume that $(E)$ has a unique solution. (i) Find the range of values of $h$. (ii) Express $z$ in terms of $h$ and $k$. (b) Assume that $(E)$ has infinitely many solutions. Solve $(E)$. (6 marks)",
-   "html": "<p>Consider the following system of linear equations in real variables $x, y, z$</p>\n<p>$$ (E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases}, \\text{ where } h, k \\in \\mathbf{R}. $$</p>\n<p>(a) Assume that $(E)$ has a unique solution.</p>\n<p>(i) Find the range of values of $h$.</p>\n<p>(ii) Express $z$ in terms of $h$ and $k$.</p>\n<p>(b) Assume that $(E)$ has infinitely many solutions. Solve $(E)$.</p>\n<p>(6 marks)</p>",
+   "html": "<p>Consider the following system of linear equations in real variables $x, y, z$ $$ (E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases}, \\text{ where } h, k \\in \\mathbf{R}. $$ (a) Assume that $(E)$ has a unique solution. (i) Find the range of values of $h$. (ii) Express $z$ in terms of $h$ and $k$. (b) Assume that $(E)$ has infinitely many solutions. Solve $(E)$. (6 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63308,8 +63308,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "A container in the form of an inverted right circular cone is held vertically. The height and the base radius of the container are  $20 \\mathrm{cm}$  and  $15 \\mathrm{cm}$  respectively. Water is now poured into the container. (a) Let  $A \\mathrm{cm}^2$  be the wet curved surface area of the container and  $h \\mathrm{cm}$  be the depth of water in the container. Prove that  $A = \\frac{15}{16} \\pi h^2$ . (b) The depth of water in the container increases at a constant rate of  $\\frac{3}{\\pi} \\mathrm{cm / s}$ . Find the rate of change of the wet curved surface area of the container when the volume of water in the container is  $96 \\pi \\mathrm{cm}^3$ . (7 marks)",
-   "html": "<p>A container in the form of an inverted right circular cone is held vertically. The height and the base radius of the container are  $20 \\mathrm{cm}$  and  $15 \\mathrm{cm}$  respectively. Water is now poured into the container.</p>\n<p>(a) Let  $A \\mathrm{cm}^2$  be the wet curved surface area of the container and  $h \\mathrm{cm}$  be the depth of water in the container. Prove that  $A = \\frac{15}{16} \\pi h^2$ .</p>\n<p>(b) The depth of water in the container increases at a constant rate of  $\\frac{3}{\\pi} \\mathrm{cm / s}$ . Find the rate of change of the wet curved surface area of the container when the volume of water in the container is  $96 \\pi \\mathrm{cm}^3$ .</p>\n<p>(7 marks)</p>",
+   "text": "A container in the form of an inverted right circular cone is held vertically. The height and the base radius of the container are $20\\mathrm{~cm}$ and $15\\mathrm{~cm}$ respectively. Water is now poured into the container. (a) Let $A\\mathrm{~cm}^{2}$ be the wet curved surface area of the container and $h\\mathrm{~cm}$ be the depth of water in the container. Prove that $A = \\frac{15}{16}\\pi h^{2}$. (b) The depth of water in the container increases at a constant rate of $\\frac{3}{\\pi}\\mathrm{~cm/s}$. Find the rate of change of the wet curved surface area of the container when the volume of water in the container is $96\\pi\\mathrm{~cm}^{3}$. (7 marks)",
+   "html": "<p>A container in the form of an inverted right circular cone is held vertically. The height and the base radius of the container are $20\\mathrm{~cm}$ and $15\\mathrm{~cm}$ respectively. Water is now poured into the container. (a) Let $A\\mathrm{~cm}^{2}$ be the wet curved surface area of the container and $h\\mathrm{~cm}$ be the depth of water in the container. Prove that $A = \\frac{15}{16}\\pi h^{2}$. (b) The depth of water in the container increases at a constant rate of $\\frac{3}{\\pi}\\mathrm{~cm/s}$. Find the rate of change of the wet curved surface area of the container when the volume of water in the container is $96\\pi\\mathrm{~cm}^{3}$. (7 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63323,8 +63323,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a) Prove that  $\\sin 3x = 3\\sin x - 4\\sin^3 x$ . (b) Let  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$ . (i) Prove that  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$ . (ii) Solve the equation  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$ . (8 marks)",
-   "html": "<p>(a) Prove that  $\\sin 3x = 3\\sin x - 4\\sin^3 x$ .</p>\n<p>(b) Let  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$ .</p>\n<p>(i) Prove that  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$ .</p>\n<p>(ii) Solve the equation  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$ .</p>\n<p>(8 marks)</p>",
+   "text": "(a) Prove that $\\sin 3x = 3\\sin x - 4\\sin^{3} x$. (b) Let $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$. (i) Prove that $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$. (ii) Solve the equation $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$. (8 marks)",
+   "html": "<p>(a) Prove that $\\sin 3x = 3\\sin x - 4\\sin^{3} x$. (b) Let $\\frac{\\pi}{4} &lt; x &lt; \\frac{\\pi}{2}$. (i) Prove that $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$. (ii) Solve the equation $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$. (8 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63338,8 +63338,8 @@ window.QB = {
    "tags": [
     "對數與指數"
    ],
-   "text": "Let $\\mathbf{f}(x)$ be a continuous function defined on $\\mathbf{R}^{+}$ , where $\\mathbf{R}^{+}$ is the set of positive real numbers. Denote the curve $y = \\mathbf{f}(x)$ by $\\Gamma$ . It is given that $\\Gamma$ passes through the point $P(e^{3}, 7)$ and $\\mathbf{f}'(x) = \\frac{1}{x} \\ln x^{2}$ for all $x > 0$ . Find (a) the equation of the tangent to $\\Gamma$ at $P$ , (b) the equation of $\\Gamma$ , (c) the point(s) of inflexion of $\\Gamma$ . (8 marks)",
-   "html": "<p>Let  $\\mathbf{f}(x)$  be a continuous function defined on  $\\mathbf{R}^{+}$ , where  $\\mathbf{R}^{+}$  is the set of positive real numbers. Denote the curve  $y = \\mathbf{f}(x)$  by  $\\Gamma$ . It is given that  $\\Gamma$  passes through the point  $P(e^{3}, 7)$  and  $\\mathbf{f}'(x) = \\frac{1}{x} \\ln x^{2}$  for all  $x > 0$ . Find</p>\n<p>(a) the equation of the tangent to  $\\Gamma$  at  $P$ ,</p>\n<p>(b) the equation of  $\\Gamma$ ,</p>\n<p>(c) the point(s) of inflexion of  $\\Gamma$ .</p>\n<p>(8 marks)</p>",
+   "text": "Let $\\mathrm{f}(x)$ be a continuous function defined on $\\mathbf{R}^{+}$, where $\\mathbf{R}^{+}$ is the set of positive real numbers. Denote the curve $y = \\mathrm{f}(x)$ by $\\Gamma$. It is given that $\\Gamma$ passes through the point $P(e^{3}, 7)$ and $\\mathrm{f}'(x) = \\frac{1}{x}\\ln x^{2}$ for all $x > 0$. Find (a) the equation of the tangent to $\\Gamma$ at $P$, (b) the equation of $\\Gamma$, (c) the point(s) of inflexion of $\\Gamma$. (8 marks)",
+   "html": "<p>Let $\\mathrm{f}(x)$ be a continuous function defined on $\\mathbf{R}^{+}$, where $\\mathbf{R}^{+}$ is the set of positive real numbers. Denote the curve $y = \\mathrm{f}(x)$ by $\\Gamma$. It is given that $\\Gamma$ passes through the point $P(e^{3}, 7)$ and $\\mathrm{f}'(x) = \\frac{1}{x}\\ln x^{2}$ for all $x &gt; 0$. Find (a) the equation of the tangent to $\\Gamma$ at $P$, (b) the equation of $\\Gamma$, (c) the point(s) of inflexion of $\\Gamma$. (8 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63354,8 +63354,8 @@ window.QB = {
     "微分法",
     "積分法"
    ],
-   "text": "Define  $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$  for all  $x \\neq -4$ . Denote the graph of  $y = \\mathbf{f}(x)$  by  $G$ . (a) Find the asymptote(s) of  $G$ . (3 marks) (b) Find  $\\mathbf{f}'(x)$ . (2 marks) (c) Find the maximum point(s) and the minimum point(s) of  $G$ . (4 marks) (d) Let  $R$  be the region bounded by  $G$  and the  $x$ -axis. Find the volume of the solid of revolution generated by revolving  $R$  about the  $x$ -axis. (4 marks)",
-   "html": "<p>Define  $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$  for all  $x \\neq -4$ . Denote the graph of  $y = \\mathbf{f}(x)$  by  $G$ .</p>\n<p>(a) Find the asymptote(s) of  $G$ . (3 marks)</p>\n<p>(b) Find  $\\mathbf{f}'(x)$ . (2 marks)</p>\n<p>(c) Find the maximum point(s) and the minimum point(s) of  $G$ . (4 marks)</p>\n<p>(d) Let  $R$  be the region bounded by  $G$  and the  $x$ -axis. Find the volume of the solid of revolution generated by revolving  $R$  about the  $x$ -axis. (4 marks)</p>",
+   "text": "Define $\\mathrm{f}(x) = \\frac{x^{2} - 5x}{x + 4}$ for all $x \\neq -4$. Denote the graph of $y = \\mathrm{f}(x)$ by $G$. (a) Find the asymptote(s) of $G$. (3 marks) (b) Find $\\mathrm{f}'(x)$. (2 marks) (c) Find the maximum point(s) and the minimum point(s) of $G$. (4 marks) (d) Let $R$ be the region bounded by $G$ and the $x$-axis. Find the volume of the solid of revolution generated by revolving $R$ about the $x$-axis. (4 marks)",
+   "html": "<p>Define $\\mathrm{f}(x) = \\frac{x^{2} - 5x}{x + 4}$ for all $x \\neq -4$. Denote the graph of $y = \\mathrm{f}(x)$ by $G$. (a) Find the asymptote(s) of $G$. (3 marks) (b) Find $\\mathrm{f}'(x)$. (2 marks) (c) Find the maximum point(s) and the minimum point(s) of $G$. (4 marks) (d) Let $R$ be the region bounded by $G$ and the $x$-axis. Find the volume of the solid of revolution generated by revolving $R$ about the $x$-axis. (4 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63370,7 +63370,7 @@ window.QB = {
     "向量"
    ],
    "text": "$ABC$ is a triangle. $D$ is the mid-point of $AC$. $E$ is a point lying on $BC$ such that $BE:EC = 1:r$. $AB$ produced and $DE$ produced meet at the point $F$. It is given that $DE:EF = 1:10$. Let $\\overrightarrow{OA} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$, $\\overrightarrow{OB} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$ and $\\overrightarrow{OC} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$, where $O$ is the origin. (a) By expressing $\\overrightarrow{AE}$ and $\\overrightarrow{AF}$ in terms of $r$, find $r$. (4 marks) (b) (i) Find $\\overrightarrow{AD} \\cdot \\overrightarrow{DE}$. (ii) Are $B, D, C$ and $F$ concyclic? Explain your answer. (5 marks) (c) Let $\\overrightarrow{OP} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$. Denote the circumcentre of $\\triangle BCF$ by $Q$. Find the volume of the tetrahedron $ABPQ$. (3 marks)",
-   "html": "<p>$ABC$ is a triangle. $D$ is the mid-point of $AC$. $E$ is a point lying on $BC$ such that $BE:EC = 1:r$. $AB$ produced and $DE$ produced meet at the point $F$. It is given that $DE:EF = 1:10$. Let $\\overrightarrow{OA} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$, $\\overrightarrow{OB} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$ and $\\overrightarrow{OC} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$, where $O$ is the origin.</p>\n<p>(a) By expressing $\\overrightarrow{AE}$ and $\\overrightarrow{AF}$ in terms of $r$, find $r$.</p>\n<p>(4 marks)</p>\n<p>(b) (i) Find $\\overrightarrow{AD} \\cdot \\overrightarrow{DE}$.</p>\n<p>(ii) Are $B, D, C$ and $F$ concyclic? Explain your answer.</p>\n<p>(5 marks)</p>\n<p>(c) Let $\\overrightarrow{OP} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$. Denote the circumcentre of $\\triangle BCF$ by $Q$. Find the volume of the tetrahedron $ABPQ$.</p>\n<p>(3 marks)</p>",
+   "html": "<p>$ABC$ is a triangle. $D$ is the mid-point of $AC$. $E$ is a point lying on $BC$ such that $BE:EC = 1:r$. $AB$ produced and $DE$ produced meet at the point $F$. It is given that $DE:EF = 1:10$. Let $\\overrightarrow{OA} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$, $\\overrightarrow{OB} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$ and $\\overrightarrow{OC} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$, where $O$ is the origin. (a) By expressing $\\overrightarrow{AE}$ and $\\overrightarrow{AF}$ in terms of $r$, find $r$. (4 marks) (b) (i) Find $\\overrightarrow{AD} \\cdot \\overrightarrow{DE}$. (ii) Are $B, D, C$ and $F$ concyclic? Explain your answer. (5 marks) (c) Let $\\overrightarrow{OP} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$. Denote the circumcentre of $\\triangle BCF$ by $Q$. Find the volume of the tetrahedron $ABPQ$. (3 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63386,7 +63386,7 @@ window.QB = {
     "三角學"
    ],
    "text": "(a) Using $\\tan^{-1}\\sqrt{2} - \\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$, evaluate $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\,\\mathrm{d}x$. (3 marks) (b) (i) Let $0 \\leq \\theta \\leq \\frac{\\pi}{4}$. Prove that $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$ and $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$. (ii) Using the substitution $t = \\tan\\theta$, evaluate $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$. (5 marks) (c) Prove that $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$. (2 marks) (d) Evaluate $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$. (3 marks)",
-   "html": "<p>(a) Using $\\tan^{-1}\\sqrt{2} - \\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$, evaluate $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\,\\mathrm{d}x$.</p>\n<p>(3 marks)</p>\n<p>(b) (i) Let $0 \\leq \\theta \\leq \\frac{\\pi}{4}$. Prove that $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$ and $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$.</p>\n<p>(ii) Using the substitution $t = \\tan\\theta$, evaluate $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$.</p>\n<p>(5 marks)</p>\n<p>(c) Prove that $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$.</p>\n<p>(2 marks)</p>\n<p>(d) Evaluate $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$.</p>\n<p>(3 marks)</p>",
+   "html": "<p>(a) Using $\\tan^{-1}\\sqrt{2} - \\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$, evaluate $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\,\\mathrm{d}x$. (3 marks) (b) (i) Let $0 \\leq \\theta \\leq \\frac{\\pi}{4}$. Prove that $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$ and $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$. (ii) Using the substitution $t = \\tan\\theta$, evaluate $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$. (5 marks) (c) Prove that $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$. (2 marks) (d) Evaluate $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$. (3 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63401,7 +63401,7 @@ window.QB = {
     "矩陣"
    ],
    "text": "Let $A = \\begin{pmatrix} 3 & 1 \\\\ 0 & 3 \\end{pmatrix}$. Denote the $2 \\times 2$ identity matrix by $I$. (a) Using mathematical induction, prove that $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$ for all positive integers $n$. (4 marks) (b) Let $B = \\begin{pmatrix} 5 & 1 \\\\ -4 & 1 \\end{pmatrix}$. (i) Define $P = \\begin{pmatrix} -1 & 0 \\\\ 2 & -1 \\end{pmatrix}$. Evaluate $P^{-1}BP$. (ii) Prove that $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$ for any positive integer $n$. (iii) Does there exist a positive integer $m$ such that $|A^{m} - B^{m}| = 4m^{2}$? Explain your answer. (8 marks)",
-   "html": "<p>Let $A = \\begin{pmatrix} 3 & 1 \\\\ 0 & 3 \\end{pmatrix}$. Denote the $2 \\times 2$ identity matrix by $I$.</p>\n<p>(a) Using mathematical induction, prove that $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$ for all positive integers $n$.</p>\n<p>(4 marks)</p>\n<p>(b) Let $B = \\begin{pmatrix} 5 & 1 \\\\ -4 & 1 \\end{pmatrix}$.</p>\n<p>(i) Define $P = \\begin{pmatrix} -1 & 0 \\\\ 2 & -1 \\end{pmatrix}$. Evaluate $P^{-1}BP$.</p>\n<p>(ii) Prove that $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$ for any positive integer $n$.</p>\n<p>(iii) Does there exist a positive integer $m$ such that $|A^{m} - B^{m}| = 4m^{2}$? Explain your answer.</p>\n<p>(8 marks)</p>",
+   "html": "<p>Let $A = \\begin{pmatrix} 3 &amp; 1 \\\\ 0 &amp; 3 \\end{pmatrix}$. Denote the $2 \\times 2$ identity matrix by $I$. (a) Using mathematical induction, prove that $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 &amp; 1 \\\\ 0 &amp; 0 \\end{pmatrix}$ for all positive integers $n$. (4 marks) (b) Let $B = \\begin{pmatrix} 5 &amp; 1 \\\\ -4 &amp; 1 \\end{pmatrix}$. (i) Define $P = \\begin{pmatrix} -1 &amp; 0 \\\\ 2 &amp; -1 \\end{pmatrix}$. Evaluate $P^{-1}BP$. (ii) Prove that $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 &amp; 1 \\\\ -4 &amp; -2 \\end{pmatrix}$ for any positive integer $n$. (iii) Does there exist a positive integer $m$ such that $|A^{m} - B^{m}| = 4m^{2}$? Explain your answer. (8 marks)</p>",
    "file": "2017_P2M_題目英文卷.md"
   },
   {
@@ -63416,8 +63416,8 @@ window.QB = {
     "微分法",
     "對數與指數"
    ],
-   "text": "Let $\\mathbf{f}(x) = e^{2x}$. Find $\\mathbf{f}'(0)$ from first principles. (3 marks)",
-   "html": "<p>Let $\\mathbf{f}(x) = e^{2x}$. Find $\\mathbf{f}'(0)$ from first principles.</p>\n<p>(3 marks)</p>",
+   "text": "Let $\\mathrm{f}(x) = e^{2x}$. Find $\\mathrm{f}'(0)$ from first principles. (3 marks)",
+   "html": "<p>Let $\\mathrm{f}(x) = e^{2x}$. Find $\\mathrm{f}'(0)$ from first principles. (3 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63431,8 +63431,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "It is given that $(1 + ax)^n = 1 + 6x + 16x^2 +$ terms involving higher powers of $x$ where $n$ is a positive integer and $a$ is a constant. Find the values of $a$ and $n$ (5 marks)",
-   "html": "<p>It is given that</p>\n<p>$(1 + ax)^n = 1 + 6x + 16x^2 +$  terms involving higher powers of  $x$</p>\n<p>where  $n$  is a positive integer and  $a$  is a constant. Find the values of  $a$  and  $n$</p>\n<p>(5 marks)</p>",
+   "text": "It is given that $(1 + ax)^n = 1 + 6x + 16x^2 +$ terms involving higher powers of $x$, where $n$ is a positive integer and $a$ is a constant. Find the values of $a$ and $n$. (5 marks)",
+   "html": "<p>It is given that $(1 + ax)^n = 1 + 6x + 16x^2 +$ terms involving higher powers of $x$, where $n$ is a positive integer and $a$ is a constant. Find the values of $a$ and $n$. (5 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63446,8 +63446,8 @@ window.QB = {
    "tags": [
     "數列與級數"
    ],
-   "text": "Prove, by mathematical induction, that for all positive integers $n$, $$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\dots + n(3n - 1) = n^{2}(n + 1). $$ (5 marks)",
-   "html": "<p>Prove, by mathematical induction, that for all positive integers $n$,</p>\n<p>$$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\dots + n(3n - 1) = n^{2}(n + 1). $$</p>\n<p>(5 marks)</p>",
+   "text": "Prove, by mathematical induction, that for all positive integers $n$, $$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\cdots + n(3n - 1) = n^{2}(n + 1). $$ (5 marks)",
+   "html": "<p>Prove, by mathematical induction, that for all positive integers $n$, $$ 1\\times 2 + 2\\times 5 + 3\\times 8 + \\cdots + n(3n - 1) = n^{2}(n + 1). $$ (5 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63461,8 +63461,8 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "(a) Find $\\int \\frac{x + 1}{x} \\mathrm{d}x$ . (b) Using the substitution $u = x^{2} - 1$ , find $\\int \\frac{x^{3}}{x^{2} - 1} \\mathrm{d}x$ . (5 marks)",
-   "html": "<p>(a) Find  $\\int \\frac{x + 1}{x} \\mathrm{d}x$ .</p>\n<p>(b) Using the substitution  $u = x^{2} - 1$ , find  $\\int \\frac{x^{3}}{x^{2} - 1} \\mathrm{d}x$ .</p>\n<p>(5 marks)</p>",
+   "text": "(a) Find $\\int \\frac{x + 1}{x}\\,\\mathrm{d}x$. (b) Using the substitution $u = x^{2} - 1$, find $\\int \\frac{x^{3}}{x^{2} - 1}\\,\\mathrm{d}x$. (5 marks)",
+   "html": "<p>(a) Find $\\int \\frac{x + 1}{x}\\,\\mathrm{d}x$. (b) Using the substitution $u = x^{2} - 1$, find $\\int \\frac{x^{3}}{x^{2} - 1}\\,\\mathrm{d}x$. (5 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63476,8 +63476,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "Find the minimum point(s) and asymptote(s) of the graph of  $y = \\frac{x^2 + x + 1}{x + 1}$ . (6 marks)",
-   "html": "<p>Find the minimum point(s) and asymptote(s) of the graph of  $y = \\frac{x^2 + x + 1}{x + 1}$ .</p>\n<p>(6 marks)</p>",
+   "text": "Find the minimum point(s) and asymptote(s) of the graph of $y = \\frac{x^2 + x + 1}{x + 1}$. (6 marks)",
+   "html": "<p>Find the minimum point(s) and asymptote(s) of the graph of $y = \\frac{x^2 + x + 1}{x + 1}$. (6 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63491,8 +63491,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "A frustum of height  $H$  is made by cutting off a right circular cone of base radius  $r$  from a right circular cone of base radius  $R$  (see Figure 1). It is given that the volume of the frustum is  $\\frac{\\pi}{3} H(r^2 + rR + R^2)$ . An empty glass is in the form of an inverted frustum described above with height  $10 \\text{cm}$ , the radii of the rim and the base  $4 \\text{cm}$  and  $3 \\text{cm}$  respectively. Water is being poured into the glass. Let  $h \\text{cm} \\left(0 \\leq h \\leq 10\\right)$  be the depth of the water inside the glass at time  $t \\text{s}$  (see Figure 2). (a) Show that the volume  $V \\text{cm}^3$  of water inside the glass at time  $t \\text{s}$  is given by $$ V = \\frac{\\pi}{300} (h^3 + 90h^2 + 2700h). $$ (b) If the volume of water in the glass is increasing at the rate  $7\\pi \\text{cm}^3 \\text{s}^{-1}$ , find the rate of increase of depth of water at the instant when  $h = 5$ . (6 marks)",
-   "html": "<img src=\"M2_figs/2012/q6_1.jpg\" alt=\"DSE 2012 M2 Q6 figure\">\n<img src=\"M2_figs/2012/q6_2.jpg\" alt=\"DSE 2012 M2 Q6 figure\">\n<p>A frustum of height  $H$  is made by cutting off a right circular cone of base radius  $r$  from a right circular cone of base radius  $R$  (see Figure 1). It is given that the volume of the frustum is  $\\frac{\\pi}{3} H(r^2 + rR + R^2)$ .</p>\n<p>An empty glass is in the form of an inverted frustum described above with height  $10 \\text{cm}$ , the radii of the rim and the base  $4 \\text{cm}$  and  $3 \\text{cm}$  respectively. Water is being poured into the glass. Let  $h \\text{cm} \\left(0 \\leq h \\leq 10\\right)$  be the depth of the water inside the glass at time  $t \\text{s}$  (see Figure 2).</p>\n<p>(a) Show that the volume  $V \\text{cm}^3$  of water inside the glass at time  $t \\text{s}$  is given by</p>\n<p>$$ V = \\frac{\\pi}{300} (h^3 + 90h^2 + 2700h). $$</p>\n<p>(b) If the volume of water in the glass is increasing at the rate  $7\\pi \\text{cm}^3 \\text{s}^{-1}$ , find the rate of increase of depth of water at the instant when  $h = 5$ .</p>\n<p>(6 marks)</p>",
+   "text": "A frustum of height $H$ is made by cutting off a right circular cone of base radius $r$ from a right circular cone of base radius $R$ (see Figure 1). It is given that the volume of the frustum is $\\frac{\\pi}{3} H(r^2 + rR + R^2)$. An empty glass is in the form of an inverted frustum described above with height $10\\text{ cm}$, the radii of the rim and the base $4\\text{ cm}$ and $3\\text{ cm}$ respectively. Water is being poured into the glass. Let $h\\text{ cm}$ $(0 \\leq h \\leq 10)$ be the depth of the water inside the glass at time $t\\text{ s}$ (see Figure 2). (a) Show that the volume $V\\text{ cm}^3$ of water inside the glass at time $t\\text{ s}$ is given by $$ V = \\frac{\\pi}{300}(h^3 + 90h^2 + 2700h). $$ (b) If the volume of water in the glass is increasing at the rate $7\\pi\\text{ cm}^3\\text{s}^{-1}$, find the rate of increase of depth of water at the instant when $h = 5$. (6 marks)\n\n![Figure Q6_1](M2_figs_svg/2012/M2_2012_en_Q06_1.svg)\n\n![Figure Q6_2](M2_figs_svg/2012/M2_2012_en_Q06_2.svg)",
+   "html": "<p>A frustum of height $H$ is made by cutting off a right circular cone of base radius $r$ from a right circular cone of base radius $R$ (see Figure 1). It is given that the volume of the frustum is $\\frac{\\pi}{3} H(r^2 + rR + R^2)$. An empty glass is in the form of an inverted frustum described above with height $10\\text{ cm}$, the radii of the rim and the base $4\\text{ cm}$ and $3\\text{ cm}$ respectively. Water is being poured into the glass. Let $h\\text{ cm}$ $(0 \\leq h \\leq 10)$ be the depth of the water inside the glass at time $t\\text{ s}$ (see Figure 2). (a) Show that the volume $V\\text{ cm}^3$ of water inside the glass at time $t\\text{ s}$ is given by $$ V = \\frac{\\pi}{300}(h^3 + 90h^2 + 2700h). $$ (b) If the volume of water in the glass is increasing at the rate $7\\pi\\text{ cm}^3\\text{s}^{-1}$, find the rate of increase of depth of water at the instant when $h = 5$. (6 marks)</p>\n<p><img alt=\"Figure Q6_1\" src=\"M2_figs_svg/2012/M2_2012_en_Q06_1.svg\" /></p>\n<p><img alt=\"Figure Q6_2\" src=\"M2_figs_svg/2012/M2_2012_en_Q06_2.svg\" /></p>",
    "file": "2012_P2M_題目英文卷.md",
    "fig_desc": "Two figures are shown. Figure 1 depicts an upright frustum (solid outline) formed by cutting off an upper right circular cone (dashed outline) from a larger right circular cone; the top circular face has radius r, the bottom circular base has dashed radius R, and the vertical height between the two parallel circular faces is dashed and labeled H. Figure 2 depicts an inverted frustum-shaped glass with rim radius 4 cm (horizontal double-headed arrow at the top), base radius 3 cm (horizontal double-headed arrow at the dashed bottom), and total height 10 cm (vertical double-headed arrow on the right); a wavy-shaded region of water fills the glass from the bottom up to a depth labeled h cm (vertical double-headed arrow on the left)."
   },
@@ -63507,8 +63507,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "[附圖] Figure 3 shows a parallelepiped $OADBECFG$. Let $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$, $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$ and $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$. (a) Find the area of the parallelogram $OADB$. (b) Find the distance between point $C$ and the plane $OADB$. (5 marks)",
-   "html": "<img src=\"M2_figs/2012/q7_1.jpg\" alt=\"DSE 2012 M2 Q7 figure\">\n<p>Figure 3 shows a parallelepiped $OADBECFG$. Let $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$, $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$ and $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$.</p>\n<p>(a) Find the area of the parallelogram $OADB$.</p>\n<p>(b) Find the distance between point $C$ and the plane $OADB$.</p>\n<p>(5 marks)</p>",
+   "text": "Figure 3 shows a parallelepiped $OADBECFG$. Let $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$, $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$ and $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$. (a) Find the area of the parallelogram $OADB$. (b) Find the distance between point $C$ and the plane $OADB$. (5 marks)\n\n![Figure Q7_1](M2_figs_svg/2012/M2_2012_en_Q07.svg)",
+   "html": "<p>Figure 3 shows a parallelepiped $OADBECFG$. Let $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$, $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$ and $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$. (a) Find the area of the parallelogram $OADB$. (b) Find the distance between point $C$ and the plane $OADB$. (5 marks)</p>\n<p><img alt=\"Figure Q7_1\" src=\"M2_figs_svg/2012/M2_2012_en_Q07.svg\" /></p>",
    "file": "2012_P2M_題目英文卷.md",
    "fig_desc": "A 3D wireframe parallelepiped OADBECFG with all edges drawn as solid lines. The bottom parallelogram face has vertices O (front-left), A (front-right), D (back-right), and B (back-left). Directly above/shifted from them, the top parallel face has vertices C (above O), F (above A), G (above D), and E (above B). Vector arrows originate at O pointing along edges OA, OB, and OC."
   },
@@ -63524,8 +63524,8 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "(a) Solve the following system of linear equations: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases} $$ (b) Using (a), or otherwise, solve the following system of linear equations: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\text{ where } \\lambda \\text{ is a constant.} $$ (5 marks)",
-   "html": "<p>(a) Solve the following system of linear equations:</p>\n<p>$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases} $$</p>\n<p>(b) Using (a), or otherwise, solve the following system of linear equations:</p>\n<p>$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\text{ where } \\lambda \\text{ is a constant.} $$</p>\n<p>(5 marks)</p>",
+   "text": "(a) Solve the following system of linear equations: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}. $$ (b) Using (a), or otherwise, solve the following system of linear equations: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\text{ where } \\lambda \\text{ is a constant.} $$ (5 marks)",
+   "html": "<p>(a) Solve the following system of linear equations: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}. $$ (b) Using (a), or otherwise, solve the following system of linear equations: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\text{ where } \\lambda \\text{ is a constant.} $$ (5 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63540,8 +63540,8 @@ window.QB = {
     "積分法",
     "三角學"
    ],
-   "text": "(a) Using integration by parts, find  $\\int x \\sin x \\mathrm{d}x$ . (b) Figure 4 shows the shaded region bounded by the curve  $y = \\sqrt{x \\sin x}$  for  $0 \\leq x \\leq \\pi$  and the  $x$ - axis. Find the volume of the solid generated by revolving the region about the  $x$ - axis. (4 marks)",
-   "html": "<p>(a) Using integration by parts, find  $\\int x \\sin x \\mathrm{d}x$ .</p>\n<p>(b)</p>\n<img src=\"M2_figs/2012/q9_1.jpg\" alt=\"DSE 2012 M2 Q9 figure\">\n<p>Figure 4 shows the shaded region bounded by the curve  $y = \\sqrt{x \\sin x}$  for  $0 \\leq x \\leq \\pi$  and the  $x$ - axis. Find the volume of the solid generated by revolving the region about the  $x$ - axis.</p>\n<p>(4 marks)</p>",
+   "text": "(a) Using integration by parts, find $\\int x \\sin x\\,\\mathrm{d}x$. (b) Figure 4 shows the shaded region bounded by the curve $y = \\sqrt{x \\sin x}$ for $0 \\leq x \\leq \\pi$ and the $x$-axis. Find the volume of the solid generated by revolving the region about the $x$-axis. (4 marks)\n\n![Figure Q9_1](M2_figs_svg/2012/M2_2012_en_Q09.svg)",
+   "html": "<p>(a) Using integration by parts, find $\\int x \\sin x\\,\\mathrm{d}x$. (b) Figure 4 shows the shaded region bounded by the curve $y = \\sqrt{x \\sin x}$ for $0 \\leq x \\leq \\pi$ and the $x$-axis. Find the volume of the solid generated by revolving the region about the $x$-axis. (4 marks)</p>\n<p><img alt=\"Figure Q9_1\" src=\"M2_figs_svg/2012/M2_2012_en_Q09.svg\" /></p>",
    "file": "2012_P2M_題目英文卷.md",
    "fig_desc": "A Cartesian graph with x-axis and y-axis meeting at the origin O. A solid curve labeled y = sqrt(x sin x) rises from (0, 0) to a single maximum in the first quadrant skewed slightly right of the midpoint, then falls back to meet the x-axis at x = pi. The entire region enclosed between the curve and the x-axis for 0 <= x <= pi is shaded with diagonal hatching."
   },
@@ -63556,8 +63556,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "[附圖] In Figure 5, $OAB$ is an isosceles triangle with $OA = OB$, $AB = 1$, $AY = y$, $\\angle AOY = \\theta$ and $\\angle BOY = 3\\theta$. (a) Show that $y = \\frac{1}{4}\\sec^2\\theta$. (b) Find the range of values of $y$. [Hint: you may use the identity $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$.] (6 marks)",
-   "html": "<img src=\"M2_figs/2012/q10_1.jpg\" alt=\"DSE 2012 M2 Q10 figure\">\n<p>In Figure 5, $OAB$ is an isosceles triangle with $OA = OB$, $AB = 1$, $AY = y$, $\\angle AOY = \\theta$ and $\\angle BOY = 3\\theta$.</p>\n<p>(a) Show that $y = \\frac{1}{4}\\sec^2\\theta$.</p>\n<p>(b) Find the range of values of $y$.</p>\n<p>[Hint: you may use the identity $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$.]</p>\n<p>(6 marks)</p>",
+   "text": "In Figure 5, $OAB$ is an isosceles triangle with $OA = OB$, $AB = 1$, $AY = y$, $\\angle AOY = \\theta$ and $\\angle BOY = 3\\theta$. (a) Show that $y = \\frac{1}{4}\\sec^2\\theta$. (b) Find the range of values of $y$. [Hint: you may use the identity $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$.] (6 marks)\n\n![Figure Q10_1](M2_figs_svg/2012/M2_2012_en_Q10.svg)",
+   "html": "<p>In Figure 5, $OAB$ is an isosceles triangle with $OA = OB$, $AB = 1$, $AY = y$, $\\angle AOY = \\theta$ and $\\angle BOY = 3\\theta$. (a) Show that $y = \\frac{1}{4}\\sec^2\\theta$. (b) Find the range of values of $y$. [Hint: you may use the identity $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$.] (6 marks)</p>\n<p><img alt=\"Figure Q10_1\" src=\"M2_figs_svg/2012/M2_2012_en_Q10.svg\" /></p>",
    "file": "2012_P2M_題目英文卷.md",
    "fig_desc": "An isosceles triangle OAB with apex O at the top and horizontal base AB (A on the left, B on the right). A line segment OY connects O to an interior point Y on base AB closer to A than to B. At vertex O, angle AOY is marked with an arc labeled theta and angle BOY is marked with a larger arc labeled 3 theta."
   },
@@ -63573,7 +63573,7 @@ window.QB = {
     "矩陣"
    ],
    "text": "(a) Solve the equation $$ \\begin{vmatrix} 1 - x & 4 \\\\ 2 & 3 - x \\end{vmatrix} = 0 \\qquad (*). $$ (2 marks) (b) Let $x_1, x_2$ ($x_1 < x_2$) be the roots of $(*)$. Let $P = \\begin{pmatrix} a & c \\\\ b & 1 \\end{pmatrix}$. It is given that $$ \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}\\begin{pmatrix} a \\\\ b \\end{pmatrix} = x_1\\begin{pmatrix} a \\\\ b \\end{pmatrix}, \\quad \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} = x_2\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} \\quad \\text{and} \\quad |P| = 1, $$ where $a, b$ and $c$ are constants. (i) Find $P$. (ii) Evaluate $P^{-1}\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}P$. (iii) Using (b)(ii), evaluate $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$. (11 marks)",
-   "html": "<p>(a) Solve the equation</p>\n<p>$$ \\begin{vmatrix} 1 - x & 4 \\\\ 2 & 3 - x \\end{vmatrix} = 0 \\qquad (*). $$</p>\n<p>(2 marks)</p>\n<p>(b) Let $x_1, x_2$ ($x_1 &lt; x_2$) be the roots of $(*)$. Let $P = \\begin{pmatrix} a & c \\\\ b & 1 \\end{pmatrix}$. It is given that</p>\n<p>$$ \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}\\begin{pmatrix} a \\\\ b \\end{pmatrix} = x_1\\begin{pmatrix} a \\\\ b \\end{pmatrix}, \\quad \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} = x_2\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} \\quad \\text{and} \\quad |P| = 1, $$</p>\n<p>where $a, b$ and $c$ are constants.</p>\n<p>(i) Find $P$.</p>\n<p>(ii) Evaluate $P^{-1}\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}P$.</p>\n<p>(iii) Using (b)(ii), evaluate $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$.</p>\n<p>(11 marks)</p>",
+   "html": "<p>(a) Solve the equation $$ \\begin{vmatrix} 1 - x &amp; 4 \\\\ 2 &amp; 3 - x \\end{vmatrix} = 0 \\qquad (*). $$ (2 marks) (b) Let $x_1, x_2$ ($x_1 &lt; x_2$) be the roots of $(*)$. Let $P = \\begin{pmatrix} a &amp; c \\\\ b &amp; 1 \\end{pmatrix}$. It is given that $$ \\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}\\begin{pmatrix} a \\\\ b \\end{pmatrix} = x_1\\begin{pmatrix} a \\\\ b \\end{pmatrix}, \\quad \\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} = x_2\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} \\quad \\text{and} \\quad |P| = 1, $$ where $a, b$ and $c$ are constants. (i) Find $P$. (ii) Evaluate $P^{-1}\\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}P$. (iii) Using (b)(ii), evaluate $\\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}^{12}$. (11 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63587,8 +63587,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ . (a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ . (3 marks) (b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ . (i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ . Hence find  $FG:GO$ . (ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ . Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ . (9 marks)",
-   "html": "<img src=\"M2_figs/2012/q12_1.jpg\" alt=\"DSE 2012 M2 Q12 figure\">\n<p>Figure 6 shows an acute angled scalene triangle  $ABC$ , where  $D$  is the mid- point of  $AB$ ,  $G$  is the centroid and  $O$  is the circumcentre. Let  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  and  $\\overrightarrow{OC} = \\mathbf{c}$ .</p>\n<p>(a) Express  $\\overrightarrow{AG}$  in terms of  $\\mathbf{a}$ ,  $\\mathbf{b}$  and  $\\mathbf{c}$ .</p>\n<p>(3 marks)</p>\n<p>(b) It is given that  $E$  is a point on  $AB$  such that  $CE$  is an altitude. Extend  $OG$  to meet  $CE$  at  $F$ .</p>\n<p>(i) Prove that  $\\Delta DOG \\sim \\Delta CFG$ .</p>\n<p>Hence find  $FG:GO$ .</p>\n<p>(ii) Show that  $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$ .</p>\n<p>Hence prove that  $F$  is the orthocentre of  $\\Delta ABC$ .</p>\n<p>(9 marks)</p>",
+   "text": "Figure 6 shows an acute angled scalene triangle $ABC$, where $D$ is the mid-point of $AB$, $G$ is the centroid and $O$ is the circumcentre. Let $\\overrightarrow{OA} = \\mathbf{a}$, $\\overrightarrow{OB} = \\mathbf{b}$ and $\\overrightarrow{OC} = \\mathbf{c}$. (a) Express $\\overrightarrow{AG}$ in terms of $\\mathbf{a}$, $\\mathbf{b}$ and $\\mathbf{c}$. (3 marks) (b) It is given that $E$ is a point on $AB$ such that $CE$ is an altitude. Extend $OG$ to meet $CE$ at $F$. (i) Prove that $\\Delta DOG \\sim \\Delta CFG$. Hence find $FG:GO$. (ii) Show that $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$. Hence prove that $F$ is the orthocentre of $\\Delta ABC$. (9 marks)\n\n![Figure Q12_1](M2_figs_svg/2012/M2_2012_en_Q12.svg)",
+   "html": "<p>Figure 6 shows an acute angled scalene triangle $ABC$, where $D$ is the mid-point of $AB$, $G$ is the centroid and $O$ is the circumcentre. Let $\\overrightarrow{OA} = \\mathbf{a}$, $\\overrightarrow{OB} = \\mathbf{b}$ and $\\overrightarrow{OC} = \\mathbf{c}$. (a) Express $\\overrightarrow{AG}$ in terms of $\\mathbf{a}$, $\\mathbf{b}$ and $\\mathbf{c}$. (3 marks) (b) It is given that $E$ is a point on $AB$ such that $CE$ is an altitude. Extend $OG$ to meet $CE$ at $F$. (i) Prove that $\\Delta DOG \\sim \\Delta CFG$. Hence find $FG:GO$. (ii) Show that $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$. Hence prove that $F$ is the orthocentre of $\\Delta ABC$. (9 marks)</p>\n<p><img alt=\"Figure Q12_1\" src=\"M2_figs_svg/2012/M2_2012_en_Q12.svg\" /></p>",
    "file": "2012_P2M_題目英文卷.md",
    "fig_desc": "An acute-angled scalene triangle ABC with horizontal base AB (A at bottom-left, B at bottom-right) and vertex C near the top-left of center. A small tick mark on base AB labels its midpoint D. Inside the triangle, two distinct points are marked with crosses (x): G above and slightly left of O, representing the centroid and circumcentre respectively. No interior segments are drawn."
   },
@@ -63605,7 +63605,7 @@ window.QB = {
     "三角學"
    ],
    "text": "(a) (i) Suppose $\\tan u = \\frac{-1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$, where $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$. Show that $u = \\frac{-\\pi}{5}$. (ii) Suppose $\\tan v = \\frac{1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$. Find $v$, where $\\frac{-\\pi}{2} < v < \\frac{\\pi}{2}$. (4 marks) (b) (i) Express $x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1$ in the form $(x + a)^{2} + b^{2}$, where $a$ and $b$ are constants. (ii) Evaluate $\\int_{-1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\,\\mathrm{d}x$. (6 marks) (c) Evaluate $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\,\\mathrm{d}x$. (3 marks)",
-   "html": "<p>(a) (i) Suppose $\\tan u = \\frac{-1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$, where $\\frac{-\\pi}{2} &lt; u &lt; \\frac{\\pi}{2}$. Show that $u = \\frac{-\\pi}{5}$.</p>\n<p>(ii) Suppose $\\tan v = \\frac{1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$. Find $v$, where $\\frac{-\\pi}{2} &lt; v &lt; \\frac{\\pi}{2}$.</p>\n<p>(4 marks)</p>\n<p>(b) (i) Express $x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1$ in the form $(x + a)^{2} + b^{2}$, where $a$ and $b$ are constants.</p>\n<p>(ii) Evaluate $\\int_{-1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\,\\mathrm{d}x$.</p>\n<p>(6 marks)</p>\n<p>(c) Evaluate $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\,\\mathrm{d}x$.</p>\n<p>(3 marks)</p>",
+   "html": "<p>(a) (i) Suppose $\\tan u = \\frac{-1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$, where $\\frac{-\\pi}{2} &lt; u &lt; \\frac{\\pi}{2}$. Show that $u = \\frac{-\\pi}{5}$. (ii) Suppose $\\tan v = \\frac{1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$. Find $v$, where $\\frac{-\\pi}{2} &lt; v &lt; \\frac{\\pi}{2}$. (4 marks) (b) (i) Express $x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1$ in the form $(x + a)^{2} + b^{2}$, where $a$ and $b$ are constants. (ii) Evaluate $\\int_{-1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\,\\mathrm{d}x$. (6 marks) (c) Evaluate $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\,\\mathrm{d}x$. (3 marks)</p>",
    "file": "2012_P2M_題目英文卷.md"
   },
   {
@@ -63620,8 +63620,8 @@ window.QB = {
     "微分法",
     "積分法"
    ],
-   "text": "Consider the curve $\\Gamma : y = k x^{p}$, where $k > 0$, $p > 0$. In Figure 7, the tangent to $\\Gamma$ at $A(a, k a^{p})$ cuts the $x$-axis at $B(-a, 0)$, where $a > 0$. (a) Show that $p = \\frac{1}{2}$. (3 marks) (b) Suppose that $a = 1$. As shown in Figure 8, the circle $C$, with radius 2 and centre on the $y$-axis, touches $\\Gamma$ at point $A$. (i) Show that $k = \\frac{2\\sqrt{3}}{3}$. (ii) Find the area of the shaded region bounded by $\\Gamma$, $C$ and the $y$-axis. (9 marks)",
-   "html": "<p>Consider the curve $\\Gamma : y = k x^{p}$, where $k &gt; 0$, $p &gt; 0$. In Figure 7, the tangent to $\\Gamma$ at $A(a, k a^{p})$ cuts the $x$-axis at $B(-a, 0)$, where $a &gt; 0$.</p>\n<img src=\"M2_figs/2012/q14_1.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(a) Show that $p = \\frac{1}{2}$.</p>\n<p>(3 marks)</p>\n<p>(b) Suppose that $a = 1$. As shown in Figure 8, the circle $C$, with radius 2 and centre on the $y$-axis, touches $\\Gamma$ at point $A$.</p>\n<img src=\"M2_figs/2012/q14_2.jpg\" alt=\"DSE 2012 M2 Q14 figure\">\n<p>(i) Show that $k = \\frac{2\\sqrt{3}}{3}$.</p>\n<p>(ii) Find the area of the shaded region bounded by $\\Gamma$, $C$ and the $y$-axis.</p>\n<p>(9 marks)</p>",
+   "text": "Consider the curve $\\Gamma : y = k x^{p}$, where $k > 0$, $p > 0$. In Figure 7, the tangent to $\\Gamma$ at $A(a, k a^{p})$ cuts the $x$-axis at $B(-a, 0)$, where $a > 0$. (a) Show that $p = \\frac{1}{2}$. (3 marks) (b) Suppose that $a = 1$. As shown in Figure 8, the circle $C$, with radius 2 and centre on the $y$-axis, touches $\\Gamma$ at point $A$. (i) Show that $k = \\frac{2\\sqrt{3}}{3}$. (ii) Find the area of the shaded region bounded by $\\Gamma$, $C$ and the $y$-axis. (9 marks)\n\n![Figure Q14_1](M2_figs_svg/2012/M2_2012_en_Q14_1.svg)\n\n![Figure Q14_2](M2_figs_svg/2012/M2_2012_en_Q14_2.svg)",
+   "html": "<p>Consider the curve $\\Gamma : y = k x^{p}$, where $k &gt; 0$, $p &gt; 0$. In Figure 7, the tangent to $\\Gamma$ at $A(a, k a^{p})$ cuts the $x$-axis at $B(-a, 0)$, where $a &gt; 0$. (a) Show that $p = \\frac{1}{2}$. (3 marks) (b) Suppose that $a = 1$. As shown in Figure 8, the circle $C$, with radius 2 and centre on the $y$-axis, touches $\\Gamma$ at point $A$. (i) Show that $k = \\frac{2\\sqrt{3}}{3}$. (ii) Find the area of the shaded region bounded by $\\Gamma$, $C$ and the $y$-axis. (9 marks)</p>\n<p><img alt=\"Figure Q14_1\" src=\"M2_figs_svg/2012/M2_2012_en_Q14_1.svg\" /></p>\n<p><img alt=\"Figure Q14_2\" src=\"M2_figs_svg/2012/M2_2012_en_Q14_2.svg\" /></p>",
    "file": "2012_P2M_題目英文卷.md",
    "fig_desc": "Two Cartesian plane figures with x-axis and y-axis meeting at origin O. Figure 7 shows a concave-down increasing curve Gamma starting vertically from O into the first quadrant; a straight tangent line touches Gamma at A(a, k a^p) and intersects the negative x-axis at B(-a, 0), crossing the positive y-axis below A. Figure 8 shows the same curve Gamma and tangent through B(-1, 0) and A(1, k), together with a circle C whose centre lies on the positive y-axis and whose lower-right arc is tangent to both Gamma and the line at A(1, k). The small region bounded by the positive y-axis (from O to the bottom of circle C), the lower arc of circle C, and curve Gamma from O to A(1, k) is shaded with diagonal hatching."
   },
@@ -63636,10 +63636,10 @@ window.QB = {
    "tags": [
     "對數與指數"
    ],
-   "text": "設 $\\mathbf{f}(x) = e^{2x}$ 。從基本原理求 $\\mathbf{f}^{\\prime}(0)$ 。 (3分)",
-   "html": "<p>設 $\\mathbf{f}(x) = e^{2x}$ 。從基本原理求 $\\mathbf{f}^{\\prime}(0)$ 。 (3分)</p>",
+   "text": "設 $\\mathrm{f}(x) = e^{2x}$ 。從基本原理求 $\\mathrm{f}'(0)$ 。 (3分)",
+   "html": "<p>設 $\\mathrm{f}(x) = e^{2x}$ 。從基本原理求 $\\mathrm{f}'(0)$ 。 (3分)</p>",
    "file": "2012_P2M_題目中文卷.md",
-   "report": "令人滿意。大部分考生值得從首先的原理求得導數的基本公式,但很多考生沒有把lime2h-1 h→0 h 的分母轉換為2h,因而未能正確地應用lime x-1 x = 1 法则。"
+   "report": "令人滿意。大部分考生值得從首先的原理求得導數的基本公式,但很多考生沒有把lime2h-1 h→0 h 的分母轉換為2h,因而未能正確地應用lime x-1 x = 1 法則。"
   },
   {
    "subject": "數學",
@@ -63652,8 +63652,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "已知 $(1 + a x)^{n} = 1 + 6x + 16x^{2}+$ 包含 $\\mathbf{x}$ 較高冪的項, 其中 $\\mathbf{n}$ 為正整數, $\\mathbf{a}$ 為常數。求 $\\mathbf{a}$ 和 $\\mathbf{n}$ 的值。 (5分)",
-   "html": "<p>已知</p>\n<p>$(1 + a x)^{n} = 1 + 6x + 16x^{2}+$  包含  $\\mathbf{x}$  較高冪的項,</p>\n<p>其中  $\\mathbf{n}$  為正整數,  $\\mathbf{a}$  為常數。求  $\\mathbf{a}$  和  $\\mathbf{n}$  的值。</p>\n<p>(5分)</p>",
+   "text": "已知 $(1 + ax)^{n} = 1 + 6x + 16x^{2} +$ 包含 $x$ 較高冪的項，其中 $n$ 為正整數，$a$ 為常數。求 $a$ 和 $n$ 的值。 (5分)",
+   "html": "<p>已知 $(1 + ax)^{n} = 1 + 6x + 16x^{2} +$ 包含 $x$ 較高冪的項，其中 $n$ 為正整數，$a$ 為常數。求 $a$ 和 $n$ 的值。 (5分)</p>",
    "file": "2012_P2M_題目中文卷.md",
    "report": "優良。然而,部分考生沒有寫出求得n和a的步驟。少數考生未能正確地表達Cn= n和Cn2= n(n-1)。"
   },
@@ -63668,8 +63668,8 @@ window.QB = {
    "tags": [
     "數列與級數"
    ],
-   "text": "以數學歸納法證明對任意正整數  $n$ , $$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\dots + n(3n - 1) = n^2 (n + 1) $$ (5分)",
-   "html": "<p>以數學歸納法證明對任意正整數  $n$ ,</p>\n<p>$$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\dots + n(3n - 1) = n^2 (n + 1) $$</p>\n<p>(5分)</p>",
+   "text": "以數學歸納法證明對任意正整數 $n$，$$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\cdots + n(3n - 1) = n^2(n + 1)\\text{。} $$ (5分)",
+   "html": "<p>以數學歸納法證明對任意正整數 $n$，$$ 1 \\times 2 + 2 \\times 5 + 3 \\times 8 + \\cdots + n(3n - 1) = n^2(n + 1)\\text{。} $$ (5分)</p>",
    "file": "2012_P2M_題目中文卷.md",
    "report": "優良。部分常見的錯誤包括: ●設P(n)為命題但在後輩的作業把P(1)和P(k)當作函數; ●說明「k是實數」或「k是常數」; ●在第二個步驟,「假設陳述對所有正整數是真的」; ●在完成第一及/或第二個步驟之後,沒有說明「陳述對n=1是真的」及/或「陳述對n=+1亦是真的」。"
   },
@@ -63684,8 +63684,8 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "(a) 求 $\\int \\frac{x + 1}{x} \\mathrm{d}x$ 。 (b) 利用代換 $u = x^2 - 1$ , 求 $\\int \\frac{x^3}{x^2 - 1} \\mathrm{d}x$ 。 (5分)",
-   "html": "<p>(a) 求  $\\int \\frac{x + 1}{x} \\mathrm{d}x$  。</p>\n<p>(b) 利用代換  $u = x^2 - 1$ , 求  $\\int \\frac{x^3}{x^2 - 1} \\mathrm{d}x$  。</p>\n<p>(5分)</p>",
+   "text": "(a) 求 $\\int \\frac{x + 1}{x}\\,\\mathrm{d}x$ 。 (b) 利用代換 $u = x^2 - 1$，求 $\\int \\frac{x^3}{x^2 - 1}\\,\\mathrm{d}x$ 。 (5分)",
+   "html": "<p>(a) 求 $\\int \\frac{x + 1}{x}\\,\\mathrm{d}x$ 。 (b) 利用代換 $u = x^2 - 1$，求 $\\int \\frac{x^3}{x^2 - 1}\\,\\mathrm{d}x$ 。 (5分)</p>",
    "file": "2012_P2M_題目中文卷.md",
    "report": "((a) (b)) 優良。然而,部分考生在最終答案不是邁漏了絕對值符號,便是邁漏了任意常數。 良好。部分考生錯誤運用代換,寫出1/2 1/2 u+1 u du=1 2x+1 2 ln|x|+C 為最終答案。少數考生不小心出錯,例如1/2 1/2 u+1 u du=1 2x+1 2 ln|x|+C。"
   },
@@ -63700,8 +63700,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "求  $y = \\frac{x^{2} + x + 1}{x + 1}$  的圖像上的極小點及漸近線。 (6分)",
-   "html": "<p>求  $y = \\frac{x^{2} + x + 1}{x + 1}$  的圖像上的極小點及漸近線。</p>\n<p>(6分)</p>",
+   "text": "求 $y = \\frac{x^{2} + x + 1}{x + 1}$ 的圖像上的極小點及漸近線。 (6分)",
+   "html": "<p>求 $y = \\frac{x^{2} + x + 1}{x + 1}$ 的圖像上的極小點及漸近線。 (6分)</p>",
    "file": "2012_P2M_題目中文卷.md",
    "report": "良好。一些考生在求最小值時沒有把數式轉變為x+1 x+1 2 。在這些考生之中,部分在處理商法則時出錯。少數考生在求解x²+2x=0時邁漏了x=0為其中一個根,因而未能求得正確答案。部分考生在求漸近線時出現的常見錯誤包括: ●不為意它必須是一條直線的方程式; ●把數式轉變為1+1/2 x+1 2 ,因而未能引出斜漸近線; ●在陳述水平與鉛垂漸近線兩者之間出現混淆。"
   },
@@ -63716,8 +63716,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "  一個底半徑為  $R$  的直立圓錐體切去一個底半徑為  $r$  的直立圓錐體,從而得到一個高度為  $H$  的平截頭體(見圖1)。已知該平截頭體的體積為  $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。 有一隻空的玻璃杯,其形狀為上述的倒置平截頭體,高度為  $10\\mathrm{cm}$ ,杯的邊緣和底的半徑分別為  $4\\mathrm{cm}$  和  $3\\mathrm{cm}$ 。現把水倒入杯中。設  $h\\mathrm{cm}$ $(0 \\leq h \\leq 10)$  為於時間  $t\\mathrm{s}$  時杯中水的深度(見圖2)。 (a) 證明於時間  $t\\mathrm{s}$  時杯中水的體積  $V\\mathrm{cm}^{3}$  可用下式算出: $$ V = \\frac{\\pi}{300} (h^{3} + 90h^{2} + 2700h) $$ (b) 若杯中水的體積以速率  $7\\pi \\mathrm{cm}^{3}\\mathrm{s}^{-1}$  遞增,求在  $h = 5$  時水深的遞增速率。 (6分)",
-   "html": "<img src=\"M2_figs/2012zh/q6_1.jpg\" alt=\"DSE 2012 M2 第 6 題附圖\">\n<img src=\"M2_figs/2012zh/q6_2.jpg\" alt=\"DSE 2012 M2 第 6 題附圖\">\n<p>一個底半徑為  $R$  的直立圓錐體切去一個底半徑為  $r$  的直立圓錐體,從而得到一個高度為  $H$  的平截頭體(見圖1)。已知該平截頭體的體積為  $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。</p>\n<p>有一隻空的玻璃杯,其形狀為上述的倒置平截頭體,高度為  $10\\mathrm{cm}$ ,杯的邊緣和底的半徑分別為  $4\\mathrm{cm}$  和  $3\\mathrm{cm}$ 。現把水倒入杯中。設  $h\\mathrm{cm}$ $(0 \\leq h \\leq 10)$  為於時間  $t\\mathrm{s}$  時杯中水的深度(見圖2)。</p>\n<p>(a) 證明於時間  $t\\mathrm{s}$  時杯中水的體積  $V\\mathrm{cm}^{3}$  可用下式算出:</p>\n<p>$$ V = \\frac{\\pi}{300} (h^{3} + 90h^{2} + 2700h) $$</p>\n<p>(b) 若杯中水的體積以速率  $7\\pi \\mathrm{cm}^{3}\\mathrm{s}^{-1}$  遞增,求在  $h = 5$  時水深的遞增速率。</p>\n<p>(6分)</p>",
+   "text": "一個底半徑為 $R$ 的直立圓錐體切去一個底半徑為 $r$ 的直立圓錐體，從而得到一個高度為 $H$ 的平截頭體（見圖 1）。已知該平截頭體的體積為 $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。 有一隻空的玻璃杯，其形狀為上述的倒置平截頭體，高度為 $10\\text{ cm}$，杯的邊緣和底的半徑分別為 $4\\text{ cm}$ 和 $3\\text{ cm}$ 。現把水倒入杯中。設 $h\\text{ cm}$ $(0 \\leq h \\leq 10)$ 為於時間 $t\\text{ s}$ 時杯中水的深度（見圖 2）。 (a) 證明於時間 $t\\text{ s}$ 時杯中水的體積 $V\\text{ cm}^{3}$ 可用下式算出：$$ V = \\frac{\\pi}{300}(h^{3} + 90h^{2} + 2700h)\\text{。} $$ (b) 若杯中水的體積以速率 $7\\pi\\text{ cm}^{3}\\text{s}^{-1}$ 遞增，求在 $h = 5$ 時水深的遞增速率。 (6分)\n\n![Figure Q6_1](M2_figs_svg/2012/M2_2012_zh_Q06_1.svg)\n\n![Figure Q6_2](M2_figs_svg/2012/M2_2012_zh_Q06_2.svg)",
+   "html": "<p>一個底半徑為 $R$ 的直立圓錐體切去一個底半徑為 $r$ 的直立圓錐體，從而得到一個高度為 $H$ 的平截頭體（見圖 1）。已知該平截頭體的體積為 $\\frac{\\pi}{3} H(r^{2} + rR + R^{2})$ 。 有一隻空的玻璃杯，其形狀為上述的倒置平截頭體，高度為 $10\\text{ cm}$，杯的邊緣和底的半徑分別為 $4\\text{ cm}$ 和 $3\\text{ cm}$ 。現把水倒入杯中。設 $h\\text{ cm}$ $(0 \\leq h \\leq 10)$ 為於時間 $t\\text{ s}$ 時杯中水的深度（見圖 2）。 (a) 證明於時間 $t\\text{ s}$ 時杯中水的體積 $V\\text{ cm}^{3}$ 可用下式算出：$$ V = \\frac{\\pi}{300}(h^{3} + 90h^{2} + 2700h)\\text{。} $$ (b) 若杯中水的體積以速率 $7\\pi\\text{ cm}^{3}\\text{s}^{-1}$ 遞增，求在 $h = 5$ 時水深的遞增速率。 (6分)</p>\n<p><img alt=\"Figure Q6_1\" src=\"M2_figs_svg/2012/M2_2012_zh_Q06_1.svg\" /></p>\n<p><img alt=\"Figure Q6_2\" src=\"M2_figs_svg/2012/M2_2012_zh_Q06_2.svg\" /></p>",
    "file": "2012_P2M_題目中文卷.md",
    "report": "((a) (b)) 欠佳。很多考生未能求到應的相似三角形。在求得的考生之中,一些把h和a代入已知的公式後,只寫出已知的答案正確而沒有顯示適當的步驟。 良好。一些考生錯誤地把2700h當作微分法內的常數。部分考生在代入時不小心把已知的7π秒寫為7。",
    "fig_desc": "共有兩幅圖。圖1顯示一個直立平截頭體（實線），由一個較大的直立圓錐體切去頂部的小圓錐體（虛線）而成；上圓面半徑標示為 r，下底圓面（後方為虛線）半徑標示為 R，兩平行圓面之間的鉛垂高度（虛線）標示為 H。圖2顯示一個倒置平截頭體形玻璃杯，杯口半徑為 4 cm（頂部雙向箭頭），杯底半徑為 3 cm（底部虛線處雙向箭頭），總高度為 10 cm（右側鉛垂雙向箭頭）；杯內底部以波紋陰影顯示水體，水深標示為 h cm（左側鉛垂雙向箭頭）。"
@@ -63733,8 +63733,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": " 圖3顯示平行六面體 OADBECFG。設  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$  ,  $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  及  $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  。 (a) 求平行四邊形 OADB 的面積。 (b) 求點  $C$  與平面OADB之間的距離。 (5分)",
-   "html": "<img src=\"M2_figs/2012zh/q7_1.jpg\" alt=\"DSE 2012 M2 第 7 題附圖\">\n<p>圖3顯示平行六面體OADBECFG。設  $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$  ,  $\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$  及  $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  。</p>\n<p>(a) 求平行四邊形 OADB 的面積。</p>\n<p>(b) 求點  $C$  與平面OADB之間的距離。</p>\n<p>(5分)</p>",
+   "text": "圖 3 顯示平行六面體 $OADBECFG$。設 $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$，$\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$ 及 $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$。 (a) 求平行四邊形 $OADB$ 的面積。 (b) 求點 $C$ 與平面 $OADB$ 之間的距離。 (5分)\n\n![Figure Q7_1](M2_figs_svg/2012/M2_2012_zh_Q07.svg)",
+   "html": "<p>圖 3 顯示平行六面體 $OADBECFG$。設 $\\overrightarrow{OA} = 6\\mathbf{i} + 2\\mathbf{j} - \\mathbf{k}$，$\\overrightarrow{OB} = 2\\mathbf{i} + \\mathbf{j}$ 及 $\\overrightarrow{OC} = 5\\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$。 (a) 求平行四邊形 $OADB$ 的面積。 (b) 求點 $C$ 與平面 $OADB$ 之間的距離。 (5分)</p>\n<p><img alt=\"Figure Q7_1\" src=\"M2_figs_svg/2012/M2_2012_zh_Q07.svg\" /></p>",
    "file": "2012_P2M_題目中文卷.md",
    "report": "((a)) 良好。部分常見的錯誤包括: ● 不小心出錯,例如√2+2²+2²=√5; ● 混淆了範疇與向量積的符號; ● 混淆了面積與體積的公式。 (b)  向可。很多考生錯誤地把 1.OC的長度:或 2.C點與OA之間的距離 當作為C點與平面OADB之間的距離。",
    "fig_desc": "一個三維平行六面體 OADBECFG（所有稜邊皆為實線）。底面平行四邊形的頂點依序為 O（前左）、A（前右）、D（後右）及 B（後左）；頂面平行四邊形的對應頂點為 C（對應 O）、F（對應 A）、G（對應 D）及 E（對應 B）。從原點 O 沿稜邊 OA、OB 及 OC 畫有三個向量箭頭。"
@@ -63751,10 +63751,10 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "(a) 解以下線性方程組: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}. $$ (b) 利用(a),或用其他方法,解以下線性方程組: $$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\quad \\text{其中 } \\lambda \\text{ 為常數。} $$ (5分)",
-   "html": "<p>(a) 解以下線性方程組:</p>\n<p>$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}. $$</p>\n<p>(b) 利用(a),或用其他方法,解以下線性方程組:</p>\n<p>$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}, \\quad \\text{其中 } \\lambda \\text{ 為常數。} $$</p>\n<p>(5分)</p>",
+   "text": "(a) 解以下線性方程組：$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}\\text{。} $$ (b) 利用 (a)，或用其他方法，解以下線性方程組：$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}\\text{，}\\quad \\text{其中 } \\lambda \\text{ 為常數。} $$ (5分)",
+   "html": "<p>(a) 解以下線性方程組：$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\end{cases}\\text{。} $$ (b) 利用 (a)，或用其他方法，解以下線性方程組：$$ \\begin{cases} x + y + z = 0 \\\\ 2x - y + 5z = 6 \\\\ x - y + \\lambda z = 4 \\end{cases}\\text{，}\\quad \\text{其中 } \\lambda \\text{ 為常數。} $$ (5分)</p>",
    "file": "2012_P2M_題目中文卷.md",
-   "report": "((a)) 良好。考生不小心出錯是取不正确分的主要原因,例如在增廣矩陣的右邊 股為0,並寫出(1 1 1 1 0) (2 -1 5 0)。 (b)  向可。多於半數考生能夠以代入法或矩陣運算開始作業,但在這兩個情況 下,大部分考生沒有公開處理,λ=3,和λ≠3,兩個情況。"
+   "report": "((a)) 良好。考生不小心出錯是取不正確分的主要原因,例如在增廣矩陣的右邊 股為0,並寫出(1 1 1 1 0) (2 -1 5 0)。 (b)  向可。多於半數考生能夠以代入法或矩陣運算開始作業,但在這兩個情況 下,大部分考生沒有公開處理,λ=3,和λ≠3,兩個情況。"
   },
   {
    "subject": "數學",
@@ -63768,8 +63768,8 @@ window.QB = {
     "積分法",
     "三角學"
    ],
-   "text": "(a) 利用分部積分法, 求  $\\int x \\sin x \\mathrm{~d} x$  。 (b)  圖4顯示由曲線  $y = \\sqrt{x \\sin x}$  (其中  $0 \\leq x \\leq \\pi$  ) 和  $x$  軸圍成的陰影區域。求把該區域繞  $x$  軸旋轉所成立體的體積。 (4分)",
-   "html": "<p>(a) 利用分部積分法, 求  $\\int x \\sin x \\mathrm{~d} x$  。</p>\n<p>(b)</p>\n<img src=\"M2_figs/2012zh/q9_1.jpg\" alt=\"DSE 2012 M2 第 9 題附圖\">\n<p>圖4顯示由線  $y = \\sqrt{x \\sin x}$  (其中  $0 \\leq x \\leq \\pi$  ) 和  $x$  軸圍成的陰影區域。求把該區域繞  $x$  軸旋轉所成立體的體積。</p>\n<p>(4分)</p>",
+   "text": "(a) 利用分部積分法，求 $\\int x \\sin x\\,\\mathrm{d}x$ 。 (b) 圖 4 顯示由曲線 $y = \\sqrt{x \\sin x}$（其中 $0 \\leq x \\leq \\pi$）和 $x$ 軸圍成的陰影區域。求把該區域繞 $x$ 軸旋轉所成立體的體積。 (4分)\n\n![Figure Q9_1](M2_figs_svg/2012/M2_2012_zh_Q09.svg)",
+   "html": "<p>(a) 利用分部積分法，求 $\\int x \\sin x\\,\\mathrm{d}x$ 。 (b) 圖 4 顯示由曲線 $y = \\sqrt{x \\sin x}$（其中 $0 \\leq x \\leq \\pi$）和 $x$ 軸圍成的陰影區域。求把該區域繞 $x$ 軸旋轉所成立體的體積。 (4分)</p>\n<p><img alt=\"Figure Q9_1\" src=\"M2_figs_svg/2012/M2_2012_zh_Q09.svg\" /></p>",
    "file": "2012_P2M_題目中文卷.md",
    "report": "((a)) 優良。然而,部分考生沒有在答案中加上任意常數。 優良。然而,部分考生在求體積的公式內邁漏了π。",
    "fig_desc": "一個直角坐標系，x 軸與 y 軸交於原點 O。實線曲線標示為 y = √(x sin x)，由 (0, 0) 上升至第一象限內偏向右側的單一最高點，再下降至 x = π 與 x 軸相交。曲線與 x 軸在 0 ≤ x ≤ π 之間圍成的整個區域以斜線陰影標示。"
@@ -63785,10 +63785,10 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。\n(a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$\n(b)求  $y$  值的範圍\n[提示: 考生可利用恆等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。]\n(6分)",
-   "html": "<img src=\"M2_figs/2012zh/q10_1.jpg\" alt=\"DSE 2012 M2 第 10 題附圖\">\n<p>在圖5中,  $O A B$  為等腰三角形, 其中  $O A = O B, A B = 1, A Y = y, \\angle A O Y = \\theta$  及  $\\angle B O Y = 3 \\theta$  。</p>\n<p>(a)證明  $y = \\frac{1}{4} \\sec^{2} \\theta$</p>\n<p>(b)求  $y$  值的範圍</p>\n<p>[提示: 考生可利用恆等式  $\\sin 3 \\theta = 3 \\sin \\theta - 4 \\sin^{3} \\theta$  。]</p>\n<p>(6分)</p>",
+   "text": "在圖 5 中，$OAB$ 為等腰三角形，其中 $OA = OB$，$AB = 1$，$AY = y$，$\\angle AOY = \\theta$ 及 $\\angle BOY = 3\\theta$。 (a) 證明 $y = \\frac{1}{4}\\sec^2\\theta$ 。 (b) 求 $y$ 值的範圍。 [提示：考生可利用恆等式 $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$ 。] (6分)\n\n![Figure Q10_1](M2_figs_svg/2012/M2_2012_zh_Q10.svg)",
+   "html": "<p>在圖 5 中，$OAB$ 為等腰三角形，其中 $OA = OB$，$AB = 1$，$AY = y$，$\\angle AOY = \\theta$ 及 $\\angle BOY = 3\\theta$。 (a) 證明 $y = \\frac{1}{4}\\sec^2\\theta$ 。 (b) 求 $y$ 值的範圍。 [提示：考生可利用恆等式 $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$ 。] (6分)</p>\n<p><img alt=\"Figure Q10_1\" src=\"M2_figs_svg/2012/M2_2012_zh_Q10.svg\" /></p>",
    "file": "2012_P2M_題目中文卷.md",
-   "report": "((a)) 令人滿意。大部分考生能夠運用正弦公式得出一個正確方程式,但在這些 考生之中,多數都未能求另一正確的方程式,以得出題目所要求的結果。 此外,部分考生在證明時省卻了適當的步驟,因而未能獲得满分。 (b)  差劣。大部分考生運用-1≤cosθ≤1而不是考慮題目蘊涵的θ值域來開 始作業。\n一般表現",
+   "report": "((a)) 令人滿意。大部分考生能夠運用正弦公式得出一個正確方程式,但在這些 考生之中,多數都未能求另一正確的方程式,以得出題目所要求的結果。 此外,部分考生在證明時省卻了適當的步驟,因而未能獲得滿分。 (b)  差劣。大部分考生運用-1≤cosθ≤1而不是考慮題目蘊涵的θ值域來開 始作業。\n一般表現",
    "fig_desc": "一個等腰三角形 OAB，頂點 O 在上方，水平底邊為 AB（左端為 A，右端為 B）。線段 OY 連接頂點 O 與底邊 AB 上較接近 A 的內點 Y。頂點 O 處，∠AOY 以弧線標示為 θ，∠BOY 以較大弧線標示為 3θ。"
   },
   {
@@ -63802,10 +63802,10 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "(a) 解方程 $$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad (*) $$ (2分) (b)設  $x_{1},x_{2}$ $\\left(x_{1}< x_{2}\\right)$  為  $(^{*})$  的根。設  $P = \\left( \\begin{array}{cc}a & c \\\\ b & 1 \\end{array} \\right)$  。已知 $$ \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right) = x_{1}\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right), \\quad \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) = x_{2}\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) \\quad \\text{及} \\quad \\left|P\\right| = 1 $$ 其中  $a、b$  及  $c$  為常數。 (i) 求  $P$  。 (ii)計算  $P^{-1}\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}P$ (iii) 利用(b)(ii),計算  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$ 。 (11分)",
-   "html": "<p>(a) 解方程</p>\n<p>$$ \\left| \\begin{array}{cc}1 - x & 4 \\\\ 2 & 3 - x \\end{array} \\right| = 0 \\qquad (*) $$</p>\n<p>(2分)</p>\n<p>(b)設  $x_{1},x_{2}$ $\\left(x_{1}< x_{2}\\right)$  為  $(^{*})$  的根。設  $P = \\left( \\begin{array}{cc}a & c \\\\ b & 1 \\end{array} \\right)$  。已知</p>\n<p>$$ \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right) = x_{1}\\left( \\begin{array}{c}a \\\\ b \\end{array} \\right), \\quad \\left( \\begin{array}{cc}1 & 4 \\\\ 2 & 3 \\end{array} \\right)\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) = x_{2}\\left( \\begin{array}{c}c \\\\ 1 \\end{array} \\right) \\quad \\text{及} \\quad \\left|P\\right| = 1 $$</p>\n<p>其中  $a、b$  及  $c$  為常數。</p>\n<p>(i) 求  $P$  。</p>\n<p>(ii)計算  $P^{-1}\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}P$</p>\n<p>(iii) 利用(b)(ii),計算  $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$ 。 (11分)</p>",
+   "text": "(a) 解方程 $$ \\begin{vmatrix} 1 - x & 4 \\\\ 2 & 3 - x \\end{vmatrix} = 0 \\qquad (*)\\text{。} $$ (2分) (b) 設 $x_1, x_2$ ($x_1 < x_2$) 為 $(*)$ 的根。設 $P = \\begin{pmatrix} a & c \\\\ b & 1 \\end{pmatrix}$。已知 $$ \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}\\begin{pmatrix} a \\\\ b \\end{pmatrix} = x_1\\begin{pmatrix} a \\\\ b \\end{pmatrix}, \\quad \\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} = x_2\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} \\quad \\text{及} \\quad |P| = 1, $$ 其中 $a$、$b$ 及 $c$ 為常數。 (i) 求 $P$。 (ii) 計算 $P^{-1}\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}P$。 (iii) 利用 (b)(ii)，計算 $\\begin{pmatrix} 1 & 4 \\\\ 2 & 3 \\end{pmatrix}^{12}$。 (11分)",
+   "html": "<p>(a) 解方程 $$ \\begin{vmatrix} 1 - x &amp; 4 \\\\ 2 &amp; 3 - x \\end{vmatrix} = 0 \\qquad (*)\\text{。} $$ (2分) (b) 設 $x_1, x_2$ ($x_1 &lt; x_2$) 為 $(*)$ 的根。設 $P = \\begin{pmatrix} a &amp; c \\\\ b &amp; 1 \\end{pmatrix}$。已知 $$ \\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}\\begin{pmatrix} a \\\\ b \\end{pmatrix} = x_1\\begin{pmatrix} a \\\\ b \\end{pmatrix}, \\quad \\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} = x_2\\begin{pmatrix} c \\\\ 1 \\end{pmatrix} \\quad \\text{及} \\quad |P| = 1, $$ 其中 $a$、$b$ 及 $c$ 為常數。 (i) 求 $P$。 (ii) 計算 $P^{-1}\\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}P$。 (iii) 利用 (b)(ii)，計算 $\\begin{pmatrix} 1 &amp; 4 \\\\ 2 &amp; 3 \\end{pmatrix}^{12}$。 (11分)</p>",
    "file": "2012_P2M_題目中文卷.md",
-   "report": "((a) (i) (ii) (iii)) 優異。超過百分之九十考生獲得满分。 優良。部分考生沒有運用|P|=1,另外部分考生在求得a·b和c 之後沒有清楚寫出P為答案。 令人滿意。部分考生邁漏了|P|=1,然後在求P-1時再次計算P 的行列式。部分考生寫出P-1(1 4 2 3)P=P-1(1 4 2 3)P=1 2 3)。 令人滿意。部分常見的錯誤包括: ●(1 4)12= (P-1(1 4 2 3)P)12; ●(1 4)12= (112 412 212 312)12; ●(1 4)12= (112 412 212 312)12; ●(-1 0)12= (-1 0 512)12。"
+   "report": "((a) (i) (ii) (iii)) 優異。超過百分之九十考生獲得滿分。 優良。部分考生沒有運用|P|=1,另外部分考生在求得a·b和c 之後沒有清楚寫出P為答案。 令人滿意。部分考生邁漏了|P|=1,然後在求P-1時再次計算P 的行列式。部分考生寫出P-1(1 4 2 3)P=P-1(1 4 2 3)P=1 2 3)。 令人滿意。部分常見的錯誤包括: ●(1 4)12= (P-1(1 4 2 3)P)12; ●(1 4)12= (112 412 212 312)12; ●(1 4)12= (112 412 212 312)12; ●(-1 0)12= (-1 0 512)12。"
   },
   {
    "subject": "數學",
@@ -63818,8 +63818,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": " 圖6顯示一個不等邊銳角三角形 ABC,其中  $D$  為  $AB$  的中點,  $G$  為形心,  $O$  為外心。設  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  和  $\\overrightarrow{OC} = \\mathbf{c}$ 。 (a) 以  $\\mathbf{a}$、$\\mathbf{b}$ 及 $\\mathbf{c}$  表  $\\overrightarrow{AG}$ 。 (3分) (b)已知  $E$  是  $A B$  上一點使得  $C E$  為頂垂線。將  $O G$  延長,使與  $C E$  相交於  $F$  。 (i)證明  $\\Delta D O G\\sim \\Delta C F G$  。 由此求  $F G:G O$  。 (ii)證明  $\\overrightarrow{A F} = \\mathbf{b} + \\mathbf{c}$  。 由此證明  $F$  是  $\\Delta ABC$  的垂心。 (9分)",
-   "html": "<img src=\"M2_figs/2012zh/q12_1.jpg\" alt=\"DSE 2012 M2 第 12 題附圖\">\n<p>圖6顯示一個不等邊角角三角形ABC,其中  $D$  為  $AB$  的中點,  $G$  為形心,  $O$  為外心。設  $\\overrightarrow{OA} = \\mathbf{a}$ ,  $\\overrightarrow{OB} = \\mathbf{b}$  和  $\\overrightarrow{OC} = \\mathbf{c}$ 。</p>\n<p>(a) 以  $\\mathbf{a}$、$\\mathbf{b}$ 及 $\\mathbf{c}$  表  $\\overrightarrow{AG}$ 。</p>\n<p>(3分)</p>\n<p>(b)已知  $E$  是  $A B$  上一點使得  $C E$  為頂垂線。將  $O G$  延長,使與  $C E$  相交於  $F$  。</p>\n<p>(i)證明  $\\Delta D O G\\sim \\Delta C F G$  。</p>\n<p>由此求  $F G:G O$  。</p>\n<p>(ii)證明  $\\overrightarrow{A F} = \\mathbf{b} + \\mathbf{c}$  。</p>\n<p>由此證明  $F$  是  $\\Delta ABC$  的垂心。 (9分)</p>",
+   "text": "圖 6 顯示一個不等邊銳角三角形 $ABC$，其中 $D$ 為 $AB$ 的中點，$G$ 為形心，$O$ 為外心。設 $\\overrightarrow{OA} = \\mathbf{a}$，$\\overrightarrow{OB} = \\mathbf{b}$ 和 $\\overrightarrow{OC} = \\mathbf{c}$。 (a) 以 $\\mathbf{a}$、$\\mathbf{b}$ 及 $\\mathbf{c}$ 表 $\\overrightarrow{AG}$。 (3分) (b) 已知 $E$ 是 $AB$ 上一點使得 $CE$ 為頂垂線。將 $OG$ 延長，使與 $CE$ 相交於 $F$。 (i) 證明 $\\Delta DOG \\sim \\Delta CFG$。由此求 $FG:GO$。 (ii) 證明 $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$。由此證明 $F$ 是 $\\Delta ABC$ 的垂心。 (9分)\n\n![Figure Q12_1](M2_figs_svg/2012/M2_2012_zh_Q12.svg)",
+   "html": "<p>圖 6 顯示一個不等邊銳角三角形 $ABC$，其中 $D$ 為 $AB$ 的中點，$G$ 為形心，$O$ 為外心。設 $\\overrightarrow{OA} = \\mathbf{a}$，$\\overrightarrow{OB} = \\mathbf{b}$ 和 $\\overrightarrow{OC} = \\mathbf{c}$。 (a) 以 $\\mathbf{a}$、$\\mathbf{b}$ 及 $\\mathbf{c}$ 表 $\\overrightarrow{AG}$。 (3分) (b) 已知 $E$ 是 $AB$ 上一點使得 $CE$ 為頂垂線。將 $OG$ 延長，使與 $CE$ 相交於 $F$。 (i) 證明 $\\Delta DOG \\sim \\Delta CFG$。由此求 $FG:GO$。 (ii) 證明 $\\overrightarrow{AF} = \\mathbf{b} + \\mathbf{c}$。由此證明 $F$ 是 $\\Delta ABC$ 的垂心。 (9分)</p>\n<p><img alt=\"Figure Q12_1\" src=\"M2_figs_svg/2012/M2_2012_zh_Q12.svg\" /></p>",
    "file": "2012_P2M_題目中文卷.md",
    "fig_desc": "一個不等邊銳角三角形 ABC，水平底邊為 AB（左下為 A，右下為 B），頂點 C 位於上方偏左。底邊 AB 上以小短線標示中點 D。三角形內部以「×」標示兩個不同點：G（形心）位於 O（外心）的左上方。圖中未繪出內部連線。"
   },
@@ -63835,8 +63835,8 @@ window.QB = {
     "積分法",
     "三角學"
    ],
-   "text": "(a) (i)  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  其中  $\\frac{-\\pi}{2} < u< \\frac{\\pi}{2}$  。證明  $u = \\frac{-\\pi}{5}$  。 (ii)  $\\tan v = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  求  $v$  ，其中  $\\frac{- \\pi}{2} < v < \\frac{\\pi}{2}$  。 (4分) (b)(i) 將  $x^{2} + 2x\\cos {\\frac{2\\pi}{5}} + 1$  表示為  $(x + a)^{2} + b^{2}$  的形式，其中  $a$  和  $b$  為常數。 (ii)計算  $\\int_{-1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\mathrm{d}x$ (c) 計算  $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\mathrm{d}x$ (6分) (3分)",
-   "html": "<p>(a) (i)  $\\tan u = \\frac{-1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  其中  $\\frac{-\\pi}{2} < u< \\frac{\\pi}{2}$  。證明  $u = \\frac{-\\pi}{5}$  。</p>\n<p>(ii)  $\\tan v = \\frac{1 + \\cos{\\frac{2\\pi}{5}}}{\\sin{\\frac{2\\pi}{5}}}$  求  $v$  ，其中  $\\frac{- \\pi}{2} < v < \\frac{\\pi}{2}$  。</p>\n<p>(4分)</p>\n<p>(b)(i) 將  $x^{2} + 2x\\cos {\\frac{2\\pi}{5}} + 1$  表示為  $(x + a)^{2} + b^{2}$  的形式，其中  $a$  和  $b$  為常數。</p>\n<p>(ii)計算  $\\int_{-1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\mathrm{d}x$</p>\n<p>(c) 計算  $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\mathrm{d}x$</p>\n<p>(6分)</p>\n<p>(3分)</p>",
+   "text": "(a) (i) 設 $\\tan u = \\frac{-1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$，其中 $\\frac{-\\pi}{2} < u < \\frac{\\pi}{2}$。證明 $u = \\frac{-\\pi}{5}$。 (ii) 設 $\\tan v = \\frac{1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$。求 $v$，其中 $\\frac{-\\pi}{2} < v < \\frac{\\pi}{2}$。 (4分) (b) (i) 將 $x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1$ 表示為 $(x + a)^{2} + b^{2}$ 的形式，其中 $a$ 和 $b$ 為常數。 (ii) 計算 $\\int_{-1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\,\\mathrm{d}x$ 。 (6分) (c) 計算 $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\,\\mathrm{d}x$ 。 (3分)",
+   "html": "<p>(a) (i) 設 $\\tan u = \\frac{-1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$，其中 $\\frac{-\\pi}{2} &lt; u &lt; \\frac{\\pi}{2}$。證明 $u = \\frac{-\\pi}{5}$。 (ii) 設 $\\tan v = \\frac{1 + \\cos\\frac{2\\pi}{5}}{\\sin\\frac{2\\pi}{5}}$。求 $v$，其中 $\\frac{-\\pi}{2} &lt; v &lt; \\frac{\\pi}{2}$。 (4分) (b) (i) 將 $x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1$ 表示為 $(x + a)^{2} + b^{2}$ 的形式，其中 $a$ 和 $b$ 為常數。 (ii) 計算 $\\int_{-1}^{1}\\frac{\\sin\\frac{2\\pi}{5}}{x^{2} + 2x\\cos\\frac{2\\pi}{5} + 1}\\,\\mathrm{d}x$ 。 (6分) (c) 計算 $\\int_{-1}^{1}\\frac{\\sin\\frac{7\\pi}{5}}{x^{2} + 2x\\cos\\frac{7\\pi}{5} + 1}\\,\\mathrm{d}x$ 。 (3分)</p>",
    "file": "2012_P2M_題目中文卷.md"
   },
   {
@@ -63851,8 +63851,8 @@ window.QB = {
     "微分法",
     "積分法"
    ],
-   "text": "考慮曲線 $\\Gamma : y = k x^{p}$ , 其中 $k > 0, p > 0$ 。在圖 7 中, $\\Gamma$ 於 $A(a, k a^{p})$ 的切線與 $x$ 軸相交於 $B(-a, 0)$ , 其中 $a > 0$ 。 (a) 證明 $p = \\frac{1}{2}$ 。 (3分) (b)設 $a = 1$ 。如圖8所示,圓 $C$ 與 $\\Gamma$ 相切於點 $A$。$C$ 的半徑為 2，其圓心在 $y$ 軸上。 (i) 證明 $k = \\frac{2\\sqrt{3}}{3}$ 。 (ii) 求由 $\\Gamma$、$C$ 及 $y$ 軸所圍成陰影區域的面積。 (9分)",
-   "html": "<p>考慮曲線  $\\Gamma : y = k x^{p}$ , 其中  $k > 0, p > 0$ 。在圖 7 中,  $\\Gamma$  於  $A(a, k a^{p})$  的切線與  $x$  軸相交於  $B(-a, 0)$ , 其中  $a > 0$ 。</p>\n<img src=\"M2_figs/2012zh/q14_1.jpg\" alt=\"DSE 2012 M2 第 14 題附圖\">\n<p>(a) 證明  $p = \\frac{1}{2}$ 。</p>\n<p>(3分)</p>\n<p>(b)設  $a = 1$  。如圖8所示,圓  $C$  與  $\\Gamma$  相切於點  $A$。$C$  的半徑為 2，其圓心在  $y$  軸上。</p>\n<img src=\"M2_figs/2012zh/q14_2.jpg\" alt=\"DSE 2012 M2 第 14 題附圖\">\n<p>(i) 證明  $k = \\frac{2\\sqrt{3}}{3}$ 。</p>\n<p>(ii) 求由  $\\Gamma$、$C$  及  $y$  軸所圍成陰影區域的面積。</p>\n<p>(9分)</p>",
+   "text": "考慮曲線 $\\Gamma : y = kx^{p}$，其中 $k > 0$，$p > 0$。在圖 7 中，$\\Gamma$ 於 $A(a, ka^{p})$ 的切線與 $x$ 軸相交於 $B(-a, 0)$，其中 $a > 0$。 (a) 證明 $p = \\frac{1}{2}$。 (3分) (b) 設 $a = 1$。如圖 8 所示，圓 $C$ 與 $\\Gamma$ 相切於點 $A$。$C$ 的半徑為 $2$，其圓心在 $y$ 軸上。 (i) 證明 $k = \\frac{2\\sqrt{3}}{3}$。 (ii) 求由 $\\Gamma$、$C$ 及 $y$ 軸所圍成陰影區域的面積。 (9分)\n\n![Figure Q14_1](M2_figs_svg/2012/M2_2012_zh_Q14_1.svg)\n\n![Figure Q14_2](M2_figs_svg/2012/M2_2012_zh_Q14_2.svg)",
+   "html": "<p>考慮曲線 $\\Gamma : y = kx^{p}$，其中 $k &gt; 0$，$p &gt; 0$。在圖 7 中，$\\Gamma$ 於 $A(a, ka^{p})$ 的切線與 $x$ 軸相交於 $B(-a, 0)$，其中 $a &gt; 0$。 (a) 證明 $p = \\frac{1}{2}$。 (3分) (b) 設 $a = 1$。如圖 8 所示，圓 $C$ 與 $\\Gamma$ 相切於點 $A$。$C$ 的半徑為 $2$，其圓心在 $y$ 軸上。 (i) 證明 $k = \\frac{2\\sqrt{3}}{3}$。 (ii) 求由 $\\Gamma$、$C$ 及 $y$ 軸所圍成陰影區域的面積。 (9分)</p>\n<p><img alt=\"Figure Q14_1\" src=\"M2_figs_svg/2012/M2_2012_zh_Q14_1.svg\" /></p>\n<p><img alt=\"Figure Q14_2\" src=\"M2_figs_svg/2012/M2_2012_zh_Q14_2.svg\" /></p>",
    "file": "2012_P2M_題目中文卷.md",
    "fig_desc": "兩幅直角坐標平面圖，x 軸與 y 軸交於原點 O。圖7顯示一條由原點 O 陡直上升至第一象限且向右凹下的曲線 Γ；一條直線切線於點 A(a, ka^p) 與 Γ 相切，交負 x 軸於 B(-a, 0)，並於 A 下方交正 y 軸。圖8顯示相同的曲線 Γ 及過 B(-1, 0) 與 A(1, k) 的切線，另有一圓 C 其圓心在正 y 軸上，圓周於點 A(1, k) 與曲線 Γ 及切線相切。由正 y 軸（從 O 至圓 C 最底點）、圓 C 下方弧線及曲線 Γ（從 O 至 A(1, k)）所圍成的小區域以斜線陰影標示。"
   },
@@ -63867,8 +63867,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。(4分)",
-   "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。(4分)</p>",
+   "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。（4 分）",
+   "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(\\sin 2x)$ 。（4 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "令人滿意。大部分考生從基本原理求導數時懂得基礎公式，並且運用「和化積公式」處理三角數式，但很多考生卻因沒有明確顯示limsinh/h→h=1而失分。"
   },
@@ -63883,8 +63883,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "假設在  $(1 + ax)^n$  的展式中  $x$  和  $x^2$  項的係數分別為 -20 和 180, 求  $a$  和  $n$  的值。(4分)",
-   "html": "<p>假設在  $(1 + ax)^n$  的展式中  $x$  和  $x^2$  項的係數分別為 -20 和 180, 求  $a$  和  $n$  的值。(4分)</p>",
+   "text": "假設在 $(1 + ax)^n$ 的展式中 $x$ 和 $x^2$ 項的係數分別為 $-20$ 和 $180$，求 $a$ 和 $n$ 的值。（4 分）",
+   "html": "<p>假設在 $(1 + ax)^n$ 的展式中 $x$ 和 $x^2$ 項的係數分別為 $-20$ 和 $180$，求 $a$ 和 $n$ 的值。（4 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "優良。然而，部分考生因沒有顯示求出n和a的步驟而失分。少數考生沒有正確地表示C²= n(n-1)/2。"
   },
@@ -63899,8 +63899,8 @@ window.QB = {
    "tags": [
     "數列與級數"
    ],
-   "text": "以數學歸納法,證明對所有正整數  $n$ , $$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1} $$ (5分)",
-   "html": "<p>以數學歸納法,證明對所有正整數  $n$ ,</p>\n<p>$$ 1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\dots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1} $$</p>\n<p>(5分)</p>",
+   "text": "以數學歸納法，證明對所有正整數 $n$，\n\n$$1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\cdots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}\\text{。}$$\n\n（5 分）",
+   "html": "<p>以數學歸納法，證明對所有正整數 $n$，</p>\n<p>$$1 + \\frac{1}{1 \\times 4} + \\frac{1}{4 \\times 7} + \\frac{1}{7 \\times 10} + \\cdots + \\frac{1}{(3n - 2)(3n + 1)} = \\frac{4n + 1}{3n + 1}\\text{。}$$</p>\n<p>（5 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "優良。部分考生把命題轉化為 1 1×4 4×7 7×10 (3n-2)(3n+1) 4n+1 3n+1 1 然後作出正確的證明 一些普遍的錯誤包括： ■ 對n=1， L.H.S. = 1/1×4 = 1/4 及R.H.S. = (1)+(1+5)/4 L.H.S. = 1 及R.H.S. = 4(0)+(1+5)/4 然指推出命題是不正確的。 ■ 在第二個步驟，「假設到所查正整數而言，陳述是真實的」。 ■ 在因式分解數式分子時略過了必要的步驟 (3k+1)(3k+4) = (3k+1)(3k+5) = (3k+1)(3k+4) = ..."
   },
@@ -63916,8 +63916,8 @@ window.QB = {
     "微分法",
     "對數與指數"
    ],
-   "text": "某曲線於任意點  $(x,y)$  的斜率為  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$  。已知該曲線通過點  $(1,e)$  。 (a) 求該曲線的方程。 (b) 求該曲線於曲線與  $y$ 軸交點的切線方程。 (5分)",
-   "html": "<p>某曲線於任意點  $(x,y)$  的斜率為  $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$  。已知該曲線通過點  $(1,e)$  。</p>\n<p>(a) 求該曲線的方程。</p>\n<p>(b) 求該曲線於曲線與  $y$ 軸交點的切線方程。</p>\n<p>(5分)</p>",
+   "text": "某曲線於任意點 $(x, y)$ 的斜率為 $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$ 。已知該曲線通過點 $(1, e)$ 。\n\n(a) 求該曲線的方程。\n\n(b) 求該曲線於曲線與 $y$ 軸交點的切線方程。\n\n（5 分）",
+   "html": "<p>某曲線於任意點 $(x, y)$ 的斜率為 $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = e^{x} - 1$ 。已知該曲線通過點 $(1, e)$ 。</p>\n<p>(a) 求該曲線的方程。</p>\n<p>(b) 求該曲線於曲線與 $y$ 軸交點的切線方程。</p>\n<p>（5 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "優良。然而，部分考生在答案中遭漏了不定積分的任意常數，因而未能藉着代入(1,e)點求得逼任意常數的值。 令人滿意。部分考生未能正確地求得y輪截距。很多考生在求於該點的斜率時，卻錯誤地計算e^0-1=-1。部分考生在求得曲線於(0,2)切y輪時，便隨即說明切線的方程是y=2，但沒有說明理由。"
   },
@@ -63932,10 +63932,10 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "考慮一連續函數  $f(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$  。已知 <table><tr><td>x</td><td>x &lt; -1</td><td>-1</td><td>-1 &lt; x &lt; 0</td><td>0</td><td>0 &lt; x &lt; 1</td><td>1</td><td>x &gt; 1</td></tr><tr><td>f'(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f\"(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table> (「+」與「−」分別標示「正值」與「負值」。) (a) 求所有極大及/或極小點和拐點。 (b) 求  $y = f(x)$  的圖像的漸近線。 (c) 在第 7 頁中描繪  $y = f(x)$  的圖像。 (6分)",
-   "html": "<p>考慮一連續函數  $f(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$  。已知</p>\n<p><table><tr><td>x</td><td>x &lt; -1</td><td>-1</td><td>-1 &lt; x &lt; 0</td><td>0</td><td>0 &lt; x &lt; 1</td><td>1</td><td>x &gt; 1</td></tr><tr><td>f'(x)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td></tr><tr><td>f\"(x)</td><td>+</td><td>0</td><td>-</td><td>-</td><td>-</td><td>0</td><td>+</td></tr></table></p>\n<p>(「+」與「−」分別標示「正值」與「負值」。)</p>\n<p>(a) 求所有極大及/或極小點和拐點。</p>\n<p>(b) 求  $y = f(x)$  的圖像的漸近線。</p>\n<p>(c) 在第 7 頁中描繪  $y = f(x)$  的圖像。</p>\n<p>(6分)</p>",
+   "text": "考慮一連續函數 $\\mathrm{f}(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$ 。已知\n\n<table><tr><td><i>x</i></td><td><i>x</i> &lt; −1</td><td>−1</td><td>−1 &lt; <i>x</i> &lt; 0</td><td>0</td><td>0 &lt; <i>x</i> &lt; 1</td><td>1</td><td><i>x</i> &gt; 1</td></tr><tr><td>f'(<i>x</i>)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td></tr><tr><td>f''(<i>x</i>)</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td><td>0</td><td>+</td></tr></table>\n\n（「+」與「−」分別標示「正值」與「負值」。）\n\n(a) 求所有極大及/或極小點和拐點。\n\n(b) 求 $y = \\mathrm{f}(x)$ 的圖像的漸近線。\n\n(c) 在第 7 頁中描繪 $y = \\mathrm{f}(x)$ 的圖像。\n\n（6 分）",
+   "html": "<p>考慮一連續函數 $\\mathrm{f}(x) = \\frac{3 - 3x^{2}}{3 + x^{2}}$ 。已知</p>\n<table><tr><td><i>x</i></td><td><i>x</i> &lt; −1</td><td>−1</td><td>−1 &lt; <i>x</i> &lt; 0</td><td>0</td><td>0 &lt; <i>x</i> &lt; 1</td><td>1</td><td><i>x</i> &gt; 1</td></tr><tr><td>f'(<i>x</i>)</td><td>+</td><td>+</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td></tr><tr><td>f''(<i>x</i>)</td><td>+</td><td>0</td><td>−</td><td>−</td><td>−</td><td>0</td><td>+</td></tr></table>\n\n<p>（「+」與「−」分別標示「正值」與「負值」。）</p>\n<p>(a) 求所有極大及/或極小點和拐點。</p>\n<p>(b) 求 $y = \\mathrm{f}(x)$ 的圖像的漸近線。</p>\n<p>(c) 在第 7 頁中描繪 $y = \\mathrm{f}(x)$ 的圖像。</p>\n<p>（6 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
-   "report": "優良。然而，部分考生沒有察覺可從表中直接找到答案。因而花時兩条「(x)和f&#x27;(x)。少數考生錯識混淆了「極大點」、「極小點」和「拐點」等術語。 良好。然而，部分考生混淆了「水平」與「垂直」，並為出「y=-3是垂直漸近線」。部分考生在得出正確數式f(x)=1/3+12/x²+3後，卻錯識地說出「x=-√3和x=√3是垂直漸近線」。x=±√3i是垂直漸近線」等等。"
+   "report": "優良。然而，部分考生沒有察覺可從表中直接找到答案。因而花時兩條「(x)和f'(x)。少數考生錯識混淆了「極大點」、「極小點」和「拐點」等術語。 良好。然而，部分考生混淆了「水平」與「垂直」，並為出「y=-3是垂直漸近線」。部分考生在得出正確數式f(x)=1/3+12/x²+3後，卻錯識地說出「x=-√3和x=√3是垂直漸近線」。x=±√3i是垂直漸近線」等等。"
   },
   {
    "subject": "數學",
@@ -63948,10 +63948,10 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "圖1顯示由 $C\\colon y = \\frac{- x^{2}}{2} +2x + 4$、$L_{1}\\colon y = 4$ 和 $L_{2}:x = 5$ 圍成的陰影區域。已知 $C$ 與 $L_{1}$ 相交於(0,4)和(4,4)。 (a) 求陰影區域的面積。 (b) 求把陰影區域繞 $L_{1}$ 旋轉所得旋轉體的體積。 (6分)",
-   "html": "<img src=\"M2_figs/2013zh/q6_2.jpg\" alt=\"DSE 2013 M2 第 6 題附圖\">\n<p>圖1顯示由  $C\\colon y = \\frac{- x^{2}}{2} +2x + 4$、$L_{1}\\colon y = 4$  和  $L_{2}:x = 5$  圍成的陰影區域。已知  $C$  與  $L_{1}$  相交於(0,4)和(4,4)。</p>\n<p>(a) 求陰影區域的面積。</p>\n<p>(b) 求把陰影區域繞  $L_{1}$  旋轉所得旋轉體的體積。</p>\n<p>(6分)</p>",
+   "text": "圖 1 顯示由 $C\\colon y = \\frac{-x^{2}}{2} + 2x + 4$、$L_{1}\\colon y = 4$ 和 $L_{2}\\colon x = 5$ 圍成的陰影區域。已知 $C$ 與 $L_{1}$ 相交於 $(0, 4)$ 和 $(4, 4)$ 。\n\n(a) 求陰影區域的面積。\n\n(b) 求把陰影區域繞 $L_{1}$ 旋轉所得旋轉體的體積。\n\n（6 分）\n\n![Figure Q6_2](M2_figs_svg/2013/M2_2013_zh_Q06.svg)",
+   "html": "<p>圖 1 顯示由 $C\\colon y = \\frac{-x^{2}}{2} + 2x + 4$、$L_{1}\\colon y = 4$ 和 $L_{2}\\colon x = 5$ 圍成的陰影區域。已知 $C$ 與 $L_{1}$ 相交於 $(0, 4)$ 和 $(4, 4)$ 。</p>\n<p>(a) 求陰影區域的面積。</p>\n<p>(b) 求把陰影區域繞 $L_{1}$ 旋轉所得旋轉體的體積。</p>\n<p>（6 分）</p>\n<p><img alt=\"Figure Q6_2\" src=\"M2_figs_svg/2013/M2_2013_zh_Q06.svg\" /></p>",
    "file": "2013_P2M_題目中文卷.md",
-   "report": "令人滿意。雖然在每個拐點的一階數數都如已知的表所顯示為非零，但不少考生錯識地把兩個拐點會為平穩點。少數考生在圖像中遺漏了所有標示。\n((a)) 優良。大部分考生在求得多项式的被積函数方面具備基本技巧，並且以積方法求出面積。考生普遍的錯誤是 面積 = ∫4 [(-x²/2 + 2x + 4) - 4] dx + ∫5 [5 - (-x²/2 + 2x + 4)] dx。\n尚可。百分之四十考生在這部分取得零分，頗多考生錯誤以外般法求體積。很多考生運用 ∫4 [(-x²/2 + 2x + 4 - 4)] dx + ∫5 [5 - (-x²/2 + 2x + 4 - 4)] dx 而不是簡單直接的方法 ∫5 [5 - (-x²/2 + 2x + 4 - 4)] dx 求體積。",
+   "report": "令人滿意。雖然在每個拐點的一階數數都如已知的表所顯示為非零，但不少考生錯識地把兩個拐點會為平穩點。少數考生在圖像中遺漏了所有標示。\n((a)) 優良。大部分考生在求得多項式的被積函數方面具備基本技巧，並且以積方法求出面積。考生普遍的錯誤是 面積 = ∫4 [(-x²/2 + 2x + 4) - 4] dx + ∫5 [5 - (-x²/2 + 2x + 4)] dx。\n尚可。百分之四十考生在這部分取得零分，頗多考生錯誤以外般法求體積。很多考生運用 ∫4 [(-x²/2 + 2x + 4 - 4)] dx + ∫5 [5 - (-x²/2 + 2x + 4 - 4)] dx 而不是簡單直接的方法 ∫5 [5 - (-x²/2 + 2x + 4 - 4)] dx 求體積。",
    "fig_desc": "一個以 O 為原點的直角坐標系，顯示一條開口向下的拋物線 C（交正 y 軸於一點）、一條通過該 y 截距的水平線 L1（並於第一象限右方再交 C 於另一點），以及一條位於更右側且向下延伸至正 x 軸的鉛垂線 L2（與 L1 及 C 的右側下降支相交）。由 C、L1 及 L2 圍成兩個斜線陰影區域：上方較大的弓形區域在 L1 以上、C 以下；下方較小的曲邊三角形區域在 L1 以下、C 以上及 L2 以左。"
   },
   {
@@ -63965,10 +63965,10 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a)證明等式  $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$ (b)利用(a),證明等式  $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ (5分)",
-   "html": "<p>(a)證明等式  $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$</p>\n<p>(b)利用(a),證明等式  $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$</p>\n<p>(5分)</p>",
+   "text": "(a) 證明恆等式 $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$ 。\n\n(b) 利用 (a)，證明恆等式 $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ 。\n\n（5 分）",
+   "html": "<p>(a) 證明恆等式 $\\tan x = \\frac{\\sin 2x}{1 + \\cos 2x}$ 。</p>\n<p>(b) 利用 (a)，證明恆等式 $\\tan y = \\frac{\\sin 8y \\cos 4y \\cos 2y}{(1 + \\cos 8y)(1 + \\cos 4y)(1 + \\cos 2y)}$ 。</p>\n<p>（5 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
-   "report": "((a)) 優異。超過百分之九十考生取得滿分，但在這些考生中，頗多考生沒有運用直接步骤作出錯明。舉例如：部分考生沒有直接導換cos2x=2cos²x-1，而是寫出cos2x=cos²x-sin²x，然後運用cos²x=1-sin²x 來簡化分母。\n尚可。很多考生沒有適當運用(a)的恆等式，並且犯了以下的錯誤： sin8y 1+cos8y 1+cos4y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1-1 √x²+4x²+3=√(x+2)²-1。"
+   "report": "((a)) 優異。超過百分之九十考生取得滿分，但在這些考生中，頗多考生沒有運用直接步驟作出錯明。舉例如：部分考生沒有直接導換cos2x=2cos²x-1，而是寫出cos2x=cos²x-sin²x，然後運用cos²x=1-sin²x 來簡化分母。\n尚可。很多考生沒有適當運用(a)的恆等式，並且犯了以下的錯誤： sin8y 1+cos8y 1+cos4y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1+cos2y 1-1 √x²+4x²+3=√(x+2)²-1。"
   },
   {
    "subject": "數學",
@@ -63981,8 +63981,8 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "設 $M$ 為矩陣 $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中 $k \\neq 0$ 。 (a) 求 $M^{-1}$ 。 (b) 若 $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求 $k$ 的值。 (5分)",
-   "html": "<p>設  $M$  為矩陣  $\\left( \\begin{array}{lll}1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{array} \\right)$ , 其中  $k \\neq 0$  。</p>\n<p>(a) 求  $M^{-1}$  。</p>\n<p>(b) 若  $M\\left( \\begin{array}{l}x \\\\ 1 \\\\ z \\end{array} \\right) = \\left( \\begin{array}{l}2 \\\\ 2 \\\\ 1 \\end{array} \\right)$ , 求  $k$  的值。</p>\n<p>(5分)</p>",
+   "text": "設 $M$ 為矩陣 $\\begin{pmatrix} 1 & k & 0 \\\\ 0 & 1 & 1 \\\\ k & 0 & 0 \\end{pmatrix}$，其中 $k \\neq 0$ 。\n\n(a) 求 $M^{-1}$ 。\n\n(b) 若 $M\\begin{pmatrix} x \\\\ 1 \\\\ z \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$，求 $k$ 的值。\n\n（5 分）",
+   "html": "<p>設 $M$ 為矩陣 $\\begin{pmatrix} 1 &amp; k &amp; 0 \\\\ 0 &amp; 1 &amp; 1 \\\\ k &amp; 0 &amp; 0 \\end{pmatrix}$，其中 $k \\neq 0$ 。</p>\n<p>(a) 求 $M^{-1}$ 。</p>\n<p>(b) 若 $M\\begin{pmatrix} x \\\\ 1 \\\\ z \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$，求 $k$ 的值。</p>\n<p>（5 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "((a)) 良好。約有半數考生能正確地求得逆矩陣。部分考生在求M的逆矩陣時，運用了餘因子矩陣，而不是伴隨矩陣。部分考生遺漏了所有負號，而使用了 [1 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 1 √x²+4x²+3=√(x+2)²-1。\n令人滿意。部分考生利用了一些與(a)部分無謂的方法。 一些普遍的錯誤包括： - 些略了矩陣乘法的非交換性質，然後得出： [1 1 1 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 0 0 k 1 √x²+4x²+3=√(x+2)²-1。"
   },
@@ -63998,8 +63998,8 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "考慮下列 $x$、$y$ 和 $z$ 的線性方程組 $$(E): \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases},$$ 其中 $a$ 和 $b$ 為實數。 已知 $(E)$ 有無窮多個解。 (a) 求 $a$ 和 $b$ 的值。 (b) 解 $(E)$。 (5分)",
-   "html": "<p>考慮下列 $x$、$y$ 和 $z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases},$$</p>\n<p>其中 $a$ 和 $b$ 為實數。已知 $(E)$ 有無窮多個解。</p>\n<p>(a) 求 $a$ 和 $b$ 的值。</p>\n<p>(b) 解 $(E)$。</p>\n<p>(5分)</p>",
+   "text": "考慮下列 $x$、$y$ 和 $z$ 的線性方程組\n\n$$(E) \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases}\\text{，}$$\n\n其中 $a$ 和 $b$ 為實數。\n\n已知 $(E)$ 有無窮多個解。\n\n(a) 求 $a$ 和 $b$ 的值。\n\n(b) 解 $(E)$ 。\n\n（5 分）",
+   "html": "<p>考慮下列 $x$、$y$ 和 $z$ 的線性方程組</p>\n<p>$$(E) \\begin{cases} x - ay + z = 2 \\\\ 2x + (1 - 2a)y + (2 - b)z = a + 4 \\\\ 3x + (1 - 3a)y + (3 - ab)z = 4 \\end{cases}\\text{，}$$</p>\n<p>其中 $a$ 和 $b$ 為實數。</p>\n<p>已知 $(E)$ 有無窮多個解。</p>\n<p>(a) 求 $a$ 和 $b$ 的值。</p>\n<p>(b) 解 $(E)$ 。</p>\n<p>（5 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "((a)) 令人滿意。大部分考生利用高斯消去法或考慮像數矩陣的行列式來開始作業。在利用高斯消去法的考生之中，部分考生得出(ab-b)z=a+2，但未能推論ab-b和a+2兩者均為零。在考慮像數矩陣的行列式的考生之中，部分只設△=0，但沒有留意△=0。\n尚可。在(a)部分取得滿分的考生中，大多數在這部分都取得滿分。"
   },
@@ -64014,8 +64014,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "設 $\\overrightarrow{OA} = 2\\mathbf{i}$ 和 $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ 。 $M$ 為 $OA$ 的中點,而 $N$ 則在 $AB$ 上使得 $BN:NA = k:1 \\circ BM$ 與 $ON$ 相交於 $P$ (見圖2)。 (a) 以 $k$ 表 $\\overrightarrow{ON}$ 。 (b) 若 $A$、$N$、$P$ 與 $M$ 共圓,求 $k$ 的值。 (5分)",
-   "html": "<img src=\"M2_figs/2013zh/q10_1.jpg\" alt=\"DSE 2013 M2 第 10 題附圖\">\n<p>設  $\\overrightarrow{OA} = 2\\mathbf{i}$  和  $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$  。  $M$  為  $OA$  的中點,而  $N$  則在  $AB$  上使得  $BN:NA = k:1 \\circ BM$  與  $ON$  相交於  $P$  (見圖2)。</p>\n<p>(a) 以  $k$  表  $\\overrightarrow{ON}$  。</p>\n<p>(b) 若  $A$、$N$、$P$  與  $M$  共圓,求  $k$  的值。</p>\n<p>(5分)</p>",
+   "text": "設 $\\overrightarrow{OA} = 2\\mathbf{i}$ 和 $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ 。 $M$ 為 $OA$ 的中點，而 $N$ 則在 $AB$ 上使得 $BN : NA = k : 1$ 。 $BM$ 與 $ON$ 相交於 $P$（見圖 2）。\n\n(a) 以 $k$ 表 $\\overrightarrow{ON}$ 。\n\n(b) 若 $A$、$N$、$P$ 與 $M$ 共圓，求 $k$ 的值。\n\n（5 分）\n\n![Figure Q10_1](M2_figs_svg/2013/M2_2013_zh_Q10.svg)",
+   "html": "<p>設 $\\overrightarrow{OA} = 2\\mathbf{i}$ 和 $\\overrightarrow{OB} = \\mathbf{i} + 2\\mathbf{j}$ 。 $M$ 為 $OA$ 的中點，而 $N$ 則在 $AB$ 上使得 $BN : NA = k : 1$ 。 $BM$ 與 $ON$ 相交於 $P$（見圖 2）。</p>\n<p>(a) 以 $k$ 表 $\\overrightarrow{ON}$ 。</p>\n<p>(b) 若 $A$、$N$、$P$ 與 $M$ 共圓，求 $k$ 的值。</p>\n<p>（5 分）</p>\n<p><img alt=\"Figure Q10_1\" src=\"M2_figs_svg/2013/M2_2013_zh_Q10.svg\" /></p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "((a)) 優良。少數考生因為錯誤背記截點公式而失分。\n欠佳。部分考生在邏輯推理方面出錯。他們以為若A、N、P、M是共圓點時，AP一定是直徑，因而指出△ANP=△AMP×90°。另一個常見的錯誤是點積公式中錯誤的向量方向，例如cos△OB=△AMP/△A|AB|。",
    "fig_desc": "一個三角形 OAB，水平底邊為 OA（左下為 O，右下為 A），頂點 B 在上方。點 M 位於底邊 OA 中點，點 N 位於邊 AB 上略低於中點的位置。圖中繪有線段 BM 與 ON，兩者相交於三角形內部點 P。（註：原掃描圖上有少量淡鉛筆作答痕跡，均非題目印刷標記。）"
@@ -64033,8 +64033,8 @@ window.QB = {
     "三角學",
     "對數與指數"
    ],
-   "text": "(a)設  $0< \\theta < \\frac{\\pi}{2}$  。通過求  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  ,或用其他方法,證明  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  其中  $C$  為任意常數。 (2分) (b)(i)利用(a)和適當的代換,證明  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln (u + \\sqrt{u^{2} - 1}) + C$  ,其中  $u > 1$  。 (ii)利用(b)(i),證明  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ 。 (5分) (c)設  $t = \\tan \\phi$  。證明  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$  。 由此計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\mathrm{d}\\phi$  。 (5分)",
-   "html": "<p>(a)設  $0< \\theta < \\frac{\\pi}{2}$  。通過求  $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln (\\sec \\theta +\\tan \\theta)$  ,或用其他方法,證明  $\\int \\sec \\theta \\mathrm{d}\\theta = \\ln (\\sec \\theta +\\tan \\theta) + C$  其中  $C$  為任意常數。 (2分)</p>\n<p>(b)(i)利用(a)和適當的代換,證明  $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln (u + \\sqrt{u^{2} - 1}) + C$  ,其中  $u > 1$  。</p>\n<p>(ii)利用(b)(i),證明  $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\mathrm{d}x = \\ln (6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ 。 (5分)</p>\n<p>(c)設  $t = \\tan \\phi$  。證明  $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$  。</p>\n<p>由此計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\mathrm{d}\\phi$  。 (5分)</p>",
+   "text": "(a) 設 $0 < \\theta < \\frac{\\pi}{2}$ 。通過求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln(\\sec \\theta + \\tan \\theta)$，或用其他方法，證明 $\\int \\sec \\theta \\,\\mathrm{d}\\theta = \\ln(\\sec \\theta + \\tan \\theta) + C$，其中 $C$ 為任意常數。（2 分）\n\n(b) (i) 利用 (a) 和適當的代換，證明 $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln(u + \\sqrt{u^{2} - 1}) + C$，其中 $u > 1$ 。\n\n(ii) 利用 (b)(i)，證明 $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\,\\mathrm{d}x = \\ln(6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ 。（5 分）\n\n(c) 設 $t = \\tan \\phi$ 。證明 $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$ 。\n\n由此計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\,\\mathrm{d}\\phi$ 。（5 分）",
+   "html": "<p>(a) 設 $0 &lt; \\theta &lt; \\frac{\\pi}{2}$ 。通過求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\ln(\\sec \\theta + \\tan \\theta)$，或用其他方法，證明 $\\int \\sec \\theta \\,\\mathrm{d}\\theta = \\ln(\\sec \\theta + \\tan \\theta) + C$，其中 $C$ 為任意常數。（2 分）</p>\n<p>(b) (i) 利用 (a) 和適當的代換，證明 $\\int \\frac{\\mathrm{d}u}{\\sqrt{u^{2} - 1}} = \\ln(u + \\sqrt{u^{2} - 1}) + C$，其中 $u &gt; 1$ 。</p>\n<p>(ii) 利用 (b)(i)，證明 $\\int_{0}^{1} \\frac{2x}{\\sqrt{x^{4} + 4x^{2} + 3}}\\,\\mathrm{d}x = \\ln(6 + 4\\sqrt{2} - 3\\sqrt{3} - 2\\sqrt{6})$ 。（5 分）</p>\n<p>(c) 設 $t = \\tan \\phi$ 。證明 $\\frac{\\mathrm{d}\\phi}{\\mathrm{d}t} = \\frac{1}{1 + t^{2}}$ 。</p>\n<p>由此計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\tan\\phi}{\\sqrt{1 + 2\\cos^{2}\\phi}}\\,\\mathrm{d}\\phi$ 。（5 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "((a)) 優良。超過四分之三考生取得滿分。\n良好。部分考生運用了錯誤的代入法u=tanθ，因而失分。\n欠佳。半數考生在這部分取不到得分。很多考生沒有改變積分的上、下限。部分考生在得出已知的答案時忽略了有理化，因而失分。另一個普遍的錯誤是√x²+4x²+3=√(x+2)²-1。"
   },
@@ -64050,8 +64050,8 @@ window.QB = {
     "微分法",
     "三角學"
    ],
-   "text": "在圖3中,座落在筆直河岸的兩間房子 $A$ 和 $B$ 相距 $40 \\mathrm{~m}$ 。河的寬度為 $30 \\mathrm{~m}$ 。起初,智朗站在河對岸與 $A$ 相距 $30 \\mathrm{~m}$ 的起點處 $P$ 。位於 $A$ 的智朗的妻子看著他以恆速率 $7 \\mathrm{~ms}^{- 1}$ 沿河岸跑了 $x \\mathrm{~m}$ 到達 $Q$ 點,然後以恆速率 $1.4 \\mathrm{~ms}^{- 1}$ 沿直線游向 $B$ ,最終到達 $B$ 。 (a)設 $T$ 秒為智朗由 $P$ 到 $B$ 的時間。 (i)以 $\\mathbf{x}$ 表 $T$ 。 (ii)當 $T$ 達到極小值時,證明 $\\mathbf{x}$ 滿足方程 $2x^{2} - 160x + 3125 = 0$ 。 由此證明 $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{~m}$ 。 (6分) (b)在圖4中,智朗正由 $Q$ 游向 $B$ ,其中 $QB$ 取(a)(ii)所述的值,設 $\\angle MAB = \\alpha$ 和 $\\angle ABM = \\beta$ 其中 $M$ 為智朗的位置。 (i)通過求 $\\sin \\beta$ 和 $\\cos \\beta$ ,證明 $MB = \\frac{200\\tan\\alpha}{\\tan\\alpha + 2\\sqrt{6}}$ 。 (ii)求當 $\\alpha = 0.2$ 弧度時 $\\alpha$ 的變率,答案須準確至4位小數。 (7分)",
-   "html": "<img src=\"M2_figs/2013zh/q12_2.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<img src=\"M2_figs/2013zh/q12_3.jpg\" alt=\"DSE 2013 M2 第 12 題附圖\">\n<p>在圖3中,座落在筆直河岸的兩間房子  $A$  和  $B$  相距  $40 \\mathrm{~m}$  。河的寬度為  $30 \\mathrm{~m}$  。起初,智朗站在河對岸與  $A$  相距  $30 \\mathrm{~m}$  的起點處  $P$  。位於  $A$  的智朗的妻子看著他以恆速率  $7 \\mathrm{~ms}^{- 1}$  沿河岸跑了  $x \\mathrm{~m}$  到達  $Q$  點,然後以恆速率  $1.4 \\mathrm{~ms}^{- 1}$  沿直線游向  $B$  ,最終到達  $B$  。</p>\n<p>(a)設  $T$  秒為智朗由  $P$  到  $B$  的時間。</p>\n<p>(i)以  $\\mathbf{x}$  表  $T$  。</p>\n<p>(ii)當  $T$  達到極小值時,證明  $\\mathbf{x}$  滿足方程  $2x^{2} - 160x + 3125 = 0$  。</p>\n<p>由此證明  $QB = \\frac{25\\sqrt{6}}{2} \\mathrm{~m}$ 。 (6分)</p>\n<p>(b)在圖4中,智朗正由  $Q$  游向  $B$  ,其中  $QB$  取(a)(ii)所述的值,設  $\\angle MAB = \\alpha$  和  $\\angle ABM = \\beta$  其中  $M$  為智朗的位置。</p>\n<p>(i)通過求  $\\sin \\beta$  和  $\\cos \\beta$  ,證明  $MB = \\frac{200\\tan\\alpha}{\\tan\\alpha + 2\\sqrt{6}}$  。</p>\n<p>(ii)求當  $\\alpha = 0.2$  弧度時  $\\alpha$  的變率,答案須準確至4位小數。</p>\n<p>(7分)</p>",
+   "text": "在圖 3 中，座落在筆直河岸邊的兩間房子 $A$ 和 $B$ 相距 $40\\mathrm{m}$ 。河的寬度恆為 $30\\mathrm{m}$ 。起初，智朗站在河對岸與 $A$ 相距 $30\\mathrm{m}$ 的起點處 $P$ 。位於 $A$ 的智朗的妻子看著他以恆速率 $7\\mathrm{m}\\,\\mathrm{s}^{-1}$ 沿河岸跑了 $x\\mathrm{m}$ 到達 $Q$ 點，然後以恆速率 $1.4\\mathrm{m}\\,\\mathrm{s}^{-1}$ 沿直線游向 $B$，最終到達 $B$ 。\n\n(a) 設 $T$ 秒為智朗由 $P$ 到 $B$ 的時間。\n\n(i) 以 $x$ 表 $T$ 。\n\n(ii) 當 $T$ 達到極小值時，證明 $x$ 滿足方程 $2x^{2} - 160x + 3125 = 0$ 。\n\n由此證明 $QB = \\frac{25\\sqrt{6}}{2}\\mathrm{m}$ 。（6 分）\n\n(b) 在圖 4 中，智朗正由 $Q$ 游向 $B$，其中 $QB$ 取 (a)(ii) 所述的值。設 $\\angle MAB = \\alpha$ 和 $\\angle ABM = \\beta$，其中 $M$ 為智朗的位置。\n\n(i) 通過求 $\\sin \\beta$ 和 $\\cos \\beta$，證明 $MB = \\frac{200\\tan\\alpha}{\\tan\\alpha + 2\\sqrt{6}}$ 。\n\n(ii) 求當 $\\alpha = 0.2$ 弧度時 $\\alpha$ 的變率，答案須準確至 4 位小數。（7 分）\n\n![Figure Q12_2](M2_figs_svg/2013/M2_2013_zh_Q12_1.svg)\n\n![Figure Q12_3](M2_figs_svg/2013/M2_2013_zh_Q12_2.svg)",
+   "html": "<p>在圖 3 中，座落在筆直河岸邊的兩間房子 $A$ 和 $B$ 相距 $40\\mathrm{m}$ 。河的寬度恆為 $30\\mathrm{m}$ 。起初，智朗站在河對岸與 $A$ 相距 $30\\mathrm{m}$ 的起點處 $P$ 。位於 $A$ 的智朗的妻子看著他以恆速率 $7\\mathrm{m}\\,\\mathrm{s}^{-1}$ 沿河岸跑了 $x\\mathrm{m}$ 到達 $Q$ 點，然後以恆速率 $1.4\\mathrm{m}\\,\\mathrm{s}^{-1}$ 沿直線游向 $B$，最終到達 $B$ 。</p>\n<p>(a) 設 $T$ 秒為智朗由 $P$ 到 $B$ 的時間。</p>\n<p>(i) 以 $x$ 表 $T$ 。</p>\n<p>(ii) 當 $T$ 達到極小值時，證明 $x$ 滿足方程 $2x^{2} - 160x + 3125 = 0$ 。</p>\n<p>由此證明 $QB = \\frac{25\\sqrt{6}}{2}\\mathrm{m}$ 。（6 分）</p>\n<p>(b) 在圖 4 中，智朗正由 $Q$ 游向 $B$，其中 $QB$ 取 (a)(ii) 所述的值。設 $\\angle MAB = \\alpha$ 和 $\\angle ABM = \\beta$，其中 $M$ 為智朗的位置。</p>\n<p>(i) 通過求 $\\sin \\beta$ 和 $\\cos \\beta$，證明 $MB = \\frac{200\\tan\\alpha}{\\tan\\alpha + 2\\sqrt{6}}$ 。</p>\n<p>(ii) 求當 $\\alpha = 0.2$ 弧度時 $\\alpha$ 的變率，答案須準確至 4 位小數。（7 分）</p>\n<p><img alt=\"Figure Q12_2\" src=\"M2_figs_svg/2013/M2_2013_zh_Q12_1.svg\" /></p>\n<p><img alt=\"Figure Q12_3\" src=\"M2_figs_svg/2013/M2_2013_zh_Q12_2.svg\" /></p>",
    "file": "2013_P2M_題目中文卷.md",
    "fig_desc": "兩幅圖顯示一條寬度均勻為 30 m（左側鉛垂雙向箭頭）的水平河流，水面以波紋陰影表示。上河岸有兩座小房子圖示，左為 A、右為 B，相距 40 m（頂部水平雙向箭頭）。圖3顯示起點 P 位於下河岸、正對 A 的位置；粗箭頭先沿下河岸向右從 P 至 Q（距離標示為 x m），再沿直線游向對岸的 B。圖4顯示下河岸的 Q 點以粗箭頭連至 B，線段 QB 上有一點 M，另有虛線連接 A 與 M；上河岸處，∠MAB 標示為 α（AB 與虛線 AM 之間），∠ABM 標示為 β（AB 與 QB 之間）。"
   },
@@ -64066,8 +64066,8 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "對於任意矩陣 $M = \\left( \\begin{array}{cc}a & b \\\\ c & d \\end{array} \\right)$ , 定義 $\\operatorname{tr}(M) = a + d$ 。 設 $A$ 和 $B$ 為 $2 \\times 2$ 矩陣, 使得 $BAB^{- 1} = \\left( \\begin{array}{cc}1 & 0 \\\\ 0 & 3 \\end{array} \\right)$ 。 (a) (i) 對於任意矩陣 $N = \\left( \\begin{array}{cc}e & f \\\\ g & h \\end{array} \\right)$ , 證明 $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$ 。 (ii) 證明 $\\operatorname{tr}(A) = 4$ 。 (iii) 求 $\\left|A\\right|$ 的值。 (6分) (b)設 $C = \\left( \\begin{array}{c c}{p} & {q}\\\\ {r} & {s} \\end{array} \\right)$ 。已知對於某些非零矩陣 $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和相異純量 $\\lambda_{1}$ 和 $\\lambda_{2}$ , $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{1}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和 $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{2}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ (i) 證明 $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$ 和 $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ 。 (ii) 證明 $\\lambda_{1}$ 和 $\\lambda_{2}$ 為方程 $A^{2} - \\operatorname{tr}(C) \\cdot \\lambda + \\left|C\\right| = 0$ 的根。 (5分) (c) 求 $\\lambda$ 的兩值使得對於某些非零矩陣 $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right), A \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ 。 (2分)",
-   "html": "<p>對於任意矩陣  $M = \\left( \\begin{array}{cc}a & b \\\\ c & d \\end{array} \\right)$ , 定義  $\\operatorname{tr}(M) = a + d$ 。</p>\n<p>設  $A$  和  $B$  為  $2 \\times 2$  矩陣, 使得  $BAB^{- 1} = \\left( \\begin{array}{cc}1 & 0 \\\\ 0 & 3 \\end{array} \\right)$ 。</p>\n<p>(a) (i) 對於任意矩陣  $N = \\left( \\begin{array}{cc}e & f \\\\ g & h \\end{array} \\right)$ , 證明  $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$ 。</p>\n<p>(ii) 證明  $\\operatorname{tr}(A) = 4$ 。</p>\n<p>(iii) 求  $\\left|A\\right|$  的值。</p>\n<p>(6分)</p>\n<p>(b)設  $C = \\left( \\begin{array}{c c}{p} & {q}\\\\ {r} & {s} \\end{array} \\right)$  。已知對於某些非零矩陣  $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$  和相異純量  $\\lambda_{1}$  和  $\\lambda_{2}$  ,  $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{1}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$  和 $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{2}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$</p>\n<p>(i) 證明  $\\left| \\begin{array}{cc}p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{array} \\right| = 0$  和  $\\left| \\begin{array}{cc}p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{array} \\right| = 0$ 。</p>\n<p>(ii) 證明  $\\lambda_{1}$  和  $\\lambda_{2}$  為方程  $A^{2} - \\operatorname{tr}(C) \\cdot \\lambda + \\left|C\\right| = 0$  的根。</p>\n<p>(5分)</p>\n<p>(c) 求  $\\lambda$  的兩值使得對於某些非零矩陣  $\\left( \\begin{array}{c}x \\\\ y \\end{array} \\right), A \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right) = \\lambda \\left( \\begin{array}{c}x \\\\ y \\end{array} \\right)$ 。</p>\n<p>(2分)</p>",
+   "text": "對於任意矩陣 $M = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$，定義 $\\operatorname{tr}(M) = a + d$ 。\n\n設 $A$ 和 $B$ 為 $2 \\times 2$ 矩陣，使得 $BAB^{-1} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 3 \\end{pmatrix}$ 。\n\n(a) (i) 對於任意矩陣 $N = \\begin{pmatrix} e & f \\\\ g & h \\end{pmatrix}$，證明 $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$ 。\n\n(ii) 證明 $\\operatorname{tr}(A) = 4$ 。\n\n(iii) 求 $|A|$ 的值。（6 分）\n\n(b) 設 $C = \\begin{pmatrix} p & q \\\\ r & s \\end{pmatrix}$ 。已知對於某些非零矩陣 $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和相異純量 $\\lambda_{1}$ 和 $\\lambda_{2}$，$C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{1}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和 $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{2}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 。\n\n(i) 證明 $\\begin{vmatrix} p - \\lambda_{1} & q \\\\ r & s - \\lambda_{1} \\end{vmatrix} = 0$ 和 $\\begin{vmatrix} p - \\lambda_{2} & q \\\\ r & s - \\lambda_{2} \\end{vmatrix} = 0$ 。\n\n(ii) 證明 $\\lambda_{1}$ 和 $\\lambda_{2}$ 為方程 $\\lambda^{2} - \\operatorname{tr}(C) \\cdot \\lambda + |C| = 0$ 的根。（5 分）\n\n(c) 求 $\\lambda$ 的兩值使得對於某些非零矩陣 $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$，$A\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 。（2 分）",
+   "html": "<p>對於任意矩陣 $M = \\begin{pmatrix} a &amp; b \\\\ c &amp; d \\end{pmatrix}$，定義 $\\operatorname{tr}(M) = a + d$ 。</p>\n<p>設 $A$ 和 $B$ 為 $2 \\times 2$ 矩陣，使得 $BAB^{-1} = \\begin{pmatrix} 1 &amp; 0 \\\\ 0 &amp; 3 \\end{pmatrix}$ 。</p>\n<p>(a) (i) 對於任意矩陣 $N = \\begin{pmatrix} e &amp; f \\\\ g &amp; h \\end{pmatrix}$，證明 $\\operatorname{tr}(MN) = \\operatorname{tr}(NM)$ 。</p>\n<p>(ii) 證明 $\\operatorname{tr}(A) = 4$ 。</p>\n<p>(iii) 求 $|A|$ 的值。（6 分）</p>\n<p>(b) 設 $C = \\begin{pmatrix} p &amp; q \\\\ r &amp; s \\end{pmatrix}$ 。已知對於某些非零矩陣 $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和相異純量 $\\lambda_{1}$ 和 $\\lambda_{2}$，$C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{1}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 和 $C\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda_{2}\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 。</p>\n<p>(i) 證明 $\\begin{vmatrix} p - \\lambda_{1} &amp; q \\\\ r &amp; s - \\lambda_{1} \\end{vmatrix} = 0$ 和 $\\begin{vmatrix} p - \\lambda_{2} &amp; q \\\\ r &amp; s - \\lambda_{2} \\end{vmatrix} = 0$ 。</p>\n<p>(ii) 證明 $\\lambda_{1}$ 和 $\\lambda_{2}$ 為方程 $\\lambda^{2} - \\operatorname{tr}(C) \\cdot \\lambda + |C| = 0$ 的根。（5 分）</p>\n<p>(c) 求 $\\lambda$ 的兩值使得對於某些非零矩陣 $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$，$A\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\lambda\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ 。（2 分）</p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "((a) (i)) 令人滿意。部分考生混淆了謝與轉置。部分考生正確地計算MN和NM,但沒有求tr(MN)和tr(NM)。其他錯誤包括tr(MN)=(a+d)tr(e f)和tr(MN)=tr(M)tr(N)。\n差劣。很多考生作出如tr(BAB-1)=tr(BB-1A)般的錯誤。部分考生錯誤地利用(a)(i)來指出A=AB-1B=BAB-1(1 0)。雖然部分考生可以使用這不正確的結果來推算出答案,但不能獲得準確分。\n差劣。很多考生在(a)(i)錯誤指出A=(1 0 3),沒有列出步驟便寫下答案。部分考生寫出1 0 3=4。部分考生指出|A=tr(A)。部分考生只背記以往試卷的解法,然後寫出如(BAB-1)n=BA#B-1等的東西,並用來推論|A|=3。頗多考生累數地展開(a b)1 0 (a b) c d)來解答(a)(ii)和(ii)部分。部分考生最後都得出正確答案。\n差劣。很多考生錯誤地從(p-λ1q(x)=0推論出(p-λ1q(x)=0,因而p=s=λ1及q=r=0。部分考生寫出錯誤的東西,例如|p-λ1q(x)=0和(p q(x) x) y) = λ(x) x) y)。\n差劣。很多考生未能證明有關的結果,因為在之前的部分出錯,例如利用λ1=λ2或p=s=λ1、q=r=0等。部分考生嘗試考慮根的和與積末證明結果,但大部分考生都不能完成論證。\n差劣。超過百分之九十考生在這部分取不到分數。有些在較前部分犯了錯誤的考生宣稱(1 0 (x) y) = λ(x),然後推論λ=1或3。"
   },
@@ -64082,8 +64082,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "圖5顯示一個固定四面體OABC,其中 $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$ 。 $P$ 是一個可變點,使得 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$ ,設 $D$ 為固定點,使得 $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$ 。設 $\\overrightarrow{OA} = \\mathbf{a}$ , $\\overrightarrow{OB} = \\mathbf{b}$ , $\\overrightarrow{OC} = \\mathbf{c}$ , $\\overrightarrow{OP} = \\mathbf{p}$ 和 $\\overrightarrow{OD} = \\mathbf{d}$ 。 (a)(i)證明 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$ 。 (ii)利用(a)(i),證明 $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$ 。 (iii)證明 $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$ 。 由此證明 $P$ 位於以 $D$ 為球心且有固定半徑的球體上。 (8分) (b)(i)思聲稱 $O$ 位於(a)(ii)提到的球體上。你是否同意?解釋你的答案。 (ii)假設 $P_{1}$、$P_{2}$ 和 $P_{3}$ 為(a)(iii)所指球體上的三個相異點,使得 $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$ 。思聲稱通過 $P_{1}$、$P_{2}$ 和 $P_{3}$ 的圓的半徑為 $OD$ 。你是否同意?解釋你的答案。 (4分)",
-   "html": "<img src=\"M2_figs/2013zh/q14_1.jpg\" alt=\"DSE 2013 M2 第 14 題附圖\">\n<p>圖5顯示一個固定四面體OABC,其中  $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$  。  $P$  是一個可變點,使得  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$  ,設  $D$  為固定點,使得  $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$  。設  $\\overrightarrow{OA} = \\mathbf{a}$  ,  $\\overrightarrow{OB} = \\mathbf{b}$  ,  $\\overrightarrow{OC} = \\mathbf{c}$  ,  $\\overrightarrow{OP} = \\mathbf{p}$  和  $\\overrightarrow{OD} = \\mathbf{d}$  。</p>\n<p>(a)(i)證明  $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$  。</p>\n<p>(ii)利用(a)(i),證明  $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$  。</p>\n<p>(iii)證明  $\\left|\\mathbf{p} - \\mathbf{d}\\right| = \\left|\\mathbf{d}\\right|$  。</p>\n<p>由此證明  $P$  位於以  $D$  為球心且有固定半徑的球體上。</p>\n<p>(8分)</p>\n<p>(b)(i)思聲稱  $O$  位於(a)(ii)提到的球體上。你是否同意?解釋你的答案。</p>\n<p>(ii)假設  $P_{1}$、$P_{2}$  和  $P_{3}$  為(a)(iii)所指球體上的三個相異點,使得  $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$  。思聲稱通過  $P_{1}$、$P_{2}$  和  $P_{3}$  的圓的半徑為  $OD$  。你是否同意?解釋你的答案。</p>\n<p>(4分)</p>",
+   "text": "圖 5 顯示一個固定四面體 $OABC$，其中 $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$ 。 $P$ 是一個可變點，使得 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$ 。設 $D$ 為固定點，使得 $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$ 。設 $\\overrightarrow{OA} = \\mathbf{a}$，$\\overrightarrow{OB} = \\mathbf{b}$，$\\overrightarrow{OC} = \\mathbf{c}$，$\\overrightarrow{OP} = \\mathbf{p}$ 和 $\\overrightarrow{OD} = \\mathbf{d}$ 。\n\n(a) (i) 證明 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$ 。\n\n(ii) 利用 (a)(i)，證明 $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$ 。\n\n(iii) 證明 $|\\mathbf{p} - \\mathbf{d}| = |\\mathbf{d}|$ 。\n\n由此證明 $P$ 位於以 $D$ 為球心且有固定半徑的球體上。（8 分）\n\n(b) (i) 思晴聲稱 $O$ 位於 (a)(iii) 提到的球體上。你是否同意？解釋你的答案。\n\n(ii) 假設 $P_{1}$、$P_{2}$ 和 $P_{3}$ 為 (a)(iii) 所指球體上的三個相異點，使得 $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$ 。思晴聲稱通過 $P_{1}$、$P_{2}$ 和 $P_{3}$ 的圓的半徑為 $OD$ 。你是否同意？解釋你的答案。（4 分）\n\n![Figure Q14_1](M2_figs_svg/2013/M2_2013_zh_Q14.svg)",
+   "html": "<p>圖 5 顯示一個固定四面體 $OABC$，其中 $\\angle AOB = \\angle BOC = \\angle COA = 90^{\\circ}$ 。 $P$ 是一個可變點，使得 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} + \\overrightarrow{BP} \\cdot \\overrightarrow{CP} + \\overrightarrow{CP} \\cdot \\overrightarrow{AP} = 0$ 。設 $D$ 為固定點，使得 $\\overrightarrow{OD} = \\frac{\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC}}{3}$ 。設 $\\overrightarrow{OA} = \\mathbf{a}$，$\\overrightarrow{OB} = \\mathbf{b}$，$\\overrightarrow{OC} = \\mathbf{c}$，$\\overrightarrow{OP} = \\mathbf{p}$ 和 $\\overrightarrow{OD} = \\mathbf{d}$ 。</p>\n<p>(a) (i) 證明 $\\overrightarrow{AP} \\cdot \\overrightarrow{BP} = \\mathbf{p} \\cdot \\mathbf{p} - (\\mathbf{a} + \\mathbf{b}) \\cdot \\mathbf{p}$ 。</p>\n<p>(ii) 利用 (a)(i)，證明 $\\mathbf{p} \\cdot \\mathbf{p} = 2\\mathbf{p} \\cdot \\mathbf{d}$ 。</p>\n<p>(iii) 證明 $|\\mathbf{p} - \\mathbf{d}| = |\\mathbf{d}|$ 。</p>\n<p>由此證明 $P$ 位於以 $D$ 為球心且有固定半徑的球體上。（8 分）</p>\n<p>(b) (i) 思晴聲稱 $O$ 位於 (a)(iii) 提到的球體上。你是否同意？解釋你的答案。</p>\n<p>(ii) 假設 $P_{1}$、$P_{2}$ 和 $P_{3}$ 為 (a)(iii) 所指球體上的三個相異點，使得 $\\overrightarrow{DP_{1}} \\times \\overrightarrow{DP_{2}} = \\overrightarrow{DP_{2}} \\times \\overrightarrow{DP_{3}}$ 。思晴聲稱通過 $P_{1}$、$P_{2}$ 和 $P_{3}$ 的圓的半徑為 $OD$ 。你是否同意？解釋你的答案。（4 分）</p>\n<p><img alt=\"Figure Q14_1\" src=\"M2_figs_svg/2013/M2_2013_zh_Q14.svg\" /></p>",
    "file": "2013_P2M_題目中文卷.md",
    "report": "((a) (i)) 令人滿意。部分考生在推算(p-a)(p-b)=p-p-(a+b)·p 時沒有提及a·b=0,因而失分。\n欠佳。很多考生未能把在(a)(i)部分得出的結果接上AP·BP+BP·CP+CP·AP=0。部分考生考慮AP·BP+BP·CP+CP·AP=(p-a)-(p-b)+(p-b)-(p-c)+(p-c)-(p-a)。並重複他們在(a)(i)部分的計算。\n差劣。頗多考生作出下列錯誤的論證: p·p=2p·d p·p-p·d = p·d p·(p-d)=p·d p-d = d ∴|p-d|=|d| 大部分考生在最後一部分的解釋中,不明白固定半徑的意思,也未能察覺|DP|=D與P之間的距離。\n差劣。由於大部分考生在較前部分未能充分理解幾何意義,因此他們未能運用PD=OD來作出結論。\n差劣。很少考生嘗試作答這部分。在這些考生中,大部分均未能運用又積的幾何意義或平面的法線向量的概念。",
    "fig_desc": "一個四面體 OABC 的三維透視圖。實線邊構成前方三角形面 ABC（頂端為 A，左下為 B，右下為 C）。三角形內部有三條虛線邊 OA、OB 及 OC 交於後方的頂點 O，O 點周圍繪有三個點線直角符號，表示稜邊 OA、OB 及 OC 兩兩互相垂直。面 ABC 外側右上方另有一獨立黑點標示為 P。"
@@ -64099,8 +64099,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "在 $(1 - 4x)^2 (1 + x)^n$ 的展式中, $x$ 的係數是1。 (a) 求 $n$ 的值。 (b) 求 $x^2$ 的係數。 (4分)",
-   "html": "<p>在  $(1 - 4x)^2 (1 + x)^n$  的展式中, $x$  的係數是1。</p>\n<p>(a) 求  $n$  的值。</p>\n<p>(b) 求  $x^2$  的係數。</p>\n<p>(4分)</p>",
+   "text": "在 $(1 - 4x)^2 (1 + x)^n$ 的展式中，$x$ 的係數是 $1$。 (a) 求 $n$ 的值。 (b) 求 $x^2$ 的係數。（4 分）",
+   "html": "<p>在 $(1 - 4x)^2 (1 + x)^n$ 的展式中，$x$ 的係數是 $1$。 (a) 求 $n$ 的值。 (b) 求 $x^2$ 的係數。（4 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b)) 優異。 優良。少數考生忽略了積數式中的x²項必須包括兩個乘數式中各自的x項的積。"
   },
@@ -64115,8 +64115,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "考慮曲線  $C: y = x^{3} - 3x$  。 (a) 從基本原理求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  。 (b) 求當  $C$  遞減時  $x$  的取值範圍。 (5分)",
-   "html": "<p>考慮曲線  $C: y = x^{3} - 3x$  。</p>\n<p>(a) 從基本原理求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  。</p>\n<p>(b) 求當  $C$  遞減時  $x$  的取值範圍。</p>\n<p>(5分)</p>",
+   "text": "考慮曲線 $C: y = x^3 - 3x$。 (a) 從基本原理求 $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$。 (b) 求當 $C$ 遞減時 $x$ 的取值範圍。（5 分）",
+   "html": "<p>考慮曲線 $C: y = x^3 - 3x$。 (a) 從基本原理求 $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$。 (b) 求當 $C$ 遞減時 $x$ 的取值範圍。（5 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b)) 優異。部分考生不能夠取得滿分,因為他們略過了從分母和分子消去變量的步驟。 令人滿意。不少考生不必要地求出二級導數。"
   },
@@ -64131,8 +64131,8 @@ window.QB = {
    "tags": [
     "對數與指數"
    ],
-   "text": "求曲線  $x \\ln y + y = 2$  於該曲線與  $y$ 軸交點的切線方程。 (5分)",
-   "html": "<p>求曲線  $x \\ln y + y = 2$  於該曲線與  $y$ 軸交點的切線方程。</p>\n<p>(5分)</p>",
+   "text": "求曲線 $x \\ln y + y = 2$ 於該曲線與 $y$ 軸交點的切線方程。（5 分）",
+   "html": "<p>求曲線 $x \\ln y + y = 2$ 於該曲線與 $y$ 軸交點的切線方程。（5 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "優良。不少考生拙劣地表達答案為y=-ln2x+2。"
   },
@@ -64148,8 +64148,8 @@ window.QB = {
     "微分法",
     "三角學"
    ],
-   "text": "設 $x = 2y + \\sin y$ 。求 $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$，答案以 $y$ 表示。 (3分)",
-   "html": "<p>設 $x = 2y + \\sin y$ 。求 $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$，答案以 $y$ 表示。 (3分)</p>",
+   "text": "設 $x = 2y + \\sin y$。求 $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$，答案以 $y$ 表示。（3 分）",
+   "html": "<p>設 $x = 2y + \\sin y$。求 $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$，答案以 $y$ 表示。（3 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "令人滿意。考生有以下錯誤概念: d²y/dx²=1/d²x; dy² d²y/dx²=(dy/dx)²。"
   },
@@ -64164,8 +64164,8 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "(a) 求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , 其中 $x< 9$ 。 (b) 利用代換積分法, 求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , 其中 $-3< x< 3$ 。 (6分)",
-   "html": "<p>(a) 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$ , 其中  $x< 9$  。</p>\n<p>(b) 利用代換積分法, 求  $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$ , 其中  $-3< x< 3$  。</p>\n<p>(6分)</p>",
+   "text": "(a) 求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$，其中 $x < 9$。 (b) 利用代換積分法，求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$，其中 $-3 < x < 3$。（6 分）",
+   "html": "<p>(a) 求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x}}$，其中 $x &lt; 9$。 (b) 利用代換積分法，求 $\\int \\frac{\\mathrm{d}x}{\\sqrt{9 - x^2}}$，其中 $-3 &lt; x &lt; 3$。（6 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b)) 優良。然而,少數考生利用三角代入,例如x=9sin²θ,並作出拙劣的運算。 良好。不少考生嘗試把這部分與在(a)部分得出的結果連結,但卻沒有進一步得出結果。少數考生使用定義域的±3為積分法的極限,錯誤地把不定積分改變為定積分。"
   },
@@ -64181,8 +64181,8 @@ window.QB = {
     "積分法",
     "對數與指數"
    ],
-   "text": "(a) 求 $\\int x e^{-x} \\mathrm{~d} x$ 。 (b) 圖1顯示由曲線 $y = x e^{- x}$ 和直線 $y = \\frac{x}{e}$ 圍成的陰影區域。求陰影區域的面積。 (6分)",
-   "html": "<p>(a) 求  $\\int x e^{-x} \\mathrm{~d} x$  。</p>\n<p>(b)</p>\n<img src=\"M2_figs/2014zh/q6_1.jpg\" alt=\"DSE 2014 M2 第 6 題附圖\">\n<p>圖1顯示由線  $y = x e^{- x}$  和直線  $y = \\frac{x}{e}$  圍成的陰影區域。求陰影區域的面積。</p>\n<p>(6分)</p>",
+   "text": "(a) 求 $\\int x e^{-x}\\,\\mathrm{d}x$。 (b) 圖 1 顯示由曲線 $y = x e^{-x}$ 和直線 $y = \\frac{x}{e}$ 圍成的陰影區域。求陰影區域的面積。（6 分）\n\n![Figure Q6_1](M2_figs_svg/2014/M2_2014_zh_Q06.svg)",
+   "html": "<p>(a) 求 $\\int x e^{-x}\\,\\mathrm{d}x$。 (b) 圖 1 顯示由曲線 $y = x e^{-x}$ 和直線 $y = \\frac{x}{e}$ 圍成的陰影區域。求陰影區域的面積。（6 分）</p>\n<p><img alt=\"Figure Q6_1\" src=\"M2_figs_svg/2014/M2_2014_zh_Q06.svg\" /></p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b)) 優異。 良好。一些考生錯誤把∫xe-1dx當作為必須透過分部積分法而得的積分。",
    "fig_desc": "一個直角坐標系，x 軸與 y 軸交於原點 O。曲線標示為 y = x e^(-x)，由 O 點陡升至第一象限的單一最高點，再向右緩緩下降。通過 O 點的直線標示為 y = x/e，於曲線最高點略左處再次與曲線相交。由 O 點至該交點之間，曲線（上界）與直線（下界）圍成的透鏡狀區域以斜線陰影標示。"
@@ -64198,8 +64198,8 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "設  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ . (a) 以數學歸納法證明對所有正整數  $n$ ,  $A^{n + 1} = 2^n A$ 。 (b) 僅儀利用(a)的結果進行以下推導: $$ \\boxed{ \\begin{array}{l}A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$ 解釋為何僅儀得出錯誤的結論。 (7分)",
-   "html": "<p>設  $A = \\left( \\begin{array}{lll}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{array} \\right)$ .</p>\n<p>(a) 以數學歸納法證明對所有正整數  $n$ ,  $A^{n + 1} = 2^n A$ 。</p>\n<p>(b) 僅儀利用(a)的結果進行以下推導:</p>\n<p>$$ \\boxed{ \\begin{array}{l}A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$</p>\n<p>解釋為何僅儀得出錯誤的結論。 (7分)</p>",
+   "text": "設 $A = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}$。 (a) 以數學歸納法證明對所有正整數 $n$，$A^{n+1} = 2^n A$。 (b) 偉儀利用 (a) 的結果進行以下推導： $$ \\boxed{ \\begin{array}{l} A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$ 解釋為何偉儀得出錯誤的結論。（7 分）",
+   "html": "<p>設 $A = \\begin{pmatrix} 1 &amp; 0 &amp; 1 \\\\ 0 &amp; 2 &amp; 0 \\\\ 1 &amp; 0 &amp; 1 \\end{pmatrix}$。 (a) 以數學歸納法證明對所有正整數 $n$，$A^{n+1} = 2^n A$。 (b) 偉儀利用 (a) 的結果進行以下推導： $$ \\boxed{ \\begin{array}{l} A^{2} = 2A \\\\ A^{2}A^{-1} = 2AA^{-1} \\\\ A = 2I \\end{array} } $$ 解釋為何偉儀得出錯誤的結論。（7 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b)) 優良。當n=1時,部分考生沒有清楚顯示如何得出A²=2A。 部分考生開始時錯誤地證明當n=k+1時的命題,方法是考慮A^{k+1}+A^{k+2}或2kA+A^{k+2}。 尚可。部分考生錯誤地指出在矩陣乘法之中,指數定律並不成立。部分考生說明det(A)=0,但其後他們沒有指出A-1不存在。"
   },
@@ -64214,8 +64214,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "設 $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$ 、 $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ 和 $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$ 。 (a) 求 $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$ 。 由此求四面體 OPQR 的體積。 (b) 求平面 $OPQ$ 與直線 $OR$ 之間的銳角,準確至最接近的 $0.1^{\\circ}$ 。 (8分)",
-   "html": "<p>設  $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$  和  $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$  。</p>\n<p>(a) 求  $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$  。</p>\n<p>由此求四面體 OPQR 的體積。</p>\n<p>(b) 求平面  $OPQ$  與直線  $OR$  之間的銳角,準確至最接近的  $0.1^{\\circ}$  。</p>\n<p>(8分)</p>",
+   "text": "設 $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$、$\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ 和 $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$。 (a) 求 $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$。由此求四面體 $OPQR$ 的體積。 (b) 求平面 $OPQ$ 與直線 $OR$ 之間的銳角，準確至最接近的 $0.1^{\\circ}$。（8 分）",
+   "html": "<p>設 $\\overrightarrow{OP} = -\\mathbf{i} + 2\\mathbf{j} + 2\\mathbf{k}$、$\\overrightarrow{OQ} = \\mathbf{i} - \\mathbf{j} + 2\\mathbf{k}$ 和 $\\overrightarrow{OR} = 2\\mathbf{i} - 3\\mathbf{j} + 6\\mathbf{k}$。 (a) 求 $\\overrightarrow{OP} \\times \\overrightarrow{OQ}$。由此求四面體 $OPQR$ 的體積。 (b) 求平面 $OPQ$ 與直線 $OR$ 之間的銳角，準確至最接近的 $0.1^{\\circ}$。（8 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b)) 尚可。部分考生把四面體當作為平行六面體。很多考生誤把體積當作為1/3(OP×OQ)·OR。 欠佳。部分考生嘗試透過考慮(a)部分的四面體高度來求有關的角,但卻因為誤解四面體與對應平行六面體的關係而未能求有關的角。部分考生開始時求OP×OQ與OR兩個向量之間的角,但在求得96.8°之後卻未能繼續完成答題。部分考生利用PQ的中點或在PQ上的高度OA錯誤定出角的位置。"
   },
@@ -64231,8 +64231,8 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "(a) 解線性方程組 $\\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}$ 。 (b) 在某店鋪內,小、中、大三款彈珠每顆的價錢分別為 \\$0.5、\\$3 和 \\$5。夢華計劃用盡 \\$100 購買恰好 100 顆彈珠,當中包括 $m$ 顆小彈珠、 $n$ 顆中彈珠和 $k$ 顆大彈珠。夢華聲稱只有一套 $m$、$n$ 和 $k$ 的組合。你是否同意?解釋你的答案。 (6分)",
-   "html": "<p>(a) 解線性方程組  $\\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}$ 。</p>\n<p>(b) 在某店鋪內,小、中、大三款彈珠每顆的價錢分別為  \\$0.5、\\$3 和 \\$5。夢華計劃用盡 \\$100  購買恰好 100 顆彈珠,當中包括  $m$  顆小彈珠、 $n$  顆中彈珠和  $k$  顆大彈珠。夢華聲稱只有一套  $m$、$n$  和  $k$  的組合。你是否同意?解釋你的答案。</p>\n<p>(6分)</p>",
+   "text": "(a) 解線性方程組 $\\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}$。 (b) 在某店鋪內，小、中、大三款彈珠每顆的價錢分別為 \\$0.5、\\$3 和 \\$5。夢華計劃用盡 \\$100 購買恰好 100 顆彈珠，當中包括 $m$ 顆小彈珠、$n$ 顆中彈珠和 $k$ 顆大彈珠。夢華聲稱只有一套 $m$、$n$ 和 $k$ 的組合。你是否同意？解釋你的答案。（6 分）",
+   "html": "<p>(a) 解線性方程組 $\\begin{cases} x + y + z = 100 \\\\ x + 6y + 10z = 200 \\end{cases}$。 (b) 在某店鋪內，小、中、大三款彈珠每顆的價錢分別為 \\$0.5、\\$3 和 \\$5。夢華計劃用盡 \\$100 購買恰好 100 顆彈珠，當中包括 $m$ 顆小彈珠、$n$ 顆中彈珠和 $k$ 顆大彈珠。夢華聲稱只有一套 $m$、$n$ 和 $k$ 的組合。你是否同意？解釋你的答案。（6 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b)) 良好。少數考生錯誤寫出&quot;↑是個常數&quot;或&quot;↑是個整數&quot;。 欠佳。很多考生沒有考慮實際情況,並且錯誤陳述系統應有無窮解。"
   },
@@ -64247,8 +64247,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": " 智朗房間某角落有一個書架,其尺寸為  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$ 。他想在書架上方的牆壁上掛一個裝飾品,因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形  $ABCD$  為書架的側面,  $HK$  為梯子的側邊,並且  $AB = 24\\mathrm{cm}$  和  $BC = 192\\mathrm{cm}$  (見圖2)。設  $\\angle HKD = \\theta$ 。 (a) 求  $HK$  的長度,答案以  $\\theta$  表示。 (1分) (b) 證明梯子的最短長度為  $120\\sqrt{5}\\mathrm{cm}$ 。 (5分) (c)  假設梯子的長度為  $270\\mathrm{cm}$ 。梯子突然滑下,導致梯子的一端  $K$  移向  $E$  (見圖3)。梯子同時與書架的頂邊和地板接觸。設  $x\\mathrm{cm}$  和  $y\\mathrm{cm}$  分別為  $H$  和  $K$  與牆壁的水平距離。 (i) 當  $CK = 160\\mathrm{cm}$  時, $\\theta$  的變率為  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ 。求  $x$  於此刻的變率,準確至4位有效數字。 (ii) 智朗聲稱  $K$  移向  $E$  的速率較  $H$  離開牆壁的水平速率快。你是否同意?解釋你的答案。(6分)",
-   "html": "<img src=\"M2_figs/2014zh/q10_1.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>智朗房間某角落有一個書架,其尺寸為  $100\\mathrm{cm}\\times 24\\mathrm{cm}\\times 192\\mathrm{cm}$ 。他想在書架上方的牆壁上掛一個裝飾品,因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形  $ABCD$  為書架的側面,  $HK$  為梯子的側邊,並且  $AB = 24\\mathrm{cm}$  和  $BC = 192\\mathrm{cm}$  (見圖2)。設  $\\angle HKD = \\theta$ 。</p>\n<p>(a) 求  $HK$  的長度,答案以  $\\theta$  表示。 (1分)</p>\n<p>(b) 證明梯子的最短長度為  $120\\sqrt{5}\\mathrm{cm}$ 。 (5分)</p>\n<p>(c)</p>\n<img src=\"M2_figs/2014zh/q10_2.jpg\" alt=\"DSE 2014 M2 第 10 題附圖\">\n<p>假設梯子的長度為  $270\\mathrm{cm}$ 。梯子突然滑下,導致梯子的一端  $K$  移向  $E$  (見圖3)。梯子同時與書架的頂邊和地板接觸。設  $x\\mathrm{cm}$  和  $y\\mathrm{cm}$  分別為  $H$  和  $K$  與牆壁的水平距離。</p>\n<p>(i) 當  $CK = 160\\mathrm{cm}$  時, $\\theta$  的變率為  $-0.1\\mathrm{rad}\\mathrm{s}^{-1}$ 。求  $x$  於此刻的變率,準確至4位有效數字。</p>\n<p>(ii) 智朗聲稱  $K$  移向  $E$  的速率較  $H$  離開牆壁的水平速率快。你是否同意?解釋你的答案。(6分)</p>",
+   "text": "智朗房間某角落有一個書架，其尺寸為 $100\\,\\mathrm{cm} \\times 24\\,\\mathrm{cm} \\times 192\\,\\mathrm{cm}$。他想在書架上方的牆壁上掛一個裝飾品，因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形 $ABCD$ 為書架的側面，$HK$ 為梯子的側邊，並且 $AB = 24\\,\\mathrm{cm}$ 和 $BC = 192\\,\\mathrm{cm}$（見圖 2）。設 $\\angle HKD = \\theta$。 (a) 求 $HK$ 的長度，答案以 $\\theta$ 表示。（1 分） (b) 證明梯子的最短長度為 $120\\sqrt{5}\\,\\mathrm{cm}$。（5 分） (c) 假設梯子的長度為 $270\\,\\mathrm{cm}$。梯子突然滑下，導致梯子的一端 $K$ 移向 $E$（見圖 3）。梯子同時與書架的頂邊和地板接觸。設 $x\\,\\mathrm{cm}$ 和 $y\\,\\mathrm{cm}$ 分別為 $H$ 和 $K$ 與牆壁的水平距離。 (i) 當 $CK = 160\\,\\mathrm{cm}$ 時，$\\theta$ 的變率為 $-0.1\\,\\mathrm{rad}\\,\\mathrm{s}^{-1}$。求 $x$ 於此刻的變率，準確至 4 位有效數字。 (ii) 智朗聲稱 $K$ 移向 $E$ 的速率較 $H$ 離開牆壁的水平速率快。你是否同意？解釋你的答案。（6 分）\n\n![Figure Q10_1](M2_figs_svg/2014/M2_2014_zh_Q10_1.svg)\n\n![Figure Q10_2](M2_figs_svg/2014/M2_2014_zh_Q10_2.svg)",
+   "html": "<p>智朗房間某角落有一個書架，其尺寸為 $100\\,\\mathrm{cm} \\times 24\\,\\mathrm{cm} \\times 192\\,\\mathrm{cm}$。他想在書架上方的牆壁上掛一個裝飾品，因此他取了一把梯子以便爬上去。起初梯子同時與牆壁、書架的頂邊和地板接觸。設長方形 $ABCD$ 為書架的側面，$HK$ 為梯子的側邊，並且 $AB = 24\\,\\mathrm{cm}$ 和 $BC = 192\\,\\mathrm{cm}$（見圖 2）。設 $\\angle HKD = \\theta$。 (a) 求 $HK$ 的長度，答案以 $\\theta$ 表示。（1 分） (b) 證明梯子的最短長度為 $120\\sqrt{5}\\,\\mathrm{cm}$。（5 分） (c) 假設梯子的長度為 $270\\,\\mathrm{cm}$。梯子突然滑下，導致梯子的一端 $K$ 移向 $E$（見圖 3）。梯子同時與書架的頂邊和地板接觸。設 $x\\,\\mathrm{cm}$ 和 $y\\,\\mathrm{cm}$ 分別為 $H$ 和 $K$ 與牆壁的水平距離。 (i) 當 $CK = 160\\,\\mathrm{cm}$ 時，$\\theta$ 的變率為 $-0.1\\,\\mathrm{rad}\\,\\mathrm{s}^{-1}$。求 $x$ 於此刻的變率，準確至 4 位有效數字。 (ii) 智朗聲稱 $K$ 移向 $E$ 的速率較 $H$ 離開牆壁的水平速率快。你是否同意？解釋你的答案。（6 分）</p>\n<p><img alt=\"Figure Q10_1\" src=\"M2_figs_svg/2014/M2_2014_zh_Q10_1.svg\" /></p>\n<p><img alt=\"Figure Q10_2\" src=\"M2_figs_svg/2014/M2_2014_zh_Q10_2.svg\" /></p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b) (c) (i)) 良好。少數考生沒有化簡答案。 欠佳。很多考生沒有檢驗HK的極小值。 差劣。很多考生太早利用CK=160厘米來建立x與θ之間的關係。\n差劣。大部分考生在這部分取不到得分。很多考生在(ii)部分錯誤利用dθ/dt=-0.1及CK=160cm來比較dy/dt與dx/dt。",
    "fig_desc": "兩幅側視圖，顯示一個高而窄的斜線陰影長方形書架 ABCD 緊貼鉛垂牆壁（左邊 AD）並置於水平地板（底邊經過 D 與 C）上，右上角為 B。圖2顯示粗線段梯子 HK 斜靠並同時接觸 A 點上方的牆壁（H）、書架頂角 B 以及 C 點右方的地板（K），地板處的銳角 ∠HKD 標示為 θ。圖3顯示梯子滑下後的情況，水平地板向右延伸標示為 E；底端 K 沿 CE 向右移動更遠，梯子仍緊貼頂角 B，而頂端 H 已離開牆壁並位於 AB 上方。"
@@ -64264,8 +64264,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "4 在圖4中, $C$ 和 $D$ 分別為 $OB$ 和 $OA$ 上的點,使得 $A D:D O = O C:C B = t:(1 - t)$ ,其中 $0< t< 1$ · $B D$ 和 $A C$ 相交於 $E$ ,使得 $A E:E C = m:1$ 和 $B E:E D = n:1$ ,其中 $m$ 和 $n$ 為正數。設 $\\overrightarrow{OA} = \\mathbf{a}$ 和 $\\overrightarrow{OB} = \\mathbf{b}$ 。 (a)(i) 通過考慮 $\\Delta OAC$ ,以 $m, t, \\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$ 。 (ii) 通過考慮 $\\Delta OBD$ ,以 $n, t, \\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$ 。 (iii)證明 $m = \\frac{t}{(1 - t)^2}$ 和 $n = \\frac{1 - t}{t^2}$ 。 (iv) 基斯聲稱: 「若 $m = n$ ,則 $E$ 是 $\\Delta O A B$ 的形心」。 你是否同意?解釋你的答案。 (b)已知 $O A = 1$ 和 $O B = 2$ 。少君聲稱：「若 $AC$ 與 $OB$ 垂直,則 $BD$ 總與 $OA$ 垂直」。 你是否同意?解釋你的答案。 (9分) (4分)",
-   "html": "<img src=\"M2_figs/2014zh/q11_3.jpg\" alt=\"DSE 2014 M2 第 11 題附圖\">\n<p>在圖4中,  $C$ 和 $D$ 分別為 $OB$ 和 $OA$ 上的點,使得  $A D:D O = O C:C B = t:(1 - t)$  ,其中  $0< t< 1$  · $B D$  和  $A C$  相交於  $E$  ,使得  $A E:E C = m:1$  和  $B E:E D = n:1$  ,其中  $m$  和  $n$  為正數。設  $\\overrightarrow{OA} = \\mathbf{a}$  和 $\\overrightarrow{OB} = \\mathbf{b}$  。</p>\n<p>(a)(i) 通過考慮  $\\Delta OAC$ ,以  $m, t, \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。</p>\n<p>(ii) 通過考慮  $\\Delta OBD$ ,以  $n, t, \\mathbf{a}$  和  $\\mathbf{b}$  表  $\\overrightarrow{OE}$ 。</p>\n<p>(iii)證明  $m = \\frac{t}{(1 - t)^2}$  和  $n = \\frac{1 - t}{t^2}$ 。</p>\n<p>(iv) 基斯聲稱:</p>\n<p>「若  $m = n$  ,則  $E$  是  $\\Delta O A B$  的形心」。</p>\n<p>你是否同意?解釋你的答案。</p>\n<p>(b)已知  $O A = 1$  和  $O B = 2$  。少君聲稱：</p>\n<p>「若  $AC$  與  $OB$  垂直,則  $BD$  總與  $OA$  垂直」。</p>\n<p>你是否同意?解釋你的答案。</p>\n<p>(9分)</p>\n<p>(4分)</p>",
+   "text": "在圖 4 中，$C$ 和 $D$ 分別為 $OB$ 和 $OA$ 上的點，使得 $AD : DO = OC : CB = t : 1 - t$，其中 $0 < t < 1$。$BD$ 和 $AC$ 相交於 $E$，使得 $AE : EC = m : 1$ 和 $BE : ED = n : 1$，其中 $m$ 和 $n$ 為正數。設 $\\overrightarrow{OA} = \\mathbf{a}$ 和 $\\overrightarrow{OB} = \\mathbf{b}$。 (a) (i) 通過考慮 $\\Delta OAC$，以 $m$、$t$、$\\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$。 (ii) 通過考慮 $\\Delta OBD$，以 $n$、$t$、$\\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$。 (iii) 證明 $m = \\frac{t}{(1 - t)^2}$ 和 $n = \\frac{1 - t}{t^2}$。 (iv) 啟寧聲稱：「若 $m = n$，則 $E$ 是 $\\Delta OAB$ 的形心」。你是否同意？解釋你的答案。（9 分） (b) 已知 $OA = 1$ 和 $OB = 2$。少君聲稱：「若 $AC$ 與 $OB$ 垂直，則 $BD$ 總與 $OA$ 垂直」。你是否同意？解釋你的答案。（4 分）\n\n![Figure Q11_3](M2_figs_svg/2014/M2_2014_zh_Q11.svg)",
+   "html": "<p>在圖 4 中，$C$ 和 $D$ 分別為 $OB$ 和 $OA$ 上的點，使得 $AD : DO = OC : CB = t : 1 - t$，其中 $0 &lt; t &lt; 1$。$BD$ 和 $AC$ 相交於 $E$，使得 $AE : EC = m : 1$ 和 $BE : ED = n : 1$，其中 $m$ 和 $n$ 為正數。設 $\\overrightarrow{OA} = \\mathbf{a}$ 和 $\\overrightarrow{OB} = \\mathbf{b}$。 (a) (i) 通過考慮 $\\Delta OAC$，以 $m$、$t$、$\\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$。 (ii) 通過考慮 $\\Delta OBD$，以 $n$、$t$、$\\mathbf{a}$ 和 $\\mathbf{b}$ 表 $\\overrightarrow{OE}$。 (iii) 證明 $m = \\frac{t}{(1 - t)^2}$ 和 $n = \\frac{1 - t}{t^2}$。 (iv) 啟寧聲稱：「若 $m = n$，則 $E$ 是 $\\Delta OAB$ 的形心」。你是否同意？解釋你的答案。（9 分） (b) 已知 $OA = 1$ 和 $OB = 2$。少君聲稱：「若 $AC$ 與 $OB$ 垂直，則 $BD$ 總與 $OA$ 垂直」。你是否同意？解釋你的答案。（4 分）</p>\n<p><img alt=\"Figure Q11_3\" src=\"M2_figs_svg/2014/M2_2014_zh_Q11.svg\" /></p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (i) (ii) (iii) (iv) (b)) 優良。大部分考生懂得運用截點公式。 令人滿意。少數考生沒有化簡答案。 欠佳。大部分考生能求得題目要求的方程,但其後出現複雜的運算,而未能正確證明兩個數式。 尚可。很多考生能夠證明t=1/2,但部分考生其後證明AE:EC=2:1及BE:ED=2:1,然後推論E為形心。他們沒有察覺這是E為形心的必要條件而不是充分條件。另一個邏輯錯誤是,部分考生開始時假設E為形心,然後證明C和D分別為OB和OA的中點。 差劣。部分考生能夠利用條件AC·OB=0,但他們當中有些錯誤假設t=1/2。部分考生嘗試以畢氏定理求解這部分,但他們因作出非常複雜的運算而未能完成答題。",
    "fig_desc": "一個三角形 OAB，水平底邊為 OB（左下為 O，右下為 B），頂點 A 位於上方偏左。點 D 位於邊 OA 上較接近 A 的位置，點 C 位於底邊 OB 上較接近 O 的位置。三角形內部繪有線段 AC 與 BD，兩者相交於點 E。"
@@ -64281,8 +64281,8 @@ window.QB = {
    "tags": [
     "數列與級數"
    ],
-   "text": "設 $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$ 和 $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , 其中 $k$ 和 $p$ 為實數, 且 $p \\neq -1$ 。 (a) (i) 求 $A^{-1}$ , 答案以 $p$ 表示。 (ii) 證明 $A^{-1} M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$ 。 (iii) 假設 $p = k$ 。利用(ii)求 $M^{n}$ , 答案以 $k$ 和 $n$ 表示, 其中 $n$ 為正整數。 (8分) (b) 定義一數列為 $x_{1} = 0, x_{2} = 1$ 和 $x_{n} = x_{n - 1} + 2 x_{n - 2}$ 對 $n = 3, 4, 5, \\ldots$ 。 已知此數列可以表示為矩陣形式 $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$ 。 利用(a)(iii)的結果, 以 $n$ 表 $x_{n}$ 。 (3分)",
-   "html": "<p>設  $M = \\left( \\begin{array}{cc}k - 1 & k \\\\ 1 & 0 \\end{array} \\right)$  和  $A = \\left( \\begin{array}{cc}1 & p \\\\ -1 & 1 \\end{array} \\right)$ , 其中  $k$  和  $p$  為實數, 且  $p \\neq -1$  。</p>\n<p>(a) (i) 求  $A^{-1}$ , 答案以  $p$  表示。</p>\n<p>(ii) 證明  $A^{-1} M A = \\left( \\begin{array}{cc} - 1 & k - p \\\\ 0 & k \\end{array} \\right)$  。</p>\n<p>(iii) 假設  $p = k$  。利用(ii)求  $M^{n}$ , 答案以  $k$  和  $n$  表示, 其中  $n$  為正整數。</p>\n<p>(8分)</p>\n<p>(b) 定義一數列為</p>\n<p>$x_{1} = 0, x_{2} = 1$  和  $x_{n} = x_{n - 1} + 2 x_{n - 2}$  對  $n = 3, 4, 5, \\ldots$  。</p>\n<p>已知此數列可以表示為矩陣形式  $\\left( \\begin{array}{c}x_{n} \\\\ x_{n - 1} \\end{array} \\right) = \\left( \\begin{array}{cc}1 & 2 \\\\ 1 & 0 \\end{array} \\right)\\left( \\begin{array}{c}x_{n - 1} \\\\ x_{n - 2} \\end{array} \\right)$  。</p>\n<p>利用(a)(iii)的結果, 以  $n$  表  $x_{n}$  。</p>\n<p>(3分)</p>",
+   "text": "設 $M = \\begin{pmatrix} k - 1 & k \\\\ 1 & 0 \\end{pmatrix}$ 和 $A = \\begin{pmatrix} 1 & p \\\\ -1 & 1 \\end{pmatrix}$，其中 $k$ 和 $p$ 為實數，且 $p \\neq -1$。 (a) (i) 求 $A^{-1}$，答案以 $p$ 表示。 (ii) 證明 $A^{-1}MA = \\begin{pmatrix} -1 & k - p \\\\ 0 & k \\end{pmatrix}$。 (iii) 假設 $p = k$。利用 (ii) 求 $M^n$，答案以 $k$ 和 $n$ 表示，其中 $n$ 為正整數。（8 分） (b) 定義一數列為 $x_1 = 0$，$x_2 = 1$ 和 $x_n = x_{n-1} + 2x_{n-2}$ 對 $n = 3, 4, 5, \\ldots$。已知此數列可以表示為矩陣形式 $\\begin{pmatrix} x_n \\\\ x_{n-1} \\end{pmatrix} = \\begin{pmatrix} 1 & 2 \\\\ 1 & 0 \\end{pmatrix}\\begin{pmatrix} x_{n-1} \\\\ x_{n-2} \\end{pmatrix}$。利用 (a)(iii) 的結果，以 $n$ 表 $x_n$。（3 分）",
+   "html": "<p>設 $M = \\begin{pmatrix} k - 1 &amp; k \\\\ 1 &amp; 0 \\end{pmatrix}$ 和 $A = \\begin{pmatrix} 1 &amp; p \\\\ -1 &amp; 1 \\end{pmatrix}$，其中 $k$ 和 $p$ 為實數，且 $p \\neq -1$。 (a) (i) 求 $A^{-1}$，答案以 $p$ 表示。 (ii) 證明 $A^{-1}MA = \\begin{pmatrix} -1 &amp; k - p \\\\ 0 &amp; k \\end{pmatrix}$。 (iii) 假設 $p = k$。利用 (ii) 求 $M^n$，答案以 $k$ 和 $n$ 表示，其中 $n$ 為正整數。（8 分） (b) 定義一數列為 $x_1 = 0$，$x_2 = 1$ 和 $x_n = x_{n-1} + 2x_{n-2}$ 對 $n = 3, 4, 5, \\ldots$。已知此數列可以表示為矩陣形式 $\\begin{pmatrix} x_n \\\\ x_{n-1} \\end{pmatrix} = \\begin{pmatrix} 1 &amp; 2 \\\\ 1 &amp; 0 \\end{pmatrix}\\begin{pmatrix} x_{n-1} \\\\ x_{n-2} \\end{pmatrix}$。利用 (a)(iii) 的結果，以 $n$ 表 $x_n$。（3 分）</p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (i) (ii) (iii) (b)) 優異。少數考生錯誤背記公式,例如 A-1=adjA、A-1=A [A] 。 良好。大部分在(a)(i)能夠證明已知的恆等式的考生,都能夠求得正確的逆矩陣,但大部分考生沒有清楚顯示最後的步驟,而只是寫下已知的結果 1/(k-p-1)k 1/(k-k-p)k 1/(k-p-1)k 1/(k-p-1)k 令人滿意。考生經常出現計算上的錯誤。部分考生沒有代入所有&#x27;p&#x27;為&#x27;k&#x27;。部分錯誤概念包括 (-1)k-p 0 k n =((-1)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-p)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-P)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1)n 0 k n (k-1) =Mn-1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1 x2 x1"
   },
@@ -64298,8 +64298,8 @@ window.QB = {
     "積分法",
     "三角學"
    ],
-   "text": "(a)證明 $1 - \\cos 4\\theta -2\\cos 2\\theta \\sin^{2}2\\theta = 16\\cos^{2}\\theta \\sin^{4}\\theta$ 。 (2分) (b)證明 $\\int_{0}^{n\\pi}\\cos^{2}x\\sin^{4}x\\mathrm{d}x = \\frac{n\\pi}{16}$ ,其中 $n$ 為正整數。 (4分) (c)設 $\\mathbf{f}(x)$ 為連續函數,使得 $\\mathbf{f}(k - x) = \\mathbf{f}(x)$ ,其中 $k$ 為常數。 證明 $\\int_{0}^{k}x\\mathbf{f}(x)\\mathrm{d}x = \\frac{k}{2}\\int_{0}^{k}\\mathbf{f}(x)\\mathrm{d}x$ 。 (4分) (d) 圖5顯示由曲線 $y = \\cos^{2}x\\sin^{4}x$ 和 $x$ 軸圍成的陰影區域,其中 $\\pi \\leq x\\leq 2\\pi$ 。求把陰影區域繞 $y$ 軸旋轉所得旋轉體的體積。 (4分)",
-   "html": "<p>(a)證明  $1 - \\cos 4\\theta -2\\cos 2\\theta \\sin^{2}2\\theta = 16\\cos^{2}\\theta \\sin^{4}\\theta$  。</p>\n<p>(2分)</p>\n<p>(b)證明  $\\int_{0}^{n\\pi}\\cos^{2}x\\sin^{4}x\\mathrm{d}x = \\frac{n\\pi}{16}$  ,其中  $n$  為正整數。</p>\n<p>(4分)</p>\n<p>(c)設  $\\mathbf{f}(x)$  為連續函數,使得  $\\mathbf{f}(k - x) = \\mathbf{f}(x)$  ,其中  $k$  為常數。</p>\n<p>證明  $\\int_{0}^{k}x\\mathbf{f}(x)\\mathrm{d}x = \\frac{k}{2}\\int_{0}^{k}\\mathbf{f}(x)\\mathrm{d}x$  。</p>\n<p>(4分)</p>\n<p>(d)</p>\n<img src=\"M2_figs/2014zh/q13_1.jpg\" alt=\"DSE 2014 M2 第 13 題附圖\">\n<p>圖5顯示由曲線  $y = \\cos^{2}x\\sin^{4}x$  和  $x$  軸圍成的陰影區域,其中  $\\pi \\leq x\\leq 2\\pi$  。求把陰影區域繞  $y$  軸旋轉所得旋轉體的體積。 (4分)</p>",
+   "text": "(a) 證明 $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$。（2 分） (b) 證明 $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x\\,\\mathrm{d}x = \\frac{n\\pi}{16}$，其中 $n$ 為正整數。（4 分） (c) 設 $\\mathrm{f}(x)$ 為連續函數，使得 $\\mathrm{f}(k - x) = \\mathrm{f}(x)$，其中 $k$ 為常數。證明 $\\int_{0}^{k} x\\,\\mathrm{f}(x)\\,\\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathrm{f}(x)\\,\\mathrm{d}x$。（4 分） (d) 圖 5 顯示由曲線 $y = \\cos^2 x \\sin^4 x$ 和 $x$ 軸圍成的陰影區域，其中 $\\pi \\leq x \\leq 2\\pi$。求把陰影區域繞 $y$ 軸旋轉所得旋轉體的體積。（4 分）\n\n![Figure Q13_1](M2_figs_svg/2014/M2_2014_zh_Q13.svg)",
+   "html": "<p>(a) 證明 $1 - \\cos 4\\theta - 2\\cos 2\\theta \\sin^2 2\\theta = 16\\cos^2\\theta \\sin^4\\theta$。（2 分） (b) 證明 $\\int_{0}^{n\\pi} \\cos^2 x \\sin^4 x\\,\\mathrm{d}x = \\frac{n\\pi}{16}$，其中 $n$ 為正整數。（4 分） (c) 設 $\\mathrm{f}(x)$ 為連續函數，使得 $\\mathrm{f}(k - x) = \\mathrm{f}(x)$，其中 $k$ 為常數。證明 $\\int_{0}^{k} x\\,\\mathrm{f}(x)\\,\\mathrm{d}x = \\frac{k}{2} \\int_{0}^{k} \\mathrm{f}(x)\\,\\mathrm{d}x$。（4 分） (d) 圖 5 顯示由曲線 $y = \\cos^2 x \\sin^4 x$ 和 $x$ 軸圍成的陰影區域，其中 $\\pi \\leq x \\leq 2\\pi$。求把陰影區域繞 $y$ 軸旋轉所得旋轉體的體積。（4 分）</p>\n<p><img alt=\"Figure Q13_1\" src=\"M2_figs_svg/2014/M2_2014_zh_Q13.svg\" /></p>",
    "file": "2014_P2M_題目中文卷.md",
    "report": "((a) (b) (c) (d)) 令人滿意。很多考生能夠運用不同方法來證明恆等式。部分考生出現的一個錯誤是:2sin²2θ-2cos2θsin²2θ=2sin²2θ(1-2cos2θ)。 尚可。生在求∫nnsin²2x·2cos2xdx時出現很多錯誤,例如 ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x]nπ 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ; ∫nnsin²2x·2cos2xdx= [sin³2x] 6 ;  對x(x)dx=x k 0 f(x)dx。 欠佳。只有很少考生嘗試答這部分,當中大部分考生在應用(c)部分得出的結果時忘記核對前提條件,即f(π-x)=f(x)及f(2π-x)=f(x)。很多考生錯誤應用(c)部分為 ∫2π π xf(x)dx=2π 2 ∫2π π xf(x)dx 或 2π 2 ∫2π π xf(x)dx。",
    "fig_desc": "一個直角坐標系，x 軸與 y 軸交於原點 O。在正 x 軸區間 π ≤ x ≤ 2π 上，標示為 y = cos²x sin⁴x 的曲線形成兩個對稱的鐘形拱峰，並於 π、中點及 2π 處與 x 軸相切。兩個拱峰與 x 軸之間的區域均以斜線陰影標示。正 y 軸周圍繪有一個立體環形箭頭，表示將陰影區域繞 y 軸旋轉。"
@@ -64315,8 +64315,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (x^{5} + 4)$  。 (4分)",
-   "html": "<p>從基本原理求  $\\frac{\\mathrm{d}}{\\mathrm{d}x} (x^{5} + 4)$  。 (4分)</p>",
+   "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(x^{5} + 4)$。 (4 分)",
+   "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}(x^{5} + 4)$。 (4 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
    "report": "甚佳。大部分考生能利用基本原理求得導數。"
   },
@@ -64331,8 +64331,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "設  $y = x \\sin x + \\cos x$  。 (a) 求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  及  $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$  。 (b)設k為一常數使得對所有x的實數值,  $x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} +k\\frac{\\mathrm{d}y}{\\mathrm{d}x} +x y = 0$  。求  $k$  的值。 (5分)",
-   "html": "<p>設  $y = x \\sin x + \\cos x$  。</p>\n<p>(a) 求  $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$  及  $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$  。</p>\n<p>(b)設k為一常數使得對所有x的實數值,  $x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} +k\\frac{\\mathrm{d}y}{\\mathrm{d}x} +x y = 0$  。求  $k$  的值。</p>\n<p>(5分)</p>",
+   "text": "設 $y = x \\sin x + \\cos x$。\n(a) 求 $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$ 及 $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$。\n(b) 設 $k$ 為一常數使得對所有 $x$ 的實數值，$x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} + k\\frac{\\mathrm{d}y}{\\mathrm{d}x} + xy = 0$。求 $k$ 的值。\n(5 分)",
+   "html": "<p>設 $y = x \\sin x + \\cos x$。\n(a) 求 $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$ 及 $\\frac{\\mathrm{d}^2 y}{\\mathrm{d}x^2}$。\n(b) 設 $k$ 為一常數使得對所有 $x$ 的實數值，$x\\frac{\\mathrm{d}^{2}y}{\\mathrm{d}x^{2}} + k\\frac{\\mathrm{d}y}{\\mathrm{d}x} + xy = 0$。求 $k$ 的值。\n(5 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
    "report": "((a) (b)) 甚佳。大部分考生能求得一階導數及二階導數。 甚佳。少數考生未有以 x 表 y，因此未能求得 k 的值。"
   },
@@ -64348,8 +64348,8 @@ window.QB = {
     "積分法",
     "對數與指數"
    ],
-   "text": "(a) 求  $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$  。 (b) 利用代換積分法,計算  $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$  。 (7分)",
-   "html": "<p>(a) 求  $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$  。</p>\n<p>(b) 利用代換積分法,計算  $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$  。</p>\n<p>(7分)</p>",
+   "text": "(a) 求 $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$。\n(b) 利用代換積分法，計算 $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$。\n(7 分)",
+   "html": "<p>(a) 求 $\\int \\frac{1}{e^{2u}} \\mathrm{d}u$。\n(b) 利用代換積分法，計算 $\\int_{1}^{9} \\frac{1}{\\sqrt{x} e^{2\\sqrt{x}}} \\mathrm{d}x$。\n(7 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
    "report": "((a) (b)) 甚佳。大部分考生能求得不定積分。 甚佳。大部分考生能利用代換法求得定積分。"
   },
@@ -64366,10 +64366,10 @@ window.QB = {
     "微分法",
     "對數與指數"
    ],
-   "text": "(a) 利用分部積分法,求  $\\int x^{2} \\ln x \\mathrm{~d} x$  。 (b)在曲線  $\\Gamma$  上的任意點  $(x,y)$  ,  $\\Gamma$  的切線的斜率為  $9x^{2}\\ln x$  。已知  $\\Gamma$  通過點(1,4)。求  $\\Gamma$  的方程。 (7分)",
-   "html": "<p>(a) 利用分部積分法,求  $\\int x^{2} \\ln x \\mathrm{~d} x$  。</p>\n<p>(b)在曲線  $\\Gamma$  上的任意點  $(x,y)$  ,  $\\Gamma$  的切線的斜率為  $9x^{2}\\ln x$  。已知  $\\Gamma$  通過點(1,4)。求  $\\Gamma$  的方程。</p>\n<p>(7分)</p>",
+   "text": "(a) 利用分部積分法，求 $\\int x^{2} \\ln x \\,\\mathrm{d}x$。\n(b) 在曲線 $\\Gamma$ 上的任意點 $(x, y)$，$\\Gamma$ 的切線的斜率為 $9x^{2}\\ln x$。已知 $\\Gamma$ 通過點 $(1, 4)$。求 $\\Gamma$ 的方程。\n(7 分)",
+   "html": "<p>(a) 利用分部積分法，求 $\\int x^{2} \\ln x \\,\\mathrm{d}x$。\n(b) 在曲線 $\\Gamma$ 上的任意點 $(x, y)$，$\\Gamma$ 的切線的斜率為 $9x^{2}\\ln x$。已知 $\\Gamma$ 通過點 $(1, 4)$。求 $\\Gamma$ 的方程。\n(7 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a) (b)) 甚佳。大部分考生能求得不定積分，而少數考生誤以為∫ln x dx 等於 1/x。 甚佳。大部分考生能求得 A&#x27; 的方程，但少數考生在不定積分的答案中遭漏了任意常數，因此未能求得 I&#x27; 的方程。"
+   "report": "((a) (b)) 甚佳。大部分考生能求得不定積分，而少數考生誤以為∫ln x dx 等於 1/x。 甚佳。大部分考生能求得 $\\Gamma$ 的方程，但少數考生在不定積分的答案中遺漏了任意常數，因此未能求得 $\\Gamma$ 的方程。"
   },
   {
    "subject": "數學",
@@ -64383,10 +64383,10 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "解下列實變數 $x, y, z$ 的線性方程組: (a) $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases}$ ; (b) $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases}$ , 其中 $k$ 為一實常數。 (6分)",
-   "html": "<p>解下列實變數  $x, y, z$  的線性方程組:</p>\n<p>(a)  $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases}$ ;</p>\n<p>(b)  $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases}$ , 其中  $k$  為一實常數。</p>\n<p>(6分)</p>",
+   "text": "解下列實變數 $x, y, z$ 的線性方程組：\n(a) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases}$$；\n(b) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases}$$，其中 $k$ 為一實常數。\n(6 分)",
+   "html": "<p>解下列實變數 $x, y, z$ 的線性方程組：\n(a) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\end{cases}$$；\n(b) $$\\begin{cases} x + y + z = 2 \\\\ 2x + 3y - 3z = 4 \\\\ 3x + 2y + kz = 6 \\end{cases}$$，其中 $k$ 為一實常數。\n(6 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a) (b)) 甚佳。大部分考生能解線性方程組。 良好。很多考生能利用 (a) 未解線性方程組，而部分考生未能考慮。「k = 8」及「k ≠ 8」這兩個情況。"
+   "report": "((a) (b)) 甚佳。大部分考生能解線性方程組。 良好。很多考生能利用 (a) 來解線性方程組，而部分考生未能考慮「k = 8」及「k ≠ 8」這兩個情況。"
   },
   {
    "subject": "數學",
@@ -64399,10 +64399,10 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "(a)設 $M$ 為一 $3\\times 3$ 實矩陣使得 $M^{T} = -M$ ,其中 $M^{T}$ 為 $M$ 的轉置矩陣。證明 $|M| = 0$ 。 (b)設 $A = \\left( \\begin{array}{ccc} - 1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{array} \\right)$ ,其中 $a$ 及 $b$ 均為實數。將 $3\\times 3$ 單位矩陣記為 $I$ 。 (i) 利用(a),或其他方法,證明 $\\left|A + I\\right| = 0$ 。 (ii) 某人宣稱 $A^{3} + I$ 為一奇異矩陣。你是否同意?解釋你的答案。 (6分)",
-   "html": "<p>(a)設  $M$  為一  $3\\times 3$  實矩陣使得  $M^{T} = -M$  ,其中  $M^{T}$  為  $M$  的轉置矩陣。證明  $|M| = 0$  。</p>\n<p>(b)設  $A = \\left( \\begin{array}{ccc} - 1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{array} \\right)$ ,其中  $a$  及  $b$  均為實數。將  $3\\times 3$  單位矩陣記為  $I$  。</p>\n<p>(i) 利用(a),或其他方法,證明  $\\left|A + I\\right| = 0$  。</p>\n<p>(ii) 某人宣稱  $A^{3} + I$  為一奇異矩陣。你是否同意?解釋你的答案。</p>\n<p>(6分)</p>",
+   "text": "(a) 設 $M$ 為一 $3\\times 3$ 實矩陣使得 $M^{T} = -M$，其中 $M^{T}$ 為 $M$ 的轉置矩陣。證明 $|M| = 0$。\n(b) 設 $A = \\begin{pmatrix} -1 & a & b \\\\ -a & -1 & -8 \\\\ -b & 8 & -1 \\end{pmatrix}$，其中 $a$ 及 $b$ 均為實數。將 $3\\times 3$ 單位矩陣記為 $I$。\n(i) 利用 (a)，或其他方法，證明 $|A + I| = 0$。\n(ii) 某人宣稱 $A^{3} + I$ 為一奇異矩陣。你是否同意？解釋你的答案。\n(6 分)",
+   "html": "<p>(a) 設 $M$ 為一 $3\\times 3$ 實矩陣使得 $M^{T} = -M$，其中 $M^{T}$ 為 $M$ 的轉置矩陣。證明 $|M| = 0$。\n(b) 設 $A = \\begin{pmatrix} -1 &amp; a &amp; b \\\\ -a &amp; -1 &amp; -8 \\\\ -b &amp; 8 &amp; -1 \\end{pmatrix}$，其中 $a$ 及 $b$ 均為實數。將 $3\\times 3$ 單位矩陣記為 $I$。\n(i) 利用 (a)，或其他方法，證明 $|A + I| = 0$。\n(ii) 某人宣稱 $A^{3} + I$ 為一奇異矩陣。你是否同意？解釋你的答案。\n(6 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a) (b) (i) (ii)) 良好。部分考生未能利用對任意 3×3 實短陣 M，|M|²= |M| 及 |-M| = -|M| 的性質，因此未能求成證明。 甚佳。大部分考生能利用 (a) 完成證明。 平平。很多考生誤以為 |A+I|= |A| + |I|。"
+   "report": "((a) (b) (i) (ii)) 良好。部分考生未能利用對任意 3×3 實矩陣 M，$|M^T| = |M|$ 及 $|-M| = -|M|$ 的性質，因此未能完成證明。 甚佳。大部分考生能利用 (a) 完成證明。 平平。很多考生誤以為 |A+I|= |A| + |I|。"
   },
   {
    "subject": "數學",
@@ -64415,8 +64415,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a)證明  $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos4x}{8}$ (b)設  $\\mathbf{f}(x) = \\sin^{4}x + \\cos^{4}x$  。 (i)將  $\\mathbf{f}(x)$  表為  $A\\cos B x + C$  的形式,其中  $A$、$B$ 及 $C$  均為常數。 (ii) 解方程  $8\\mathbf{f}(x) = 7$  ,其中  $0\\leq x\\leq \\frac{\\pi}{2}$  。 (7分)",
-   "html": "<p>(a)證明  $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos4x}{8}$</p>\n<p>(b)設  $\\mathbf{f}(x) = \\sin^{4}x + \\cos^{4}x$  。</p>\n<p>(i)將  $\\mathbf{f}(x)$  表為  $A\\cos B x + C$  的形式,其中  $A$、$B$ 及 $C$  均為常數。</p>\n<p>(ii) 解方程  $8\\mathbf{f}(x) = 7$  ,其中  $0\\leq x\\leq \\frac{\\pi}{2}$  。</p>\n<p>(7分)</p>",
+   "text": "(a) 證明 $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos 4x}{8}$。\n(b) 設 $\\mathrm{f}(x) = \\sin^{4}x + \\cos^{4}x$。\n(i) 將 $\\mathrm{f}(x)$ 表為 $A\\cos Bx + C$ 的形式，其中 $A$、$B$ 及 $C$ 均為常數。\n(ii) 解方程 $8\\mathrm{f}(x) = 7$，其中 $0\\leq x\\leq \\frac{\\pi}{2}$。\n(7 分)",
+   "html": "<p>(a) 證明 $\\sin^{2}x\\cos^{2}x = \\frac{1 - \\cos 4x}{8}$。\n(b) 設 $\\mathrm{f}(x) = \\sin^{4}x + \\cos^{4}x$。\n(i) 將 $\\mathrm{f}(x)$ 表為 $A\\cos Bx + C$ 的形式，其中 $A$、$B$ 及 $C$ 均為常數。\n(ii) 解方程 $8\\mathrm{f}(x) = 7$，其中 $0\\leq x\\leq \\frac{\\pi}{2}$。\n(7 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
    "report": "((a) (b) (i) (ii)) 甚佳。大部分考生能完成證明。 甚佳。大部分考生能求得正確的表示式。 良好。很多考生能解方程，但部分考生未有察覺可以利用 (b)(i) 的結果來解方程。"
   },
@@ -64431,10 +64431,10 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a) 利用數學歸納法,證明對所有正整數 $n$ , $\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$ 。 (b) 利用 (a)，計算 $\\sum_{k=1}^{567} \\cos \\frac{k\\pi}{7}$。 (8分)",
-   "html": "<p>(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$ 。</p>\n<p>567 27 (b) 利用(a),計算 cos kπ</p>\n<p>(8分)</p>",
+   "text": "(a) 利用數學歸納法，證明對所有正整數 $n$，$\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$。\n(b) 利用 (a)，計算 $\\sum_{k=1}^{567} \\cos \\frac{k\\pi}{7}$。\n(8 分)",
+   "html": "<p>(a) 利用數學歸納法，證明對所有正整數 $n$，$\\sin \\frac{x}{2} \\sum_{k = 1}^{n} \\cos kx = \\sin \\frac{nx}{2} \\cos \\frac{(n + 1)x}{2}$。\n(b) 利用 (a)，計算 $\\sum_{k=1}^{567} \\cos \\frac{k\\pi}{7}$。\n(8 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a) (b)) 良好。部分考生不熟悉三角公式，因此未能利用數學歸納法完成證明。 平平。很多考生錯誤地代入 x = π 而非 x = π/7。\n一般表現"
+   "report": "((a) (b)) 良好。部分考生不熟悉三角公式，因此未能利用數學歸納法完成證明。 平平。很多考生錯誤地代入 x = π 而非 x = π/7。"
   },
   {
    "subject": "數學",
@@ -64448,10 +64448,10 @@ window.QB = {
     "微分法",
     "積分法"
    ],
-   "text": "對所有 $x \\neq 2$ ,定義 $\\mathbf{f}(x) = \\frac{x^{2} + 12}{x - 2}$ 。 (a) 求 $\\mathbf{f}'(x)$ 。 (2分) (b) 證明 $\\mathbf{f}(x)$ 的極大值及極小值分別為 -4 及 12 。 (4分) (c) 求 $y = \\mathbf{f}(x)$ 的圖像的漸近線 。 (3分) (d) 求 $y = \\mathbf{f}(x)$ 的圖像與水平線 $y = 14$ 圍成的區域的面積 。 (4分)",
-   "html": "<p>對所有  $x \\neq 2$  ,定義  $\\mathbf{f}(x) = \\frac{x^{2} + 12}{x - 2}$  。</p>\n<p>(a) 求  $\\mathbf{f}'(x)$  。 (2分)</p>\n<p>(b) 證明  $\\mathbf{f}(x)$  的極大值及極小值分別為 -4 及 12 。 (4分)</p>\n<p>(c) 求  $y = \\mathbf{f}(x)$  的圖像的漸近線 。 (3分)</p>\n<p>(d) 求  $y = \\mathbf{f}(x)$  的圖像與水平線  $y = 14$  圍成的區域的面積 。 (4分)</p>",
+   "text": "對所有 $x \\neq 2$，定義 $\\mathrm{f}(x) = \\frac{x^{2} + 12}{x - 2}$。\n(a) 求 $\\mathrm{f}'(x)$。 (2 分)\n(b) 證明 $\\mathrm{f}(x)$ 的極大值及極小值分別為 $-4$ 及 $12$。 (4 分)\n(c) 求 $y = \\mathrm{f}(x)$ 的圖像的漸近線。 (3 分)\n(d) 求 $y = \\mathrm{f}(x)$ 的圖像與水平線 $y = 14$ 圍成的區域的面積。 (4 分)",
+   "html": "<p>對所有 $x \\neq 2$，定義 $\\mathrm{f}(x) = \\frac{x^{2} + 12}{x - 2}$。\n(a) 求 $\\mathrm{f}'(x)$。 (2 分)\n(b) 證明 $\\mathrm{f}(x)$ 的極大值及極小值分別為 $-4$ 及 $12$。 (4 分)\n(c) 求 $y = \\mathrm{f}(x)$ 的圖像的漸近線。 (3 分)\n(d) 求 $y = \\mathrm{f}(x)$ 的圖像與水平線 $y = 14$ 圍成的區域的面積。 (4 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a)) 甚佳。大部分考生能求得 f&#x27;(x)。\n甚佳。大部分考生能完成證明,但少数考生誤以為 f(x) 的極小值為 -4 及 f(x) 的極大值為 12。\n甚佳。大部分考生能寫出 y = f(x) 的圖像的垂直漸近線,而少數考生未能把 f(x) 篇為 x+2+16/ x-2,因此未能求得圖像的斜漸近線。\n良好。部分考生忽略了水平線 y = 14。"
+   "report": "((a)) 甚佳。大部分考生能求得 f'(x)。\n甚佳。大部分考生能完成證明，但少數考生誤以為 f(x) 的極小值為 -4 及 f(x) 的極大值為 12。\n甚佳。大部分考生能寫出 y = f(x) 的圖像的垂直漸近線，而少數考生未能把 f(x) 寫為 x+2+16/(x-2)，因此未能求得圖像的斜漸近線。\n良好。部分考生忽略了水平線 y = 14。"
   },
   {
    "subject": "數學",
@@ -64464,10 +64464,10 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "OAB為三角形。 $P$ 為 $O A$ 的中點。 $Q$ 為AB上的一點使得 $A Q:Q B = 1:2$ ,而 $R$ 為OB上的一點使得 $OR:RB = 3:1$ 。 $P R$ 與 $O Q$ 相交於 $C$ 。 (a) (i)設 $t$ 為一常數使得 $P C:C R = t:(1 - t)$ 。 藉以 $\\overrightarrow{O A}$ 及 $\\overrightarrow{O B}$ 表 $\\overrightarrow{O Q}$ ,求 $t$ 的值。 (ii)求 $C Q:O Q$ 。 (7分) (b)假定 $\\overrightarrow{O A} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$ 、 $\\overrightarrow{O B} = 16\\mathbf{i} - 16\\mathbf{j}$ 及 $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$ 、其中 $O$ 為原點。求 (i) $\\Delta O A B$ 的面積, (ii) 四面體 $A B C D$ 的體積。 (5分)",
-   "html": "<p>OAB為三角形。  $P$  為  $O A$  的中點。  $Q$  為AB上的一點使得  $A Q:Q B = 1:2$  ,而  $R$  為OB上的一點使得  $OR:RB = 3:1$  。  $P R$  與  $O Q$  相交於  $C$  。</p>\n<p>(a) (i)設  $t$  為一常數使得  $P C:C R = t:(1 - t)$  。</p>\n<p>藉以  $\\overrightarrow{O A}$  及  $\\overrightarrow{O B}$  表  $\\overrightarrow{O Q}$  ,求  $t$  的值。</p>\n<p>(ii)求  $C Q:O Q$  。</p>\n<p>(7分)</p>\n<p>(b)假定  $\\overrightarrow{O A} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$  、  $\\overrightarrow{O B} = 16\\mathbf{i} - 16\\mathbf{j}$  及  $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$  、其中  $O$  為原點。求</p>\n<p>(i)  $\\Delta O A B$  的面積,</p>\n<p>(ii) 四面體  $A B C D$  的體積。</p>\n<p>(5分)</p>",
+   "text": "$OAB$ 為三角形。$P$ 為 $OA$ 的中點。$Q$ 為 $AB$ 上的一點使得 $AQ:QB = 1:2$，而 $R$ 為 $OB$ 上的一點使得 $OR:RB = 3:1$。$PR$ 與 $OQ$ 相交於 $C$。\n(a) (i) 設 $t$ 為一常數使得 $PC:CR = t:(1 - t)$。\n藉以 $\\overrightarrow{OA}$ 及 $\\overrightarrow{OB}$ 表 $\\overrightarrow{OQ}$，求 $t$ 的值。\n(ii) 求 $CQ:OQ$。 (7 分)\n(b) 假定 $\\overrightarrow{OA} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$、$\\overrightarrow{OB} = 16\\mathbf{i} - 16\\mathbf{j}$ 及 $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$，其中 $O$ 為原點。求\n(i) $\\Delta OAB$ 的面積，\n(ii) 四面體 $ABCD$ 的體積。 (5 分)",
+   "html": "<p>$OAB$ 為三角形。$P$ 為 $OA$ 的中點。$Q$ 為 $AB$ 上的一點使得 $AQ:QB = 1:2$，而 $R$ 為 $OB$ 上的一點使得 $OR:RB = 3:1$。$PR$ 與 $OQ$ 相交於 $C$。\n(a) (i) 設 $t$ 為一常數使得 $PC:CR = t:(1 - t)$。\n藉以 $\\overrightarrow{OA}$ 及 $\\overrightarrow{OB}$ 表 $\\overrightarrow{OQ}$，求 $t$ 的值。\n(ii) 求 $CQ:OQ$。 (7 分)\n(b) 假定 $\\overrightarrow{OA} = 20\\mathbf{i} - 6\\mathbf{j} - 12\\mathbf{k}$、$\\overrightarrow{OB} = 16\\mathbf{i} - 16\\mathbf{j}$ 及 $\\overrightarrow{OD} = \\mathbf{i} + 3\\mathbf{j} - 6\\mathbf{k}$，其中 $O$ 為原點。求\n(i) $\\Delta OAB$ 的面積，\n(ii) 四面體 $ABCD$ 的體積。 (5 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a) (i)) 良好。很多考生能求得 c 的值。\n平平。只有部分考生能求得 CQ:OQ。\n良好。很多考生能求得 ΔOAB 的面積,但部分考生誤以為 ΔOAB 的面積等於 |OA×OB|。\n甚善。大部分考生誤以為四面體 ABCD 的體積為 |1/6| |O|D·(OA×OB)|。只有少數考生能利用 (a)(ii) 的結果求得正確答案。"
+   "report": "((a) (i)) 良好。很多考生能求得 t 的值。\n平平。只有部分考生能求得 CQ:OQ。\n良好。很多考生能求得 ΔOAB 的面積，但部分考生誤以為 ΔOAB 的面積等於 |OA×OB|。\n甚差。大部分考生誤以為四面體 ABCD 的體積為 $\\frac{1}{6}|\\overrightarrow{OD}\\cdot(\\overrightarrow{OA}\\times\\overrightarrow{OB})|$。只有少數考生能利用 (a)(ii) 的結果求得正確答案。"
   },
   {
    "subject": "數學",
@@ -64480,10 +64480,10 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "(a)設 $\\lambda$ 及 $\\mu$ 均為實數使得 $\\mu -\\lambda \\neq 2$ 。將 $2\\times 2$ 單位矩陣記為 $I$ 。 定義 $A = \\frac{1}{\\lambda - \\mu + 2} (I - \\mu I + M)$ 及 $B = \\frac{1}{\\lambda - \\mu + 2} (I + \\lambda I - M)$ ,其中 $$ M = \\left( \\begin{array}{cc}\\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{array} \\right) \\circ $$ (i)計算 $AB$、$BA$ 及 $A + B$ 。 (ii)證明 $A^{2} = A$ 及 $B^{2} = B$ 。 (iii)證明對所有正整數 $n$ , $M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$ 。 (8分) (b)利用(a),或其他方法,計算 $\\left( \\begin{array}{cc}4 & 2 \\\\ 0 & 6 \\end{array} \\right)^{315}$ 。 (4分)",
-   "html": "<p>(a)設  $\\lambda$  及  $\\mu$  均為實數使得  $\\mu -\\lambda \\neq 2$  。將  $2\\times 2$  單位矩陣記為  $I$  。</p>\n<p>定義  $A = \\frac{1}{\\lambda - \\mu + 2} (I - \\mu I + M)$  及  $B = \\frac{1}{\\lambda - \\mu + 2} (I + \\lambda I - M)$  ,其中</p>\n<p>$$ M = \\left( \\begin{array}{cc}\\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{array} \\right) \\circ $$</p>\n<p>(i)計算  $AB$、$BA$  及  $A + B$  。</p>\n<p>(ii)證明  $A^{2} = A$  及  $B^{2} = B$  。</p>\n<p>(iii)證明對所有正整數  $n$ , $M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$  。</p>\n<p>(8分)</p>\n<p>(b)利用(a),或其他方法,計算  $\\left( \\begin{array}{cc}4 & 2 \\\\ 0 & 6 \\end{array} \\right)^{315}$  。 (4分)</p>",
+   "text": "(a) 設 $\\lambda$ 及 $\\mu$ 均為實數使得 $\\mu - \\lambda \\neq 2$。將 $2\\times 2$ 單位矩陣記為 $I$。\n定義 $A = \\frac{1}{\\lambda - \\mu + 2}(I - \\mu I + M)$ 及 $B = \\frac{1}{\\lambda - \\mu + 2}(I + \\lambda I - M)$，其中\n$$M = \\begin{pmatrix} \\lambda & 1 \\\\ \\lambda - \\mu + 1 & \\mu \\end{pmatrix}\\text{。}$$\n(i) 計算 $AB$、$BA$ 及 $A + B$。\n(ii) 證明 $A^{2} = A$ 及 $B^{2} = B$。\n(iii) 證明對所有正整數 $n$，$M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$。\n(8 分)\n(b) 利用 (a)，或其他方法，計算 $\\begin{pmatrix} 4 & 2 \\\\ 0 & 6 \\end{pmatrix}^{315}$。 (4 分)",
+   "html": "<p>(a) 設 $\\lambda$ 及 $\\mu$ 均為實數使得 $\\mu - \\lambda \\neq 2$。將 $2\\times 2$ 單位矩陣記為 $I$。\n定義 $A = \\frac{1}{\\lambda - \\mu + 2}(I - \\mu I + M)$ 及 $B = \\frac{1}{\\lambda - \\mu + 2}(I + \\lambda I - M)$，其中\n$$M = \\begin{pmatrix} \\lambda &amp; 1 \\\\ \\lambda - \\mu + 1 &amp; \\mu \\end{pmatrix}\\text{。}$$\n(i) 計算 $AB$、$BA$ 及 $A + B$。\n(ii) 證明 $A^{2} = A$ 及 $B^{2} = B$。\n(iii) 證明對所有正整數 $n$，$M^{n} = (\\lambda + 1)^{n} A + (\\mu - 1)^{n} B$。\n(8 分)\n(b) 利用 (a)，或其他方法，計算 $\\begin{pmatrix} 4 &amp; 2 \\\\ 0 &amp; 6 \\end{pmatrix}^{315}$。 (4 分)</p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a) (i)) 良好。很多考生能求得 d+B。\n平平。很多考生未能利用 (a)(i) 的結果完成證明。\n甚善。大部分考生未能求得 (a)(i) 的正確答案,因此未能完成證明。\n平平。部分考生能利用 (a)(iii) 的結果求得 (4/0)2315,而很多考生在應用 (a) 的結果前,未有檢驗前提條件是否已滿足。"
+   "report": "((a) (i)) 良好。很多考生能求得 A+B。\n平平。很多考生未能利用 (a)(i) 的結果完成證明。\n甚差。大部分考生未能求得 (a)(i) 的正確答案，因此未能完成證明。\n平平。部分考生能利用 (a)(iii) 的結果求得 $\\begin{pmatrix} 4 & 2 \\\\ 0 & 6 \\end{pmatrix}^{315}$，而很多考生在應用 (a) 的結果前，未有檢驗前提條件是否已滿足。"
   },
   {
    "subject": "數學",
@@ -64496,10 +64496,10 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "(a) 圖中,曲線 $\\Gamma$ 包含曲線AB、線段BC及線段CO,其中 $O$ 為原點, $B$ 在第一象限內且 $C$ 在 $x$ 軸上。AB及BC的方程分別為 $x^{2} - 4y + 8 = 0$ 及 $3x + y - 9 = 0$ 。 (i) 求 $B$ 的坐標。 (ii)設 $h$ 為 $\\mathbf{A}$ 的 $y$ 坐標,其中 $h > 3$ 。將 $\\Gamma$ 繞 $y$ 軸旋轉成一杯。證明該杯的容量為 $\\pi (2h^{2} - 8h + 25)$ 。 (7分) (b) 將(a)(ii)所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為 $3 \\mathrm{~cm}$ 及 $6 \\mathrm{~cm}$ 。 (i) 求該杯的容量。 (ii) 將水以恆速率 $24\\pi \\mathrm{~cm}^{3} / \\mathrm{s}$ 注入該杯內,求當在該杯內的水的體積為 $35\\pi \\mathrm{~cm}^{3}$ 時水深的變率。 (6分)",
-   "html": "<p>(a) 圖中,曲線  $\\Gamma$  包含曲線AB、線段BC及線段CO,其中  $O$  為原點,  $B$  在第一象限內且  $C$ 在 $x$ 軸上。AB及BC的方程分別為  $x^{2} - 4y + 8 = 0$  及  $3x + y - 9 = 0$  。</p>\n<img src=\"M2_figs/2015zh/q12_1.jpg\" alt=\"DSE 2015 M2 第 12 題附圖\">\n<p>(i) 求  $B$  的坐標。</p>\n<p>(ii)設  $h$  為  $\\mathbf{A}$  的  $y$  坐標,其中  $h > 3$  。將  $\\Gamma$  繞  $y$  軸旋轉成一杯。證明該杯的容量為  $\\pi (2h^{2} - 8h + 25)$ 。 (7分)</p>\n<p>(b) 將(a)(ii)所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為  $3 \\mathrm{~cm}$  及  $6 \\mathrm{~cm}$  。</p>\n<p>(i) 求該杯的容量。</p>\n<p>(ii) 將水以恆速率  $24\\pi \\mathrm{~cm}^{3} / \\mathrm{s}$  注入該杯內,求當在該杯內的水的體積為  $35\\pi \\mathrm{~cm}^{3}$  時水深的變率。</p>\n<p> (6分)</p>",
+   "text": "(a) 圖中，曲線 $\\Gamma$ 包含曲線 $AB$、線段 $BC$ 及線段 $CO$，其中 $O$ 為原點，$B$ 在第一象限內且 $C$ 在 $x$ 軸上。$AB$ 及 $BC$ 的方程分別為 $x^{2} - 4y + 8 = 0$ 及 $3x + y - 9 = 0$。\n(i) 求 $B$ 的坐標。\n(ii) 設 $h$ 為 $A$ 的 $y$ 坐標，其中 $h > 3$。將 $\\Gamma$ 繞 $y$ 軸旋轉成一杯。證明該杯的容量為 $\\pi(2h^{2} - 8h + 25)$。\n(7 分)\n(b) 將 (a)(ii) 所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為 $3 \\mathrm{~cm}$ 及 $6 \\mathrm{~cm}$。\n(i) 求該杯的容量。\n(ii) 將水以恆速率 $24\\pi \\mathrm{~cm}^{3}/\\mathrm{s}$ 注入該杯內。求當在該杯內的水的體積為 $35\\pi \\mathrm{~cm}^{3}$ 時水深的變率。\n(6 分)\n\n![Figure Q12_1](M2_figs_svg/2015/M2_2015_zh_Q12.svg)",
+   "html": "<p>(a) 圖中，曲線 $\\Gamma$ 包含曲線 $AB$、線段 $BC$ 及線段 $CO$，其中 $O$ 為原點，$B$ 在第一象限內且 $C$ 在 $x$ 軸上。$AB$ 及 $BC$ 的方程分別為 $x^{2} - 4y + 8 = 0$ 及 $3x + y - 9 = 0$。\n(i) 求 $B$ 的坐標。\n(ii) 設 $h$ 為 $A$ 的 $y$ 坐標，其中 $h &gt; 3$。將 $\\Gamma$ 繞 $y$ 軸旋轉成一杯。證明該杯的容量為 $\\pi(2h^{2} - 8h + 25)$。\n(7 分)\n(b) 將 (a)(ii) 所描述的一杯放在某水平桌面上。該杯底及杯口的半徑分別為 $3 \\mathrm{~cm}$ 及 $6 \\mathrm{~cm}$。\n(i) 求該杯的容量。\n(ii) 將水以恆速率 $24\\pi \\mathrm{~cm}^{3}/\\mathrm{s}$ 注入該杯內。求當在該杯內的水的體積為 $35\\pi \\mathrm{~cm}^{3}$ 時水深的變率。\n(6 分)</p>\n<p><img alt=\"Figure Q12_1\" src=\"M2_figs_svg/2015/M2_2015_zh_Q12.svg\" /></p>",
    "file": "2015_P2M_題目中文卷.md",
-   "report": "((a) (i)) 甚佳。大部分考生能求得 B 的坐標。\n良好。很多考生能證明杯的容量為 π(2h²-8h+25)。\n良好。很多考生能求得杯的容量。\n良好。很多考生能求得水深的變率,但部分考生在應用 (a)(ii) 的結果前,未有檢驗水深是否超過 3 cm。",
+   "report": "((a) (i)) 甚佳。大部分考生能求得 B 的坐標。\n良好。很多考生能證明杯的容量為 π(2h²-8h+25)。\n良好。很多考生能求得杯的容量。\n良好。很多考生能求得水深的變率，但部分考生在應用 (a)(ii) 的結果前，未有檢驗水深是否超過 3 cm。",
    "fig_desc": "一個位於第一象限的直角坐標系，x 軸與 y 軸交於原點 O。圖中繪有一條分段邊界：先由正 x 軸上的點 C 以直線段向左上方連至第一象限內的頂點 B，再由 B 以向右上方彎曲且開口向上的曲線段連至較高處的點 A。圖上未標示坐標或方程。"
   },
   {
@@ -64513,8 +64513,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "展開  $(5 + x)^{4}$  。由此,求  $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$  的展開式中的常數項。(5分)",
-   "html": "<p>展開  $(5 + x)^{4}$  。由此,求  $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$  的展開式中的常數項。(5分)</p>",
+   "text": "展開 $(5 + x)^{4}$ 。由此，求 $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$ 的展開式中的常數項。 (5 分)",
+   "html": "<p>展開 $(5 + x)^{4}$ 。由此，求 $(5 + x)^{4}\\left(1 - \\frac{2}{x}\\right)^{3}$ 的展開式中的常數項。 (5 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "甚佳。大部分考生能應用二項式定理展開 (5+x)4，且只有少數考生未能求得常數項。"
   },
@@ -64529,8 +64529,8 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "證明  $\\frac{1}{\\sqrt{x}} -\\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x} + x\\sqrt{x + h}}$  。由此, 從基本原理求  $\\frac{d}{dx}\\sqrt{\\frac{3}{x}}$  。 (5分)",
-   "html": "<p>證明  $\\frac{1}{\\sqrt{x}} -\\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x} + x\\sqrt{x + h}}$  。由此, 從基本原理求  $\\frac{d}{dx}\\sqrt{\\frac{3}{x}}$  。 (5分)</p>",
+   "text": "證明 $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x} + x\\sqrt{x + h}}$ 。由此，從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ 。 (5 分)",
+   "html": "<p>證明 $\\frac{1}{\\sqrt{x}} - \\frac{1}{\\sqrt{x + h}} = \\frac{h}{(x + h)\\sqrt{x} + x\\sqrt{x + h}}$ 。由此，從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}x}\\sqrt{\\frac{3}{x}}$ 。 (5 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "甚佳。大部分考生能同時在分子及分母乘以√x+h/√x來完成證明，且他們能從基本原理求得轉數。"
   },
@@ -64546,8 +64546,8 @@ window.QB = {
     "微分法",
     "對數與指數"
    ],
-   "text": "考慮曲線  $C: y = 2e^{x}$ ,其中  $x > 0$ 。已知  $P$  為  $C$  上的一點。通過  $P$  的水平線與  $y$ 軸相交於點 $Q$ 。設  $O$  為原點。將  $P$  的  $x$  坐標記為  $u$ 。 (a) 以  $u$  表  $\\Delta OPQ$  的面積。 (b) 若  $P$  沿  $C$  移動使得  $OQ$  以每秒 6 單位的恆速率增加,求當  $u = 4$  時  $\\Delta OPQ$  的面積的變率。 (5分)",
-   "html": "<p>考慮曲線  $C: y = 2e^{x}$ ,其中  $x > 0$ 。已知  $P$  為  $C$  上的一點。通過  $P$  的水平線與  $y$ 軸相交於點 $Q$ 。設  $O$  為原點。將  $P$  的  $x$  坐標記為  $u$ 。</p>\n<p>(a) 以  $u$  表  $\\Delta OPQ$  的面積。</p>\n<p>(b) 若  $P$  沿  $C$  移動使得  $OQ$  以每秒 6 單位的恆速率增加,求當  $u = 4$  時  $\\Delta OPQ$  的面積的變率。</p>\n<p>(5分)</p>",
+   "text": "考慮曲線 $C: y = 2e^{x}$ ，其中 $x > 0$ 。已知 $P$ 為 $C$ 上的一點。通過 $P$ 的水平線與 $y$ 軸相交於點 $Q$ 。設 $O$ 為原點。將 $P$ 的 $x$ 坐標記為 $u$ 。\n\n(a) 以 $u$ 表 $\\Delta OPQ$ 的面積。\n\n(b) 若 $P$ 沿 $C$ 移動使得 $OQ$ 以每秒 6 單位的恆速率增加，求當 $u = 4$ 時 $\\Delta OPQ$ 的面積的變率。 (5 分)",
+   "html": "<p>考慮曲線 $C: y = 2e^{x}$ ，其中 $x &gt; 0$ 。已知 $P$ 為 $C$ 上的一點。通過 $P$ 的水平線與 $y$ 軸相交於點 $Q$ 。設 $O$ 為原點。將 $P$ 的 $x$ 坐標記為 $u$ 。</p>\n<p>(a) 以 $u$ 表 $\\Delta OPQ$ 的面積。</p>\n<p>(b) 若 $P$ 沿 $C$ 移動使得 $OQ$ 以每秒 6 單位的恆速率增加，求當 $u = 4$ 時 $\\Delta OPQ$ 的面積的變率。 (5 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a) (b)) 甚佳。大約 75% 考生能以 u 表 ΔOPQ 的面積。 良好。部分考生不熟悉變率，因而未能得出當 u = 4時 ΔOPQ 的面積的變率。部分考生誤以為 d u/d r = 6。"
   },
@@ -64562,10 +64562,10 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "對所有  $x \\neq 1$  ,定義  $\\mathbf{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $\\mathbf{G}$  。求 (a)  $G$  的漸近線, (b)  $G$  在點(2,11)的法線的斜率。 (7分)",
-   "html": "<p>對所有  $x \\neq 1$  ,定義  $\\mathbf{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $\\mathbf{G}$  。求</p>\n<p>(a)  $G$  的漸近線,</p>\n<p>(b)  $G$  在點(2,11)的法線的斜率。</p>\n<p>(7分)</p>",
+   "text": "對所有 $x \\neq 1$ ，定義 $\\mathrm{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$ 。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$ 。求\n\n(a) $G$ 的漸近線，\n\n(b) $G$ 在點 $(2, 11)$ 的法線的斜率。 (7 分)",
+   "html": "<p>對所有 $x \\neq 1$ ，定義 $\\mathrm{f}(x) = \\frac{2x^{2} + x + 1}{x - 1}$ 。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$ 。求</p>\n<p>(a) $G$ 的漸近線，</p>\n<p>(b) $G$ 在點 $(2, 11)$ 的法線的斜率。 (7 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
-   "report": "((a) (b)) 甚佳。大部分考生能寫出 y = f(x) 的圖像的垂直漸近線，並能把 f(x) 寫為 2x+3+4/ x-1，從而得出圖像的斜漸近線。 甚佳。大部分考生能應用商法则得出 f&#x27;(x)，因而能得出 G 在點 (2,11)的法線的斜率。"
+   "report": "((a) (b)) 甚佳。大部分考生能寫出 y = f(x) 的圖像的垂直漸近線，並能把 f(x) 寫為 2x+3+4/ x-1，從而得出圖像的斜漸近線。 甚佳。大部分考生能應用商法則得出 f'(x)，因而能得出 G 在點 (2,11)的法線的斜率。"
   },
   {
    "subject": "數學",
@@ -64578,10 +64578,10 @@ window.QB = {
    "tags": [
     "數列與級數"
    ],
-   "text": "(a) 利用數學歸納法,證明對所有正整數 $n$ , $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ 。 (b) 利用 (a)，計算 $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$。 (6分)",
-   "html": "<p>(a) 利用數學歸納法,證明對所有正整數  $n$ ,  $\\sum_{k = 1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ 。</p>\n<p>(b) 利用 (a)，計算 $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$。 (6分)</p>",
+   "text": "(a) 利用數學歸納法，證明對所有正整數 $n$ ， $\\sum_{k=1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ 。\n\n(b) 利用 (a)，計算 $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$ 。 (6 分)",
+   "html": "<p>(a) 利用數學歸納法，證明對所有正整數 $n$ ， $\\sum_{k=1}^{n}(-1)^{k}k^{2} = \\frac{(-1)^{n}n(n + 1)}{2}$ 。</p>\n<p>(b) 利用 (a)，計算 $\\sum_{k=3}^{333}(-1)^{k+1}k^{2}$ 。 (6 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
-   "report": "((a) (b)) 甚佳。大部分考生能利用數學歸納法來完成證明。 良好。很多考生能利用 (a) 步骤 ∑333k=3 (-1)k*1k2。"
+   "report": "((a) (b)) 甚佳。大部分考生能利用數學歸納法來完成證明。 良好。很多考生能利用 (a) 步驟 ∑333k=3 (-1)k*1k2。"
   },
   {
    "subject": "數學",
@@ -64594,8 +64594,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a)證明 $x + 1$ 為 $4x^{3} + 2x^{2} - 3x - 1$ 的因式。 (b)以 $\\cos \\theta$ 表 $\\cos 3\\theta$ 。 (c)利用(a)及(b)的結果,證明 $\\cos {\\frac{3\\pi}{5}} = \\frac{1 - \\sqrt{5}}{4}$ 。 (6分)",
-   "html": "<p>(a)證明  $x + 1$  為  $4x^{3} + 2x^{2} - 3x - 1$  的因式。</p>\n<p>(b)以  $\\cos \\theta$  表  $\\cos 3\\theta$  。</p>\n<p>(c)利用(a)及(b)的結果,證明  $\\cos {\\frac{3\\pi}{5}} = \\frac{1 - \\sqrt{5}}{4}$  。</p>\n<p>(6分)</p>",
+   "text": "(a) 證明 $x + 1$ 為 $4x^{3} + 2x^{2} - 3x - 1$ 的因式。\n\n(b) 以 $\\cos \\theta$ 表 $\\cos 3\\theta$ 。\n\n(c) 利用 (a) 及 (b) 的結果，證明 $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$ 。 (6 分)",
+   "html": "<p>(a) 證明 $x + 1$ 為 $4x^{3} + 2x^{2} - 3x - 1$ 的因式。</p>\n<p>(b) 以 $\\cos \\theta$ 表 $\\cos 3\\theta$ 。</p>\n<p>(c) 利用 (a) 及 (b) 的結果，證明 $\\cos \\frac{3\\pi}{5} = \\frac{1 - \\sqrt{5}}{4}$ 。 (6 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a) (b)) 甚佳。大約 98% 考生能利用因式定理完成證明。 甚佳。大部分考生能利用三角公式以 cosθ 表 cos3θ°。 甚善。大部分考生未能證明 cos3x/5 或 cosπ/5 是方程 4x3+2x2-3x-1=0的根，因而未能利用 (a) 及 (b) 的結果完成證明。"
   },
@@ -64610,8 +64610,8 @@ window.QB = {
    "tags": [
     "積分法"
    ],
-   "text": "(a) 利用代換積分法,求 $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$ 。 (b) 考慮曲線 $\\Gamma : y = 4x^{2} - 4x$ ,其中 $1 \\leq x \\leq 4$ 。設 $R$ 為 $\\Gamma$、直線 $y = 48$ 與兩軸圍成的區域。求 $R$ 繞 $y$ 軸旋轉所得的旋轉體的體積。(8分)",
-   "html": "<p>(a) 利用代換積分法,求  $\\int (1 + \\sqrt{t + 1})^{2} \\mathrm{~d}t$  。</p>\n<p>(b) 考慮曲線  $\\Gamma : y = 4x^{2} - 4x$  ,其中  $1 \\leq x \\leq 4$  。設  $R$  為  $\\Gamma$、直線 $y = 48$  與兩軸圍成的區域。求  $R$  繞  $y$  軸旋轉所得的旋轉體的體積。(8分)</p>",
+   "text": "(a) 利用代換積分法，求 $\\int (1 + \\sqrt{t + 1})^{2} \\, \\mathrm{d}t$ 。\n\n(b) 考慮曲線 $\\Gamma: y = 4x^{2} - 4x$ ，其中 $1 \\leq x \\leq 4$ 。設 $R$ 為 $\\Gamma$、直線 $y = 48$ 與兩軸圍成的區域。求 $R$ 繞 $y$ 軸旋轉所得的旋轉體的體積。 (8 分)",
+   "html": "<p>(a) 利用代換積分法，求 $\\int (1 + \\sqrt{t + 1})^{2} \\, \\mathrm{d}t$ 。</p>\n<p>(b) 考慮曲線 $\\Gamma: y = 4x^{2} - 4x$ ，其中 $1 \\leq x \\leq 4$ 。設 $R$ 為 $\\Gamma$、直線 $y = 48$ 與兩軸圍成的區域。求 $R$ 繞 $y$ 軸旋轉所得的旋轉體的體積。 (8 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a) (b)) 甚佳。大部分考生能利用適當的代換來得出 ∫(1+√t+1)2dt。 平平。很多考生未能以 y 表 x，且部分考生未能求得定積分的下限及上限。因此，很多考生未能求得 R 購 y 輪旋轉所得的旋轉體的體積。\n一般表現"
   },
@@ -64627,8 +64627,8 @@ window.QB = {
     "矩陣",
     "數列與級數"
    ],
-   "text": "設 $n$ 為一正整數。 (a) 定義 $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ 。計算 (i) $A^{2}$ (ii) $A^{n}$ (iii) $(A^{-1})^{n}$ (b) 計算 (i) $\\sum_{k = 0}^{n - 1} 2^{k}$ (ii) $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$ (8分)",
-   "html": "<p>設  $n$  為一正整數。</p>\n<p>(a) 定義  $A = \\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 1 \\end{array} \\right)$ 。計算</p>\n<p>(i)  $A^{2}$</p>\n<p>(ii)  $A^{n}$</p>\n<p>(iii)  $(A^{-1})^{n}$</p>\n<p>(b) 計算</p>\n<p>(i)  $\\sum_{k = 0}^{n - 1} 2^{k}$</p>\n<p>(ii)  $\\left( \\begin{array}{ll}1 & 0 \\\\ 1 & 2 \\end{array} \\right)^{n}$</p>\n<p>(8分)</p>",
+   "text": "設 $n$ 為一正整數。\n\n(a) 定義 $A = \\begin{pmatrix} 1 & 0 \\\\ 1 & 1 \\end{pmatrix}$ 。計算\n\n(i) $A^{2}$ ，\n\n(ii) $A^{n}$ ，\n\n(iii) $(A^{-1})^{n}$ 。\n\n(b) 計算\n\n(i) $\\sum_{k=0}^{n-1} 2^{k}$ ，\n\n(ii) $\\begin{pmatrix} 1 & 0 \\\\ 1 & 2 \\end{pmatrix}^{n}$ 。 (8 分)",
+   "html": "<p>設 $n$ 為一正整數。</p>\n<p>(a) 定義 $A = \\begin{pmatrix} 1 &amp; 0 \\\\ 1 &amp; 1 \\end{pmatrix}$ 。計算</p>\n<p>(i) $A^{2}$ ，</p>\n<p>(ii) $A^{n}$ ，</p>\n<p>(iii) $(A^{-1})^{n}$ 。</p>\n<p>(b) 計算</p>\n<p>(i) $\\sum_{k=0}^{n-1} 2^{k}$ ，</p>\n<p>(ii) $\\begin{pmatrix} 1 &amp; 0 \\\\ 1 &amp; 2 \\end{pmatrix}^{n}$ 。 (8 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a) (i)) 甚佳。超過 90% 考生能得出矩陣 A²。\n甚佳。大部分考生能得出矩陣 A⁷，但少數考生卻遭漏了求 A² 的步驟。\n良好。很多考生能得出 A⁷ 的逆矩陣，但部分考生沒有證明 det(A⁷) = 1。\n平平。只有部分考生能計算 ∑1k=1。\n平平。只有部分考生能得出答案。很多考生未能清楚顯示步驟。\n一般表現"
   },
@@ -64644,8 +64644,8 @@ window.QB = {
     "微分法",
     "積分法"
    ],
-   "text": "設 $a$ 及 $b$ 均為常數。對所有實數 $x$ ,定義 $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$ 。將曲線 $y = \\mathbf{f}(x)$ 記為 $C$ 。已知 $P(-1,10)$ 為 $C$ 的轉向點。 (a) 求 $a$ 及 $b$ 。 (3分) (b) $P$ 是否 $C$ 的極大點?解釋你的答案。 (2分) (c) 求 $\\mathbf{f}(x)$ 的極小值。 (2分) (d) 求 $C$ 的拐點。 (2分) (e) 設 $L$ 為 $C$ 在 $P$ 的切線。求 $C$ 與 $L$ 圍成的區域的面積。 (4分)",
-   "html": "<p>設  $a$  及  $b$  均為常數。對所有實數  $x$  ,定義  $\\mathbf{f}(x) = x^{3} + a x^{2} + b x + 5$  。將曲線  $y = \\mathbf{f}(x)$  記為  $C$  。已知  $P(-1,10)$  為  $C$  的轉向點。</p>\n<p>(a) 求  $a$  及  $b$  。 (3分)</p>\n<p>(b)  $P$  是否  $C$  的極大點?解釋你的答案。 (2分)</p>\n<p>(c) 求  $\\mathbf{f}(x)$  的極小值。 (2分)</p>\n<p>(d) 求  $C$  的拐點。 (2分)</p>\n<p>(e) 設  $L$  為  $C$  在  $P$  的切線。求  $C$  與  $L$  圍成的區域的面積。 (4分)</p>",
+   "text": "設 $a$ 及 $b$ 均為常數。對所有實數 $x$ ，定義 $\\mathrm{f}(x) = x^{3} + ax^{2} + bx + 5$ 。將曲線 $y = \\mathrm{f}(x)$ 記為 $C$ 。已知 $P(-1, 10)$ 為 $C$ 的轉向點。\n\n(a) 求 $a$ 及 $b$ 。 (3 分)\n\n(b) $P$ 是否 $C$ 的極大點？解釋你的答案。 (2 分)\n\n(c) 求 $\\mathrm{f}(x)$ 的極小值。 (2 分)\n\n(d) 求 $C$ 的拐點。 (2 分)\n\n(e) 設 $L$ 為 $C$ 在 $P$ 的切線。求 $C$ 與 $L$ 圍成的區域的面積。 (4 分)",
+   "html": "<p>設 $a$ 及 $b$ 均為常數。對所有實數 $x$ ，定義 $\\mathrm{f}(x) = x^{3} + ax^{2} + bx + 5$ 。將曲線 $y = \\mathrm{f}(x)$ 記為 $C$ 。已知 $P(-1, 10)$ 為 $C$ 的轉向點。</p>\n<p>(a) 求 $a$ 及 $b$ 。 (3 分)</p>\n<p>(b) $P$ 是否 $C$ 的極大點？解釋你的答案。 (2 分)</p>\n<p>(c) 求 $\\mathrm{f}(x)$ 的極小值。 (2 分)</p>\n<p>(d) 求 $C$ 的拐點。 (2 分)</p>\n<p>(e) 設 $L$ 為 $C$ 在 $P$ 的切線。求 $C$ 與 $L$ 圍成的區域的面積。 (4 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a)) 甚佳·超過70%考生能建立兩方程來得出a及b的值，但少數考生誤以為f”(-1)=0而非f”(-1)=0。\n良好·很多考生能利用二階導數判別法來完成證明，但部分考生在利用一階導數判別法時列出錯誤的x值範圍。\n良好·很多考生能得出極小值，但少數考生誤以極小點而非極小值作為答案。\n良好·很多考生能得出拐點，但少數考生沒有顯示檢驗的步驟。\n平平·很多考生未能得出定積分的下限及上限，因而未能得出C與L團成的區域的面積。"
   },
@@ -64662,8 +64662,8 @@ window.QB = {
     "三角學",
     "對數與指數"
    ],
-   "text": "(a) 設 $f(x)$ 為定義在區間 $[0, a]$ 上的連續函數，其中 $a$ 為正常數。證明 $\\int_{0}^{a}f(x)\\mathrm{d}x = \\int_{0}^{a}f(a - x)\\mathrm{d}x$ 。 (3分) (b) 證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}}\\ln \\left(\\frac{2}{1 + \\tan x}\\right)\\mathrm{d}x$ 。 (3分) (c) 利用 (b)，證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\frac{\\pi\\ln 2}{8}$ 。 (3分) (d) 利用分部積分法,計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{x\\sec^{2}x}{1 + \\tan x}\\mathrm{d}x$ 。 (3分)",
-   "html": "<p>(a) 設 $f(x)$ 為定義在區間 $[0, a]$ 上的連續函數，其中 $a$ 為正常數。</p>\n<p>證明  $\\int_{0}^{a}f(x)\\mathrm{d}x = \\int_{0}^{a}f(a - x)\\mathrm{d}x$ 。 (3分)</p>\n<p>(b) 證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}}\\ln \\left(\\frac{2}{1 + \\tan x}\\right)\\mathrm{d}x$  。 (3分)</p>\n<p>(c) 利用 (b)，證明 $\\int_{0}^{\\frac{\\pi}{4}}\\ln (1 + \\tan x)\\mathrm{d}x = \\frac{\\pi\\ln 2}{8}$  。 (3分)</p>\n<p>(d) 利用分部積分法,計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{x\\sec^{2}x}{1 + \\tan x}\\mathrm{d}x$  。 (3分)</p>",
+   "text": "(a) 設 $\\mathrm{f}(x)$ 為一定義在區間 $[0, a]$ 上的連續函數，其中 $a$ 為一正常數。證明 $\\int_{0}^{a} \\mathrm{f}(x) \\, \\mathrm{d}x = \\int_{0}^{a} \\mathrm{f}(a - x) \\, \\mathrm{d}x$ 。 (3 分)\n\n(b) 證明 $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln\\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$ 。 (3 分)\n\n(c) 利用 (b)，證明 $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$ 。 (3 分)\n\n(d) 利用分部積分法，計算 $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\, \\mathrm{d}x$ 。 (3 分)",
+   "html": "<p>(a) 設 $\\mathrm{f}(x)$ 為一定義在區間 $[0, a]$ 上的連續函數，其中 $a$ 為一正常數。證明 $\\int_{0}^{a} \\mathrm{f}(x) \\, \\mathrm{d}x = \\int_{0}^{a} \\mathrm{f}(a - x) \\, \\mathrm{d}x$ 。 (3 分)</p>\n<p>(b) 證明 $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\int_{0}^{\\frac{\\pi}{4}} \\ln\\left(\\frac{2}{1 + \\tan x}\\right) \\mathrm{d}x$ 。 (3 分)</p>\n<p>(c) 利用 (b)，證明 $\\int_{0}^{\\frac{\\pi}{4}} \\ln(1 + \\tan x) \\, \\mathrm{d}x = \\frac{\\pi \\ln 2}{8}$ 。 (3 分)</p>\n<p>(d) 利用分部積分法，計算 $\\int_{0}^{\\frac{\\pi}{4}} \\frac{x \\sec^{2} x}{1 + \\tan x} \\, \\mathrm{d}x$ 。 (3 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a)) 良好·很多考生能完成證明，但部分考生在利用代換積分法時未能處理空變量。\n平平·很多考生未能利用(a)的結果完成證明。\n平平·只有部分考生能利用(b)的結果完成證明。\n平平·很多考生未能察覺d/dxln(1+tanx)=sec²x/1+tanx，因而未能利用分部積分法得出正確答案。"
   },
@@ -64679,8 +64679,8 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "(a) 考慮實變數 $x, y, z$ 的線性方程組 $$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases}$$ (i) 假設 $(E)$ 有唯一解。 (1) 證明 $a \\neq -2$ 及 $a \\neq -12$。 (2) 解 $(E)$。 (ii) 假設 $a = -2$ 且 $(E)$ 有解。 (1) 求 $b$。 (2) 解 $(E)$。 (9分) (b) 線性方程組 $$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$ 是否有實解能滿足 $x^{2} + y^{2} - 6z^{2} > 14$ ？解釋你的答案。 (3分)",
-   "html": "<p>(a) 考慮實變數 $x, y, z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases}$$</p>\n<p>(i) 假設 $(E)$ 有唯一解。</p>\n<p>(1) 證明 $a \\neq -2$ 及 $a \\neq -12$。</p>\n<p>(2) 解 $(E)$。</p>\n<p>(ii) 假設 $a = -2$ 且 $(E)$ 有解。</p>\n<p>(1) 求 $b$。</p>\n<p>(2) 解 $(E)$。</p>\n<p>(9分)</p>\n<p>(b) 線性方程組</p>\n<p>$$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$</p>\n<p>是否有實解能滿足 $x^{2} + y^{2} - 6z^{2} > 14$ ？解釋你的答案。</p>\n<p>(3分)</p>",
+   "text": "(a) 考慮實變數 $x, y, z$ 的線性方程組\n\n$$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases} \\text{，其中 } a \\text{ 及 } b \\text{ 均為實數。}$$\n\n(i) 假設 $(E)$ 有唯一解。\n\n(1) 證明 $a \\neq -2$ 及 $a \\neq -12$ 。\n\n(2) 解 $(E)$ 。\n\n(ii) 假設 $a = -2$ 且 $(E)$ 有解。\n\n(1) 求 $b$ 。\n\n(2) 解 $(E)$ 。 (9 分)\n\n(b) 線性方程組\n\n$$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$\n\n是否有實解能滿足 $x^{2} + y^{2} - 6z^{2} > 14$ ？解釋你的答案。 (3 分)",
+   "html": "<p>(a) 考慮實變數 $x, y, z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} x + y - z = 3 \\\\ 4x + 6y + az = b \\\\ 5x + (1 - a)y + (3a - 1)z = b - 1 \\end{cases} \\text{，其中 } a \\text{ 及 } b \\text{ 均為實數。}$$</p>\n<p>(i) 假設 $(E)$ 有唯一解。</p>\n<p>(1) 證明 $a \\neq -2$ 及 $a \\neq -12$ 。</p>\n<p>(2) 解 $(E)$ 。</p>\n<p>(ii) 假設 $a = -2$ 且 $(E)$ 有解。</p>\n<p>(1) 求 $b$ 。</p>\n<p>(2) 解 $(E)$ 。 (9 分)</p>\n<p>(b) 線性方程組</p>\n<p>$$\\begin{cases} x + y - z = 3 \\\\ 2x + 3y - z = 7 \\\\ 5x + 3y - 7z = 13 \\end{cases}$$</p>\n<p>是否有實解能滿足 $x^{2} + y^{2} - 6z^{2} &gt; 14$ ？解釋你的答案。 (3 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a) (i) (1)) 甚佳·除了一些遲算錯誤外，大部分考生能給出條件△≠0。少數考生錯誤地以「a≠-2或a≠-12」而非「a≠-2及a≠-12」作為答案。\n平平·只有部分考生能利用克萊瑞法則求得答案，而其他部分考生在計算行列式時出現不小心的錯誤。\n良好·很多考生能運用高斯消去法得出b的值。\n良好·很多考生能得出正確的增廣矩陣，因而得出正確的一般解。\n平平·只有部分考生能利用配方法得出正確的錯讀。"
   },
@@ -64695,8 +64695,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "設 $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$ 、 $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ 及 $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$ ,其中 $t$ 為一常數及 $O$ 為原點。已知 $P$ 與 $A$ 及 $B$ 等距。 (a) 求 $t$ 。 (3分) (b)設 $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ 及 $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$ 。將包含 $A$、$B$ 及 $C$ 的平面記為 $\\pi$ 。 (i) 求一垂直於 $\\pi$ 的單位向量。 (ii) 求 $CD$ 與 $\\pi$ 之間的交角。 (iii)已知 $E$ 為 $\\pi$ 上的一點使得 $\\overrightarrow{DE}$ 垂直於 $\\pi$ 。設 $F$ 為一點使得 $\\overrightarrow{PF} = \\overrightarrow{PA} +\\overrightarrow{PB} +\\overrightarrow{PC}$ 。描述 $D$、$E$ 與 $F$ 之間的幾何關係。解釋你的答案。 (10分)",
-   "html": "<p>設  $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$  、  $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$  及  $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$  ,其中  $t$  為一常數及  $O$  為原點。已知  $P$  與  $A$  及  $B$  等距。</p>\n<p>(a) 求  $t$  。</p>\n<p>(3分)</p>\n<p>(b)設  $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$  及  $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$  。將包含  $A$、$B$ 及 $C$  的平面記為  $\\pi$  。</p>\n<p>(i) 求一垂直於  $\\pi$  的單位向量。</p>\n<p>(ii) 求  $CD$  與  $\\pi$  之間的交角。</p>\n<p>(iii)已知  $E$  為  $\\pi$  上的一點使得  $\\overrightarrow{DE}$  垂直於  $\\pi$  。設  $F$  為一點使得  $\\overrightarrow{PF} = \\overrightarrow{PA} +\\overrightarrow{PB} +\\overrightarrow{PC}$  。描述  $D$、$E$ 與 $F$  之間的幾何關係。解釋你的答案。</p>\n<p>(10分)</p>",
+   "text": "設 $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$ 、 $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ 及 $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$ ，其中 $t$ 為一常數及 $O$ 為原點。已知 $P$ 與 $A$ 及 $B$ 等距。\n\n(a) 求 $t$ 。 (3 分)\n\n(b) 設 $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ 及 $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$ 。將包含 $A$、$B$ 及 $C$ 的平面記為 $\\Pi$ 。\n\n(i) 求一垂直於 $\\Pi$ 的單位向量。\n\n(ii) 求 $CD$ 與 $\\Pi$ 間的交角。\n\n(iii) 已知 $E$ 為 $\\Pi$ 上的一點使得 $\\overrightarrow{DE}$ 垂直於 $\\Pi$ 。設 $F$ 為一點使得 $\\overrightarrow{PF} = \\overrightarrow{PA} + \\overrightarrow{PB} + \\overrightarrow{PC}$ 。描述 $D$、$E$ 與 $F$ 之間的幾何關係。解釋你的答案。 (10 分)",
+   "html": "<p>設 $\\overrightarrow{OA} = 2\\mathbf{j} + 2\\mathbf{k}$ 、 $\\overrightarrow{OB} = 4\\mathbf{i} + \\mathbf{j} + \\mathbf{k}$ 及 $\\overrightarrow{OP} = \\mathbf{i} + t\\mathbf{j}$ ，其中 $t$ 為一常數及 $O$ 為原點。已知 $P$ 與 $A$ 及 $B$ 等距。</p>\n<p>(a) 求 $t$ 。 (3 分)</p>\n<p>(b) 設 $\\overrightarrow{OC} = 2\\mathbf{i} - \\mathbf{j} + 4\\mathbf{k}$ 及 $\\overrightarrow{OD} = 3\\mathbf{i} + 2\\mathbf{j} + 5\\mathbf{k}$ 。將包含 $A$、$B$ 及 $C$ 的平面記為 $\\Pi$ 。</p>\n<p>(i) 求一垂直於 $\\Pi$ 的單位向量。</p>\n<p>(ii) 求 $CD$ 與 $\\Pi$ 間的交角。</p>\n<p>(iii) 已知 $E$ 為 $\\Pi$ 上的一點使得 $\\overrightarrow{DE}$ 垂直於 $\\Pi$ 。設 $F$ 為一點使得 $\\overrightarrow{PF} = \\overrightarrow{PA} + \\overrightarrow{PB} + \\overrightarrow{PC}$ 。描述 $D$、$E$ 與 $F$ 之間的幾何關係。解釋你的答案。 (10 分)</p>",
    "file": "2016_P2M_題目中文卷.md",
    "report": "((a)) 良好·很多考生能藉建立正確的方程得出t的值。\n平平·只有部分考生能利用向量積得出一垂直於II的單位向量。\n甚差·大部分考生錯誤地求得CD與一垂直於II的單位向量間的交角，而非CD與II間的交角。\n甚差·只有少數考生能證明D、E與F共線，但超過90%考生未能留意到DE=DF。因此，他們未能推斷出D為連接E與F的線段的中點。"
   },
@@ -64712,8 +64712,8 @@ window.QB = {
     "微分法",
     "三角學"
    ],
-   "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ 。 (5分)",
-   "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ 。 (5分)</p>",
+   "text": "從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ 。 (5 分)",
+   "html": "<p>從基本原理求 $\\frac{\\mathrm{d}}{\\mathrm{d}\\theta}\\sec 6\\theta$ 。 (5 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "良好。很多考生能從基本原理求得模數，但部分考生略過了展示 lim sin3h h→0 =1的步驟。"
   },
@@ -64728,8 +64728,8 @@ window.QB = {
    "tags": [
     "二項式定理"
    ],
-   "text": "設  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  及  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ ,其中  $a$  及  $b$  均為常數。已知  $\\lambda_{2}:\\mu_{7} = 7:4$  及  $\\lambda_{1} + \\mu_{8} + 6 = 0$ 。求  $a$ 。(5分)",
-   "html": "<p>設  $(1 + a x)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$  及  $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$ ,其中  $a$  及  $b$  均為常數。已知  $\\lambda_{2}:\\mu_{7} = 7:4$  及  $\\lambda_{1} + \\mu_{8} + 6 = 0$ 。求  $a$ 。(5分)</p>",
+   "text": "設 $(1 + ax)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$ 及 $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$，其中 $a$ 及 $b$ 均為常數。已知 $\\lambda_{2}:\\mu_{7} = 7:4$ 及 $\\lambda_{1} + \\mu_{8} + 6 = 0$。求 $a$。 (5 分)",
+   "html": "<p>設 $(1 + ax)^{8} = \\sum_{k = 0}^{8}\\lambda_{k}x^{k}$ 及 $(b + x)^{9} = \\sum_{k = 0}^{9}\\mu_{k}x^{k}$，其中 $a$ 及 $b$ 均為常數。已知 $\\lambda_{2}:\\mu_{7} = 7:4$ 及 $\\lambda_{1} + \\mu_{8} + 6 = 0$。求 $a$。 (5 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "良好。很多考生能建立包含a及b的方程組，但部分考生忽略了a有兩個 可取值。"
   },
@@ -64744,8 +64744,8 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "$P$  為  $AB$  上的一點使得  $AP:PB = 3:2$ 。設  $\\overrightarrow{OA} = \\mathbf{a}$  及  $\\overrightarrow{OB} = \\mathbf{b}$ ，其中  $O$  為原點。 (a) 以  $\\mathbf{a}$  及  $\\mathbf{b}$  表  $\\overrightarrow{OP}$ 。 (b) 已知  $|\\mathbf{a}| = 45, |\\mathbf{b}| = 20$  及  $\\cos \\angle AOB = \\frac{1}{4}$ 。求 (i) $\\mathbf{a} \\cdot \\mathbf{b}$, (ii)  $\\left|\\overrightarrow{OP}\\right|$ 。 (5分)",
-   "html": "<p>$P$  為  $AB$  上的一點使得  $AP:PB = 3:2$ 。設  $\\overrightarrow{OA} = \\mathbf{a}$  及  $\\overrightarrow{OB} = \\mathbf{b}$ ，其中  $O$  為原點。</p>\n<p>(a) 以  $\\mathbf{a}$  及  $\\mathbf{b}$  表  $\\overrightarrow{OP}$ 。</p>\n<p>(b) 已知  $|\\mathbf{a}| = 45, |\\mathbf{b}| = 20$  及  $\\cos \\angle AOB = \\frac{1}{4}$ 。求</p>\n<p>(i) $\\mathbf{a} \\cdot \\mathbf{b}$,</p>\n<p>(ii)  $\\left|\\overrightarrow{OP}\\right|$ 。</p>\n<p>(5分)</p>",
+   "text": "$P$ 為 $AB$ 上的一點使得 $AP:PB = 3:2$。設 $\\overrightarrow{OA} = \\mathbf{a}$ 及 $\\overrightarrow{OB} = \\mathbf{b}$，其中 $O$ 為原點。 (a) 以 $\\mathbf{a}$ 及 $\\mathbf{b}$ 表 $\\overrightarrow{OP}$。 (b) 已知 $|\\mathbf{a}| = 45$、$|\\mathbf{b}| = 20$ 及 $\\cos \\angle AOB = \\frac{1}{4}$。求 (i) $\\mathbf{a} \\cdot \\mathbf{b}$， (ii) $\\left|\\overrightarrow{OP}\\right|$。 (5 分)",
+   "html": "<p>$P$ 為 $AB$ 上的一點使得 $AP:PB = 3:2$。設 $\\overrightarrow{OA} = \\mathbf{a}$ 及 $\\overrightarrow{OB} = \\mathbf{b}$，其中 $O$ 為原點。 (a) 以 $\\mathbf{a}$ 及 $\\mathbf{b}$ 表 $\\overrightarrow{OP}$。 (b) 已知 $|\\mathbf{a}| = 45$、$|\\mathbf{b}| = 20$ 及 $\\cos \\angle AOB = \\frac{1}{4}$。求 (i) $\\mathbf{a} \\cdot \\mathbf{b}$， (ii) $\\left|\\overrightarrow{OP}\\right|$。 (5 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "((a) (b)(i) (ii)) 甚佳。超過90%考生能以a及b表OP。 甚佳。超過90%考生能利用被量積的定義求得a-b的值。 平平。很多考生未能利用徑等式|OP|²=O PO P 及a和(b)(i)的結果求得 答案。"
   },
@@ -64761,8 +64761,8 @@ window.QB = {
     "積分法",
     "對數與指數"
    ],
-   "text": "(a) 利用分部積分法,求  $\\int x^{2}e^{-x} \\mathrm{d}x$  。 (b) 求  $y = x^{2}e^{-x}$  的圖像、  $x$ 軸與直線 $x = 6$ 圍成的區域的面積。 (6分)",
-   "html": "<p>(a) 利用分部積分法,求  $\\int x^{2}e^{-x} \\mathrm{d}x$  。</p>\n<p>(b) 求  $y = x^{2}e^{-x}$  的圖像、  $x$ 軸與直線 $x = 6$ 圍成的區域的面積。</p>\n<p>(6分)</p>",
+   "text": "(a) 利用分部積分法，求 $\\int x^{2}e^{-x}\\,\\mathrm{d}x$。 (b) 求 $y = x^{2}e^{-x}$ 的圖像、$x$ 軸與直線 $x = 6$ 圍成的區域的面積。 (6 分)",
+   "html": "<p>(a) 利用分部積分法，求 $\\int x^{2}e^{-x}\\,\\mathrm{d}x$。 (b) 求 $y = x^{2}e^{-x}$ 的圖像、$x$ 軸與直線 $x = 6$ 圍成的區域的面積。 (6 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "((a) (b)) 甚佳。大部分考生能利用分部積分法求得不定積分。 甚佳。大部分考生能利用(a)的結果來得出所求的面積。"
   },
@@ -64778,10 +64778,10 @@ window.QB = {
     "矩陣",
     "聯立方程"
    ],
-   "text": "考慮下列實變數 $x, y, z$ 的線性方程組 $$(E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases},$$ 其中 $h, k \\in \\mathbf{R}$。 (a) 假設 $(E)$ 有唯一解。 (i) 求 $h$ 值的範圍。 (ii) 以 $h$ 及 $k$ 表 $z$。 (b) 假設 $(E)$ 有無限多個解。解 $(E)$。 (6分)",
-   "html": "<p>考慮下列實變數 $x, y, z$ 的線性方程組</p>\n<p>$$(E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases},$$</p>\n<p>其中 $h, k \\in \\mathbf{R}$。</p>\n<p>(a) 假設 $(E)$ 有唯一解。</p>\n<p>(i) 求 $h$ 值的範圍。</p>\n<p>(ii) 以 $h$ 及 $k$ 表 $z$。</p>\n<p>(b) 假設 $(E)$ 有無限多個解。解 $(E)$。</p>\n<p>(6分)</p>",
+   "text": "考慮下列實變數 $x, y, z$ 的線性方程組 $$(E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases}，$$ 其中 $h, k \\in \\mathbf{R}$。 (a) 假設 $(E)$ 有唯一解。 (i) 求 $h$ 值的範圍。 (ii) 以 $h$ 及 $k$ 表 $z$。 (b) 假設 $(E)$ 有無限多個解。解 $(E)$。 (6 分)",
+   "html": "<p>考慮下列實變數 $x, y, z$ 的線性方程組 $$(E): \\begin{cases} x + 2y - z = 11 \\\\ 3x + 8y - 11z = 49 \\\\ 2x + 3y + hz = k \\end{cases}，$$ 其中 $h, k \\in \\mathbf{R}$。 (a) 假設 $(E)$ 有唯一解。 (i) 求 $h$ 值的範圍。 (ii) 以 $h$ 及 $k$ 表 $z$。 (b) 假設 $(E)$ 有無限多個解。解 $(E)$。 (6 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
-   "report": "((a) (i) (ii) (b)) 甚佳。大约80%考生能利用條件△≠0求得h值的範圍。 甚佳。大部分考生能利用克萊瑪法則或高斯消去法以h及k表z。 良好。大约一半考生能解(E)。"
+   "report": "((a) (i) (ii) (b)) 甚佳。大約80%考生能利用條件△≠0求得h值的範圍。 甚佳。大部分考生能利用克萊瑪法則或高斯消去法以h及k表z。 良好。大約一半考生能解(E)。"
   },
   {
    "subject": "數學",
@@ -64794,10 +64794,10 @@ window.QB = {
    "tags": [
     "微分法"
    ],
-   "text": "將一倒置直立圓錐形的容器鉛垂放置。該容器的高度及底半徑分別為 $20 \\mathrm{~cm}$ 及 $15 \\mathrm{~cm}$ 。現將水注入該容器內。 (a) 設 $A \\mathrm{~cm}^{2}$ 為該容器被浸濕的曲面面積及 $h \\mathrm{~cm}$ 為該容器內的水深。證明 $A = \\frac{15}{16} \\pi h^{2}$ 。 (b) 該容器內的水深以恆速率 $\\frac{3}{\\pi} \\mathrm{~cm} / \\mathrm{s}$ 增加。求當該容器內的水的體積為 $96 \\pi \\mathrm{~cm}^{3}$ 時該容器被浸濕的曲面面積的變率。 (7分)",
-   "html": "<p>將一倒置直立圓錐形的容器鉛垂放置。該容器的高度及底半徑分別為  $20 \\mathrm{~cm}$  及  $15 \\mathrm{~cm}$  。現將水注入該容器內。</p>\n<p>(a) 設  $A \\mathrm{~cm}^{2}$  為該容器被浸濕的曲面面積及  $h \\mathrm{~cm}$  為該容器內的水深。證明  $A = \\frac{15}{16} \\pi h^{2}$ 。</p>\n<p>(b) 該容器內的水深以恆速率  $\\frac{3}{\\pi} \\mathrm{~cm} / \\mathrm{s}$  增加。求當該容器內的水的體積為  $96 \\pi \\mathrm{~cm}^{3}$  時該容器被浸濕的曲面面積的變率。</p>\n<p>(7分)</p>",
+   "text": "將一倒置直立圓錐形的容器鉛垂放置。該容器的高度及底半徑分別為 $20\\mathrm{~cm}$ 及 $15\\mathrm{~cm}$。現將水注入該容器內。 (a) 設 $A\\mathrm{~cm}^{2}$ 為該容器被浸濕的曲面面積及 $h\\mathrm{~cm}$ 為該容器內的水深。證明 $A = \\frac{15}{16}\\pi h^{2}$。 (b) 該容器內的水深以恆速率 $\\frac{3}{\\pi}\\mathrm{~cm/s}$ 增加。求當該容器內的水的體積為 $96\\pi\\mathrm{~cm}^{3}$ 時該容器被浸濕的曲面面積的變率。 (7 分)",
+   "html": "<p>將一倒置直立圓錐形的容器鉛垂放置。該容器的高度及底半徑分別為 $20\\mathrm{~cm}$ 及 $15\\mathrm{~cm}$。現將水注入該容器內。 (a) 設 $A\\mathrm{~cm}^{2}$ 為該容器被浸濕的曲面面積及 $h\\mathrm{~cm}$ 為該容器內的水深。證明 $A = \\frac{15}{16}\\pi h^{2}$。 (b) 該容器內的水深以恆速率 $\\frac{3}{\\pi}\\mathrm{~cm/s}$ 增加。求當該容器內的水的體積為 $96\\pi\\mathrm{~cm}^{3}$ 時該容器被浸濕的曲面面積的變率。 (7 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
-   "report": "((a) (b)) 甚佳。大约80%考生能利用相似圖形的性質來完成證明。 甚佳。大部分考生能得出所求的變率。"
+   "report": "((a) (b)) 甚佳。大約80%考生能利用相似圖形的性質來完成證明。 甚佳。大部分考生能得出所求的變率。"
   },
   {
    "subject": "數學",
@@ -64810,10 +64810,10 @@ window.QB = {
    "tags": [
     "三角學"
    ],
-   "text": "(a) 證明 $\\sin 3x = 3\\sin x - 4\\sin^3 x$ 。 (b) 設 $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$ 。 (i) 證明 $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$ 。 (ii) 解方程 $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$ 。 (8分)",
-   "html": "<p>(a) 證明  $\\sin 3x = 3\\sin x - 4\\sin^3 x$  。</p>\n<p>(b) 設  $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$  。</p>\n<p>(i) 證明  $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$  。</p>\n<p>(ii) 解方程  $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$  。</p>\n<p>(8分)</p>",
+   "text": "(a) 證明 $\\sin 3x = 3\\sin x - 4\\sin^{3} x$。 (b) 設 $\\frac{\\pi}{4} < x < \\frac{\\pi}{2}$。 (i) 證明 $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$。 (ii) 解方程 $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$。 (8 分)",
+   "html": "<p>(a) 證明 $\\sin 3x = 3\\sin x - 4\\sin^{3} x$。 (b) 設 $\\frac{\\pi}{4} &lt; x &lt; \\frac{\\pi}{2}$。 (i) 證明 $\\frac{\\sin 3\\left(x - \\frac{\\pi}{4}\\right)}{\\sin\\left(x - \\frac{\\pi}{4}\\right)} = \\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x}$。 (ii) 解方程 $\\frac{\\cos 3x + \\sin 3x}{\\cos x - \\sin x} = 2$。 (8 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
-   "report": "((a) (b)(i) (ii)) 甚佳。大约90%考生能利用格角公式來完成證明。 平平。很多考生忽略了sin(3x-3π/4)=sin3xcos(3π/4)-cos3xsin(3π/4) sin(x-π/4)=sinxcos(π/4)-cosxsin(π/4) 因此他們未能完成證明。 良好。很多考生能解方程，但部分考生未有捨去那些不適用的x值。\n一般表現"
+   "report": "((a) (b)(i) (ii)) 甚佳。大約90%考生能利用格角公式來完成證明。 平平。很多考生忽略了sin(3x-3π/4)=sin3xcos(3π/4)-cos3xsin(3π/4) sin(x-π/4)=sinxcos(π/4)-cosxsin(π/4) 因此他們未能完成證明。 良好。很多考生能解方程，但部分考生未有捨去那些不適用的x值。\n一般表現"
   },
   {
    "subject": "數學",
@@ -64826,10 +64826,10 @@ window.QB = {
    "tags": [
     "對數與指數"
    ],
-   "text": "設 $\\mathbf{f}(x)$ 為一定義在 $\\mathbf{R}^{+}$ 上的連續函數,其中 $\\mathbf{R}^{+}$ 為正實數集。將曲線 $y = \\mathbf{f}(x)$ 記為 $\\mathbf{\\Gamma}$ 。已知 $\\mathbf{\\Gamma}$ 通過點 $P(e^{3},7)$ 且對所有 $x > 0$ , $\\mathbf{f}^{\\prime}(x) = \\frac{1}{x}\\ln x^{2}$ 。求 (a) $\\mathbf{\\Gamma}$ 在 $P$ 的切線的方程, (b) $\\mathbf{\\Gamma}$ 的方程, (c) $\\mathbf{\\Gamma}$ 的拐點。 (8分)",
-   "html": "<p>設  $\\mathbf{f}(x)$  為一定義在  $\\mathbf{R}^{+}$  上的連續函數,其中  $\\mathbf{R}^{+}$  為正實數集。將曲線  $y = \\mathbf{f}(x)$  記為  $\\mathbf{\\Gamma}$  。已知  $\\mathbf{\\Gamma}$  通過點  $P(e^{3},7)$  且對所有  $x > 0$ ,  $\\mathbf{f}^{\\prime}(x) = \\frac{1}{x}\\ln x^{2}$  。求</p>\n<p>(a)  $\\mathbf{\\Gamma}$  在  $P$  的切線的方程,</p>\n<p>(b)  $\\mathbf{\\Gamma}$  的方程,</p>\n<p>(c)  $\\mathbf{\\Gamma}$  的拐點。</p>\n<p>(8分)</p>",
+   "text": "設 $\\mathrm{f}(x)$ 為一定義在 $\\mathbf{R}^{+}$ 上的連續函數，其中 $\\mathbf{R}^{+}$ 為正實數集。將曲線 $y = \\mathrm{f}(x)$ 記為 $\\Gamma$。已知 $\\Gamma$ 通過點 $P(e^{3}, 7)$ 且對所有 $x > 0$，$\\mathrm{f}'(x) = \\frac{1}{x}\\ln x^{2}$。求 (a) $\\Gamma$ 在 $P$ 的切線的方程， (b) $\\Gamma$ 的方程， (c) $\\Gamma$ 的拐點。 (8 分)",
+   "html": "<p>設 $\\mathrm{f}(x)$ 為一定義在 $\\mathbf{R}^{+}$ 上的連續函數，其中 $\\mathbf{R}^{+}$ 為正實數集。將曲線 $y = \\mathrm{f}(x)$ 記為 $\\Gamma$。已知 $\\Gamma$ 通過點 $P(e^{3}, 7)$ 且對所有 $x &gt; 0$，$\\mathrm{f}'(x) = \\frac{1}{x}\\ln x^{2}$。求 (a) $\\Gamma$ 在 $P$ 的切線的方程， (b) $\\Gamma$ 的方程， (c) $\\Gamma$ 的拐點。 (8 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
-   "report": "((a)) 甚佳。大约 70% 考生能求得 I 在 P 的切線的方程。\n良好。很多考生能求得 I 的方程，但部分考生遗漏了在不定積分的答案加上任意常數。\n平平。只有部分考生能求得拐點。\n一般表現"
+   "report": "((a)) 甚佳。大約 70% 考生能求得 I 在 P 的切線的方程。\n良好。很多考生能求得 I 的方程，但部分考生遺漏了在不定積分的答案加上任意常數。\n平平。只有部分考生能求得拐點。\n一般表現"
   },
   {
    "subject": "數學",
@@ -64843,10 +64843,10 @@ window.QB = {
     "微分法",
     "積分法"
    ],
-   "text": "對所有 $x \\neq -4$ ,定義 $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$ 。將 $y = \\mathbf{f}(x)$ 的圖像記為 $G$ 。 (a) 求 $G$ 的漸近線。 (3分) (b) 求 $\\mathbf{f}'(x)$ 。 (2分) (c) 求 $G$ 的極大點及極小點。 (4分) (d) 設 $R$ 為 $G$ 與 $x$ 軸圍成的區域。求 $R$ 繞 $x$ 軸旋轉所得的旋轉體的體積。 (4分)",
-   "html": "<p>對所有  $x \\neq -4$  ,定義  $\\mathbf{f}(x) = \\frac{x^{2} - 5x}{x + 4}$  。將  $y = \\mathbf{f}(x)$  的圖像記為  $G$  。</p>\n<p>(a) 求  $G$  的漸近線。 (3分)</p>\n<p>(b) 求  $\\mathbf{f}'(x)$  。 (2分)</p>\n<p>(c) 求  $G$  的極大點及極小點。 (4分)</p>\n<p>(d) 設  $R$  為  $G$  與  $x$ 軸圍成的區域。求  $R$  繞  $x$  軸旋轉所得的旋轉體的體積。 (4分)</p>",
+   "text": "對所有 $x \\neq -4$，定義 $\\mathrm{f}(x) = \\frac{x^{2} - 5x}{x + 4}$。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$。 (a) 求 $G$ 的漸近線。 (3 分) (b) 求 $\\mathrm{f}'(x)$。 (2 分) (c) 求 $G$ 的極大點及極小點。 (4 分) (d) 設 $R$ 為 $G$ 與 $x$ 軸圍成的區域。求 $R$ 繞 $x$ 軸旋轉所得的旋轉體的體積。 (4 分)",
+   "html": "<p>對所有 $x \\neq -4$，定義 $\\mathrm{f}(x) = \\frac{x^{2} - 5x}{x + 4}$。將 $y = \\mathrm{f}(x)$ 的圖像記為 $G$。 (a) 求 $G$ 的漸近線。 (3 分) (b) 求 $\\mathrm{f}'(x)$。 (2 分) (c) 求 $G$ 的極大點及極小點。 (4 分) (d) 設 $R$ 為 $G$ 與 $x$ 軸圍成的區域。求 $R$ 繞 $x$ 軸旋轉所得的旋轉體的體積。 (4 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
-   "report": "((ⅰ)) 甚佳。大部分考生能求得G的垂直漸近線，但少數考生未能把f(x)寫為x-9+36x+4，因而他們未能得出斜漸近線。\n甚佳。大的90%考生能求得f&#x27;(x)。\n良好。很多考生能求得G的極大點及極小點。但部分考生沒有顯示判別法。\n平平。部分考生能計算定積分得出所求的體積，但很多考生在計算定積分時未能將被積函数寫為Ax²+Bx+C+D/(x+1)²的形式。"
+   "report": "((ⅰ)) 甚佳。大部分考生能求得G的垂直漸近線，但少數考生未能把f(x)寫為x-9+36x+4，因而他們未能得出斜漸近線。\n甚佳。大的90%考生能求得f&#x27;(x)。\n良好。很多考生能求得G的極大點及極小點。但部分考生沒有顯示判別法。\n平平。部分考生能計算定積分得出所求的體積，但很多考生在計算定積分時未能將被積函數寫為Ax²+Bx+C+D/(x+1)²的形式。"
   },
   {
    "subject": "數學",
@@ -64859,8 +64859,8 @@ window.QB = {
    "tags": [
     "向量"
    ],
-   "text": "ABC為三角形。 $D$ 為AC的中點。 $E$ 為BC上的一點使得 $B E:E C = 1:r$ 。AB的延線與 $D E$ 的延線相交於點 $F$ 。已知 $D E:E F = 1:10$ 。設 $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$ 、 $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$ 及 $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$ ,其中 $O$ 為原點。 (a) 藉以 $r$ 表 $\\overrightarrow{A E}$ 及 $\\overrightarrow{A F}$ ,求 $r$ 。 (4分) (b) (i) 求 $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$ 。 (ii) $B$、$D$、$C$ 與 $F$ 是否共圓?解釋你的答案。 (5分) (c)設 $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$ 。將 $\\Delta B C F$ 的外心記為 $Q$ 。求四面體 $A B P Q$ 的體積。 (3分)",
-   "html": "<p>ABC為三角形。  $D$  為AC的中點。  $E$  為BC上的一點使得  $B E:E C = 1:r$  。AB的延線與  $D E$  的延線相交於點  $F$  。已知  $D E:E F = 1:10$  。設  $\\overrightarrow{O A} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$  、  $\\overrightarrow{O B} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$  及  $\\overrightarrow{O C} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$  ,其中  $O$  為原點。</p>\n<p>(a) 藉以  $r$  表  $\\overrightarrow{A E}$  及  $\\overrightarrow{A F}$  ,求  $r$  。 (4分)</p>\n<p>(b) (i) 求  $\\overrightarrow{A D} \\cdot \\overrightarrow{D E}$  。</p>\n<p>(ii)  $B$、$D$、$C$  與  $F$  是否共圓?解釋你的答案。</p>\n<p>(5分)</p>\n<p>(c)設  $\\overrightarrow{O P} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$  。將  $\\Delta B C F$  的外心記為  $Q$  。求四面體  $A B P Q$  的體積。</p>\n<p>(3分)</p>",
+   "text": "$ABC$ 為三角形。$D$ 為 $AC$ 的中點。$E$ 為 $BC$ 上的一點使得 $BE:EC = 1:r$。$AB$ 的延線與 $DE$ 的延線相交於點 $F$。已知 $DE:EF = 1:10$。設 $\\overrightarrow{OA} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$、$\\overrightarrow{OB} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$ 及 $\\overrightarrow{OC} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$，其中 $O$ 為原點。 (a) 藉以 $r$ 表 $\\overrightarrow{AE}$ 及 $\\overrightarrow{AF}$，求 $r$。 (4 分) (b) (i) 求 $\\overrightarrow{AD} \\cdot \\overrightarrow{DE}$。 (ii) $B$、$D$、$C$ 與 $F$ 是否共圓？解釋你的答案。 (5 分) (c) 設 $\\overrightarrow{OP} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$。將 $\\triangle BCF$ 的外心記為 $Q$。求四面體 $ABPQ$ 的體積。 (3 分)",
+   "html": "<p>$ABC$ 為三角形。$D$ 為 $AC$ 的中點。$E$ 為 $BC$ 上的一點使得 $BE:EC = 1:r$。$AB$ 的延線與 $DE$ 的延線相交於點 $F$。已知 $DE:EF = 1:10$。設 $\\overrightarrow{OA} = 2\\mathbf{i} + 3\\mathbf{j} - 2\\mathbf{k}$、$\\overrightarrow{OB} = 4\\mathbf{i} + 4\\mathbf{j} - \\mathbf{k}$ 及 $\\overrightarrow{OC} = 8\\mathbf{i} - 3\\mathbf{j} - 2\\mathbf{k}$，其中 $O$ 為原點。 (a) 藉以 $r$ 表 $\\overrightarrow{AE}$ 及 $\\overrightarrow{AF}$，求 $r$。 (4 分) (b) (i) 求 $\\overrightarrow{AD} \\cdot \\overrightarrow{DE}$。 (ii) $B$、$D$、$C$ 與 $F$ 是否共圓？解釋你的答案。 (5 分) (c) 設 $\\overrightarrow{OP} = 3\\mathbf{i} + 10\\mathbf{j} - 4\\mathbf{k}$。將 $\\triangle BCF$ 的外心記為 $Q$。求四面體 $ABPQ$ 的體積。 (3 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "((a)) 平平。部分考生能以r表AE及DF，但很多考生未能求得正確的r值。\n甚麼。少於10%考生能利用(a)的結果求得AD·DE。\n甚麼。大部分考生未能藉考慮∠CBF及∠CDF來完成論證。\n甚麼。只有少數考生能指出四面體ABPQ的體積為1/6|AQ-(AB×AP)|。"
   },
@@ -64876,8 +64876,8 @@ window.QB = {
     "積分法",
     "三角學"
    ],
-   "text": "(a) 利用 $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ ,計算 $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\mathrm{d}x$ 。(3分) (b) (i) 設 $0\\leq \\theta \\leq \\frac{\\pi}{4}$ 。證明 $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$ 及 $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$ 。 (ii) 利用代換 $t = \\tan \\theta$ ,計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$ 。 (5分) (c)證明 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$ 。(2分) (d)計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$ 。(3分)",
-   "html": "<p>(a) 利用  $\\tan^{-1}\\sqrt{2} -\\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$ ,計算  $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\mathrm{d}x$  。(3分)</p>\n<p>(b) (i) 設  $0\\leq \\theta \\leq \\frac{\\pi}{4}$  。證明  $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$  及  $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$  。</p>\n<p>(ii) 利用代換  $t = \\tan \\theta$ ,計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$ 。 (5分)</p>\n<p>(c)證明  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(2分)</p>\n<p>(d)計算  $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\mathrm{d}\\theta$  。(3分)</p>",
+   "text": "(a) 利用 $\\tan^{-1}\\sqrt{2} - \\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$，計算 $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\,\\mathrm{d}x$。 (3 分) (b) (i) 設 $0 \\leq \\theta \\leq \\frac{\\pi}{4}$。證明 $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$ 及 $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$。 (ii) 利用代換 $t = \\tan\\theta$，計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$。 (5 分) (c) 證明 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$。 (2 分) (d) 計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$。 (3 分)",
+   "html": "<p>(a) 利用 $\\tan^{-1}\\sqrt{2} - \\tan^{-1}\\left(\\frac{\\sqrt{2}}{2}\\right) = \\tan^{-1}\\left(\\frac{\\sqrt{2}}{4}\\right)$，計算 $\\int_{0}^{1}\\frac{1}{x^{2} + 2x + 3}\\,\\mathrm{d}x$。 (3 分) (b) (i) 設 $0 \\leq \\theta \\leq \\frac{\\pi}{4}$。證明 $\\frac{2\\tan\\theta}{1 + \\tan^{2}\\theta} = \\sin 2\\theta$ 及 $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta} = \\cos 2\\theta$。 (ii) 利用代換 $t = \\tan\\theta$，計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$。 (5 分) (c) 證明 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{\\sin 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta = \\int_{0}^{\\frac{\\pi}{4}}\\frac{\\cos 2\\theta + 1}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$。 (2 分) (d) 計算 $\\int_{0}^{\\frac{\\pi}{4}}\\frac{8\\sin 2\\theta + 9}{\\sin 2\\theta + \\cos 2\\theta + 2}\\,\\mathrm{d}\\theta$。 (3 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "((a)) 平平。只有部分考生能利用正確的次換得出定積分。\n甚佳。大部分考生能完成證明。\n良好。很多考生能利用(b)(i)及(a)的結果求得定積分。\n甚麼。大部分考生誤以為(b)(i)的恒零式有助證明。事實上，只有大的15%考生能利用正確的次換完成證明。\n甚麼。只有少數考生能利用(c)正確地求得定積分。"
   },
@@ -64892,8 +64892,8 @@ window.QB = {
    "tags": [
     "矩陣"
    ],
-   "text": "設 $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$ 。將 $2 \\times 2$ 單位矩陣記為 $I$ 。 (a) 利用數學歸納法,證明對所有正整數 $n$ , $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$ 。(4分) (b)設 $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$ 。 (i) 定義 $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$ 。計算 $P^{-1}BP$ 。 (ii)證明對任意正整數 $n$ , $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$ (iii)是否存在正整數 $m$ 使得 $\\left|A^{m} - B^{m}\\right| = 4m^{2}$ ? 解釋你的答案。 (8分)",
-   "html": "<p>設  $A = \\left( \\begin{array}{ll}3 & 1 \\\\ 0 & 3 \\end{array} \\right)$  。將  $2 \\times 2$  單位矩陣記為  $I$  。</p>\n<p>(a) 利用數學歸納法,證明對所有正整數  $n$  ,  $A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$  。(4分)</p>\n<p>(b)設  $B = \\left( \\begin{array}{cc}5 & 1 \\\\ -4 & 1 \\end{array} \\right)$  。</p>\n<p>(i) 定義  $P = \\left( \\begin{array}{cc} - 1 & 0 \\\\ 2 & -1 \\end{array} \\right)$  。計算  $P^{-1}BP$  。</p>\n<p>(ii)證明對任意正整數  $n$  ,  $B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$</p>\n<p>(iii)是否存在正整數  $m$  使得  $\\left|A^{m} - B^{m}\\right| = 4m^{2}$  ? 解釋你的答案。</p>\n<p>(8分)</p>",
+   "text": "設 $A = \\begin{pmatrix} 3 & 1 \\\\ 0 & 3 \\end{pmatrix}$。將 $2 \\times 2$ 單位矩陣記為 $I$。 (a) 利用數學歸納法，證明對所有正整數 $n$，$A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$。 (4 分) (b) 設 $B = \\begin{pmatrix} 5 & 1 \\\\ -4 & 1 \\end{pmatrix}$。 (i) 定義 $P = \\begin{pmatrix} -1 & 0 \\\\ 2 & -1 \\end{pmatrix}$。計算 $P^{-1}BP$。 (ii) 證明對任意正整數 $n$，$B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 & 1 \\\\ -4 & -2 \\end{pmatrix}$。 (iii) 是否存在正整數 $m$ 使得 $\\left|A^{m} - B^{m}\\right| = 4m^{2}$？解釋你的答案。 (8 分)",
+   "html": "<p>設 $A = \\begin{pmatrix} 3 &amp; 1 \\\\ 0 &amp; 3 \\end{pmatrix}$。將 $2 \\times 2$ 單位矩陣記為 $I$。 (a) 利用數學歸納法，證明對所有正整數 $n$，$A^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 0 &amp; 1 \\\\ 0 &amp; 0 \\end{pmatrix}$。 (4 分) (b) 設 $B = \\begin{pmatrix} 5 &amp; 1 \\\\ -4 &amp; 1 \\end{pmatrix}$。 (i) 定義 $P = \\begin{pmatrix} -1 &amp; 0 \\\\ 2 &amp; -1 \\end{pmatrix}$。計算 $P^{-1}BP$。 (ii) 證明對任意正整數 $n$，$B^{n} = 3^{n}I + 3^{n - 1}n\\begin{pmatrix} 2 &amp; 1 \\\\ -4 &amp; -2 \\end{pmatrix}$。 (iii) 是否存在正整數 $m$ 使得 $\\left|A^{m} - B^{m}\\right| = 4m^{2}$？解釋你的答案。 (8 分)</p>",
    "file": "2017_P2M_題目中文卷.md",
    "report": "((a)) 甚佳。大部分考生能利用數學歸納法來完成證明，但少數考生誤將A*+1寫為A*+A而非A*A。\n良好。很少考生能計算P-1BP。\n平平。只有部分考生能利用(b)(i)的結果求數學歸納法來完成證明。很多考生嘗試利用數學歸納法證明時，未能明確地寫出(2-4)-2=0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\n甚麼。大部分考生未能求得|A&quot;-&quot;B&quot;|的正確數式，因此他們未能完成論證。"
   },

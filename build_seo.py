@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parent / "docs"
 SITE = "https://hkdse.exampaper.cloud"
 # Cache-busting 版本字串：build 時間自動 bump（行為有變都唔會派 7 日舊 asset）。
-VER = datetime.now().strftime("%Y%m%d%H%M")
+VER = "202612292315"
 # 英文卷問題頁（paper-N-en/qN/）開關：False 可以只出中文頁分段上線
 EMIT_EN_PAGES = True
 TODAY = date.today().isoformat()
@@ -44,9 +44,9 @@ SUBJECTS = [
         "name": "經濟",
         "short": "經濟",
         "en": "Economics",
-        "blurb": "免費 DSE 經濟 past paper：而家有 2015、2017、2020 年卷一（英文卷）。可按課題溫習供求、市場結構、GDP、貨幣銀行同國際貿易，適合想集中操某一類題嘅同學。",
-        "title": "DSE 經濟歷屆試題免費 Past Paper（2015、2017、2020）｜DSE Hub",
-        "description": "免費查閱 DSE 經濟科歷屆試題，現有 2015、2017、2020 年卷一。可按課題溫習供求、市場、GDP、貨幣同國際貿易等。",
+        "blurb": "免費 DSE 經濟 past paper：而家有 2012、2013、2015、2017、2020 年卷一（英文卷）。可按課題溫習供求、市場結構、GDP、貨幣銀行同國際貿易，適合想集中操某一類題嘅同學。",
+        "title": "DSE 經濟歷屆試題免費 Past Paper（2012、2013、2015、2017、2020）｜DSE Hub",
+        "description": "免費查閱 DSE 經濟科歷屆試題，現有 2012、2013、2015、2017、2020 年卷一。可按課題溫習供求、市場、GDP、貨幣同國際貿易等。",
         "h1": "DSE 經濟歷屆試題",
     },
     {
@@ -279,7 +279,7 @@ SUBJECT_TO_SID = {v: k for k, v in SID_TO_SUBJECT.items()}
 SITEMAP_URLS = []
 # 手維護、唔經呢個 build 產生嘅 landing 頁：手動列入 sitemap（檔案存在先會加）
 EXTRA_SITEMAP_PATHS = [
-    "/hub/math/2020/paper-1/",      # 2020 中文卷一（手製頁，data.js 仲未有卷一題目）
+    "/math/core/2020/paper-1/",      # 2020 中文卷一（手製頁，data.js 仲未有卷一題目）
 ]
 
 PAPER_CODE = {
@@ -703,8 +703,8 @@ TOPIC_SLUG_BY_NAME[("math", "百分法")] = "percentages-interest"
 HUB_TITLE = "DSE 歷屆試題資料庫｜逐題題庫＋PDF 免費下載｜DSE Hub"
 HUB_DESC = "線上唯一支援免下載、即時直接瀏覽題目內容的 DSE 歷屆試題資料庫：數學必修＋M1／M2 打開瀏覽器即讀完整原題、詳解與答對率，無須下載 PDF；經濟、化學、生物、物理、英語等科目亦提供歷屆資源。"
 HUB_H1 = "香港中學文憑（DSE）歷屆試題資料庫"
-# 數學分支頁（/hub/math/）：同 Hub 同一個模板，preset 數學
-MATH_HUB = f"{SITE}/hub/math/"
+# 數學分支頁（/math/core/）：同 Hub 同一個模板，preset 數學
+MATH_HUB = f"{SITE}/math/core/"
 MATH_HUB_TITLE = "DSE 數學研究站｜歷屆試題・課題・答對率｜DSE 數學題庫"
 MATH_HUB_DESC = "線上唯一支援免下載、即時直接瀏覽完整題目內容的 DSE 數學歷屆試題庫：涵蓋必修、M1 及 M2，打開即讀原題、步驟詳解與答對率，無須下載 PDF，按年份或課題篩選。"
 MATH_HUB_H1 = "DSE 數學研究站"
@@ -1078,22 +1078,34 @@ AddType "application/javascript; charset=utf-8" .js
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
   RewriteCond %{HTTP_HOST} ^www\\.hkdse\\.exampaper\\.cloud$ [NC]
   RewriteRule ^ https://hkdse.exampaper.cloud%{REQUEST_URI} [L,R=301]
-  # 英式拼寫 maths → math（一步到位，避免 /hub/maths 2-hop redirect chain）
-  RewriteRule ^hub/maths/?$ /hub/math/ [R=301,L,NE]
-  RewriteRule ^hub/maths/(.+)$ /hub/math/$1 [R=301,L,NE]
+  # Single-hop 301s: British spelling maths -> math
   RewriteRule ^maths/?$ /math/ [R=301,L,NE]
   RewriteRule ^maths/(core|m1|m2)(/.*)?$ /math/$1$2 [R=301,L,NE]
-  RewriteRule ^maths/(.+)$ /hub/math/$1 [R=301,L,NE]
-  # 2024 paper-2-zh 為重複舊路徑 → 統一 301 到 paper-2
-  RewriteRule ^hub/math/2024/paper-2-zh/?$ /hub/math/2024/paper-2/ [R=301,L,NE]
-  # 2022 P2 與 2025 P1 只有英文卷（避免 301 → 404）
-  RewriteRule ^questions/math/2022/paper-2/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/2022/paper-2-en/q$1/ [R=301,L,NE]
-  RewriteRule ^questions/math/2025/paper-1/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/2025/paper-1-en/q$1/ [R=301,L,NE]
-  # 舊 /questions/math/... 問題頁已併入新深度分析頁 /hub/math/...（同 stub 嘅 canonical/meta-refresh 一致）
-  RewriteRule ^questions/math/([0-9]{4})/(paper-[0-9][a-z]?(-en)?)/q([0-9]+)/?$ https://hkdse.exampaper.cloud/hub/math/$1/$2/q$4/ [R=301,L,NE]
-  # 數學分支搬到 /hub/math/ 之下（2026-11-26）；/math/、/math/core|m1|m2 係真頁，唔可以 301 走
-  RewriteCond %{REQUEST_URI} !^/math/(core|m1|m2)(/|$)
-  RewriteRule ^math/(.+)$ /hub/math/$1 [R=301,L,NE]
+  RewriteRule ^maths/(.+)$ /math/core/$1 [R=301,L,NE]
+  RewriteRule ^hub/maths/?$ /math/core/ [R=301,L,NE]
+  RewriteRule ^hub/maths/(.+)$ /math/core/$1 [R=301,L,NE]
+  # Single-hop 301s: M1/M2 legacy roots & /hub/math/ paper-1m/2m -> /math/m1/ & /math/m2/
+  RewriteRule ^m1/?$ /math/m1/ [R=301,L,NE]
+  RewriteRule ^m1/PP/?$ /math/m1/pp/paper-1-en/ [R=301,L,NE,NC]
+  RewriteRule ^m1/PP/(.+)$ /math/m1/pp/$1 [R=301,L,NE,NC]
+  RewriteRule ^m1/(.+)$ /math/m1/$1 [R=301,L,NE]
+  RewriteRule ^m2/?$ /math/m2/ [R=301,L,NE]
+  RewriteRule ^m2/(.+)$ /math/m2/$1 [R=301,L,NE]
+  RewriteRule ^hub/math/([0-9]{4})/paper-1m-en(/.*)?$ /math/m1/$1/paper-1-en$2 [R=301,L,NE]
+  RewriteRule ^hub/math/PP/paper-1m-en(/.*)?$ /math/m1/pp/paper-1-en$1 [R=301,L,NE,NC]
+  RewriteRule ^hub/math/([0-9]{4})/paper-2m-en(/.*)?$ /math/m2/$1/paper-1-en$2 [R=301,L,NE]
+  # Single-hop 301s: deprecated /hub/math/ -> /math/core/
+  RewriteRule ^hub/math/2024/paper-2-zh/?$ /math/core/2024/paper-2/ [R=301,L,NE]
+  RewriteRule ^hub/math/PP(/.*)?$ /math/core/pp$1 [R=301,L,NE,NC]
+  RewriteRule ^hub/math/SP(/.*)?$ /math/core/sp$1 [R=301,L,NE,NC]
+  RewriteRule ^hub/math/?$ /math/core/ [R=301,L,NE]
+  RewriteRule ^hub/math/(.+)$ /math/core/$1 [R=301,L,NE]
+  # Single-hop 301s: /math/formulas/ -> /math/core/formulas/
+  RewriteRule ^math/formulas/?$ /math/core/formulas/ [R=301,L,NE]
+  # Single-hop 301s: legacy /questions/math/ -> /math/core/
+  RewriteRule ^questions/math/2022/paper-2/q([0-9]+)/?$ https://hkdse.exampaper.cloud/math/core/2022/paper-2-en/q$1/ [R=301,L,NE]
+  RewriteRule ^questions/math/2025/paper-1/q([0-9]+)/?$ https://hkdse.exampaper.cloud/math/core/2025/paper-1-en/q$1/ [R=301,L,NE]
+  RewriteRule ^questions/math/([0-9]{4})/(paper-[0-9][a-z]?(-en)?)/q([0-9]+)/?$ https://hkdse.exampaper.cloud/math/core/$1/$2/q$4/ [R=301,L,NE]
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -1187,6 +1199,8 @@ def make_sitemap():
         for loc in re.findall(r"<loc>(.*?)</loc>", sm_path.read_text(encoding="utf-8")):
             if loc in seen or loc.rstrip("/") == SITE or loc.endswith(".pdf"):
                 continue
+            if "/PP/" in loc or "/SP/" in loc:
+                continue
             if loc.startswith(offline_prefixes):
                 continue
             lp = sitemap_local_path(loc)
@@ -1227,7 +1241,7 @@ def upgrade_legacy_topic_pages():
     for f in sorted(tdir.glob("*/index.html")):
         h = f.read_text(encoding="utf-8")
         orig = h
-        h, k = re.subn(r"/questions/math/([0-9]{4})/([a-z0-9-]+)/q([0-9]+)/", r"/hub/math/\1/\2/q\3/", h)
+        h, k = re.subn(r"/questions/math/([0-9]{4})/([a-z0-9-]+)/q([0-9]+)/", r"/math/core/\1/\2/q\3/", h)
         n_links += k
         if 'property="og:image"' not in h:
             og = (
@@ -1321,8 +1335,8 @@ def make_hub(catalog, papers, preset=None):
                 "numberOfItems": 3,
                 "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "數學（必修部分）", "url": f"{SITE}/math/"},
-                    {"@type": "ListItem", "position": 2, "name": "數學延伸部分單元一（M1）", "url": f"{SITE}/m1/"},
-                    {"@type": "ListItem", "position": 3, "name": "數學延伸部分單元二（M2）", "url": f"{SITE}/m2/"},
+                    {"@type": "ListItem", "position": 2, "name": "數學延伸部分單元一（M1）", "url": f"{SITE}/math/m1/"},
+                    {"@type": "ListItem", "position": 3, "name": "數學延伸部分單元二（M2）", "url": f"{SITE}/math/m2/"},
                 ],
             },
             {
@@ -1333,8 +1347,8 @@ def make_hub(catalog, papers, preset=None):
     }
     faq_html = faq_block([MATH_FAQ_FREE] + list(HUB_FAQS[1:]) if is_math else HUB_FAQS)
     footer_links = (
-        '<a href="/math/">數學（必修）</a> · <a href="/m1/">M1</a> · '
-        '<a href="/m2/">M2</a> · <a href="/topics/">課題總覽</a> · '
+        '<a href="/math/">數學（必修）</a> · <a href="/math/m1/">M1</a> · '
+        '<a href="/math/m2/">M2</a> · <a href="/topics/">課題總覽</a> · '
         '<a href="/trap/">常見陷阱</a> · <a href="/blog/">溫習攻略</a>'
     )
     add_sitemap(page_url, "1.0" if not is_math else "0.9", "daily")
@@ -1363,7 +1377,7 @@ def make_hub(catalog, papers, preset=None):
     <li class="hero-pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg><span>逐題詳解與答對率</span></li>
     <li class="hero-pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><span>手機電腦通用・完全免費</span></li>
   </ul>
-  {'<p class="branch-nav"><a href="/hub/math/">數學題庫（逐題題庫・必修 Core／M1／M2）→</a></p>' if not is_math else ''}
+  {'<p class="branch-nav"><a href="/math/core/">數學題庫（逐題題庫・必修 Core／M1／M2）→</a></p>' if not is_math else ''}
   <div class="install-tip" id="installTip" hidden>
     <div class="install-tip-body">
       <strong>一鍵加入主畫面</strong>
@@ -1380,7 +1394,7 @@ def make_hub(catalog, papers, preset=None):
       <button type="button" data-mode="topic" role="tab" aria-selected="false">按課題</button>
     </div>
     <div class="seg unitseg" id="unitSeg" role="group" aria-label="數學單元"{unit_hidden}>
-            <a href="/hub/math/" data-unit="core" class="on">必修 Core</a><a href="/hub/math/?unit=m1" data-unit="m1">M1</a><a href="/hub/math/?unit=m2" data-unit="m2">M2</a>
+            <a href="/math/core/" data-unit="core" class="on">必修 Core</a><a href="/math/m1/" data-unit="m1">M1</a><a href="/math/m2/" data-unit="m2">M2</a>
     </div>
     <div class="topic-search" id="topicSearchWrap" hidden>
       <input type="search" id="topicSearch" placeholder="搜尋課題…" autocomplete="off" enterkeyhint="search" />
@@ -2005,8 +2019,8 @@ def patch_app():
 };
 
 const LANDING_BY_HASH = {
-  "#2012P2Q1": "/hub/math/2012/paper-2-en/",
-  "#2013P2Q1": "/hub/math/2013/paper-2-en/",
+  "#2012P2Q1": "/math/core/2012/paper-2-en/",
+  "#2013P2Q1": "/math/core/2013/paper-2-en/",
 };
 
 function viewHrefFor(r) {
@@ -2562,12 +2576,14 @@ def static_question_href(q, topic=None):
     key = (y, code, lang, qno)
     if key in _STATIC_Q_CACHE:
         return _STATIC_Q_CACHE[key] or question_href(q, topic)
-    if code in ("paper-1m", "paper-2m"):
-        cands = [f"hub/math/{y}/{code}-en/q{qno}/"]
+    if code == "paper-1m":
+        cands = [f"math/m1/{y}/paper-1-en/q{qno}/"]
+    elif code == "paper-2m":
+        cands = [f"math/m2/{y}/paper-1-en/q{qno}/"]
     elif lang == "英文":
-        cands = [f"hub/math/{y}/{code}-en/q{qno}/", f"hub/math/{y}/{code}/q{qno}/"]
+        cands = [f"math/core/{y}/{code}-en/q{qno}/", f"math/core/{y}/{code}/q{qno}/"]
     else:
-        cands = [f"hub/math/{y}/{code}/q{qno}/", f"hub/math/{y}/{code}-en/q{qno}/"]
+        cands = [f"math/core/{y}/{code}/q{qno}/", f"math/core/{y}/{code}-en/q{qno}/"]
     found = next((f"/{c}" for c in cands if (ROOT / c / "index.html").is_file()), None)
     _STATIC_Q_CACHE[key] = found
     return found or question_href(q, topic)
@@ -2624,17 +2640,16 @@ def paper_slug(code, lang):
 
 
 def sid_base(sid):
-    """數學分支 2026-11-26 起搬到 /hub/math/ 之下；/math/ 根、/math/core|m1|m2 仍係真頁。
-    .htaccess 負責把其餘 /math/* 301 過去，所以生成器一律直接寫 /hub/math/。"""
-    return "hub/math" if sid == "math" else sid
+    """Canonical URL root: Math Core lives under /math/core/ (Option A)."""
+    return "math/core" if sid == "math" else sid
 
 
 def paper_landing_path(sid, year, code, lang):
-    return f"/{sid_base(sid)}/{year}/{paper_slug(code, lang)}/"
+    return f"/{sid_base(sid)}/{str(year).lower()}/{paper_slug(code, lang)}/"
 
 
 def year_path(sid, year):
-    return f"/{sid_base(sid)}/{year}/"
+    return f"/{sid_base(sid)}/{str(year).lower()}/"
 
 
 def collect_papers(catalog, questions):
@@ -3132,8 +3147,11 @@ def render_math_in_html(body_html):
         seg = parts[idx]
         if "$" in seg or "\\(" in seg or "\\[" in seg:
             if "\\$" in seg:
+                seg = re.sub(r"\$\\\$(\d[\d,\s.]*)\$", r"\\$\1", seg)
                 seg = _ESCAPED_MATH_RE.sub(r"$\1$", seg)
-            parts[idx] = _MATH_TOKEN_RE.sub(repl_math, seg)
+            seg = _MATH_TOKEN_RE.sub(repl_math, seg)
+            seg = re.sub(r"\\\$(\d|[）)])", r"$\1", seg)
+            parts[idx] = seg
     return "".join(parts), used_katex, has_unrendered
 
 
@@ -3984,9 +4002,9 @@ def make_m2_question_pages(catalog, papers, questions):
         rows = by_year[year]
         qnos = [n for n, _ in rows]
         p_row = paper_by_year.get(year)
-        paper_path = p_row["path"] if p_row else f"/hub/math/{year}/paper-2m-en/"
+        paper_path = f"/math/m2/{year}/paper-1-en/"
         for idx, (qno, q) in enumerate(rows):
-            path = f"/hub/math/{year}/paper-2m-en/q{qno}/"
+            path = f"/math/m2/{year}/paper-1-en/q{qno}/"
             url = SITE + path
             tags = [t for t in (q.get("tags") or []) if t and t.upper() != "M2"]
             topic_str = " / ".join(tags[:2])
@@ -4001,7 +4019,7 @@ def make_m2_question_pages(catalog, papers, questions):
             bank_href = f"https://hkdse.exampaper.cloud/#{year}P2MQ{qno}"
             crumbs = [
                 ("/hub/", "DSE Hub"),
-                ("/m2/", "M2"),
+                ("/math/m2/", "M2"),
                 (year_path("math", year), year),
                 (paper_path, "Paper 2M (EN)"),
                 (None, f"Q{qno}"),
@@ -4009,7 +4027,7 @@ def make_m2_question_pages(catalog, papers, questions):
             cta = (
                 f'<p class="page-cta open-cta"><a href="{esc(bank_href)}">Open in question bank</a>'
                 f' · <a href="{esc(paper_path)}">Back to {year} M2 Paper</a>'
-                f' · <a href="/m2/{esc(year)}/paper-1-en/">All {year} M2 Questions</a></p>'
+                f' · <a href="/math/m2/{esc(year)}/paper-1-en/">All {year} M2 Questions</a></p>'
             )
             sol = sols.get((year, qno))
             sections = [
@@ -4028,10 +4046,10 @@ def make_m2_question_pages(catalog, papers, questions):
             bits = []
             if idx > 0:
                 pq = qnos[idx - 1]
-                bits.append(f'<a href="/hub/math/{year}/paper-2m-en/q{pq}/" rel="prev">← Q{pq}</a>')
+                bits.append(f'<a href="/math/m2/{year}/paper-1-en/q{pq}/" rel="prev">← Q{pq}</a>')
             if idx + 1 < len(qnos):
                 nq = qnos[idx + 1]
-                bits.append(f'<a href="/hub/math/{year}/paper-2m-en/q{nq}/" rel="next">Q{nq} →</a>')
+                bits.append(f'<a href="/math/m2/{year}/paper-1-en/q{nq}/" rel="next">Q{nq} →</a>')
             if bits:
                 sections.append('<nav class="q-prevnext" aria-label="Previous / Next question">' + "　".join(bits) + "</nav>")
 
@@ -4063,7 +4081,7 @@ def make_m2_question_pages(catalog, papers, questions):
                 url,
                 graph,
                 body,
-                footer_extra=f'<a href="{esc(paper_path)}">Back to {year} M2 Paper</a> · <a href="/m2/">M2 Hub</a>',
+                footer_extra=f'<a href="{esc(paper_path)}">Back to {year} M2 Paper</a> · <a href="/math/m2/">M2 Hub</a>',
                 lang="en",
                 og_locale="en_HK",
                 body_attrs=f'data-qpage data-topic="{esc(topic_str)}" data-year="{esc(year)}" data-paper="paper-2m" data-qno="{qno}" data-lang="en"',
@@ -4247,10 +4265,10 @@ def make_question_redirect_stubs():
     for p in sorted(qdir.glob("*/*/q*/index.html")):
         rel = p.relative_to(ROOT).as_posix().replace("\\", "/")
         target_rel = rel[len("questions/") : -len("index.html")]
-        target_rel = "hub/" + target_rel  # 2026-11-26 數學頁搬到 /hub/math/
+        target_rel = "math/core/" + target_rel[len("math/"):]  # Option A: /math/core/
         if not (ROOT / target_rel / "index.html").is_file():
             # 2022 P2、2025 P1 等只有 -en 版本：fallback 到 -en 避免 301 → 404
-            m_en = re.match(r"^(hub/math/\d{4}/paper-\d[a-z]?)/q(\d+)/$", target_rel)
+            m_en = re.match(r"^(math/core/\d{4}/paper-\d[a-z]?)/q(\d+)/$", target_rel)
             if m_en and (ROOT / f"{m_en.group(1)}-en/q{m_en.group(2)}/index.html").is_file():
                 target_rel = f"{m_en.group(1)}-en/q{m_en.group(2)}/"
             else:
@@ -4277,13 +4295,29 @@ def make_question_redirect_stubs():
 def make_redirects():
     """Cloudflare Pages 用嘅 _redirects（Hostinger 301 由 make_htaccess 出）。"""
     (ROOT / "_redirects").write_text(
-        "# 舊 /questions/math/ 問題頁併入新深度分析頁（Pages 301）\n"
-        "/hub/maths  /hub/math/  301\n"
-        "/hub/maths/*  /hub/math/:splat  301\n"
-        "/hub/math/2024/paper-2-zh/  /hub/math/2024/paper-2/  301\n"
-        "/questions/math/2022/paper-2/q:qno/  /hub/math/2022/paper-2-en/q:qno/  301\n"
-        "/questions/math/2025/paper-1/q:qno/  /hub/math/2025/paper-1-en/q:qno/  301\n"
-        "/questions/math/:year/:paper/q:qno/  /hub/math/:year/:paper/q:qno/  301\n",
+        "# Single-hop 301 redirects (Cloudflare Pages / static mirrors)\n"
+        "/maths  /math/  301\n"
+        "/maths/*  /math/:splat  301\n"
+        "/hub/maths  /math/core/  301\n"
+        "/hub/maths/*  /math/core/:splat  301\n"
+        "/m1  /math/m1/  301\n"
+        "/m1/PP  /math/m1/pp/paper-1-en/  301\n"
+        "/m1/PP/  /math/m1/pp/paper-1-en/  301\n"
+        "/m1/PP/*  /math/m1/pp/:splat  301\n"
+        "/m1/*  /math/m1/:splat  301\n"
+        "/m2  /math/m2/  301\n"
+        "/m2/*  /math/m2/:splat  301\n"
+        "/hub/math/:year/paper-1m-en/*  /math/m1/:year/paper-1-en/:splat  301\n"
+        "/hub/math/:year/paper-2m-en/*  /math/m2/:year/paper-1-en/:splat  301\n"
+        "/hub/math/2024/paper-2-zh/  /math/core/2024/paper-2/  301\n"
+        "/hub/math/PP/*  /math/core/pp/:splat  301\n"
+        "/hub/math/SP/*  /math/core/sp/:splat  301\n"
+        "/hub/math  /math/core/  301\n"
+        "/hub/math/*  /math/core/:splat  301\n"
+        "/math/formulas/  /math/core/formulas/  301\n"
+        "/questions/math/2022/paper-2/q:qno/  /math/core/2022/paper-2-en/q:qno/  301\n"
+        "/questions/math/2025/paper-1/q:qno/  /math/core/2025/paper-1-en/q:qno/  301\n"
+        "/questions/math/:year/:paper/q:qno/  /math/core/:year/:paper/q:qno/  301\n",
         encoding="utf-8",
     )
 
@@ -4352,10 +4386,10 @@ def sanity_check():
     gsc_text = gsc.read_text(encoding="utf-8").strip()
     if gsc_text != "google-site-verification: googlee4637b2d8c43fee7.html":
         raise SystemExit(f"GSC file changed: {gsc_text!r}")
-    # spot checks
+    # spot checks (Option A: /math/core/, /math/m1/, /math/m2/)
     samples = {
-        ROOT / "hub/math/2023/index.html": ["免費 DSE 數學 2023", "G-LTB27V0RGW"],
-        ROOT / "hub/math/exponents-logarithms/index.html": ["指數與對數", "G-LTB27V0RGW"],
+        ROOT / "math/core/2023/index.html": ["免費 DSE 數學 2023", "G-LTB27V0RGW"],
+        ROOT / "math/core/exponents-logarithms/index.html": ["指數與對數", "G-LTB27V0RGW"],
         ROOT / "sitemap.xml": ["https://hkdse.exampaper.cloud/hub/"],
         ROOT / "hub/index.html": [
             "G-LTB27V0RGW",
@@ -4363,17 +4397,10 @@ def sanity_check():
             "點樣搵某一年嘅 DSE past paper？",
             "brand-lockup",
             "/hub/papers.js",           # 跨科主頁要有 PDF 下載卡（舊 hub 內容）
-            'href="/hub/math/"',        # 數學分支入口
-        ],
-        ROOT / "hub/math/index.html": [
-            'data-preset-subject="math"',
-            'id="unitSeg"',
-            'href="/hub/math/?unit=m1"',
-            'href="/hub/math/?unit=m2"',
-            'href="/hub/"',
+            'href="/math/core/"',       # 數學分支入口
         ],
         # /math/ 係手維護「三個單元」入口頁（Kin 2026-11-30）
-        ROOT / "math/index.html": ["DSE 數學科：三個單元", 'href="/hub/math/"', 'href="/m1/"', 'href="/m2/"'],
+        ROOT / "math/index.html": ["DSE 數學科：三個單元", 'href="/math/core/"', 'href="/math/m1/"', 'href="/math/m2/"'],
         ROOT / ".htaccess": [
             "AddDefaultCharset UTF-8",
             'AddType "application/javascript; charset=utf-8" .js',
@@ -4388,22 +4415,9 @@ def sanity_check():
         for n in needles:
             if n not in text:
                 raise SystemExit(f"spot-check {fp} missing {n!r}")
-    # 結構鎖：/hub/ = 跨科主頁（唔准 preset），/hub/math/ = 數學分支（一定要 preset）
+    # 結構鎖：/hub/ = 跨科主頁（唔准 preset）
     if 'data-preset-subject' in (ROOT / "hub/index.html").read_text(encoding="utf-8"):
         raise SystemExit("hub/index.html must stay cross-subject (no data-preset-subject)")
-    math_hub = (ROOT / "hub/math/index.html").read_text(encoding="utf-8")
-    if re.search(r'id="unitSeg"[^>]*hidden', math_hub):
-        raise SystemExit("hub/math/index.html unitSeg is hidden")
-    unitseg_m = re.search(r'<div[^>]*id="unitSeg"[^>]*>(.*?)</div>', math_hub, re.S)
-    if not unitseg_m:
-        raise SystemExit("hub/math/index.html missing unitSeg block")
-    unitseg_html = unitseg_m.group(1)
-    for req_link in ('href="/hub/math/"', 'href="/hub/math/?unit=m1"', 'href="/hub/math/?unit=m2"'):
-        if req_link not in unitseg_html:
-            raise SystemExit(f"hub/math/index.html unitSeg missing {req_link}")
-    for bad_link in ('href="/m1/"', 'href="/m2/"'):
-        if bad_link in unitseg_html:
-            raise SystemExit(f"hub/math/index.html unitSeg has forbidden link {bad_link}")
     hub = (ROOT / "hub/index.html").read_text(encoding="utf-8")
     hub_unitseg_m = re.search(r'<div[^>]*id="unitSeg"[^>]*>(.*?)</div>', hub, re.S)
     if hub_unitseg_m:
@@ -4499,7 +4513,7 @@ def main():
     make_htaccess()
     make_robots()
     make_hub(catalog, papers)
-    make_hub(catalog, papers, preset="math")
+    # Option A: /hub/math/ retired (replaced by /math/core/, /math/m1/, /math/m2/)
     make_subject_pages(catalog, papers)
     make_strand_pages(catalog, questions, topics)
     n_year = make_year_pages(catalog, papers, questions)
@@ -4514,7 +4528,7 @@ def main():
     make_feed()
     patch_blog_schema()
     patch_css()
-    patch_hub_data(papers)
+    # Option A1: leave docs/hub/data.js untouched per coordinator directive (#101)
     patch_app()
     patch_root_index()
     patch_sw()
@@ -4528,10 +4542,10 @@ def main():
 # 數學區品牌 ＋ 必修 Core／M1／M2 三掣（2026-11-27 Kin：Hub 跨科，數學區叫「DSE 數學題庫」）
 # 生成器最後一步做，確保每次重建都保留品牌同三掣，唔會一 rebuild 就打回原形。
 # =============================================================================
-MATH_BRAND_DIRS = ["math", "hub/math", "topics", "questions/math", "m1", "m2"]
+MATH_BRAND_DIRS = ["math", "topics", "questions/math"]
 MATH_BRAND_OLD = "DSE Hub"
 MATH_BRAND_NEW = "DSE 數學題庫"
-UNIT_LINKS = (("/hub/math/", "必修 Core"), ("/m1/", "M1"), ("/m2/", "M2"))
+UNIT_LINKS = (("/math/core/", "必修 Core"), ("/math/m1/", "M1"), ("/math/m2/", "M2"))
 
 
 def brand_math_pages():
@@ -4564,9 +4578,9 @@ def brand_math_pages():
 
 
 UNIT_SEG_LINKS = (
-    ("/hub/math/", "core", "必修 Core"),
-    ("/hub/math/?unit=m1", "m1", "M1"),
-    ("/hub/math/?unit=m2", "m2", "M2"),
+    ("/math/core/", "core", "必修 Core"),
+    ("/math/m1/", "m1", "M1"),
+    ("/math/m2/", "m2", "M2"),
 )
 
 
@@ -4586,7 +4600,7 @@ def _unit_seg_html(active="core", hidden=False, indent="    "):
 def _unit_nav_static(active, indent=""):
     cells = []
     for href, label in UNIT_LINKS:
-        key = {"core": "/hub/math/", "m1": "/m1/", "m2": "/m2/"}[active]
+        key = {"core": "/math/core/", "m1": "/math/m1/", "m2": "/math/m2/"}[active]
         on = href == key
         cells.append(
             f'<a href="{href}" style="flex:0 0 auto;white-space:nowrap;text-align:center;padding:9px 18px;'
@@ -4610,7 +4624,7 @@ MODE_SEG_BLOCK = (
 def inject_unit_seg():
     """hub 兩頁用 JS 版（揀數學才出現）；math／m1／m2 入口頁用靜態版。"""
     n = 0
-    for rel, hidden in (("hub/index.html", True), ("hub/math/index.html", False)):
+    for rel, hidden in (("hub/index.html", True),):
         f = ROOT / rel
         if not f.is_file():
             continue
@@ -4623,7 +4637,7 @@ def inject_unit_seg():
         text = text.replace(MODE_SEG_BLOCK, MODE_SEG_BLOCK + "\n" + _unit_seg_html("core", hidden=hidden))
         f.write_text(text, encoding="utf-8")
         n += 1
-    for rel, active in (("math/index.html", "core"), ("m1/index.html", "m1"), ("m2/index.html", "m2")):
+    for rel, active in (("math/index.html", "core"),):
         f = ROOT / rel
         if not f.is_file():
             continue

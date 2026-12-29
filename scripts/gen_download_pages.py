@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 """為 papers.js 內每個 PDF 生成 SEO 下載著陸頁 docs/download/<sid>/<stem>.html。
    stem = item.u 去 /papers/ 前綴同 .pdf 後綴。"""
-import json, re, os
+import argparse, json, re, os
 from xml.sax.saxutils import escape, quoteattr
 
-ROOT = '/home/one/hub_repo/docs'
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs')
 BASE = 'https://hkdse.exampaper.cloud'
+
+ap = argparse.ArgumentParser(description='Generate download landing pages from docs/hub/papers.js')
+ap.add_argument('--only-missing', action='store_true', help='Only write HTML files that do not already exist')
+ap.add_argument('--write-sitemap', action='store_true', help='Also write docs/sitemap-download.xml')
+args = ap.parse_args()
 
 # 讀 papers.js
 s = open(f'{ROOT}/hub/papers.js', encoding='utf-8').read()
@@ -22,6 +27,7 @@ def page_path(sid, u):
     return f'/download/{stem_of(u)}.html'
 
 pages = []  # (url, title)
+written = 0
 
 for sid, subj in P['subjects'].items():
     name = subj['name']
@@ -76,7 +82,20 @@ h1{{font-size:24px;line-height:1.4;margin:0 0 8px}}
 .note{{font-size:12px;color:#999;text-align:center;margin-top:12px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LTB27V0RGW"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LTB27V0RGW');</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-LTB27V0RGW');
+</script>
+<meta name="robots" content="noindex, follow">
+<meta property="og:image" content="{BASE}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="{BASE}{page_path(sid, u)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{escape(title)}">
+<meta name="twitter:image" content="{BASE}/og-image.png">
 </head>
 <body>
 <main>
@@ -99,29 +118,32 @@ h1{{font-size:24px;line-height:1.4;margin:0 0 8px}}
         # 寫檔
         rel = f'download/{stem}.html'
         path = os.path.join(ROOT, rel)
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, 'w', encoding='utf-8') as f:
-            f.write(html)
+        if not (args.only_missing and os.path.exists(path)):
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(html)
+            written += 1
         pages.append((page_path(sid, u), title))
 
-print('生成下載頁', len(pages))
+print('下載頁總數', len(pages), '實際寫入', written)
 # 寫 manifest 供 sitemap / hub 參考
 with open(f'{ROOT}/download/_manifest.json', 'w', encoding='utf-8') as f:
     json.dump(pages, f, ensure_ascii=False)
 
-# 生成 sitemap-download.xml（lastmod 跟輸出檔 mtime）
-from datetime import date
+if args.write_sitemap:
+    # 生成 sitemap-download.xml（lastmod 跟輸出檔 mtime）
+    from datetime import date
 
-lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for url, _ in pages:
-    fp = f'{ROOT}{url}index.html' if url.endswith('/') else f'{ROOT}{url}'
-    try:
-        lm = date.fromtimestamp(os.path.getmtime(fp)).isoformat()
-    except OSError:
-        from datetime import date as _d
-        lm = _d.today().isoformat()
-    lines.append(f'  <url><loc>{escape(BASE + url)}</loc><lastmod>{lm}</lastmod></url>')
-lines.append('</urlset>')
-with open(f'{ROOT}/sitemap-download.xml', 'w', encoding='utf-8') as f:
-    f.write('\n'.join(lines) + '\n')
-print('sitemap-download.xml 寫入', len(pages), 'URL')
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for url, _ in pages:
+        fp = f'{ROOT}{url}index.html' if url.endswith('/') else f'{ROOT}{url}'
+        try:
+            lm = date.fromtimestamp(os.path.getmtime(fp)).isoformat()
+        except OSError:
+            from datetime import date as _d
+            lm = _d.today().isoformat()
+        lines.append(f'  <url><loc>{escape(BASE + url)}</loc><lastmod>{lm}</lastmod></url>')
+    lines.append('</urlset>')
+    with open(f'{ROOT}/sitemap-download.xml', 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines) + '\n')
+    print('sitemap-download.xml 寫入', len(pages), 'URL')

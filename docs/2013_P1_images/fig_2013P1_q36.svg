@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-label="Salaries tax rate structure diagram comparing old and new tax structures">
+ <defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+   <path d="M 0 1.2 L 9.2 5 L 0 8.8 L 2.2 5 z" fill="#000"/>
+  </marker>
+ </defs>
+ <rect x="0" y="0" width="760" height="500" fill="#ffffff"/>
+ <line x1="112.0" y1="418.0" x2="112.0" y2="62.0" stroke="#000" stroke-width="1.90" stroke-linecap="round" marker-end="url(#arr)"/>
+ <line x1="112.0" y1="418.0" x2="594.0" y2="418.0" stroke="#000" stroke-width="1.90" stroke-linecap="round" marker-end="url(#arr)"/>
+ <text x="112.0" y="44.0" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="21.0" fill="#000">Tax rate (%)</text>
+ <text x="104.0" y="442.0" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="19.0" fill="#000">0</text>
+ <text x="604.0" y="424.0" text-anchor="start" font-family="Times New Roman, Georgia, serif" font-size="21.0" fill="#000">Income ($)</text>
+ <polyline points="204.0,418.0 288.0,212.0 516.0,212.0" fill="none" stroke="#000" stroke-width="1.90" stroke-linejoin="miter" stroke-linecap="round"/>
+ <text x="526.0" y="218.0" text-anchor="start" font-family="Times New Roman, Georgia, serif" font-size="20.0" fill="#000">Old tax structure</text>
+ <polyline points="264.0,418.0 366.0,168.0 516.0,168.0" fill="none" stroke="#000" stroke-width="1.90" stroke-linejoin="miter" stroke-linecap="round"/>
+ <text x="526.0" y="174.0" text-anchor="start" font-family="Times New Roman, Georgia, serif" font-size="20.0" fill="#000">New tax structure</text>
+
+ <g id="dsepaper-hk-wm" pointer-events="none" aria-hidden="true">
+  <text x="744.800" y="490.000" text-anchor="end" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" font-size="22.500" font-weight="700" fill="#3d8bfd" fill-opacity="0.28">hkdse.exampaper.cloud</text>
+ </g>
+</svg>

@@ -358,7 +358,7 @@ footer { text-align:center; color:var(--mut); font-size:11.5px; padding:4px 0 12
 </details>
 
 <script src="hub/papers.js?v=202612290826"></script>
-<script src="data.js?v=202612291400"></script>
+<script src="data.js?v=202612292315"></script>
 <script src="answers.js?v=202612250200"></script>
 <script>
 const QS = window.QB.questions;
@@ -872,7 +872,7 @@ const langOfQ = q => {
   if (lg === 'en' || lg === '英文') return 'en';
   if (lg === 'zh' || lg === '中文') return 'zh';
   const f = String((q && q.file) || '');
-  if (/英文|_EN|\(EN\)/i.test(f)) return 'en';
+  if (/英文|_EN|\(ENG?\)/i.test(f)) return 'en';
   if (/中文|CHI|_ZH/i.test(f)) return 'zh';
   return (String((q && q.text) || '').match(/[一-鿿]/g) || []).length > 8 ? 'zh' : 'en';
 };

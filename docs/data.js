@@ -1,6 +1,6 @@
 window.QB = {
- "generated": "2026-12-29 13:19",
- "count": 4207,
+ "generated": "2026-12-29 23:23",
+ "count": 4247,
  "questions": [
   {
    "subject": "數學",
@@ -37881,8 +37881,8 @@ window.QB = {
     "概率分佈",
     "獨立事件"
    ],
-   "text": "1. The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants such that $6 < b < 15$. | $x$ | 0 | 3 | 6 | $b$ | 15 | |---|---|---|---|---|---| | $\\mathrm{P}(X=x)$ | 0.3 | $a$ | 0.1 | 0.2 | 0.2 | It is given that $\\operatorname{Var}(5X) = 739$. (a) Find $a$ and $b$. (b) Let $C$ be the event that $0 < X \\le 7$. (i) Let $D$ be the event that $4 < X \\le 15$. Are $C$ and $D$ independent? Explain your answer. (ii) Let $E$ be an event such that $\\mathrm{P}(E) \\neq 0$. If $C$ and $E$ are mutually exclusive, write down the greatest possible value of $\\mathrm{P}(E)$. (7 marks)",
-   "html": "<p>1. The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants such that $6 < b < 15$.</p>\n<table class=\"m1-table\"><thead><tr><th>$x$</th><th>0</th><th>3</th><th>6</th><th>$b$</th><th>15</th></tr></thead><tbody><tr><td>$\\mathrm{P}(X=x)$</td><td>0.3</td><td>$a$</td><td>0.1</td><td>0.2</td><td>0.2</td></tr></tbody></table>\n<p>It is given that $\\operatorname{Var}(5X) = 739$.</p>\n<p>(a) Find $a$ and $b$.</p>\n<p>(b) Let $C$ be the event that $0 < X \\le 7$.</p>\n<p>(i) Let $D$ be the event that $4 < X \\le 15$. Are $C$ and $D$ independent? Explain your answer.</p>\n<p>(ii) Let $E$ be an event such that $\\mathrm{P}(E) \\neq 0$. If $C$ and $E$ are mutually exclusive, write down the greatest possible value of $\\mathrm{P}(E)$. (7 marks)</p>",
+   "text": "The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants such that $6 < b < 15$.\n\n| $x$ | 0 | 3 | 6 | $b$ | 15 |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $\\mathrm{P}(X = x)$ | 0.3 | $a$ | 0.1 | 0.2 | 0.2 |\n\nIt is given that $\\mathrm{Var}(5X) = 739$.\n\n(a) Find $a$ and $b$.\n\n(b) Let $C$ be the event that $0 < X \\le 7$.\n\n(i) Let $D$ be the event that $4 < X \\le 15$. Are $C$ and $D$ independent? Explain your answer.\n\n(ii) Let $E$ be an event such that $\\mathrm{P}(E) \\neq 0$. If $C$ and $E$ are mutually exclusive, write down the greatest possible value of $\\mathrm{P}(E)$. (7 marks)",
+   "html": "<p>The table below shows the probability distribution of a discrete random variable $X$, where $a$ and $b$ are constants such that $6 &lt; b &lt; 15$.</p>\n<table class=\"m1-table\">\n<thead>\n<tr>\n<th style=\"text-align: center;\">$x$</th>\n<th style=\"text-align: center;\">0</th>\n<th style=\"text-align: center;\">3</th>\n<th style=\"text-align: center;\">6</th>\n<th style=\"text-align: center;\">$b$</th>\n<th style=\"text-align: center;\">15</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">$\\mathrm{P}(X = x)$</td>\n<td style=\"text-align: center;\">0.3</td>\n<td style=\"text-align: center;\">$a$</td>\n<td style=\"text-align: center;\">0.1</td>\n<td style=\"text-align: center;\">0.2</td>\n<td style=\"text-align: center;\">0.2</td>\n</tr>\n</tbody>\n</table>\n<p>It is given that $\\mathrm{Var}(5X) = 739$.</p>\n<p>(a) Find $a$ and $b$.</p>\n<p>(b) Let $C$ be the event that $0 &lt; X \\le 7$.</p>\n<p>(i) Let $D$ be the event that $4 &lt; X \\le 15$. Are $C$ and $D$ independent? Explain your answer.</p>\n<p>(ii) Let $E$ be an event such that $\\mathrm{P}(E) \\neq 0$. If $C$ and $E$ are mutually exclusive, write down the greatest possible value of $\\mathrm{P}(E)$. (7 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. Over 90% of the candidates were able to find $a$ and $b$.\n\n(b)(i) Good. Many candidates were able to compare $\\mathrm{P}(C)\\mathrm{P}(D)$ with $\\mathrm{P}(C \\cap D)$ to decide if $C$ and $D$ are independent. However, some candidates made mistakes in the calculations.\n\n(ii) Fair. A common wrong answer was $0.4$ resulting from the mistake of $\\mathrm{P}(C) = 0.6$ in (b)(i)."
   },
@@ -37898,8 +37898,8 @@ window.QB = {
     "泊松分佈",
     "條件概率"
    ],
-   "text": "10. A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as smooth if there are fewer than 3 delays on that day. (a) Find the probability that a certain day is smooth. (2 marks) (b) Find the probability that all the 7 days in a certain week are smooth. (2 marks) (c) Given that all the 7 days in a certain week are smooth, find the probability that there are exactly 10 delays in that week. (4 marks) (d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are smooth. (4 marks)",
-   "html": "<p>10. A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as smooth if there are fewer than 3 delays on that day.</p>\n<p>(a) Find the probability that a certain day is smooth. (2 marks)</p>\n<p>(b) Find the probability that all the 7 days in a certain week are smooth. (2 marks)</p>\n<p>(c) Given that all the 7 days in a certain week are smooth, find the probability that there are exactly 10 delays in that week. (4 marks)</p>\n<p>(d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are smooth. (4 marks)</p>",
+   "text": "A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as *smooth* if there are fewer than 3 delays on that day.\n\n(a) Find the probability that a certain day is *smooth*. (2 marks)\n\n(b) Find the probability that all the 7 days in a certain week are *smooth*. (2 marks)\n\n(c) Given that all the 7 days in a certain week are *smooth*, find the probability that there are exactly 10 delays in that week. (4 marks)\n\n(d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are *smooth*. (4 marks)",
+   "html": "<p>A courier delivers goods every day. The number of delays in delivery on a day follows a Poisson distribution with a mean of 1.6. A day is regarded as <em>smooth</em> if there are fewer than 3 delays on that day.</p>\n<p>(a) Find the probability that a certain day is <em>smooth</em>. (2 marks)</p>\n<p>(b) Find the probability that all the 7 days in a certain week are <em>smooth</em>. (2 marks)</p>\n<p>(c) Given that all the 7 days in a certain week are <em>smooth</em>, find the probability that there are exactly 10 delays in that week. (4 marks)</p>\n<p>(d) Given that there are no delays in at least 2 days in a certain week, find the probability that all the 7 days in that week are <em>smooth</em>. (4 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. Over 85% of the candidates found the required probability correctly.\n\n(b) Very good. Many candidates found the required probability correctly. A few candidates did not get the accurate answer because they did not use enough decimal places from the answer of (a).\n\n(c) Good. Some candidates did not give correct combination coefficients or did not consider all the possible cases for the expression in the numerator of the conditional probability. Some candidates did not realise that a conditional probability is required.\n\n(d) Poor. The required probability is $\\frac{(3.88e^{-1.6})^7 - \\left(\\frac{e^{-1.6}1.6^1}{1!} + \\frac{e^{-1.6}1.6^2}{2!}\\right)^7 - C_1^7\\left(\\frac{e^{-1.6}1.6^0}{0!}\\right)\\left(\\frac{e^{-1.6}1.6^1}{1!} + \\frac{e^{-1.6}1.6^2}{2!}\\right)^6}{1 - \\left(1 - \\frac{e^{-1.6}1.6^0}{0!}\\right)^7 - C_1^7\\left(\\frac{e^{-1.6}1.6^0}{0!}\\right)\\left(1 - \\frac{e^{-1.6}1.6^0}{0!}\\right)^6}$. Common mistakes included using $1$ instead of $(3.88e^{-1.6})^7$ as the first term in the numerator, using $\\left(1 - \\frac{e^{-1.6}1.6^0}{0!}\\right)$ instead of $\\left(\\frac{e^{-1.6}1.6^1}{1!} + \\frac{e^{-1.6}1.6^2}{2!}\\right)$ in the numerator, and using a wrong denominator."
   },
@@ -37916,8 +37916,8 @@ window.QB = {
     "梯形法",
     "積分法"
    ],
-   "text": "11. The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that $$P = a(-t^2+10t+8)e^{bt},$$ where $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3,-0.1)$ and the intercept on the horizontal axis is 2.5. (a) Express $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ as a linear function of $t$. (1 mark) (b) Find the exact values of $a$ and $b$. (3 marks) (c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks) (d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that $$Q = \\frac{16(2t+5)e^{0.4t}}{4te^{0.4t}+3},$$ where $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. (i) Find $\\displaystyle\\int Q\\,dt$. (ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)",
-   "html": "<p>11. The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that</p>\n<p>$$P = a(-t^2+10t+8)e^{bt},$$</p>\n<p>where $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3,-0.1)$ and the intercept on the horizontal axis is 2.5.</p>\n<p>(a) Express $\\ln\\left(\\dfrac{P}{-t^2+10t+8}\\right)$ as a linear function of $t$. (1 mark)</p>\n<p>(b) Find the exact values of $a$ and $b$. (3 marks)</p>\n<p>(c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks)</p>\n<p>(d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that</p>\n<p>$$Q = \\frac{16(2t+5)e^{0.4t}}{4te^{0.4t}+3},$$</p>\n<p>where $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day.</p>\n<p>(i) Find $\\displaystyle\\int Q\\,dt$.</p>\n<p>(ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)</p>",
+   "text": "The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that\n\n$$P = a(-t^2 + 10t + 8)e^{bt},$$\n\nwhere $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3, -0.1)$ and the intercept on the horizontal axis is 2.5.\n\n(a) Express $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ as a linear function of $t$. (1 mark)\n\n(b) Find the exact values of $a$ and $b$. (3 marks)\n\n(c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks)\n\n(d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that\n\n$$Q = \\frac{16(2t + 5)e^{0.4t}}{4te^{0.4t} + 3},$$\n\nwhere $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day.\n\n(i) Find $\\displaystyle\\int Q\\,\\mathrm{d}t$.\n\n(ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)",
+   "html": "<p>The accumulative rainfall of city M on a certain day increases at a rate of $P$ mm per hour. It is given that</p>\n<p>$$P = a(-t^2 + 10t + 8)e^{bt},$$</p>\n<p>where $a$ and $b$ are constants, and $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day. It is found that $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ is a linear function of $t$, and the graph of this linear function passes through the point $(3, -0.1)$ and the intercept on the horizontal axis is 2.5.</p>\n<p>(a) Express $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right)$ as a linear function of $t$. (1 mark)</p>\n<p>(b) Find the exact values of $a$ and $b$. (3 marks)</p>\n<p>(c) Using the trapezoidal rule with 4 sub-intervals, estimate the accumulative rainfall of city M from 7 am to 11 am on that day. (2 marks)</p>\n<p>(d) The accumulative rainfall of city N on the same day increases at a rate of $Q$ mm per hour. It is given that</p>\n<p>$$Q = \\frac{16(2t + 5)e^{0.4t}}{4te^{0.4t} + 3},$$</p>\n<p>where $t$ ($0 \\le t \\le 4$) is the number of hours elapsed since 7 am on that day.</p>\n<p>(i) Find $\\displaystyle\\int Q\\,\\mathrm{d}t$.</p>\n<p>(ii) Someone claims that the sum of the accumulative rainfalls of city M and city N from 7 am to 11 am on that day is greater than 160 mm. Do you agree? Explain your answer. (8 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. Many candidates got the correct answer $\\ln\\left(\\frac{P}{-t^2 + 10t + 8}\\right) = \\ln a + bt$.\n\n(b) Very good. Many candidates got the correct values of $a$ and $b$. A few candidates did not give the exact values as required.\n\n(c) Fair. Many candidates wrongly used the interval $[7, 11]$ instead of $[0, 4]$ in the trapezoidal rule and some candidates used undefined notations like $\\mathrm{f}(0)$, $\\mathrm{f}(1)$.\n\n(d)(i) Good. Many candidates correctly found the required integral by using integration by substitution.\n\n(ii) Poor. Many candidates were able to consider $\\frac{\\mathrm{d}^2 P}{\\mathrm{d}t^2}$ to determine the nature of the estimate found in (c). However, most of them either got the second derivative wrong or did not explain in details why the second derivative is less than zero for $0 \\le t \\le 4$."
   },
@@ -37932,8 +37932,8 @@ window.QB = {
    "tags": [
     "微分方程"
    ],
-   "text": "12. Let $R$ be the total revenue (in thousand dollars) of an online shop. It is given that $$\\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\frac{2e^{0.5t}-5e^{-0.5t}}{2e^{0.5t}+5e^{-0.5t}-5}+2,$$ where $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens. (a) Does the greatest rate of change of the total revenue of the shop exceed 4 thousand dollars per month? Explain your answer. (4 marks) (b) Let $P$ be the total profit (in thousand dollars) of the shop. It is given that $$\\frac{\\mathrm{d}P}{\\mathrm{d}t} = \\frac{\\mathrm{d}R}{\\mathrm{d}t} - 10(0.8)^{2t+3},$$ where $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens. (i) Find the total profit of the shop in the first 12 months since the shop opens. (ii) Estimate the rate of change of the total profit of the shop after a very long time. (9 marks)",
-   "html": "<p>12. Let $R$ be the total revenue (in thousand dollars) of an online shop. It is given that</p>\n<p>$$\\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\frac{2e^{0.5t}-5e^{-0.5t}}{2e^{0.5t}+5e^{-0.5t}-5}+2,$$</p>\n<p>where $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens.</p>\n<p>(a) Does the greatest rate of change of the total revenue of the shop exceed 4 thousand dollars per month? Explain your answer. (4 marks)</p>\n<p>(b) Let $P$ be the total profit (in thousand dollars) of the shop. It is given that</p>\n<p>$$\\frac{\\mathrm{d}P}{\\mathrm{d}t} = \\frac{\\mathrm{d}R}{\\mathrm{d}t} - 10(0.8)^{2t+3},$$</p>\n<p>where $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens.</p>\n<p>(i) Find the total profit of the shop in the first 12 months since the shop opens.</p>\n<p>(ii) Estimate the rate of change of the total profit of the shop after a very long time. (9 marks)</p>",
+   "text": "Let $R$ be the total revenue (in thousand dollars) of an online shop. It is given that\n\n$$\\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\frac{2e^{0.5t} - 5e^{-0.5t}}{2e^{0.5t} + 5e^{-0.5t} - 5} + 2,$$\n\nwhere $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens.\n\n(a) Does the greatest rate of change of the total revenue of the shop exceed 4 thousand dollars per month? Explain your answer. (4 marks)\n\n(b) Let $P$ be the total profit (in thousand dollars) of the shop. It is given that\n\n$$\\frac{\\mathrm{d}P}{\\mathrm{d}t} = \\frac{\\mathrm{d}R}{\\mathrm{d}t} - 10(0.8)^{2t+3},$$\n\nwhere $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens.\n\n(i) Find the total profit of the shop in the first 12 months since the shop opens.\n\n(ii) Estimate the rate of change of the total profit of the shop after a very long time. (9 marks)",
+   "html": "<p>Let $R$ be the total revenue (in thousand dollars) of an online shop. It is given that</p>\n<p>$$\\frac{\\mathrm{d}R}{\\mathrm{d}t} = \\frac{2e^{0.5t} - 5e^{-0.5t}}{2e^{0.5t} + 5e^{-0.5t} - 5} + 2,$$</p>\n<p>where $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens.</p>\n<p>(a) Does the greatest rate of change of the total revenue of the shop exceed 4 thousand dollars per month? Explain your answer. (4 marks)</p>\n<p>(b) Let $P$ be the total profit (in thousand dollars) of the shop. It is given that</p>\n<p>$$\\frac{\\mathrm{d}P}{\\mathrm{d}t} = \\frac{\\mathrm{d}R}{\\mathrm{d}t} - 10(0.8)^{2t+3},$$</p>\n<p>where $t$ ($t \\ge 0$) is the number of months elapsed since the shop opens.</p>\n<p>(i) Find the total profit of the shop in the first 12 months since the shop opens.</p>\n<p>(ii) Estimate the rate of change of the total profit of the shop after a very long time. (9 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Fair. Some candidates wrongly considered $\\frac{\\mathrm{d}R}{\\mathrm{d}t} = 0$ instead of $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\left(\\frac{\\mathrm{d}R}{\\mathrm{d}t}\\right) = 0$. Some candidates made mistakes in calculating $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\left(\\frac{\\mathrm{d}R}{\\mathrm{d}t}\\right)$. In addition, some candidates did not show the correct column headers ($t$ and $\\frac{\\mathrm{d}}{\\mathrm{d}t}\\left(\\frac{\\mathrm{d}R}{\\mathrm{d}t}\\right)$) in the table of the first derivative test. The test would be considered wrong in this case.\n\n(b)(i) Fair. Many candidates made mistakes in finding the required total profit $\\int_0^{12}\\left(\\frac{\\mathrm{d}R}{\\mathrm{d}t} - 10(0.8)^{2t + 3}\\right)\\mathrm{d}t$. Examples include mistaking $\\int_0^{12} 10(0.8)^{2t + 3}\\,\\mathrm{d}t = 10\\left[\\frac{0.8^{2t + 3}}{\\ln 0.8}\\right]_0^{12}$ instead of the correct answer $10\\left[\\frac{0.8^{2t + 3}}{2\\ln 0.8}\\right]_0^{12}$, and $\\int_0^{12}\\left(\\frac{2e^{0.5t} - 5e^{-0.5t}}{2e^{0.5t} + 5e^{-0.5t} - 5} + 2\\right)\\mathrm{d}t = \\int_2^{2e^6 + 5e^{-6} - 5}\\left(\\frac{2}{u} + 2\\right)\\mathrm{d}u$ instead of the correct expression $\\int_2^{2e^6 + 5e^{-6} - 5} \\frac{2}{u}\\,\\mathrm{d}u + \\int_0^{12} 2\\,\\mathrm{d}t$ where $u = 2e^{0.5t} + 5e^{-0.5t} - 5$.\n\n(ii) Poor. Some candidates failed to formulate the answer with the correct limit notation $\\lim_{t \\to \\infty} \\frac{\\mathrm{d}P}{\\mathrm{d}t}$. Besides, some candidates missed important intermediate steps in evaluating the limit, such as $\\lim_{t \\to \\infty}\\left(\\frac{2 - 5e^{-t}}{2 + 5e^{-t} - 5e^{-0.5t}}\\right) + 2 - \\lim_{t \\to \\infty} 10(0.8)^{2t + 3}$."
   },
@@ -37949,8 +37949,8 @@ window.QB = {
     "概率",
     "條件概率"
    ],
-   "text": "2. In an orchestra, $\\dfrac{3}{5}$ of the members wear glasses. Among the male members, $\\dfrac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\dfrac{3}{20}$. (a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female. (b) Find the probability that a randomly selected member is a female wearing glasses. (6 marks)",
-   "html": "<p>2. In an orchestra, $\\dfrac{3}{5}$ of the members wear glasses. Among the male members, $\\dfrac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\dfrac{3}{20}$.</p>\n<p>(a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female.</p>\n<p>(b) Find the probability that a randomly selected member is a female wearing glasses. (6 marks)</p>",
+   "text": "In an orchestra, $\\frac{3}{5}$ of the members wear glasses. Among the male members, $\\frac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\frac{3}{20}$.\n\n(a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female.\n\n(b) Find the probability that a randomly selected member is a female wearing glasses. (6 marks)",
+   "html": "<p>In an orchestra, $\\frac{3}{5}$ of the members wear glasses. Among the male members, $\\frac{4}{9}$ of them wear glasses. The probability that a randomly selected member is a female not wearing glasses is $\\frac{3}{20}$.</p>\n<p>(a) Given that a randomly selected member does not wear glasses, find the probability that the member is a female.</p>\n<p>(b) Find the probability that a randomly selected member is a female wearing glasses. (6 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. Over 75% of the candidates were able to find the required probability.\n\n(b) Fair. Some candidates wrongly took $\\frac{4}{9}$ as the probability $\\mathrm{P}(F' \\cap W)$ and $\\frac{3}{20}$ as a conditional probability $\\mathrm{P}(W' \\mid F)$, where $F$ denotes the event that the selected member is a female, and $W$ denotes the event that the selected member wears glasses. And $F'$ and $W'$ denote the complementary events of $F$ and $W$ respectively."
   },
@@ -37965,8 +37965,8 @@ window.QB = {
    "tags": [
     "二項分佈"
    ],
-   "text": "3. When a coin is tossed, the probability of getting a tail is $p$, where $0 < p < 1$. When the coin is tossed 20 times, the ratio of the probability of getting 1 tail to the probability of getting 3 tails is $49:57$. (a) Find $p$. (b) The coin is tossed $k$ times. Find the least value of $k$ so that the probability of getting at least 1 tail is greater than 0.85. (6 marks)",
-   "html": "<p>3. When a coin is tossed, the probability of getting a tail is $p$, where $0 < p < 1$. When the coin is tossed 20 times, the ratio of the probability of getting 1 tail to the probability of getting 3 tails is $49:57$.</p>\n<p>(a) Find $p$.</p>\n<p>(b) The coin is tossed $k$ times. Find the least value of $k$ so that the probability of getting at least 1 tail is greater than 0.85. (6 marks)</p>",
+   "text": "When a coin is tossed, the probability of getting a tail is $p$, where $0 < p < 1$. When the coin is tossed 20 times, the ratio of the probability of getting 1 tail to the probability of getting 3 tails is $49 : 57$.\n\n(a) Find $p$.\n\n(b) The coin is tossed $k$ times. Find the least value of $k$ so that the probability of getting at least 1 tail is greater than 0.85. (6 marks)",
+   "html": "<p>When a coin is tossed, the probability of getting a tail is $p$, where $0 &lt; p &lt; 1$. When the coin is tossed 20 times, the ratio of the probability of getting 1 tail to the probability of getting 3 tails is $49 : 57$.</p>\n<p>(a) Find $p$.</p>\n<p>(b) The coin is tossed $k$ times. Find the least value of $k$ so that the probability of getting at least 1 tail is greater than 0.85. (6 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. About 80% of the candidates were able to find the value of $p$.\n\n(b) Good. Some candidates missed the step $k \\ln 0.875 < \\ln 0.15$ before writing the value of $k$."
   },
@@ -37982,8 +37982,8 @@ window.QB = {
     "置信區間",
     "標準差"
    ],
-   "text": "4. The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively. (a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$. (b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample. [Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$.] (6 marks)",
-   "html": "<p>4. The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively.</p>\n<p>(a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$.</p>\n<p>(b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample.</p>\n<p>[Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\overline{x}^2\\right)}$.] (6 marks)</p>",
+   "text": "The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively.\n\n(a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$.\n\n(b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample.\n\n[Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\bar{x}^2\\right)}$.] (6 marks)",
+   "html": "<p>The weekly revision time of each student in a school follows a normal distribution with a mean of $\\mu$ hours. A random sample of 81 students is drawn from the school. The mean and the standard deviation of the weekly revision time of these students are 13 hours and 1.75 hours respectively.</p>\n<p>(a) The width of a $\\beta\\%$ confidence interval for $\\mu$ is 0.7. Find $\\beta$.</p>\n<p>(b) It is given that there are 36 boys in the sample, and the mean and the standard deviation of the weekly revision time of these boys are 12.5 hours and 2 hours respectively. Find the standard deviation of the weekly revision time of the girls in the sample.</p>\n<p>[Hint: The sample standard deviation is $\\sqrt{\\frac{1}{n-1}\\left(\\sum_{i=1}^{n} x_i^2 - n\\bar{x}^2\\right)}$.] (6 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. Only a few candidates wrongly wrote $\\beta = 92.82\\%$ instead of $\\beta = 92.82$.\n\n(b) Fair. Many candidates were able to find the mean of the weekly revision time of the girls in the sample but failed to proceed to find the standard deviation required."
   },
@@ -37999,8 +37999,8 @@ window.QB = {
     "二項式定理",
     "指數級數"
    ],
-   "text": "5. Let $n$ be a positive number. (a) Expand $\\dfrac{2}{e^{nx}}$ in ascending powers of $x$ as far as the term in $x^3$. (b) Consider the expansion of $(1+4x)^m + \\dfrac{2}{e^{nx}}$, where $m$ is a positive integer. The coefficients of $x$ and $x^2$ in the expansion are 24 and 980 respectively. Find the coefficient of $x^3$ in the expansion. (7 marks)",
-   "html": "<p>5. Let $n$ be a positive number.</p>\n<p>(a) Expand $\\dfrac{2}{e^{nx}}$ in ascending powers of $x$ as far as the term in $x^3$.</p>\n<p>(b) Consider the expansion of $(1+4x)^m + \\dfrac{2}{e^{nx}}$, where $m$ is a positive integer. The coefficients of $x$ and $x^2$ in the expansion are 24 and 980 respectively. Find the coefficient of $x^3$ in the expansion. (7 marks)</p>",
+   "text": "Let $n$ be a positive number.\n\n(a) Expand $\\frac{2}{e^{nx}}$ in ascending powers of $x$ as far as the term in $x^3$.\n\n(b) Consider the expansion of $(1 + 4x)^m + \\frac{2}{e^{nx}}$, where $m$ is a positive integer. The coefficients of $x$ and $x^2$ in the expansion are 24 and 980 respectively. Find the coefficient of $x^3$ in the expansion. (7 marks)",
+   "html": "<p>Let $n$ be a positive number.</p>\n<p>(a) Expand $\\frac{2}{e^{nx}}$ in ascending powers of $x$ as far as the term in $x^3$.</p>\n<p>(b) Consider the expansion of $(1 + 4x)^m + \\frac{2}{e^{nx}}$, where $m$ is a positive integer. The coefficients of $x$ and $x^2$ in the expansion are 24 and 980 respectively. Find the coefficient of $x^3$ in the expansion. (7 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. Over 80% of the candidates expanded $\\frac{2}{e^{nx}}$ correctly.\n\n(b) Very good. Many candidates found the coefficient of $x^3$. A few candidates wrongly considered $(1 + 4x)^m\\left(\\frac{2}{e^{nx}}\\right)$ instead of $(1 + 4x)^m + \\frac{2}{e^{nx}}$."
   },
@@ -38016,8 +38016,8 @@ window.QB = {
     "對數",
     "微分法"
    ],
-   "text": "6. (a) Let $e^u = (x^2+x+e)^{2x+1}$. (i) Express $u$ in the form of $p(x)\\ln(q(x))$, where $p(x)$ and $q(x)$ are polynomials. (ii) Express $\\dfrac{d}{dx}e^u$ in terms of $x$. (b) The equation of the curve $\\Gamma$ is $y = (x^2+x+e)^{2x+1}$. Denote the point of intersection of $\\Gamma$ and the $y$-axis by $H$. Find the equation of the tangent to $\\Gamma$ at $H$. (7 marks)",
-   "html": "<p>6. (a) Let $e^u = (x^2+x+e)^{2x+1}$.</p>\n<p>(i) Express $u$ in the form of $p(x)\\ln(q(x))$, where $p(x)$ and $q(x)$ are polynomials.</p>\n<p>(ii) Express $\\dfrac{d}{dx}e^u$ in terms of $x$.</p>\n<p>(b) The equation of the curve $\\Gamma$ is $y = (x^2+x+e)^{2x+1}$. Denote the point of intersection of $\\Gamma$ and the $y$-axis by $H$. Find the equation of the tangent to $\\Gamma$ at $H$. (7 marks)</p>",
+   "text": "(a) Let $e^u = (x^2 + x + e)^{2x+1}$.\n\n(i) Express $u$ in the form of $\\mathrm{p}(x)\\ln(\\mathrm{q}(x))$, where $\\mathrm{p}(x)$ and $\\mathrm{q}(x)$ are polynomials.\n\n(ii) Express $\\frac{\\mathrm{d}}{\\mathrm{d}x}e^u$ in terms of $x$.\n\n(b) The equation of the curve $\\Gamma$ is $y = (x^2 + x + e)^{2x+1}$. Denote the point of intersection of $\\Gamma$ and the $y$-axis by $H$. Find the equation of the tangent to $\\Gamma$ at $H$. (7 marks)",
+   "html": "<p>(a) Let $e^u = (x^2 + x + e)^{2x+1}$.</p>\n<p>(i) Express $u$ in the form of $\\mathrm{p}(x)\\ln(\\mathrm{q}(x))$, where $\\mathrm{p}(x)$ and $\\mathrm{q}(x)$ are polynomials.</p>\n<p>(ii) Express $\\frac{\\mathrm{d}}{\\mathrm{d}x}e^u$ in terms of $x$.</p>\n<p>(b) The equation of the curve $\\Gamma$ is $y = (x^2 + x + e)^{2x+1}$. Denote the point of intersection of $\\Gamma$ and the $y$-axis by $H$. Find the equation of the tangent to $\\Gamma$ at $H$. (7 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a)(i) Very good. Over 85% of the candidates expressed $u$ in the form of $\\mathrm{p}(x)\\ln(\\mathrm{q}(x))$ correctly.\n\n(ii) Fair. Many candidates failed to use the result of (a)(i) and chain rule correctly to obtain the answer.\n\n(b) Good. Many candidates were able to use either slope-intercept form or point-slope form with the result of (a)(ii) to find the equation of the required tangent."
   },
@@ -38033,8 +38033,8 @@ window.QB = {
     "微分法",
     "變化率"
    ],
-   "text": "7. A computer programme adjusts the length and the breadth of a rectangular digital picture, such that the length of its diagonal remains constant while its breadth decreases at the constant rate of $0.5\\text{ cm s}^{-1}$. Initially, the length and the breadth of the picture are $20\\text{ cm}$ and $15\\text{ cm}$ respectively. Denote the breadth of the picture by $x\\text{ cm}$. Find the rate of change of the area of the picture when $x = 7$. (4 marks)",
-   "html": "<p>7. A computer programme adjusts the length and the breadth of a rectangular digital picture, such that the length of its diagonal remains constant while its breadth decreases at the constant rate of $0.5\\text{ cm s}^{-1}$. Initially, the length and the breadth of the picture are $20\\text{ cm}$ and $15\\text{ cm}$ respectively. Denote the breadth of the picture by $x\\text{ cm}$. Find the rate of change of the area of the picture when $x = 7$. (4 marks)</p>",
+   "text": "A computer programme adjusts the length and the breadth of a rectangular digital picture, such that the length of its diagonal remains constant while its breadth decreases at the constant rate of $0.5\\text{ cm s}^{-1}$. Initially, the length and the breadth of the picture are 20 cm and 15 cm respectively. Denote the breadth of the picture by $x\\text{ cm}$. Find the rate of change of the area of the picture when $x = 7$. (4 marks)",
+   "html": "<p>A computer programme adjusts the length and the breadth of a rectangular digital picture, such that the length of its diagonal remains constant while its breadth decreases at the constant rate of $0.5\\text{ cm s}^{-1}$. Initially, the length and the breadth of the picture are 20 cm and 15 cm respectively. Denote the breadth of the picture by $x\\text{ cm}$. Find the rate of change of the area of the picture when $x = 7$. (4 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "Fair. Many candidates failed to set up an equation representing the relation between the area of the picture and $x$, thus failed to find the rate of change of the area required."
   },
@@ -38050,8 +38050,8 @@ window.QB = {
     "正態分佈",
     "積分法"
    ],
-   "text": "8. (a) Using the Standard Normal Distribution Table on page 24, evaluate $\\displaystyle\\int_{0}^{0.5} e^{\\frac{-x^2}{2}}\\,dx$. (b) Consider the curve $C: y = (2x-1)e^{\\frac{-x^2}{2}}$, where $x \\ge 0$. Using the result of (a), find the area of the region bounded by $C$, the $x$-axis and the $y$-axis. (7 marks)",
-   "html": "<p>8. (a) Using the Standard Normal Distribution Table on page 24, evaluate $\\displaystyle\\int_{0}^{0.5} e^{\\frac{-x^2}{2}}\\,dx$.</p>\n<p>(b) Consider the curve $C: y = (2x-1)e^{\\frac{-x^2}{2}}$, where $x \\ge 0$. Using the result of (a), find the area of the region bounded by $C$, the $x$-axis and the $y$-axis. (7 marks)</p>",
+   "text": "(a) Using the Standard Normal Distribution Table on page 24, evaluate $\\displaystyle\\int_{0}^{0.5} e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x$.\n\n(b) Consider the curve $C : y = (2x - 1)e^{\\frac{-x^2}{2}}$, where $x \\ge 0$. Using the result of (a), find the area of the region bounded by $C$, the $x$-axis and the $y$-axis. (7 marks)",
+   "html": "<p>(a) Using the Standard Normal Distribution Table on page 24, evaluate $\\displaystyle\\int_{0}^{0.5} e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x$.</p>\n<p>(b) Consider the curve $C : y = (2x - 1)e^{\\frac{-x^2}{2}}$, where $x \\ge 0$. Using the result of (a), find the area of the region bounded by $C$, the $x$-axis and the $y$-axis. (7 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Good. Many candidates were able to evaluate $\\int_0^{0.5} e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x$ using the Standard Normal Distribution Table.\n\n(b) Fair. Some candidates did not realise that the required region is below the $x$-axis, and some candidates failed to evaluate the definite integral $-\\int_0^{0.5} (2x - 1)e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x$ by changing it to $-2\\int_0^{0.5} x e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x + \\int_0^{0.5} e^{\\frac{-x^2}{2}}\\,\\mathrm{d}x$."
   },
@@ -38067,8 +38067,8 @@ window.QB = {
     "正態分佈",
     "期望與方差"
    ],
-   "text": "9. The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that $30.85\\%$ of the pumpkins in the market each weighs more than $5.7$ kg while $78.88\\%$ of the pumpkins each weighs between $(\\mu-1.5)$ kg and $(\\mu+1.5)$ kg. (a) Find $\\mu$ and $\\sigma$. (3 marks) (b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed $5.4$ kg. (2 marks) (c) The following table shows the grades and the prices of the pumpkins in the market. | Weight of a pumpkin ($W$ kg) | $W \\le 3.6$ | $3.6 < W \\le 5.7$ | $W > 5.7$ | |---|---|---|---| | Grade | C | B | A | | Price (\\$) | 50 | 80 | 100 | Suppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley. (i) Find the expected price of the pumpkins in the trolley. (ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)",
-   "html": "<p>9. The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that $30.85\\%$ of the pumpkins in the market each weighs more than $5.7$ kg while $78.88\\%$ of the pumpkins each weighs between $(\\mu-1.5)$ kg and $(\\mu+1.5)$ kg.</p>\n<p>(a) Find $\\mu$ and $\\sigma$. (3 marks)</p>\n<p>(b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed $5.4$ kg. (2 marks)</p>\n<p>(c) The following table shows the grades and the prices of the pumpkins in the market.</p>\n<table class=\"m1-table\"><thead><tr><th>Weight of a pumpkin ($W$ kg)</th><th>$W \\le 3.6$</th><th>$3.6 < W \\le 5.7$</th><th>$W > 5.7$</th></tr></thead><tbody><tr><td>Grade</td><td>C</td><td>B</td><td>A</td></tr><tr><td>Price (\\$)</td><td>50</td><td>80</td><td>100</td></tr></tbody></table>\n<p>Suppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley.</p>\n<p>(i) Find the expected price of the pumpkins in the trolley.</p>\n<p>(ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)</p>",
+   "text": "The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that 30.85% of the pumpkins in the market each weighs more than 5.7 kg while 78.88% of the pumpkins each weighs between $(\\mu - 1.5)$ kg and $(\\mu + 1.5)$ kg.\n\n(a) Find $\\mu$ and $\\sigma$. (3 marks)\n\n(b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed 5.4 kg. (2 marks)\n\n(c) The following table shows the grades and the prices of the pumpkins in the market.\n\n| Weight of a pumpkin ($W$ kg) | $W \\le 3.6$ | $3.6 < W \\le 5.7$ | $W > 5.7$ |\n| :---: | :---: | :---: | :---: |\n| Grade | C | B | A |\n| Price (\\$) | 50 | 80 | 100 |\n\nSuppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley.\n\n(i) Find the expected price of the pumpkins in the trolley.\n\n(ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)",
+   "html": "<p>The weight of each pumpkin in a large market follows a normal distribution with a mean of $\\mu$ kg and a standard deviation of $\\sigma$ kg. It is given that 30.85% of the pumpkins in the market each weighs more than 5.7 kg while 78.88% of the pumpkins each weighs between $(\\mu - 1.5)$ kg and $(\\mu + 1.5)$ kg.</p>\n<p>(a) Find $\\mu$ and $\\sigma$. (3 marks)</p>\n<p>(b) Suppose that 16 pumpkins are randomly chosen in the market. Find the probability that the mean weight of these pumpkins does not exceed 5.4 kg. (2 marks)</p>\n<p>(c) The following table shows the grades and the prices of the pumpkins in the market.</p>\n<table class=\"m1-table\">\n<thead>\n<tr>\n<th style=\"text-align: center;\">Weight of a pumpkin ($W$ kg)</th>\n<th style=\"text-align: center;\">$W \\le 3.6$</th>\n<th style=\"text-align: center;\">$3.6 &lt; W \\le 5.7$</th>\n<th style=\"text-align: center;\">$W &gt; 5.7$</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: center;\">Grade</td>\n<td style=\"text-align: center;\">C</td>\n<td style=\"text-align: center;\">B</td>\n<td style=\"text-align: center;\">A</td>\n</tr>\n<tr>\n<td style=\"text-align: center;\">Price (\\$)</td>\n<td style=\"text-align: center;\">50</td>\n<td style=\"text-align: center;\">80</td>\n<td style=\"text-align: center;\">100</td>\n</tr>\n</tbody>\n</table>\n<p>Suppose that 8 pumpkins are randomly chosen in the market and these pumpkins are put into a trolley.</p>\n<p>(i) Find the expected price of the pumpkins in the trolley.</p>\n<p>(ii) Find the probability that there are at least 5 grade B pumpkins and at least 1 grade A pumpkin in the trolley. (6 marks)</p>",
    "file": "M1_2024_P1_EN.md",
    "report": "(a) Very good. About 80% of the candidates were able to find $\\mu$ and $\\sigma$.\n\n(b) Good. Some candidates wrongly used $\\sigma$ instead of $\\frac{\\sigma}{\\sqrt{16}}$ in the standardisation of the normal random variable.\n\n(c)(i) Good. Some candidates wrongly found the expected price of $1$ pumpkin instead of the required expected price of the $8$ pumpkins in the trolley.\n\n(ii) Fair. Some candidates mixed up the probabilities $\\mathrm{P}(\\text{Grade A})$ and $\\mathrm{P}(\\text{Grade C})$. Besides, many candidates did not give correct combination coefficients or did not consider all the possible cases."
   },
@@ -40482,8 +40482,8 @@ window.QB = {
     "指數定律",
     "代數化簡"
    ],
-   "text": "$\\frac{(27x)^5}{(3x^{-2})^4} =$\n\n- A. $3^2x^3$\n- B. $3^4x^3$\n- C. $3^{11}x^{13}$\n- D. $3^{14}x^{13}$",
-   "html": "<p>$\\frac{(27x)^5}{(3x^{-2})^4} =$</p>\n<ul>\n<li>A. $3^2x^3$</li>\n<li>B. $3^4x^3$</li>\n<li>C. $3^{11}x^{13}$</li>\n<li>D. $3^{14}x^{13}$</li>\n</ul>",
+   "text": "$\\frac{(27x)^5}{(3x^{-2})^4} =$\n\n- A. $3^2x^3$。\n- B. $3^4x^3$。\n- C. $3^{11}x^{13}$。\n- D. $3^{14}x^{13}$。",
+   "html": "<p>$\\frac{(27x)^5}{(3x^{-2})^4} =$</p>\n<ul>\n<li>A. $3^2x^3$。</li>\n<li>B. $3^4x^3$。</li>\n<li>C. $3^{11}x^{13}$。</li>\n<li>D. $3^{14}x^{13}$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 88
@@ -40500,8 +40500,8 @@ window.QB = {
     "指數定律",
     "代數化簡"
    ],
-   "text": "$\\dfrac{(27x)^5}{(3x^{-2})^4} =$\n\n- A. $3^2x^3$\n- B. $3^4x^3$\n- C. $3^{11}x^{13}$\n- D. $3^{14}x^{13}$",
-   "html": "<p>$\\dfrac{(27x)^5}{(3x^{-2})^4} =$</p>\n<ul>\n<li>A. $3^2x^3$</li>\n<li>B. $3^4x^3$</li>\n<li>C. $3^{11}x^{13}$</li>\n<li>D. $3^{14}x^{13}$</li>\n</ul>",
+   "text": "$\\dfrac{(27x)^5}{(3x^{-2})^4} =$\n\n- A. $3^2x^3$.\n- B. $3^4x^3$.\n- C. $3^{11}x^{13}$.\n- D. $3^{14}x^{13}$.",
+   "html": "<p>$\\dfrac{(27x)^5}{(3x^{-2})^4} =$</p>\n<ul>\n<li>A. $3^2x^3$.</li>\n<li>B. $3^4x^3$.</li>\n<li>C. $3^{11}x^{13}$.</li>\n<li>D. $3^{14}x^{13}$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 88
@@ -40517,8 +40517,8 @@ window.QB = {
    "tags": [
     "利息與增長"
    ],
-   "text": "存款 $40000$ ，年利率 $3\\%$ ，年期 $5$ 年，複利計算，每半年一結。求本利和準確至最接近的元。\n\n- A. $46000$\n- B. $46371$\n- C. $46422$\n- D. $46465$",
-   "html": "<p>存款 $40000$ ，年利率 $3\\%$ ，年期 $5$ 年，複利計算，每半年一結。求本利和準確至最接近的元。</p>\n<ul>\n<li>A. $46000$</li>\n<li>B. $46371$</li>\n<li>C. $46422$</li>\n<li>D. $46465$</li>\n</ul>",
+   "text": "存款 \\$40 000，年利率 $3\\%$，年期 $5$ 年，複利計算，每半年一結。求本利和準確至最接近的元。\n\n- A. \\$46 000\n- B. \\$46 371\n- C. \\$46 422\n- D. \\$46 465",
+   "html": "<p>存款 \\$40 000，年利率 $3\\%$，年期 $5$ 年，複利計算，每半年一結。求本利和準確至最接近的元。</p>\n<ul>\n<li>A. \\$46 000</li>\n<li>B. \\$46 371</li>\n<li>C. \\$46 422</li>\n<li>D. \\$46 465</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 78
@@ -40534,8 +40534,8 @@ window.QB = {
    "tags": [
     "利息與增長"
    ],
-   "text": "A sum of \\$40 000 is deposited at an interest rate of $3\\%$ per annum for $5$ years, compounded half-yearly. Find the amount correct to the nearest dollar.\n\n- A. $\\$46 000$\n- B. $\\$46 371$\n- C. $\\$46 422$\n- D. $\\$46 465$",
-   "html": "<p>A sum of \\$40 000 is deposited at an interest rate of $3\\%$ per annum for $5$ years, compounded half-yearly. Find the amount correct to the nearest dollar.</p>\n<ul>\n<li>A. $\\$46 000$</li>\n<li>B. $\\$46 371$</li>\n<li>C. $\\$46 422$</li>\n<li>D. $\\$46 465$</li>\n</ul>",
+   "text": "A sum of \\$40 000 is deposited at an interest rate of $3\\%$ per annum for $5$ years, compounded half-yearly. Find the amount correct to the nearest dollar.\n\n- A. \\$46 000\n- B. \\$46 371\n- C. \\$46 422\n- D. \\$46 465",
+   "html": "<p>A sum of \\$40 000 is deposited at an interest rate of $3\\%$ per annum for $5$ years, compounded half-yearly. Find the amount correct to the nearest dollar.</p>\n<ul>\n<li>A. \\$46 000</li>\n<li>B. \\$46 371</li>\n<li>C. \\$46 422</li>\n<li>D. \\$46 465</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 78
@@ -40551,8 +40551,8 @@ window.QB = {
    "tags": [
     "比率與比例"
    ],
-   "text": "若 $\\alpha$ 、$\\beta$ 及 $\\gamma$ 均為非零的常數使得 $(\\alpha + 2\\beta):(\\beta + 2\\gamma):(\\gamma + 2\\alpha) = 4:9:5$ ，則 $\\alpha:\\beta=$\n\n- A. $2:5$\n- B. $5:2$\n- C. $128:149$\n- D. $149:128$",
-   "html": "<p>若 $\\alpha$ 、$\\beta$ 及 $\\gamma$ 均為非零的常數使得 $(\\alpha + 2\\beta):(\\beta + 2\\gamma):(\\gamma + 2\\alpha) = 4:9:5$ ，則 $\\alpha:\\beta=$</p>\n<ul>\n<li>A. $2:5$</li>\n<li>B. $5:2$</li>\n<li>C. $128:149$</li>\n<li>D. $149:128$</li>\n</ul>",
+   "text": "若 $\\alpha$、$\\beta$ 及 $\\gamma$ 均為非零的常數使得 $(\\alpha+2\\beta):(\\beta+2\\gamma):(\\gamma+2\\alpha)=4:9:5$，則 $\\alpha:\\beta=$\n\n- A. $2:5$。\n- B. $5:2$。\n- C. $128:149$。\n- D. $149:128$。",
+   "html": "<p>若 $\\alpha$、$\\beta$ 及 $\\gamma$ 均為非零的常數使得 $(\\alpha+2\\beta):(\\beta+2\\gamma):(\\gamma+2\\alpha)=4:9:5$，則 $\\alpha:\\beta=$</p>\n<ul>\n<li>A. $2:5$。</li>\n<li>B. $5:2$。</li>\n<li>C. $128:149$。</li>\n<li>D. $149:128$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 52
@@ -40568,8 +40568,8 @@ window.QB = {
    "tags": [
     "比率與比例"
    ],
-   "text": "If $ \\alpha $, $ \\beta $ and $ \\gamma $ are non-zero constants such that $ (\\alpha + 2\\beta) : (\\beta + 2\\gamma) : (\\gamma + 2\\alpha) = 4 : 9 : 5 $, then $ \\alpha : \\beta = $\n\n- A. $2 : 5$\n- B. $5 : 2$\n- C. $128 : 149$\n- D. $149 : 128$",
-   "html": "<p>If $ \\alpha $, $ \\beta $ and $ \\gamma $ are non-zero constants such that $ (\\alpha + 2\\beta) : (\\beta + 2\\gamma) : (\\gamma + 2\\alpha) = 4 : 9 : 5 $, then $ \\alpha : \\beta = $</p>\n<ul>\n<li>A. $2 : 5$</li>\n<li>B. $5 : 2$</li>\n<li>C. $128 : 149$</li>\n<li>D. $149 : 128$</li>\n</ul>",
+   "text": "If $\\alpha$, $\\beta$ and $\\gamma$ are non-zero constants such that $(\\alpha + 2\\beta) : (\\beta + 2\\gamma) : (\\gamma + 2\\alpha) = 4 : 9 : 5$, then $\\alpha : \\beta =$\n\n- A. $2 : 5$.\n- B. $5 : 2$.\n- C. $128 : 149$.\n- D. $149 : 128$.",
+   "html": "<p>If $\\alpha$, $\\beta$ and $\\gamma$ are non-zero constants such that $(\\alpha + 2\\beta) : (\\beta + 2\\gamma) : (\\gamma + 2\\alpha) = 4 : 9 : 5$, then $\\alpha : \\beta =$</p>\n<ul>\n<li>A. $2 : 5$.</li>\n<li>B. $5 : 2$.</li>\n<li>C. $128 : 149$.</li>\n<li>D. $149 : 128$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 52
@@ -40602,8 +40602,8 @@ window.QB = {
    "tags": [
     "變分"
    ],
-   "text": "It is given that $ z $ varies directly as the cube of $ x $ and inversely as the square of $ y $. When $ x=3 $ and $ y=6 $, $ z=3 $. When $ x=5 $ and $ y=2 $, $ z=$\n\n- A. 5.\n- B. 25.\n- C. 125.\n- D. 243.",
-   "html": "<p>It is given that $ z $ varies directly as the cube of $ x $ and inversely as the square of $ y $. When $ x=3 $ and $ y=6 $, $ z=3 $. When $ x=5 $ and $ y=2 $, $ z=$</p>\n<ul>\n<li>A. 5.</li>\n<li>B. 25.</li>\n<li>C. 125.</li>\n<li>D. 243.</li>\n</ul>",
+   "text": "It is given that $z$ varies directly as the cube of $x$ and inversely as the square of $y$. When $x=3$ and $y=6$, $z=3$. When $x=5$ and $y=2$, $z=$\n\n- A. 5.\n- B. 25.\n- C. 125.\n- D. 243.",
+   "html": "<p>It is given that $z$ varies directly as the cube of $x$ and inversely as the square of $y$. When $x=3$ and $y=6$, $z=3$. When $x=5$ and $y=2$, $z=$</p>\n<ul>\n<li>A. 5.</li>\n<li>B. 25.</li>\n<li>C. 125.</li>\n<li>D. 243.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 80
@@ -40636,8 +40636,8 @@ window.QB = {
    "tags": [
     "數列"
    ],
-   "text": "Let $ a_n $ be the $ n $th term of a sequence. If $ a_2=3 $, $ a_5=41 $ and $ a_{n+2}=2a_{n+1}+a_n $ for any positive integer $ n $, then $ a_6=$\n\n- A. 99.\n- B. 101.\n- C. 239.\n- D. 243.",
-   "html": "<p>Let $ a_n $ be the $ n $th term of a sequence. If $ a_2=3 $, $ a_5=41 $ and $ a_{n+2}=2a_{n+1}+a_n $ for any positive integer $ n $, then $ a_6=$</p>\n<ul>\n<li>A. 99.</li>\n<li>B. 101.</li>\n<li>C. 239.</li>\n<li>D. 243.</li>\n</ul>",
+   "text": "Let $a_n$ be the $n$th term of a sequence. If $a_2=3$, $a_5=41$ and $a_{n+2}=2a_{n+1}+a_n$ for any positive integer $n$, then $a_6=$\n\n- A. 99.\n- B. 101.\n- C. 239.\n- D. 243.",
+   "html": "<p>Let $a_n$ be the $n$th term of a sequence. If $a_2=3$, $a_5=41$ and $a_{n+2}=2a_{n+1}+a_n$ for any positive integer $n$, then $a_6=$</p>\n<ul>\n<li>A. 99.</li>\n<li>B. 101.</li>\n<li>C. 239.</li>\n<li>D. 243.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 60
@@ -40654,8 +40654,8 @@ window.QB = {
     "直線方程",
     "坐標幾何"
    ],
-   "text": "圖中，直線 $L$ 的方程為 $px+qy=7$。下列何者正確？\nI. $p>7$\nII. $q>7$\nIII. $q>p$\n\n\n![Figure Q14 (as printed)](2025P2_zh_figs/Q14.png)\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
-   "html": "<p>圖中，直線 $L$ 的方程為 $px+qy=7$。下列何者正確？\nI. $p&gt;7$\nII. $q&gt;7$\nIII. $q&gt;p$</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2025P2_zh_figs/Q14.png\" /></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
+   "text": "圖中，直線 $L$ 的方程為 $px+qy=7$。下列何者正確？\n\nI. $p>7$\nII. $q>7$\nIII. $q>p$\n\n![Figure Q14](2025P2_zh_figs_svg/2025P2_zh_Q14.svg)\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
+   "html": "<p>圖中，直線 $L$ 的方程為 $px+qy=7$。下列何者正確？</p>\n<p>I. $p&gt;7$\nII. $q&gt;7$\nIII. $q&gt;p$</p>\n<p><p><img alt=\"Figure Q14\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q14.svg\" /></p></p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 53,
@@ -40673,8 +40673,8 @@ window.QB = {
     "直線方程",
     "坐標幾何"
    ],
-   "text": "In the figure, the equation of the straight line $ L $ is $ px+qy=7 $. Which of the following is/are true?\nI. $ p>7 $\nII. $ q>7 $\nIII. $ q>p $\n\n![Figure Q14 (as printed)](2025P2_figs/Q14.png)\n\n- A. I only\n- B. II only\n- C. I and III only\n- D. II and III only",
-   "html": "<p>In the figure, the equation of the straight line $ L $ is $ px+qy=7 $. Which of the following is/are true?\nI. $ p&gt;7 $\nII. $ q&gt;7 $\nIII. $ q&gt;p $</p>\n<p><img alt=\"Figure Q14 (as printed)\" src=\"2025P2_figs/Q14.png\" /></p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
+   "text": "In the figure, the equation of the straight line $L$ is $px+qy=7$. Which of the following is/are true?\nI. $p>7$\nII. $q>7$\nIII. $q>p$\n\n![Figure Q14 (as printed)](2025P2_figs_svg/2025P2_en_Q14.svg)\n\n- A. I only\n- B. II only\n- C. I and III only\n- D. II and III only",
+   "html": "<p>In the figure, the equation of the straight line $L$ is $px+qy=7$. Which of the following is/are true?\nI. $p&gt;7$\nII. $q&gt;7$\nIII. $q&gt;p$</p>\n<p><p><img alt=\"Figure Q14 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q14.svg\" /></p></p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 53,
@@ -40692,8 +40692,8 @@ window.QB = {
     "圓的性質",
     "三角比"
    ],
-   "text": "扇形 $OMN$ 的周界為 $12\\pi\\ \\text{cm}$ ，其中 $O$ 為扇形 $OMN$ 的圓心。若扇形 $OMN$ 的半徑為 $3\\pi\\ \\text{cm}$ ，則下列何者正確？\nI. 扇形 $OMN$ 的面積為 $9\\pi^2\\ \\text{cm}^2$ 。\nII. $\\triangle OMN$ 的周界少於 $35\\ \\text{cm}$ 。\nIII. 扇形 $OMN$ 的角大於 $100^\\circ$ 。\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I 、 II 及 III",
-   "html": "<p>扇形 $OMN$ 的周界為 $12\\pi\\ \\text{cm}$ ，其中 $O$ 為扇形 $OMN$ 的圓心。若扇形 $OMN$ 的半徑為 $3\\pi\\ \\text{cm}$ ，則下列何者正確？\nI. 扇形 $OMN$ 的面積為 $9\\pi^2\\ \\text{cm}^2$ 。\nII. $\\triangle OMN$ 的周界少於 $35\\ \\text{cm}$ 。\nIII. 扇形 $OMN$ 的角大於 $100^\\circ$ 。</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、 II 及 III</li>\n</ul>",
+   "text": "扇形 $OMN$ 的周界為 $12\\pi\\text{ cm}$，其中 $O$ 為扇形 $OMN$ 的圓心。若扇形 $OMN$ 的半徑為 $3\\pi\\text{ cm}$，則下列何者正確？\n\nI. 扇形 $OMN$ 的面積為 $9\\pi^2\\text{ cm}^2$。\nII. $\\triangle OMN$ 的周界少於 $35\\text{ cm}$。\nIII. 扇形 $OMN$ 的角大於 $100^\\circ$。\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>扇形 $OMN$ 的周界為 $12\\pi\\text{ cm}$，其中 $O$ 為扇形 $OMN$ 的圓心。若扇形 $OMN$ 的半徑為 $3\\pi\\text{ cm}$，則下列何者正確？</p>\n<p>I. 扇形 $OMN$ 的面積為 $9\\pi^2\\text{ cm}^2$。\nII. $\\triangle OMN$ 的周界少於 $35\\text{ cm}$。\nIII. 扇形 $OMN$ 的角大於 $100^\\circ$。</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 15 題中，很多考生未能正確地求得扇形 OMN 的面積，因此錯誤地選 C 為答案。",
    "answer": "D",
@@ -40729,8 +40729,8 @@ window.QB = {
    "tags": [
     "立體圖形"
    ],
-   "text": "一實心直立圓柱體的高及總表面面積分別為 $35\\ \\text{cm}$ 及 $492\\pi\\ \\text{cm}^2$ 。若一實心球體的半徑等於該圓柱體的底半徑，則該球體的體積為\n\n- A. $144\\pi\\ \\text{cm}^3$\n- B. $288\\pi\\ \\text{cm}^3$\n- C. $576\\pi\\ \\text{cm}^3$\n- D. $864\\pi\\ \\text{cm}^3$",
-   "html": "<p>一實心直立圓柱體的高及總表面面積分別為 $35\\ \\text{cm}$ 及 $492\\pi\\ \\text{cm}^2$ 。若一實心球體的半徑等於該圓柱體的底半徑，則該球體的體積為</p>\n<ul>\n<li>A. $144\\pi\\ \\text{cm}^3$</li>\n<li>B. $288\\pi\\ \\text{cm}^3$</li>\n<li>C. $576\\pi\\ \\text{cm}^3$</li>\n<li>D. $864\\pi\\ \\text{cm}^3$</li>\n</ul>",
+   "text": "一實心直立圓柱體的高及總表面面積分別為 $35\\text{ cm}$ 及 $492\\pi\\text{ cm}^2$。若一實心球體的半徑等於該圓柱體的底半徑，則該球體的體積為\n\n- A. $144\\pi\\text{ cm}^3$。\n- B. $288\\pi\\text{ cm}^3$。\n- C. $576\\pi\\text{ cm}^3$。\n- D. $864\\pi\\text{ cm}^3$。",
+   "html": "<p>一實心直立圓柱體的高及總表面面積分別為 $35\\text{ cm}$ 及 $492\\pi\\text{ cm}^2$。若一實心球體的半徑等於該圓柱體的底半徑，則該球體的體積為</p>\n<ul>\n<li>A. $144\\pi\\text{ cm}^3$。</li>\n<li>B. $288\\pi\\text{ cm}^3$。</li>\n<li>C. $576\\pi\\text{ cm}^3$。</li>\n<li>D. $864\\pi\\text{ cm}^3$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 66
@@ -40746,8 +40746,8 @@ window.QB = {
    "tags": [
     "立體圖形"
    ],
-   "text": "The height and the total surface area of a solid right circular cylinder are $35$ cm and $492\\pi$ cm$^2$ respectively. If the radius of a solid sphere is equal to the base radius of the circular cylinder, then the volume of the sphere is\n\n- A. $144\\pi$ cm$^3$\n- B. $288\\pi$ cm$^3$\n- C. $576\\pi$ cm$^3$\n- D. $864\\pi$ cm$^3$",
-   "html": "<p>The height and the total surface area of a solid right circular cylinder are $35$ cm and $492\\pi$ cm$^2$ respectively. If the radius of a solid sphere is equal to the base radius of the circular cylinder, then the volume of the sphere is</p>\n<ul>\n<li>A. $144\\pi$ cm$^3$</li>\n<li>B. $288\\pi$ cm$^3$</li>\n<li>C. $576\\pi$ cm$^3$</li>\n<li>D. $864\\pi$ cm$^3$</li>\n</ul>",
+   "text": "The height and the total surface area of a solid right circular cylinder are $35$ cm and $492\\pi$ cm$^2$ respectively. If the radius of a solid sphere is equal to the base radius of the circular cylinder, then the volume of the sphere is\n\n- A. $144\\pi$ cm$^3$.\n- B. $288\\pi$ cm$^3$.\n- C. $576\\pi$ cm$^3$.\n- D. $864\\pi$ cm$^3$.",
+   "html": "<p>The height and the total surface area of a solid right circular cylinder are $35$ cm and $492\\pi$ cm$^2$ respectively. If the radius of a solid sphere is equal to the base radius of the circular cylinder, then the volume of the sphere is</p>\n<ul>\n<li>A. $144\\pi$ cm$^3$.</li>\n<li>B. $288\\pi$ cm$^3$.</li>\n<li>C. $576\\pi$ cm$^3$.</li>\n<li>D. $864\\pi$ cm$^3$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 66
@@ -40765,8 +40765,8 @@ window.QB = {
     "坐標幾何",
     "平面幾何"
    ],
-   "text": "圖中，$ABCD$ 為一平行四邊形。設 $E$ 、$F$ 及 $G$ 分別為 $AB$ 、$AD$ 及 $CD$ 上的點使得 $BE=3AE$ 、$2DF=3AF$ 及 $DG=2CG$ 。已知 $BC$ 的延線與 $EG$ 的延線相交於點 $H$ 。若 $\\triangle CGH$ 的面積為 $16\\ \\text{cm}^2$ ，則四邊形 $DFEG$ 的面積為\n\n\n![Figure Q17 (as printed)](2025P2_zh_figs/Q17.png)\n\n- A. $46\\ \\text{cm}^2$\n- B. $49\\ \\text{cm}^2$\n- C. $105\\ \\text{cm}^2$\n- D. $115\\ \\text{cm}^2$",
-   "html": "<p>圖中，$ABCD$ 為一平行四邊形。設 $E$ 、$F$ 及 $G$ 分別為 $AB$ 、$AD$ 及 $CD$ 上的點使得 $BE=3AE$ 、$2DF=3AF$ 及 $DG=2CG$ 。已知 $BC$ 的延線與 $EG$ 的延線相交於點 $H$ 。若 $\\triangle CGH$ 的面積為 $16\\ \\text{cm}^2$ ，則四邊形 $DFEG$ 的面積為</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2025P2_zh_figs/Q17.png\" /></p>\n<ul>\n<li>A. $46\\ \\text{cm}^2$</li>\n<li>B. $49\\ \\text{cm}^2$</li>\n<li>C. $105\\ \\text{cm}^2$</li>\n<li>D. $115\\ \\text{cm}^2$</li>\n</ul>",
+   "text": "圖中，$ABCD$ 為一平行四邊形。設 $E$、$F$ 及 $G$ 分別為 $AB$、$AD$ 及 $CD$ 上的點使得 $BE=3AE$、$2DF=3AF$ 及 $DG=2CG$。已知 $BC$ 的延線與 $EG$ 的延線相交於點 $H$。若 $\\triangle CGH$ 的面積為 $16\\text{ cm}^2$，則四邊形 $DFEG$ 的面積為\n\n![Figure Q17](2025P2_zh_figs_svg/2025P2_zh_Q17.svg)\n\n- A. $46\\text{ cm}^2$。\n- B. $49\\text{ cm}^2$。\n- C. $105\\text{ cm}^2$。\n- D. $115\\text{ cm}^2$。",
+   "html": "<p>圖中，$ABCD$ 為一平行四邊形。設 $E$、$F$ 及 $G$ 分別為 $AB$、$AD$ 及 $CD$ 上的點使得 $BE=3AE$、$2DF=3AF$ 及 $DG=2CG$。已知 $BC$ 的延線與 $EG$ 的延線相交於點 $H$。若 $\\triangle CGH$ 的面積為 $16\\text{ cm}^2$，則四邊形 $DFEG$ 的面積為</p>\n<p><p><img alt=\"Figure Q17\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q17.svg\" /></p></p>\n<ul>\n<li>A. $46\\text{ cm}^2$。</li>\n<li>B. $49\\text{ cm}^2$。</li>\n<li>C. $105\\text{ cm}^2$。</li>\n<li>D. $115\\text{ cm}^2$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 40,
@@ -40785,8 +40785,8 @@ window.QB = {
     "坐標幾何",
     "平面幾何"
    ],
-   "text": "In the figure, $ABCD$ is a parallelogram. Let $E$, $F$ and $G$ be points lying on $AB$, $AD$ and $CD$ respectively such that $BE = 3AE$, $2DF = 3AF$ and $DG = 2CG$. It is given that $BC$ produced and $EG$ produced meet at the point $H$. If the area of $\\triangle CGH$ is $16$ cm$^2$, then the area of the quadrilateral $DFEG$ is\n\n![Figure Q17 (as printed)](2025P2_figs/Q17.png)\n\n- A. $46$ cm$^2$\n- B. $49$ cm$^2$\n- C. $105$ cm$^2$\n- D. $115$ cm$^2$",
-   "html": "<p>In the figure, $ABCD$ is a parallelogram. Let $E$, $F$ and $G$ be points lying on $AB$, $AD$ and $CD$ respectively such that $BE = 3AE$, $2DF = 3AF$ and $DG = 2CG$. It is given that $BC$ produced and $EG$ produced meet at the point $H$. If the area of $\\triangle CGH$ is $16$ cm$^2$, then the area of the quadrilateral $DFEG$ is</p>\n<p><img alt=\"Figure Q17 (as printed)\" src=\"2025P2_figs/Q17.png\" /></p>\n<ul>\n<li>A. $46$ cm$^2$</li>\n<li>B. $49$ cm$^2$</li>\n<li>C. $105$ cm$^2$</li>\n<li>D. $115$ cm$^2$</li>\n</ul>",
+   "text": "In the figure, $ABCD$ is a parallelogram. Let $E$, $F$ and $G$ be points lying on $AB$, $AD$ and $CD$ respectively such that $BE = 3AE$, $2DF = 3AF$ and $DG = 2CG$. It is given that $BC$ produced and $EG$ produced meet at the point $H$. If the area of $\\triangle CGH$ is $16$ cm$^2$, then the area of the quadrilateral $DFEG$ is\n\n![Figure Q17 (as printed)](2025P2_figs_svg/2025P2_en_Q17.svg)\n\n- A. $46$ cm$^2$.\n- B. $49$ cm$^2$.\n- C. $105$ cm$^2$.\n- D. $115$ cm$^2$.",
+   "html": "<p>In the figure, $ABCD$ is a parallelogram. Let $E$, $F$ and $G$ be points lying on $AB$, $AD$ and $CD$ respectively such that $BE = 3AE$, $2DF = 3AF$ and $DG = 2CG$. It is given that $BC$ produced and $EG$ produced meet at the point $H$. If the area of $\\triangle CGH$ is $16$ cm$^2$, then the area of the quadrilateral $DFEG$ is</p>\n<p><p><img alt=\"Figure Q17 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q17.svg\" /></p></p>\n<ul>\n<li>A. $46$ cm$^2$.</li>\n<li>B. $49$ cm$^2$.</li>\n<li>C. $105$ cm$^2$.</li>\n<li>D. $115$ cm$^2$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 40,
@@ -40804,8 +40804,8 @@ window.QB = {
     "比率與比例",
     "平面幾何"
    ],
-   "text": "圖中所示為三角形 $WXY$ 。設 $Z$ 為 $WY$ 上的一點使得 $WY:XY=XY:YZ$ 。若 $WX=65\\text{ cm}$ 、$WZ=25\\text{ cm}$ 及 $XZ=60\\text{ cm}$ ，則 $XY=$\n\n\n![Figure Q18 (as printed)](2025P2_zh_figs/Q18.png)\n\n- A. $131\\text{ cm}$\n- B. $144\\text{ cm}$\n- C. $156\\text{ cm}$\n- D. $169\\text{ cm}$",
-   "html": "<p>圖中所示為三角形 $WXY$ 。設 $Z$ 為 $WY$ 上的一點使得 $WY:XY=XY:YZ$ 。若 $WX=65\\text{ cm}$ 、$WZ=25\\text{ cm}$ 及 $XZ=60\\text{ cm}$ ，則 $XY=$</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2025P2_zh_figs/Q18.png\" /></p>\n<ul>\n<li>A. $131\\text{ cm}$</li>\n<li>B. $144\\text{ cm}$</li>\n<li>C. $156\\text{ cm}$</li>\n<li>D. $169\\text{ cm}$</li>\n</ul>",
+   "text": "圖中所示為三角形 $WXY$。設 $Z$ 為 $WY$ 上的一點使得 $WY:XY=XY:YZ$。若 $WX=65\\text{ cm}$、$WZ=25\\text{ cm}$ 及 $XZ=60\\text{ cm}$，則 $XY=$\n\n![Figure Q18](2025P2_zh_figs_svg/2025P2_zh_Q18.svg)\n\n- A. $131\\text{ cm}$。\n- B. $144\\text{ cm}$。\n- C. $156\\text{ cm}$。\n- D. $169\\text{ cm}$。",
+   "html": "<p>圖中所示為三角形 $WXY$。設 $Z$ 為 $WY$ 上的一點使得 $WY:XY=XY:YZ$。若 $WX=65\\text{ cm}$、$WZ=25\\text{ cm}$ 及 $XZ=60\\text{ cm}$，則 $XY=$</p>\n<p><p><img alt=\"Figure Q18\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q18.svg\" /></p></p>\n<ul>\n<li>A. $131\\text{ cm}$。</li>\n<li>B. $144\\text{ cm}$。</li>\n<li>C. $156\\text{ cm}$。</li>\n<li>D. $169\\text{ cm}$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 44,
@@ -40823,8 +40823,8 @@ window.QB = {
     "比率與比例",
     "平面幾何"
    ],
-   "text": "The figure shows the triangle $ WXY $. Let $ Z $ be a point lying on $ WY $ such that $ WY : XY = XY : YZ $. If $ WX = 65 \\, \\text{cm} $, $ WZ = 25 \\, \\text{cm} $ and $ XZ = 60 \\, \\text{cm} $, then $ XY = $\n\n![Figure Q18 (as printed)](2025P2_figs/Q18.png)\n\n- A. $ 131 \\, \\text{cm} $.\n- B. $ 144 \\, \\text{cm} $.\n- C. $ 156 \\, \\text{cm} $.\n- D. $ 169 \\, \\text{cm} $.",
-   "html": "<p>The figure shows the triangle $ WXY $. Let $ Z $ be a point lying on $ WY $ such that $ WY : XY = XY : YZ $. If $ WX = 65 \\, \\text{cm} $, $ WZ = 25 \\, \\text{cm} $ and $ XZ = 60 \\, \\text{cm} $, then $ XY = $</p>\n<p><img alt=\"Figure Q18 (as printed)\" src=\"2025P2_figs/Q18.png\" /></p>\n<ul>\n<li>A. $ 131 \\, \\text{cm} $.</li>\n<li>B. $ 144 \\, \\text{cm} $.</li>\n<li>C. $ 156 \\, \\text{cm} $.</li>\n<li>D. $ 169 \\, \\text{cm} $.</li>\n</ul>",
+   "text": "The figure shows the triangle $WXY$. Let $Z$ be a point lying on $WY$ such that $WY : XY = XY : YZ$. If $WX = 65 \\, \\text{cm}$, $WZ = 25 \\, \\text{cm}$ and $XZ = 60 \\, \\text{cm}$, then $XY =$\n\n![Figure Q18 (as printed)](2025P2_figs_svg/2025P2_en_Q18.svg)\n\n- A. $131 \\, \\text{cm}$.\n- B. $144 \\, \\text{cm}$.\n- C. $156 \\, \\text{cm}$.\n- D. $169 \\, \\text{cm}$.",
+   "html": "<p>The figure shows the triangle $WXY$. Let $Z$ be a point lying on $WY$ such that $WY : XY = XY : YZ$. If $WX = 65 \\, \\text{cm}$, $WZ = 25 \\, \\text{cm}$ and $XZ = 60 \\, \\text{cm}$, then $XY =$</p>\n<p><p><img alt=\"Figure Q18 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q18.svg\" /></p></p>\n<ul>\n<li>A. $131 \\, \\text{cm}$.</li>\n<li>B. $144 \\, \\text{cm}$.</li>\n<li>C. $156 \\, \\text{cm}$.</li>\n<li>D. $169 \\, \\text{cm}$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 44,
@@ -40842,8 +40842,8 @@ window.QB = {
     "平面幾何",
     "三角比"
    ],
-   "text": "圖中，$ABCD$ 為一正方形。設 $E$ 為一點使得 $CDEF$ 為一菱形，其中 $F$ 為 $AC$ 的延線上的一點。延長 $DF$ 至點 $G$ 使得 $AF//BG$ 。下列何者正確？\nI. $DF=FG$\nII. $\\triangle BFG \\sim \\triangle DEF$\nIII. $\\angle ABG + \\angle BFD = 180^\\circ$\n\n\n![Figure Q19 (as printed)](2025P2_zh_figs/Q19.png)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I 、II 及 III",
-   "html": "<p>圖中，$ABCD$ 為一正方形。設 $E$ 為一點使得 $CDEF$ 為一菱形，其中 $F$ 為 $AC$ 的延線上的一點。延長 $DF$ 至點 $G$ 使得 $AF//BG$ 。下列何者正確？\nI. $DF=FG$\nII. $\\triangle BFG \\sim \\triangle DEF$\nIII. $\\angle ABG + \\angle BFD = 180^\\circ$</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2025P2_zh_figs/Q19.png\" /></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I 、II 及 III</li>\n</ul>",
+   "text": "圖中，$ABCD$ 為一正方形。設 $E$ 為一點使得 $CDEF$ 為一菱形，其中 $F$ 為 $AC$ 的延線上的一點。延長 $DF$ 至點 $G$ 使得 $AF//BG$。下列何者正確？\n\nI. $DF=FG$\nII. $\\triangle BFG \\sim \\triangle DEF$\nIII. $\\angle ABG + \\angle BFD = 180^\\circ$\n\n![Figure Q19](2025P2_zh_figs_svg/2025P2_zh_Q19.svg)\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>圖中，$ABCD$ 為一正方形。設 $E$ 為一點使得 $CDEF$ 為一菱形，其中 $F$ 為 $AC$ 的延線上的一點。延長 $DF$ 至點 $G$ 使得 $AF//BG$。下列何者正確？</p>\n<p>I. $DF=FG$\nII. $\\triangle BFG \\sim \\triangle DEF$\nIII. $\\angle ABG + \\angle BFD = 180^\\circ$</p>\n<p><p><img alt=\"Figure Q19\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q19.svg\" /></p></p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 19 題中，很多考生未有察覺 ∠ABG = ∠BFG 或 ∠BFG = ∠DEF ，因此錯誤地選 A 或 B 為答案。",
    "answer": "D",
@@ -40862,8 +40862,8 @@ window.QB = {
     "平面幾何",
     "三角比"
    ],
-   "text": "In the figure, $ ABCD $ is a square. Let $ E $ be a point such that $ CDEF $ is a rhombus, where $ F $ is a point lying on $ AC $ produced. $ DF $ is produced to the point $ G $ such that $ AF \\parallel BG $. Which of the following are true?\nI. $ DF = FG $\nII. $ \\triangle BFG \\sim \\triangle DEF $\nIII. $ \\angle ABG + \\angle BFD = 180^\\circ $\n\n![Figure Q19 (as printed)](2025P2_figs/Q19.png)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
-   "html": "<p>In the figure, $ ABCD $ is a square. Let $ E $ be a point such that $ CDEF $ is a rhombus, where $ F $ is a point lying on $ AC $ produced. $ DF $ is produced to the point $ G $ such that $ AF \\parallel BG $. Which of the following are true?\nI. $ DF = FG $\nII. $ \\triangle BFG \\sim \\triangle DEF $\nIII. $ \\angle ABG + \\angle BFD = 180^\\circ $</p>\n<p><img alt=\"Figure Q19 (as printed)\" src=\"2025P2_figs/Q19.png\" /></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
+   "text": "In the figure, $ABCD$ is a square. Let $E$ be a point such that $CDEF$ is a rhombus, where $F$ is a point lying on $AC$ produced. $DF$ is produced to the point $G$ such that $AF \\parallel BG$. Which of the following are true?\nI. $DF = FG$\nII. $\\triangle BFG \\sim \\triangle DEF$\nIII. $\\angle ABG + \\angle BFD = 180^\\circ$\n\n![Figure Q19 (as printed)](2025P2_figs_svg/2025P2_en_Q19.svg)\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
+   "html": "<p>In the figure, $ABCD$ is a square. Let $E$ be a point such that $CDEF$ is a rhombus, where $F$ is a point lying on $AC$ produced. $DF$ is produced to the point $G$ such that $AF \\parallel BG$. Which of the following are true?\nI. $DF = FG$\nII. $\\triangle BFG \\sim \\triangle DEF$\nIII. $\\angle ABG + \\angle BFD = 180^\\circ$</p>\n<p><p><img alt=\"Figure Q19 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q19.svg\" /></p></p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 19, many candidates were not aware that $\\angle ABG = \\angle BFG$ or $\\angle BFG = \\angle DEF$, and hence wrongly gave Option A or Option B as the answer.",
    "answer": "D",
@@ -40882,8 +40882,8 @@ window.QB = {
     "代數化簡",
     "因式分解"
    ],
-   "text": "$36-(3m+4n)^2 =$\n\n- A. $(6+3m+4n)(6-3m+4n)$\n- B. $(6+3m+4n)(6-3m-4n)$\n- C. $(6+3m-4n)(6-3m+4n)$\n- D. $(6+3m-4n)(6-3m-4n)$",
-   "html": "<p>$36-(3m+4n)^2 =$</p>\n<ul>\n<li>A. $(6+3m+4n)(6-3m+4n)$</li>\n<li>B. $(6+3m+4n)(6-3m-4n)$</li>\n<li>C. $(6+3m-4n)(6-3m+4n)$</li>\n<li>D. $(6+3m-4n)(6-3m-4n)$</li>\n</ul>",
+   "text": "$36-(3m+4n)^2 =$\n\n- A. $(6+3m+4n)(6-3m+4n)$。\n- B. $(6+3m+4n)(6-3m-4n)$。\n- C. $(6+3m-4n)(6-3m+4n)$。\n- D. $(6+3m-4n)(6-3m-4n)$。",
+   "html": "<p>$36-(3m+4n)^2 =$</p>\n<ul>\n<li>A. $(6+3m+4n)(6-3m+4n)$。</li>\n<li>B. $(6+3m+4n)(6-3m-4n)$。</li>\n<li>C. $(6+3m-4n)(6-3m+4n)$。</li>\n<li>D. $(6+3m-4n)(6-3m-4n)$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 78
@@ -40900,8 +40900,8 @@ window.QB = {
     "代數化簡",
     "因式分解"
    ],
-   "text": "$36-(3m+4n)^2 =$\n\n- A. $(6+3m+4n)(6-3m+4n)$\n- B. $(6+3m+4n)(6-3m-4n)$\n- C. $(6+3m-4n)(6-3m+4n)$\n- D. $(6+3m-4n)(6-3m-4n)$",
-   "html": "<p>$36-(3m+4n)^2 =$</p>\n<ul>\n<li>A. $(6+3m+4n)(6-3m+4n)$</li>\n<li>B. $(6+3m+4n)(6-3m-4n)$</li>\n<li>C. $(6+3m-4n)(6-3m+4n)$</li>\n<li>D. $(6+3m-4n)(6-3m-4n)$</li>\n</ul>",
+   "text": "$36-(3m+4n)^2 =$\n\n- A. $(6+3m+4n)(6-3m+4n)$.\n- B. $(6+3m+4n)(6-3m-4n)$.\n- C. $(6+3m-4n)(6-3m+4n)$.\n- D. $(6+3m-4n)(6-3m-4n)$.",
+   "html": "<p>$36-(3m+4n)^2 =$</p>\n<ul>\n<li>A. $(6+3m+4n)(6-3m+4n)$.</li>\n<li>B. $(6+3m+4n)(6-3m-4n)$.</li>\n<li>C. $(6+3m-4n)(6-3m+4n)$.</li>\n<li>D. $(6+3m-4n)(6-3m-4n)$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 78
@@ -40918,12 +40918,11 @@ window.QB = {
     "三角比",
     "平面幾何"
    ],
-   "text": "已知 $PQRS$ 為一梯形且 $PQ//SR$ 。若 $PS=41\\text{ cm}$ 、$RS=53\\text{ cm}$ 、$\\angle PSR=120^\\circ$ 及 $\\angle QRS=150^\\circ$ ，則 $PQ=$\n\n\n![Figure Q20 (as printed)](2025P2_zh_figs/Q20.png)\n\n- A. $82\\text{ cm}$\n- B. $100\\text{ cm}$\n- C. $106\\text{ cm}$\n- D. $135\\text{ cm}$",
-   "html": "<p>已知 $PQRS$ 為一梯形且 $PQ//SR$ 。若 $PS=41\\text{ cm}$ 、$RS=53\\text{ cm}$ 、$\\angle PSR=120^\\circ$ 及 $\\angle QRS=150^\\circ$ ，則 $PQ=$</p>\n<p><img alt=\"Figure Q20 (as printed)\" src=\"2025P2_zh_figs/Q20.png\" /></p>\n<ul>\n<li>A. $82\\text{ cm}$</li>\n<li>B. $100\\text{ cm}$</li>\n<li>C. $106\\text{ cm}$</li>\n<li>D. $135\\text{ cm}$</li>\n</ul>",
+   "text": "已知 $PQRS$ 為一梯形且 $PQ//SR$。若 $PS=41\\text{ cm}$、$RS=53\\text{ cm}$、$\\angle PSR=120^\\circ$ 及 $\\angle QRS=150^\\circ$，則 $PQ=$\n\n- A. $82\\text{ cm}$。\n- B. $100\\text{ cm}$。\n- C. $106\\text{ cm}$。\n- D. $135\\text{ cm}$。",
+   "html": "<p>已知 $PQRS$ 為一梯形且 $PQ//SR$。若 $PS=41\\text{ cm}$、$RS=53\\text{ cm}$、$\\angle PSR=120^\\circ$ 及 $\\angle QRS=150^\\circ$，則 $PQ=$</p>\n<ul>\n<li>A. $82\\text{ cm}$。</li>\n<li>B. $100\\text{ cm}$。</li>\n<li>C. $106\\text{ cm}$。</li>\n<li>D. $135\\text{ cm}$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
-   "answer_pct": 39,
-   "fig_desc": "【裁切異常】2025P2_zh_figs/Q20.png 僅顯示上一題圖形右下角頂點 B 及本題部分文字（「已知 PQRS 為一梯形且 PQ//SR。若 PS=41 cm、RS=53 cm……及 ∠QRS=150°，則 PQ = A. 82 cm」），未有包含完整梯形 PQRS 圖形。"
+   "answer_pct": 39
   },
   {
    "subject": "數學",
@@ -40937,8 +40936,8 @@ window.QB = {
     "三角比",
     "平面幾何"
    ],
-   "text": "It is given that $ PQRS $ is a trapezium with $ PQ \\parallel SR $. If $ PS = 41 \\, \\text{cm} $, $ RS = 53 \\, \\text{cm} $, $ \\angle PSR = 120^\\circ $ and $ \\angle QRS = 150^\\circ $, then $ PQ = $\n\n- A. $ 82 \\, \\text{cm} $.\n- B. $ 100 \\, \\text{cm} $.\n- C. $ 106 \\, \\text{cm} $.\n- D. $ 135 \\, \\text{cm} $.",
-   "html": "<p>It is given that $ PQRS $ is a trapezium with $ PQ \\parallel SR $. If $ PS = 41 \\, \\text{cm} $, $ RS = 53 \\, \\text{cm} $, $ \\angle PSR = 120^\\circ $ and $ \\angle QRS = 150^\\circ $, then $ PQ = $</p>\n<ul>\n<li>A. $ 82 \\, \\text{cm} $.</li>\n<li>B. $ 100 \\, \\text{cm} $.</li>\n<li>C. $ 106 \\, \\text{cm} $.</li>\n<li>D. $ 135 \\, \\text{cm} $.</li>\n</ul>",
+   "text": "It is given that $PQRS$ is a trapezium with $PQ \\parallel SR$. If $PS = 41 \\, \\text{cm}$, $RS = 53 \\, \\text{cm}$, $\\angle PSR = 120^\\circ$ and $\\angle QRS = 150^\\circ$, then $PQ =$\n\n- A. $82 \\, \\text{cm}$.\n- B. $100 \\, \\text{cm}$.\n- C. $106 \\, \\text{cm}$.\n- D. $135 \\, \\text{cm}$.",
+   "html": "<p>It is given that $PQRS$ is a trapezium with $PQ \\parallel SR$. If $PS = 41 \\, \\text{cm}$, $RS = 53 \\, \\text{cm}$, $\\angle PSR = 120^\\circ$ and $\\angle QRS = 150^\\circ$, then $PQ =$</p>\n<ul>\n<li>A. $82 \\, \\text{cm}$.</li>\n<li>B. $100 \\, \\text{cm}$.</li>\n<li>C. $106 \\, \\text{cm}$.</li>\n<li>D. $135 \\, \\text{cm}$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "D",
    "answer_pct": 39
@@ -40956,8 +40955,8 @@ window.QB = {
     "三角比",
     "平面幾何"
    ],
-   "text": "圖中，$ABCD$ 為一長方形。已知 $AE=20\\text{ cm}$ 及 $\\angle AED=90^\\circ$。若 $\\triangle ADE$ 的面積為 $150\\text{ cm}^2$，則由 $E$ 至 $CD$ 的垂直距離為\n\n\n![Figure Q21 (as printed)](2025P2_zh_figs/Q21.png)\n\n- A. $8\\text{ cm}$。\n- B. $9\\text{ cm}$。\n- C. $12\\text{ cm}$。\n- D. $15\\text{ cm}$。",
-   "html": "<p>圖中，$ABCD$ 為一長方形。已知 $AE=20\\text{ cm}$ 及 $\\angle AED=90^\\circ$。若 $\\triangle ADE$ 的面積為 $150\\text{ cm}^2$，則由 $E$ 至 $CD$ 的垂直距離為</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2025P2_zh_figs/Q21.png\" /></p>\n<ul>\n<li>A. $8\\text{ cm}$。</li>\n<li>B. $9\\text{ cm}$。</li>\n<li>C. $12\\text{ cm}$。</li>\n<li>D. $15\\text{ cm}$。</li>\n</ul>",
+   "text": "圖中，$ABCD$ 為一長方形。已知 $AE=20\\text{ cm}$ 及 $\\angle AED=90^\\circ$。若 $\\triangle ADE$ 的面積為 $150\\text{ cm}^2$，則由 $E$ 至 $CD$ 的垂直距離為\n\n![Figure Q21](2025P2_zh_figs_svg/2025P2_zh_Q21.svg)\n\n- A. $8\\text{ cm}$。\n- B. $9\\text{ cm}$。\n- C. $12\\text{ cm}$。\n- D. $15\\text{ cm}$。",
+   "html": "<p>圖中，$ABCD$ 為一長方形。已知 $AE=20\\text{ cm}$ 及 $\\angle AED=90^\\circ$。若 $\\triangle ADE$ 的面積為 $150\\text{ cm}^2$，則由 $E$ 至 $CD$ 的垂直距離為</p>\n<p><p><img alt=\"Figure Q21\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q21.svg\" /></p></p>\n<ul>\n<li>A. $8\\text{ cm}$。</li>\n<li>B. $9\\text{ cm}$。</li>\n<li>C. $12\\text{ cm}$。</li>\n<li>D. $15\\text{ cm}$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 58,
@@ -40976,8 +40975,8 @@ window.QB = {
     "三角比",
     "平面幾何"
    ],
-   "text": "In the figure, $ABCD$ is a rectangle. It is given that $AE = 20 \\text{ cm}$ and $\\angle AED = 90^\\circ$. If the area of $\\triangle ADE$ is $150 \\text{ cm}^2$, then the perpendicular distance from $E$ to $CD$ is\n\n![Figure Q21 (as printed)](2025P2_figs/Q21.png)\n\n- A. $8 \\text{ cm}$.\n- B. $9 \\text{ cm}$.\n- C. $12 \\text{ cm}$.\n- D. $15 \\text{ cm}$.",
-   "html": "<p>In the figure, $ABCD$ is a rectangle. It is given that $AE = 20 \\text{ cm}$ and $\\angle AED = 90^\\circ$. If the area of $\\triangle ADE$ is $150 \\text{ cm}^2$, then the perpendicular distance from $E$ to $CD$ is</p>\n<p><img alt=\"Figure Q21 (as printed)\" src=\"2025P2_figs/Q21.png\" /></p>\n<ul>\n<li>A. $8 \\text{ cm}$.</li>\n<li>B. $9 \\text{ cm}$.</li>\n<li>C. $12 \\text{ cm}$.</li>\n<li>D. $15 \\text{ cm}$.</li>\n</ul>",
+   "text": "In the figure, $ABCD$ is a rectangle. It is given that $AE = 20 \\text{ cm}$ and $\\angle AED = 90^\\circ$. If the area of $\\triangle ADE$ is $150 \\text{ cm}^2$, then the perpendicular distance from $E$ to $CD$ is\n\n![Figure Q21 (as printed)](2025P2_figs_svg/2025P2_en_Q21.svg)\n\n- A. $8 \\text{ cm}$.\n- B. $9 \\text{ cm}$.\n- C. $12 \\text{ cm}$.\n- D. $15 \\text{ cm}$.",
+   "html": "<p>In the figure, $ABCD$ is a rectangle. It is given that $AE = 20 \\text{ cm}$ and $\\angle AED = 90^\\circ$. If the area of $\\triangle ADE$ is $150 \\text{ cm}^2$, then the perpendicular distance from $E$ to $CD$ is</p>\n<p><p><img alt=\"Figure Q21 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q21.svg\" /></p></p>\n<ul>\n<li>A. $8 \\text{ cm}$.</li>\n<li>B. $9 \\text{ cm}$.</li>\n<li>C. $12 \\text{ cm}$.</li>\n<li>D. $15 \\text{ cm}$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 58,
@@ -40996,8 +40995,8 @@ window.QB = {
     "平面幾何",
     "三角比"
    ],
-   "text": "圖中，$RSTUV$ 為一圓。已知 $RT//VU$ 及 $RT$ 為 $\\angle SRU$ 的角平分線。若 $\\angle RTS=\\angle URV=33^\\circ$，則 $\\angle RUT=$\n\n\n![Figure Q22 (as printed)](2025P2_zh_figs/Q22.png)\n\n- A. $36^\\circ$。\n- B. $49^\\circ$。\n- C. $65^\\circ$。\n- D. $71^\\circ$。",
-   "html": "<p>圖中，$RSTUV$ 為一圓。已知 $RT//VU$ 及 $RT$ 為 $\\angle SRU$ 的角平分線。若 $\\angle RTS=\\angle URV=33^\\circ$，則 $\\angle RUT=$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2025P2_zh_figs/Q22.png\" /></p>\n<ul>\n<li>A. $36^\\circ$。</li>\n<li>B. $49^\\circ$。</li>\n<li>C. $65^\\circ$。</li>\n<li>D. $71^\\circ$。</li>\n</ul>",
+   "text": "圖中，$RSTUV$ 為一圓。已知 $RT//VU$ 及 $RT$ 為 $\\angle SRU$ 的角平分線。若 $\\angle RTS=\\angle URV=33^\\circ$，則 $\\angle RUT=$\n\n![Figure Q22](2025P2_zh_figs_svg/2025P2_zh_Q22.svg)\n\n- A. $36^\\circ$。\n- B. $49^\\circ$。\n- C. $65^\\circ$。\n- D. $71^\\circ$。",
+   "html": "<p>圖中，$RSTUV$ 為一圓。已知 $RT//VU$ 及 $RT$ 為 $\\angle SRU$ 的角平分線。若 $\\angle RTS=\\angle URV=33^\\circ$，則 $\\angle RUT=$</p>\n<p><p><img alt=\"Figure Q22\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q22.svg\" /></p></p>\n<ul>\n<li>A. $36^\\circ$。</li>\n<li>B. $49^\\circ$。</li>\n<li>C. $65^\\circ$。</li>\n<li>D. $71^\\circ$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
    "answer_pct": 41,
@@ -41016,8 +41015,8 @@ window.QB = {
     "平面幾何",
     "三角比"
    ],
-   "text": "In the figure, $RSTUV$ is a circle. It is given that $RT \\parallel VU$ and $RT$ is the angle bisector of $\\angle SRU$. If $\\angle RTS = \\angle URV = 33^\\circ$, then $\\angle RUT =$\n\n![Figure Q22 (as printed)](2025P2_figs/Q22.png)\n\n- A. $36^\\circ$.\n- B. $49^\\circ$.\n- C. $65^\\circ$.\n- D. $71^\\circ$.",
-   "html": "<p>In the figure, $RSTUV$ is a circle. It is given that $RT \\parallel VU$ and $RT$ is the angle bisector of $\\angle SRU$. If $\\angle RTS = \\angle URV = 33^\\circ$, then $\\angle RUT =$</p>\n<p><img alt=\"Figure Q22 (as printed)\" src=\"2025P2_figs/Q22.png\" /></p>\n<ul>\n<li>A. $36^\\circ$.</li>\n<li>B. $49^\\circ$.</li>\n<li>C. $65^\\circ$.</li>\n<li>D. $71^\\circ$.</li>\n</ul>",
+   "text": "In the figure, $RSTUV$ is a circle. It is given that $RT \\parallel VU$ and $RT$ is the angle bisector of $\\angle SRU$. If $\\angle RTS = \\angle URV = 33^\\circ$, then $\\angle RUT =$\n\n![Figure Q22 (as printed)](2025P2_figs_svg/2025P2_en_Q22.svg)\n\n- A. $36^\\circ$.\n- B. $49^\\circ$.\n- C. $65^\\circ$.\n- D. $71^\\circ$.",
+   "html": "<p>In the figure, $RSTUV$ is a circle. It is given that $RT \\parallel VU$ and $RT$ is the angle bisector of $\\angle SRU$. If $\\angle RTS = \\angle URV = 33^\\circ$, then $\\angle RUT =$</p>\n<p><p><img alt=\"Figure Q22 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q22.svg\" /></p></p>\n<ul>\n<li>A. $36^\\circ$.</li>\n<li>B. $49^\\circ$.</li>\n<li>C. $65^\\circ$.</li>\n<li>D. $71^\\circ$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "D",
    "answer_pct": 41,
@@ -41035,8 +41034,8 @@ window.QB = {
     "三角比",
     "平面幾何"
    ],
-   "text": "圖中所示為四邊形 $ABCD$。若 $\\angle ABC+\\angle ADC=\\angle ACD=\\angle BAC=90^\\circ$，則下列何者必為正確？\n\n\n![Figure Q23 (as printed)](2025P2_zh_figs/Q23.png)\n\n- A. $\\tan\\angle ACB=\\frac{AB}{AD}$\n- B. $\\tan\\angle ACB=\\frac{AB}{CD}$\n- C. $\\tan\\angle ADC=\\frac{BC}{AD}$\n- D. $\\tan\\angle ADC=\\frac{BC}{CD}$",
-   "html": "<p>圖中所示為四邊形 $ABCD$。若 $\\angle ABC+\\angle ADC=\\angle ACD=\\angle BAC=90^\\circ$，則下列何者必為正確？</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2025P2_zh_figs/Q23.png\" /></p>\n<ul>\n<li>A. $\\tan\\angle ACB=\\frac{AB}{AD}$</li>\n<li>B. $\\tan\\angle ACB=\\frac{AB}{CD}$</li>\n<li>C. $\\tan\\angle ADC=\\frac{BC}{AD}$</li>\n<li>D. $\\tan\\angle ADC=\\frac{BC}{CD}$</li>\n</ul>",
+   "text": "圖中所示為四邊形 $ABCD$。若 $\\angle ABC+\\angle ADC=\\angle ACD=\\angle BAC=90^\\circ$，則下列何者必為正確？\n\n![Figure Q23](2025P2_zh_figs_svg/2025P2_zh_Q23.svg)\n\n- A. $\\tan\\angle ACB=\\frac{AB}{AD}$\n- B. $\\tan\\angle ACB=\\frac{AB}{CD}$\n- C. $\\tan\\angle ADC=\\frac{BC}{AD}$\n- D. $\\tan\\angle ADC=\\frac{BC}{CD}$",
+   "html": "<p>圖中所示為四邊形 $ABCD$。若 $\\angle ABC+\\angle ADC=\\angle ACD=\\angle BAC=90^\\circ$，則下列何者必為正確？</p>\n<p><p><img alt=\"Figure Q23\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q23.svg\" /></p></p>\n<ul>\n<li>A. $\\tan\\angle ACB=\\frac{AB}{AD}$</li>\n<li>B. $\\tan\\angle ACB=\\frac{AB}{CD}$</li>\n<li>C. $\\tan\\angle ADC=\\frac{BC}{AD}$</li>\n<li>D. $\\tan\\angle ADC=\\frac{BC}{CD}$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 23 題中，很多考生誤以為 AC = CD ，因此錯誤地選 B 為答案。",
    "answer": "C",
@@ -41055,8 +41054,8 @@ window.QB = {
     "三角比",
     "平面幾何"
    ],
-   "text": "The figure shows the quadrilateral $ABCD$. If $\\angle ABC + \\angle ADC = \\angle ACD = \\angle BAC = 90^\\circ$, which of the following must be true?\n\n![Figure Q23 (as printed)](2025P2_figs/Q23.png)\n\n- A. $\\tan \\angle ACB = \\dfrac{AB}{AD}$\n- B. $\\tan \\angle ACB = \\dfrac{AB}{CD}$\n- C. $\\tan \\angle ADC = \\dfrac{BC}{AD}$\n- D. $\\tan \\angle ADC = \\dfrac{BC}{CD}$",
-   "html": "<p>The figure shows the quadrilateral $ABCD$. If $\\angle ABC + \\angle ADC = \\angle ACD = \\angle BAC = 90^\\circ$, which of the following must be true?</p>\n<p><img alt=\"Figure Q23 (as printed)\" src=\"2025P2_figs/Q23.png\" /></p>\n<ul>\n<li>A. $\\tan \\angle ACB = \\dfrac{AB}{AD}$</li>\n<li>B. $\\tan \\angle ACB = \\dfrac{AB}{CD}$</li>\n<li>C. $\\tan \\angle ADC = \\dfrac{BC}{AD}$</li>\n<li>D. $\\tan \\angle ADC = \\dfrac{BC}{CD}$</li>\n</ul>",
+   "text": "The figure shows the quadrilateral $ABCD$. If $\\angle ABC + \\angle ADC = \\angle ACD = \\angle BAC = 90^\\circ$, which of the following must be true?\n\n![Figure Q23 (as printed)](2025P2_figs_svg/2025P2_en_Q23.svg)\n\n- A. $\\tan \\angle ACB = \\dfrac{AB}{AD}$\n- B. $\\tan \\angle ACB = \\dfrac{AB}{CD}$\n- C. $\\tan \\angle ADC = \\dfrac{BC}{AD}$\n- D. $\\tan \\angle ADC = \\dfrac{BC}{CD}$",
+   "html": "<p>The figure shows the quadrilateral $ABCD$. If $\\angle ABC + \\angle ADC = \\angle ACD = \\angle BAC = 90^\\circ$, which of the following must be true?</p>\n<p><p><img alt=\"Figure Q23 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q23.svg\" /></p></p>\n<ul>\n<li>A. $\\tan \\angle ACB = \\dfrac{AB}{AD}$</li>\n<li>B. $\\tan \\angle ACB = \\dfrac{AB}{CD}$</li>\n<li>C. $\\tan \\angle ADC = \\dfrac{BC}{AD}$</li>\n<li>D. $\\tan \\angle ADC = \\dfrac{BC}{CD}$</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 23, many candidates wrongly thought that $AC = CD$, and hence wrongly gave Option B as the answer.",
    "answer": "C",
@@ -41075,8 +41074,8 @@ window.QB = {
     "三角比",
     "坐標幾何"
    ],
-   "text": "點 $X$、點 $Y$ 及點 $Z$ 的極坐標分別為 $(1, 20^\\circ)$、$(2, 80^\\circ)$ 及 $(r, \\theta)$，其中 $20^\\circ < \\theta < 80^\\circ$。若 $\\triangle XYZ$ 為一等邊三角形，求 $r$。\n\n- A. $\\sqrt{3}$\n- B. $\\sqrt{5}$\n- C. $\\sqrt{7}$\n- D. $\\sqrt{10}$",
-   "html": "<p>點 $X$、點 $Y$ 及點 $Z$ 的極坐標分別為 $(1, 20^\\circ)$、$(2, 80^\\circ)$ 及 $(r, \\theta)$，其中 $20^\\circ &lt; \\theta &lt; 80^\\circ$。若 $\\triangle XYZ$ 為一等邊三角形，求 $r$。</p>\n<ul>\n<li>A. $\\sqrt{3}$</li>\n<li>B. $\\sqrt{5}$</li>\n<li>C. $\\sqrt{7}$</li>\n<li>D. $\\sqrt{10}$</li>\n</ul>",
+   "text": "點 $X$、點 $Y$ 及點 $Z$ 的極坐標分別為 $(1,20^\\circ)$、$(2,80^\\circ)$ 及 $(r,\\theta)$，其中 $20^\\circ<\\theta<80^\\circ$。若 $\\triangle XYZ$ 為一等邊三角形，求 $r$。\n\n- A. $\\sqrt{3}$\n- B. $\\sqrt{5}$\n- C. $\\sqrt{7}$\n- D. $\\sqrt{10}$",
+   "html": "<p>點 $X$、點 $Y$ 及點 $Z$ 的極坐標分別為 $(1,20^\\circ)$、$(2,80^\\circ)$ 及 $(r,\\theta)$，其中 $20^\\circ&lt;\\theta&lt;80^\\circ$。若 $\\triangle XYZ$ 為一等邊三角形，求 $r$。</p>\n<ul>\n<li>A. $\\sqrt{3}$</li>\n<li>B. $\\sqrt{5}$</li>\n<li>C. $\\sqrt{7}$</li>\n<li>D. $\\sqrt{10}$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 24 題中，很多考生誤以為 r = √(2² - 1²) 或 r = √(2² + 1²) ，因此錯誤地選 A 或 B 為答案。",
    "answer": "C",
@@ -41094,8 +41093,8 @@ window.QB = {
     "三角比",
     "坐標幾何"
    ],
-   "text": "The polar coordinates of the points $ X $, $ Y $ and $ Z $ are $ (1, 20^\\circ) $, $ (2, 80^\\circ) $ and $ (r, \\theta) $ respectively, where $ 20^\\circ < \\theta < 80^\\circ $. If $ \\triangle XYZ $ is an equilateral triangle, find $ r $.\n\n- A. $\\sqrt{3}$\n- B. $\\sqrt{5}$\n- C. $\\sqrt{7}$\n- D. $\\sqrt{10}$",
-   "html": "<p>The polar coordinates of the points $ X $, $ Y $ and $ Z $ are $ (1, 20^\\circ) $, $ (2, 80^\\circ) $ and $ (r, \\theta) $ respectively, where $ 20^\\circ &lt; \\theta &lt; 80^\\circ $. If $ \\triangle XYZ $ is an equilateral triangle, find $ r $.</p>\n<ul>\n<li>A. $\\sqrt{3}$</li>\n<li>B. $\\sqrt{5}$</li>\n<li>C. $\\sqrt{7}$</li>\n<li>D. $\\sqrt{10}$</li>\n</ul>",
+   "text": "The polar coordinates of the points $X$, $Y$ and $Z$ are $(1, 20^\\circ)$, $(2, 80^\\circ)$ and $(r, \\theta)$ respectively, where $20^\\circ < \\theta < 80^\\circ$. If $\\triangle XYZ$ is an equilateral triangle, find $r$.\n\n- A. $\\sqrt{3}$\n- B. $\\sqrt{5}$\n- C. $\\sqrt{7}$\n- D. $\\sqrt{10}$",
+   "html": "<p>The polar coordinates of the points $X$, $Y$ and $Z$ are $(1, 20^\\circ)$, $(2, 80^\\circ)$ and $(r, \\theta)$ respectively, where $20^\\circ &lt; \\theta &lt; 80^\\circ$. If $\\triangle XYZ$ is an equilateral triangle, find $r$.</p>\n<ul>\n<li>A. $\\sqrt{3}$</li>\n<li>B. $\\sqrt{5}$</li>\n<li>C. $\\sqrt{7}$</li>\n<li>D. $\\sqrt{10}$</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 24, many candidates wrongly thought that $r = \\sqrt{2^2 - 1^2}$ or $r = \\sqrt{2^2 + 1^2}$, and hence wrongly gave Option A or Option B as the answer.",
    "answer": "C",
@@ -41113,8 +41112,8 @@ window.QB = {
     "坐標幾何",
     "圓的性質"
    ],
-   "text": "將原點記為 $O$。點 $A$ 的坐標為 $(a, 2a)$，其中 $a > 0$。設 $P$ 為直角坐標平面上的一動點使得 $AP = OA$。$P$ 的軌跡為一\n\n- A. 點。\n- B. 圓。\n- C. 菱形。\n- D. 直線。",
-   "html": "<p>將原點記為 $O$。點 $A$ 的坐標為 $(a, 2a)$，其中 $a &gt; 0$。設 $P$ 為直角坐標平面上的一動點使得 $AP = OA$。$P$ 的軌跡為一</p>\n<ul>\n<li>A. 點。</li>\n<li>B. 圓。</li>\n<li>C. 菱形。</li>\n<li>D. 直線。</li>\n</ul>",
+   "text": "將原點記為 $O$。點 $A$ 的坐標為 $(a,2a)$，其中 $a>0$。設 $P$ 為直角坐標平面上的一動點使得 $AP=OA$。$P$ 的軌跡為一\n\n- A. 點。\n- B. 圓。\n- C. 菱形。\n- D. 直線。",
+   "html": "<p>將原點記為 $O$。點 $A$ 的坐標為 $(a,2a)$，其中 $a&gt;0$。設 $P$ 為直角坐標平面上的一動點使得 $AP=OA$。$P$ 的軌跡為一</p>\n<ul>\n<li>A. 點。</li>\n<li>B. 圓。</li>\n<li>C. 菱形。</li>\n<li>D. 直線。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 59
@@ -41131,8 +41130,8 @@ window.QB = {
     "坐標幾何",
     "圓的性質"
    ],
-   "text": "Denote the origin by $ O $. The coordinates of the point $ A $ are $ (a, 2a) $, where $ a > 0 $. Let $ P $ be a moving point in the rectangular coordinate plane such that $ AP = OA $. The locus of $ P $ is a\n\n- A. point.\n- B. circle.\n- C. rhombus.\n- D. straight line.",
-   "html": "<p>Denote the origin by $ O $. The coordinates of the point $ A $ are $ (a, 2a) $, where $ a &gt; 0 $. Let $ P $ be a moving point in the rectangular coordinate plane such that $ AP = OA $. The locus of $ P $ is a</p>\n<ul>\n<li>A. point.</li>\n<li>B. circle.</li>\n<li>C. rhombus.</li>\n<li>D. straight line.</li>\n</ul>",
+   "text": "Denote the origin by $O$. The coordinates of the point $A$ are $(a, 2a)$, where $a > 0$. Let $P$ be a moving point in the rectangular coordinate plane such that $AP = OA$. The locus of $P$ is a\n\n- A. point.\n- B. circle.\n- C. rhombus.\n- D. straight line.",
+   "html": "<p>Denote the origin by $O$. The coordinates of the point $A$ are $(a, 2a)$, where $a &gt; 0$. Let $P$ be a moving point in the rectangular coordinate plane such that $AP = OA$. The locus of $P$ is a</p>\n<ul>\n<li>A. point.</li>\n<li>B. circle.</li>\n<li>C. rhombus.</li>\n<li>D. straight line.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 59
@@ -41149,8 +41148,8 @@ window.QB = {
     "坐標幾何",
     "直線方程"
    ],
-   "text": "直線 $L_1$ 與直線 $L_2$ 互相垂直。$L_1$ 及 $L_2$ 的方程分別為 $3x + 4y - 20 = 0$ 及 $mx + ny - 20 = 0$，其中 $m$ 及 $n$ 均為常數。假定 $L_1$ 及 $L_2$ 分別與 $x$ 軸相交於點 $A$ 及點 $B$。設 $C$ 為 $L_1$ 與 $L_2$ 的交點。已知 $C$ 在 $x$ 軸之上方。若 $\\triangle ABC$ 的面積為 6，求 $n$。\n\n- A. $-12$\n- B. $-9$\n- C. 9\n- D. 12",
-   "html": "<p>直線 $L_1$ 與直線 $L_2$ 互相垂直。$L_1$ 及 $L_2$ 的方程分別為 $3x + 4y - 20 = 0$ 及 $mx + ny - 20 = 0$，其中 $m$ 及 $n$ 均為常數。假定 $L_1$ 及 $L_2$ 分別與 $x$ 軸相交於點 $A$ 及點 $B$。設 $C$ 為 $L_1$ 與 $L_2$ 的交點。已知 $C$ 在 $x$ 軸之上方。若 $\\triangle ABC$ 的面積為 6，求 $n$。</p>\n<ul>\n<li>A. $-12$</li>\n<li>B. $-9$</li>\n<li>C. 9</li>\n<li>D. 12</li>\n</ul>",
+   "text": "直線 $L_1$ 與直線 $L_2$ 互相垂直。$L_1$ 及 $L_2$ 的方程分別為 $3x+4y-20=0$ 及 $mx+ny-20=0$，其中 $m$ 及 $n$ 均為常數。假定 $L_1$ 及 $L_2$ 分別與 $x$ 軸相交於點 $A$ 及點 $B$。設 $C$ 為 $L_1$ 與 $L_2$ 的交點。已知 $C$ 在 $x$ 軸之上方。若 $\\triangle ABC$ 的面積為 $6$，求 $n$。\n\n- A. $-12$\n- B. $-9$\n- C. $9$\n- D. $12$",
+   "html": "<p>直線 $L_1$ 與直線 $L_2$ 互相垂直。$L_1$ 及 $L_2$ 的方程分別為 $3x+4y-20=0$ 及 $mx+ny-20=0$，其中 $m$ 及 $n$ 均為常數。假定 $L_1$ 及 $L_2$ 分別與 $x$ 軸相交於點 $A$ 及點 $B$。設 $C$ 為 $L_1$ 與 $L_2$ 的交點。已知 $C$ 在 $x$ 軸之上方。若 $\\triangle ABC$ 的面積為 $6$，求 $n$。</p>\n<ul>\n<li>A. $-12$</li>\n<li>B. $-9$</li>\n<li>C. $9$</li>\n<li>D. $12$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 26 題中，很多考生混淆了 m 與 n ，因此錯誤地選 D 為答案。",
    "answer": "B",
@@ -41168,8 +41167,8 @@ window.QB = {
     "坐標幾何",
     "直線方程"
    ],
-   "text": "The straight lines $ L_1 $ and $ L_2 $ are perpendicular to each other. The equations of $ L_1 $ and $ L_2 $ are $ 3x + 4y - 20 = 0 $ and $ mx + ny - 20 = 0 $ respectively, where $ m $ and $ n $ are constants. Suppose that $ L_1 $ and $ L_2 $ cut the $ x $-axis at the points $ A $ and $ B $ respectively. Let $ C $ be the point of intersection of $ L_1 $ and $ L_2 $. It is given that $ C $ lies above the $ x $-axis. If the area of $ \\triangle ABC $ is 6, find $ n $.\n\n- A. $-12$\n- B. $-9$\n- C. 9\n- D. 12",
-   "html": "<p>The straight lines $ L_1 $ and $ L_2 $ are perpendicular to each other. The equations of $ L_1 $ and $ L_2 $ are $ 3x + 4y - 20 = 0 $ and $ mx + ny - 20 = 0 $ respectively, where $ m $ and $ n $ are constants. Suppose that $ L_1 $ and $ L_2 $ cut the $ x $-axis at the points $ A $ and $ B $ respectively. Let $ C $ be the point of intersection of $ L_1 $ and $ L_2 $. It is given that $ C $ lies above the $ x $-axis. If the area of $ \\triangle ABC $ is 6, find $ n $.</p>\n<ul>\n<li>A. $-12$</li>\n<li>B. $-9$</li>\n<li>C. 9</li>\n<li>D. 12</li>\n</ul>",
+   "text": "The straight lines $L_1$ and $L_2$ are perpendicular to each other. The equations of $L_1$ and $L_2$ are $3x + 4y - 20 = 0$ and $mx + ny - 20 = 0$ respectively, where $m$ and $n$ are constants. Suppose that $L_1$ and $L_2$ cut the $x$-axis at the points $A$ and $B$ respectively. Let $C$ be the point of intersection of $L_1$ and $L_2$. It is given that $C$ lies above the $x$-axis. If the area of $\\triangle ABC$ is $6$, find $n$.\n\n- A. $-12$\n- B. $-9$\n- C. 9\n- D. 12",
+   "html": "<p>The straight lines $L_1$ and $L_2$ are perpendicular to each other. The equations of $L_1$ and $L_2$ are $3x + 4y - 20 = 0$ and $mx + ny - 20 = 0$ respectively, where $m$ and $n$ are constants. Suppose that $L_1$ and $L_2$ cut the $x$-axis at the points $A$ and $B$ respectively. Let $C$ be the point of intersection of $L_1$ and $L_2$. It is given that $C$ lies above the $x$-axis. If the area of $\\triangle ABC$ is $6$, find $n$.</p>\n<ul>\n<li>A. $-12$</li>\n<li>B. $-9$</li>\n<li>C. 9</li>\n<li>D. 12</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 26, many candidates confused $m$ with $n$, and hence wrongly gave Option D as the answer.",
    "answer": "B",
@@ -41188,8 +41187,8 @@ window.QB = {
     "圓的方程",
     "坐標幾何"
    ],
-   "text": "圓 $C$ 的圓心的坐標為 $(7, -5)$。若 $C$ 與 $x$ 軸相交於點 $P$ 及點 $Q$ 使得 $PQ = 24$，則 $C$ 的方程為\n\n- A. $x^2 + y^2 - 14x + 10y - 95 = 0$\n- B. $x^2 + y^2 + 14x - 10y - 95 = 0$\n- C. $x^2 + y^2 - 14x + 10y - 119 = 0$\n- D. $x^2 + y^2 + 14x - 10y - 119 = 0$",
-   "html": "<p>圓 $C$ 的圓心的坐標為 $(7, -5)$。若 $C$ 與 $x$ 軸相交於點 $P$ 及點 $Q$ 使得 $PQ = 24$，則 $C$ 的方程為</p>\n<ul>\n<li>A. $x^2 + y^2 - 14x + 10y - 95 = 0$</li>\n<li>B. $x^2 + y^2 + 14x - 10y - 95 = 0$</li>\n<li>C. $x^2 + y^2 - 14x + 10y - 119 = 0$</li>\n<li>D. $x^2 + y^2 + 14x - 10y - 119 = 0$</li>\n</ul>",
+   "text": "圓 $C$ 的圓心的坐標為 $(7,-5)$。若 $C$ 與 $x$ 軸相交於點 $P$ 及點 $Q$ 使得 $PQ=24$，則 $C$ 的方程為\n\n- A. $x^2+y^2-14x+10y-95=0$。\n- B. $x^2+y^2+14x-10y-95=0$。\n- C. $x^2+y^2-14x+10y-119=0$。\n- D. $x^2+y^2+14x-10y-119=0$。",
+   "html": "<p>圓 $C$ 的圓心的坐標為 $(7,-5)$。若 $C$ 與 $x$ 軸相交於點 $P$ 及點 $Q$ 使得 $PQ=24$，則 $C$ 的方程為</p>\n<ul>\n<li>A. $x^2+y^2-14x+10y-95=0$。</li>\n<li>B. $x^2+y^2+14x-10y-95=0$。</li>\n<li>C. $x^2+y^2-14x+10y-119=0$。</li>\n<li>D. $x^2+y^2+14x-10y-119=0$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 53
@@ -41207,8 +41206,8 @@ window.QB = {
     "圓的方程",
     "坐標幾何"
    ],
-   "text": "The coordinates of the centre of the circle $ C $ are $ (7, -5) $. If $ C $ cuts the $ x $-axis at the points $ P $ and $ Q $ such that $ PQ = 24 $, then the equation of $ C $ is\n\n- A. $ x^2 + y^2 - 14x + 10y - 95 = 0 $\n- B. $ x^2 + y^2 + 14x - 10y - 95 = 0 $\n- C. $ x^2 + y^2 - 14x + 10y - 119 = 0 $\n- D. $ x^2 + y^2 + 14x - 10y - 119 = 0 $",
-   "html": "<p>The coordinates of the centre of the circle $ C $ are $ (7, -5) $. If $ C $ cuts the $ x $-axis at the points $ P $ and $ Q $ such that $ PQ = 24 $, then the equation of $ C $ is</p>\n<ul>\n<li>A. $ x^2 + y^2 - 14x + 10y - 95 = 0 $</li>\n<li>B. $ x^2 + y^2 + 14x - 10y - 95 = 0 $</li>\n<li>C. $ x^2 + y^2 - 14x + 10y - 119 = 0 $</li>\n<li>D. $ x^2 + y^2 + 14x - 10y - 119 = 0 $</li>\n</ul>",
+   "text": "The coordinates of the centre of the circle $C$ are $(7, -5)$. If $C$ cuts the $x$-axis at the points $P$ and $Q$ such that $PQ = 24$, then the equation of $C$ is\n\n- A. $x^2 + y^2 - 14x + 10y - 95 = 0$.\n- B. $x^2 + y^2 + 14x - 10y - 95 = 0$.\n- C. $x^2 + y^2 - 14x + 10y - 119 = 0$.\n- D. $x^2 + y^2 + 14x - 10y - 119 = 0$.",
+   "html": "<p>The coordinates of the centre of the circle $C$ are $(7, -5)$. If $C$ cuts the $x$-axis at the points $P$ and $Q$ such that $PQ = 24$, then the equation of $C$ is</p>\n<ul>\n<li>A. $x^2 + y^2 - 14x + 10y - 95 = 0$.</li>\n<li>B. $x^2 + y^2 + 14x - 10y - 95 = 0$.</li>\n<li>C. $x^2 + y^2 - 14x + 10y - 119 = 0$.</li>\n<li>D. $x^2 + y^2 + 14x - 10y - 119 = 0$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 53
@@ -41225,8 +41224,8 @@ window.QB = {
     "概率",
     "統計"
    ],
-   "text": "一盒子內有六張分別記有數字 2、2、2、3、4 及 5 的紙卡。在一遊戲中，從該盒子內隨機抽出一個數字，並將根據下表獲得若干個代幣：\n\n:::stemleaf\n所抽出的數字 | 2 | 3 | 4 | 5\n所獲代幣的數目 | 10 | 15 | 25 | 50\n:::\n\n求在該遊戲中所獲代幣的數目的期望值。\n\n- A. 3\n- B. 4\n- C. 20\n- D. 25",
-   "html": "<p>一盒子內有六張分別記有數字 2、2、2、3、4 及 5 的紙卡。在一遊戲中，從該盒子內隨機抽出一個數字，並將根據下表獲得若干個代幣：</p>\n<p>:::stemleaf\n所抽出的數字 | 2 | 3 | 4 | 5\n所獲代幣的數目 | 10 | 15 | 25 | 50\n:::</p>\n<p>求在該遊戲中所獲代幣的數目的期望值。</p>\n<ul>\n<li>A. 3</li>\n<li>B. 4</li>\n<li>C. 20</li>\n<li>D. 25</li>\n</ul>",
+   "text": "一盒子內有六張分別記有數字 $2$、$2$、$2$、$3$、$4$ 及 $5$ 的紙卡。在一遊戲中，從該盒子內隨機抽出一個數字，並將根據下表獲得若干個代幣：\n\n| 所抽出的數字 | 2 | 3 | 4 | 5 |\n| --- | :---: | :---: | :---: | :---: |\n| 所獲代幣的數目 | 10 | 15 | 25 | 50 |\n\n求在該遊戲中所獲代幣的數目的期望值。\n\n- A. $3$\n- B. $4$\n- C. $20$\n- D. $25$",
+   "html": "<p>一盒子內有六張分別記有數字 $2$、$2$、$2$、$3$、$4$ 及 $5$ 的紙卡。在一遊戲中，從該盒子內隨機抽出一個數字，並將根據下表獲得若干個代幣：</p>\n<table>\n<thead>\n<tr>\n<th>所抽出的數字</th>\n<th style=\"text-align: center;\">2</th>\n<th style=\"text-align: center;\">3</th>\n<th style=\"text-align: center;\">4</th>\n<th style=\"text-align: center;\">5</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>所獲代幣的數目</td>\n<td style=\"text-align: center;\">10</td>\n<td style=\"text-align: center;\">15</td>\n<td style=\"text-align: center;\">25</td>\n<td style=\"text-align: center;\">50</td>\n</tr>\n</tbody>\n</table>\n<p>求在該遊戲中所獲代幣的數目的期望值。</p>\n<ul>\n<li>A. $3$</li>\n<li>B. $4$</li>\n<li>C. $20$</li>\n<li>D. $25$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 60
@@ -41243,8 +41242,8 @@ window.QB = {
     "概率",
     "統計"
    ],
-   "text": "A box contains six cards numbered 2, 2, 2, 3, 4 and 5 respectively. In a game, a number is randomly drawn from the box and a certain number of tokens will be got according to the following table:\n\n:::stemleaf\nNumber drawn | 2 | 3 | 4 | 5\nNumber of tokens got | 10 | 15 | 25 | 50\n:::\n\nFind the expected number of tokens got in the game.\n\n- A. 3\n- B. 4\n- C. 20\n- D. 25",
-   "html": "<p>A box contains six cards numbered 2, 2, 2, 3, 4 and 5 respectively. In a game, a number is randomly drawn from the box and a certain number of tokens will be got according to the following table:</p>\n<p>:::stemleaf\nNumber drawn | 2 | 3 | 4 | 5\nNumber of tokens got | 10 | 15 | 25 | 50\n:::</p>\n<p>Find the expected number of tokens got in the game.</p>\n<ul>\n<li>A. 3</li>\n<li>B. 4</li>\n<li>C. 20</li>\n<li>D. 25</li>\n</ul>",
+   "text": "A box contains six cards numbered 2, 2, 2, 3, 4 and 5 respectively. In a game, a number is randomly drawn from the box and a certain number of tokens will be got according to the following table:\n\n| Number drawn | 2 | 3 | 4 | 5 |\n| --- | :---: | :---: | :---: | :---: |\n| Number of tokens got | 10 | 15 | 25 | 50 |\n\nFind the expected number of tokens got in the game.\n\n- A. 3\n- B. 4\n- C. 20\n- D. 25",
+   "html": "<p>A box contains six cards numbered 2, 2, 2, 3, 4 and 5 respectively. In a game, a number is randomly drawn from the box and a certain number of tokens will be got according to the following table:</p>\n<table>\n<thead>\n<tr>\n<th>Number drawn</th>\n<th style=\"text-align: center;\">2</th>\n<th style=\"text-align: center;\">3</th>\n<th style=\"text-align: center;\">4</th>\n<th style=\"text-align: center;\">5</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Number of tokens got</td>\n<td style=\"text-align: center;\">10</td>\n<td style=\"text-align: center;\">15</td>\n<td style=\"text-align: center;\">25</td>\n<td style=\"text-align: center;\">50</td>\n</tr>\n</tbody>\n</table>\n<p>Find the expected number of tokens got in the game.</p>\n<ul>\n<li>A. 3</li>\n<li>B. 4</li>\n<li>C. 20</li>\n<li>D. 25</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 60
@@ -41262,12 +41261,11 @@ window.QB = {
     "集中趨勢",
     "離差"
    ],
-   "text": "下面的棒形圖顯示一些教師在某月內的閱書數目的分佈。求該分佈的四分位數間距。\n\n\n![Figure Q29 (as printed)](2025P2_zh_figs/Q29.png)\n\n- A. 1\n- B. 2\n- C. 3\n- D. 4",
-   "html": "<p>下面的棒形圖顯示一些教師在某月內的閱書數目的分佈。求該分佈的四分位數間距。</p>\n<p><img alt=\"Figure Q29 (as printed)\" src=\"2025P2_zh_figs/Q29.png\" /></p>\n<ul>\n<li>A. 1</li>\n<li>B. 2</li>\n<li>C. 3</li>\n<li>D. 4</li>\n</ul>",
+   "text": "下面的棒形圖顯示一些教師在某月內的閱書數目的分佈。求該分佈的四分位數間距。\n\n![Figure Q29](2025P2_zh_figs_svg/2025P2_zh_Q29.svg)\n\n- A. $1$\n- B. $2$\n- C. $3$\n- D. $4$",
+   "html": "<p>下面的棒形圖顯示一些教師在某月內的閱書數目的分佈。求該分佈的四分位數間距。</p>\n<p><p><img alt=\"Figure Q29\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q29.svg\" /></p></p>\n<ul>\n<li>A. $1$</li>\n<li>B. $2$</li>\n<li>C. $3$</li>\n<li>D. $4$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
-   "answer_pct": 73,
-   "fig_desc": "直棒形圖（縱軸「教師人數」刻度 0、2、4、6、8；【裁切異常】底部橫軸數值被截去僅見頂部）。五條斜線填充直棒由左至右高度依次為：4、8、6、2、2。"
+   "answer_pct": 73
   },
   {
    "subject": "數學",
@@ -41282,8 +41280,8 @@ window.QB = {
     "集中趨勢",
     "離差"
    ],
-   "text": "The bar chart below shows the distribution of the numbers of books read by some teachers in a certain month. Find the inter-quartile range of the distribution.\n\n- A. 1\n- B. 2\n- C. 3\n- D. 4",
-   "html": "<p>The bar chart below shows the distribution of the numbers of books read by some teachers in a certain month. Find the inter-quartile range of the distribution.</p>\n<ul>\n<li>A. 1</li>\n<li>B. 2</li>\n<li>C. 3</li>\n<li>D. 4</li>\n</ul>",
+   "text": "The bar chart below shows the distribution of the numbers of books read by some teachers in a certain month. Find the inter-quartile range of the distribution.\n\n![Figure Q29 (as printed)](2025P2_figs_svg/2025P2_en_Q29.svg)\n\n- A. 1\n- B. 2\n- C. 3\n- D. 4",
+   "html": "<p>The bar chart below shows the distribution of the numbers of books read by some teachers in a certain month. Find the inter-quartile range of the distribution.</p>\n<p><p><img alt=\"Figure Q29 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q29.svg\" /></p></p>\n<ul>\n<li>A. 1</li>\n<li>B. 2</li>\n<li>C. 3</li>\n<li>D. 4</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 73
@@ -41299,8 +41297,8 @@ window.QB = {
    "tags": [
     "多項式"
    ],
-   "text": "若 $a$ 及 $b$ 均為常數使得 $(x+8)(x+a)+b=x^2+5a(x+3)$，則 $b=$\n\n- A. $-14$\n- B. $-2$\n- C. $2$\n- D. $14$",
-   "html": "<p>若 $a$ 及 $b$ 均為常數使得 $(x+8)(x+a)+b=x^2+5a(x+3)$，則 $b=$</p>\n<ul>\n<li>A. $-14$</li>\n<li>B. $-2$</li>\n<li>C. $2$</li>\n<li>D. $14$</li>\n</ul>",
+   "text": "若 $a$ 及 $b$ 均為常數使得 $(x+8)(x+a)+b\\equiv x^2+5a(x+3)$，則 $b=$\n\n- A. $-14$。\n- B. $-2$。\n- C. $2$。\n- D. $14$。",
+   "html": "<p>若 $a$ 及 $b$ 均為常數使得 $(x+8)(x+a)+b\\equiv x^2+5a(x+3)$，則 $b=$</p>\n<ul>\n<li>A. $-14$。</li>\n<li>B. $-2$。</li>\n<li>C. $2$。</li>\n<li>D. $14$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
    "answer_pct": 79
@@ -41316,8 +41314,8 @@ window.QB = {
    "tags": [
     "多項式"
    ],
-   "text": "If $a$ and $b$ are constants such that $(x+8)(x+a)+b \\equiv x^2+5a(x+3)$, then $b=$\n\n- A. $-14$\n- B. $-2$\n- C. $2$\n- D. $14$",
-   "html": "<p>If $a$ and $b$ are constants such that $(x+8)(x+a)+b \\equiv x^2+5a(x+3)$, then $b=$</p>\n<ul>\n<li>A. $-14$</li>\n<li>B. $-2$</li>\n<li>C. $2$</li>\n<li>D. $14$</li>\n</ul>",
+   "text": "If $a$ and $b$ are constants such that $(x+8)(x+a)+b \\equiv x^2+5a(x+3)$, then $b=$\n\n- A. $-14$.\n- B. $-2$.\n- C. $2$.\n- D. $14$.",
+   "html": "<p>If $a$ and $b$ are constants such that $(x+8)(x+a)+b \\equiv x^2+5a(x+3)$, then $b=$</p>\n<ul>\n<li>A. $-14$.</li>\n<li>B. $-2$.</li>\n<li>C. $2$.</li>\n<li>D. $14$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "D",
    "answer_pct": 79
@@ -41334,8 +41332,8 @@ window.QB = {
     "統計",
     "集中趨勢"
    ],
-   "text": "考慮以下數據： α β -4 -3\n\n1   1   1   4\n\n將以上數據的眾數及中位數分別記為 s 及 t。若以上數據的平均值及分佈域分別為 0 及 10，則下列何者正確？\nI. s = 1\nII. t = -1\nIII. α + β = 0\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III 乙部",
-   "html": "<p>考慮以下數據： α β -4 -3</p>\n<p>1   1   1   4</p>\n<p>將以上數據的眾數及中位數分別記為 s 及 t。若以上數據的平均值及分佈域分別為 0 及 10，則下列何者正確？\nI. s = 1\nII. t = -1\nIII. α + β = 0</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III 乙部</li>\n</ul>",
+   "text": "考慮以下數據：\n\n$\\alpha$　　$\\beta$　　$-4$　　$-3$　　$1$　　$1$　　$1$　　$4$\n\n將以上數據的眾數及中位數分別記為 $s$ 及 $t$。若以上數據的平均值及分佈域分別為 $0$ 及 $10$，則下列何者正確？\n\nI. $s=1$\nII. $t=-1$\nIII. $\\alpha+\\beta=0$\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>考慮以下數據：</p>\n<p>$\\alpha$　　$\\beta$　　$-4$　　$-3$　　$1$　　$1$　　$1$　　$4$</p>\n<p>將以上數據的眾數及中位數分別記為 $s$ 及 $t$。若以上數據的平均值及分佈域分別為 $0$ 及 $10$，則下列何者正確？</p>\n<p>I. $s=1$\nII. $t=-1$\nIII. $\\alpha+\\beta=0$</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 59
@@ -41352,8 +41350,8 @@ window.QB = {
     "統計",
     "集中趨勢"
    ],
-   "text": "Consider the following data:\n\nα β -4 -3 1 1 1 4\n\nDenote the mode and the median of the above data by s and t respectively. If the mean and the range of the above data are 0 and 10 respectively, which of the following are true?\nI. s = 1\nII. t = -1\nIII. α + β = 0\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
-   "html": "<p>Consider the following data:</p>\n<p>α β -4 -3 1 1 1 4</p>\n<p>Denote the mode and the median of the above data by s and t respectively. If the mean and the range of the above data are 0 and 10 respectively, which of the following are true?\nI. s = 1\nII. t = -1\nIII. α + β = 0</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
+   "text": "Consider the following data:\n\n$$\\alpha \\qquad \\beta \\qquad -4 \\qquad -3 \\qquad 1 \\qquad 1 \\qquad 1 \\qquad 4$$\n\nDenote the mode and the median of the above data by $s$ and $t$ respectively. If the mean and the range of the above data are $0$ and $10$ respectively, which of the following are true?\nI. $s = 1$\nII. $t = -1$\nIII. $\\alpha + \\beta = 0$\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
+   "html": "<p>Consider the following data:</p>\n<p>$$\\alpha \\qquad \\beta \\qquad -4 \\qquad -3 \\qquad 1 \\qquad 1 \\qquad 1 \\qquad 4$$</p>\n<p>Denote the mode and the median of the above data by $s$ and $t$ respectively. If the mean and the range of the above data are $0$ and $10$ respectively, which of the following are true?\nI. $s = 1$\nII. $t = -1$\nIII. $\\alpha + \\beta = 0$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 59
@@ -41369,8 +41367,8 @@ window.QB = {
    "tags": [
     "指數函數"
    ],
-   "text": "$3E000000000000_{16}=$\n\n- A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$\n- B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$\n- C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$\n- D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$",
-   "html": "<p>$3E000000000000_{16}=$</p>\n<ul>\n<li>A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$</li>\n<li>B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$</li>\n<li>C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$</li>\n<li>D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$</li>\n</ul>",
+   "text": "$3\\text{E}000000000000_{16}=$\n\n- A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$。\n- B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$。\n- C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$。\n- D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$。",
+   "html": "<p>$3\\text{E}000000000000_{16}=$</p>\n<ul>\n<li>A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$。</li>\n<li>B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$。</li>\n<li>C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$。</li>\n<li>D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
    "answer_pct": 51
@@ -41386,8 +41384,8 @@ window.QB = {
    "tags": [
     "指數函數"
    ],
-   "text": "$3E000000000000_{16}=$\n\n- A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$.\n- B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$.\n- C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$.\n- D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$.",
-   "html": "<p>$3E000000000000_{16}=$</p>\n<ul>\n<li>A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$.</li>\n<li>B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$.</li>\n<li>C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$.</li>\n<li>D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$.</li>\n</ul>",
+   "text": "$\\mathrm{3E000000000000}_{16} =$\n\n- A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$.\n- B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$.\n- C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$.\n- D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$.",
+   "html": "<p>$\\mathrm{3E000000000000}_{16} =$</p>\n<ul>\n<li>A. $2^{16}+2^{15}+2^{14}+2^{13}+2^{12}$.</li>\n<li>B. $2^{17}+2^{16}+2^{15}+2^{14}+2^{13}$.</li>\n<li>C. $2^{52}+2^{51}+2^{50}+2^{49}+2^{48}$.</li>\n<li>D. $2^{53}+2^{52}+2^{51}+2^{50}+2^{49}$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "D",
    "answer_pct": 51
@@ -41404,8 +41402,8 @@ window.QB = {
     "因式分解",
     "多項式"
    ],
-   "text": "$p^{2}-4q^{2}$、$p^{3}-8q^{3}$ 及 $(p+2q)(p^{2}-4q^{2})$ 的 L.C.M. 為\n\n- A. $p-2q$\n- B. $p^{2}-4q^{2}$\n- C. $(p+2q)^{2}(p^{3}-8q^{3})$\n- D. $(p+2q)(p^{2}-4q^{2})(p^{3}-8q^{3})$",
-   "html": "<p>$p^{2}-4q^{2}$、$p^{3}-8q^{3}$ 及 $(p+2q)(p^{2}-4q^{2})$ 的 L.C.M. 為</p>\n<ul>\n<li>A. $p-2q$</li>\n<li>B. $p^{2}-4q^{2}$</li>\n<li>C. $(p+2q)^{2}(p^{3}-8q^{3})$</li>\n<li>D. $(p+2q)(p^{2}-4q^{2})(p^{3}-8q^{3})$</li>\n</ul>",
+   "text": "$p^2-4q^2$、$p^3-8q^3$ 及 $(p+2q)(p^2-4q^2)$ 的 L.C.M. 為\n\n- A. $p-2q$。\n- B. $p^2-4q^2$。\n- C. $(p+2q)^2(p^3-8q^3)$。\n- D. $(p+2q)(p^2-4q^2)(p^3-8q^3)$。",
+   "html": "<p>$p^2-4q^2$、$p^3-8q^3$ 及 $(p+2q)(p^2-4q^2)$ 的 L.C.M. 為</p>\n<ul>\n<li>A. $p-2q$。</li>\n<li>B. $p^2-4q^2$。</li>\n<li>C. $(p+2q)^2(p^3-8q^3)$。</li>\n<li>D. $(p+2q)(p^2-4q^2)(p^3-8q^3)$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 35
@@ -41441,8 +41439,8 @@ window.QB = {
     "函數與圖像",
     "直線方程"
    ],
-   "text": "已知 $\\log_{5}y$ 為 $\\log_{25}x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 12 及 2。若 $y=mx^{n}$，則 $n=$\n\n- A. $-12$\n- B. $-4$\n- C. $-3$\n- D. $-1$",
-   "html": "<p>已知 $\\log_{5}y$ 為 $\\log_{25}x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 12 及 2。若 $y=mx^{n}$，則 $n=$</p>\n<ul>\n<li>A. $-12$</li>\n<li>B. $-4$</li>\n<li>C. $-3$</li>\n<li>D. $-1$</li>\n</ul>",
+   "text": "已知 $\\log_5 y$ 為 $\\log_{25} x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 $12$ 及 $2$。若 $y=mx^n$，則 $n=$\n\n- A. $-12$。\n- B. $-4$。\n- C. $-3$。\n- D. $-1$。",
+   "html": "<p>已知 $\\log_5 y$ 為 $\\log_{25} x$ 的線性函數。該線性函數的圖像在垂直軸上的截距及在水平軸上的截距分別為 $12$ 及 $2$。若 $y=mx^n$，則 $n=$</p>\n<ul>\n<li>A. $-12$。</li>\n<li>B. $-4$。</li>\n<li>C. $-3$。</li>\n<li>D. $-1$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 46
@@ -41460,8 +41458,8 @@ window.QB = {
     "函數與圖像",
     "直線方程"
    ],
-   "text": "It is given that $\\log_{5}y$ is a linear function of $\\log_{25}x$. The intercepts on the vertical axis and on the horizontal axis of the graph of the linear function are 12 and 2 respectively. If $y=mx^{n}$, then $n=$\n\n- A. $-12$.\n- B. $-4$.\n- C. $-3$.\n- D. $-1$.",
-   "html": "<p>It is given that $\\log_{5}y$ is a linear function of $\\log_{25}x$. The intercepts on the vertical axis and on the horizontal axis of the graph of the linear function are 12 and 2 respectively. If $y=mx^{n}$, then $n=$</p>\n<ul>\n<li>A. $-12$.</li>\n<li>B. $-4$.</li>\n<li>C. $-3$.</li>\n<li>D. $-1$.</li>\n</ul>",
+   "text": "It is given that $\\log_{5}y$ is a linear function of $\\log_{25}x$. The intercepts on the vertical axis and on the horizontal axis of the graph of the linear function are $12$ and $2$ respectively. If $y=mx^{n}$, then $n=$\n\n- A. $-12$.\n- B. $-4$.\n- C. $-3$.\n- D. $-1$.",
+   "html": "<p>It is given that $\\log_{5}y$ is a linear function of $\\log_{25}x$. The intercepts on the vertical axis and on the horizontal axis of the graph of the linear function are $12$ and $2$ respectively. If $y=mx^{n}$, then $n=$</p>\n<ul>\n<li>A. $-12$.</li>\n<li>B. $-4$.</li>\n<li>C. $-3$.</li>\n<li>D. $-1$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 46
@@ -41479,8 +41477,8 @@ window.QB = {
     "對數",
     "指數函數"
    ],
-   "text": "在同一直角坐標系上，$y=\\log_{a}x$ 的圖像分別與$y=a^{x}$ 的圖像及$x$軸相交於點$P$及點$Q$，其中$a$為一正常數。將原點記為$O$。下列何者正確？\nI. $a<1$\nII. $OQ>a$\nIII. $\\angle POQ=45^{\\circ}$\n\n- A. 只有I及II\n- B. 只有I及III\n- C. 只有II及III\n- D. I、II及III",
-   "html": "<p>在同一直角坐標系上，$y=\\log_{a}x$ 的圖像分別與$y=a^{x}$ 的圖像及$x$軸相交於點$P$及點$Q$，其中$a$為一正常數。將原點記為$O$。下列何者正確？\nI. $a&lt;1$\nII. $OQ&gt;a$\nIII. $\\angle POQ=45^{\\circ}$</p>\n<ul>\n<li>A. 只有I及II</li>\n<li>B. 只有I及III</li>\n<li>C. 只有II及III</li>\n<li>D. I、II及III</li>\n</ul>",
+   "text": "在同一直角坐標系上，$y=\\log_a x$ 的圖像分別與 $y=a^x$ 的圖像及 $x$ 軸相交於點 $P$ 及點 $Q$，其中 $a$ 為一正常數。將原點記為 $O$。下列何者正確？\n\nI. $a<1$\nII. $OQ>a$\nIII. $\\angle POQ=45^\\circ$\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>在同一直角坐標系上，$y=\\log_a x$ 的圖像分別與 $y=a^x$ 的圖像及 $x$ 軸相交於點 $P$ 及點 $Q$，其中 $a$ 為一正常數。將原點記為 $O$。下列何者正確？</p>\n<p>I. $a&lt;1$\nII. $OQ&gt;a$\nIII. $\\angle POQ=45^\\circ$</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 34 題中，很多考生未有察覺 OQ = 1 ，因此錯誤地選 B 為答案。",
    "answer": "D",
@@ -41499,8 +41497,8 @@ window.QB = {
     "對數",
     "指數函數"
    ],
-   "text": "On the same rectangular coordinate system, the graph of $ y = \\log_a x $ cuts the graph of $ y = a^x $ and the $ x $-axis at the points $ P $ and $ Q $ respectively, where $ a $ is a positive constant. Denote the origin by $ O $. Which of the following are true?\nI. $ a < 1 $\nII. $ OQ > a $\nIII. $ \\angle POQ = 45^\\circ $\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
-   "html": "<p>On the same rectangular coordinate system, the graph of $ y = \\log_a x $ cuts the graph of $ y = a^x $ and the $ x $-axis at the points $ P $ and $ Q $ respectively, where $ a $ is a positive constant. Denote the origin by $ O $. Which of the following are true?\nI. $ a &lt; 1 $\nII. $ OQ &gt; a $\nIII. $ \\angle POQ = 45^\\circ $</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
+   "text": "On the same rectangular coordinate system, the graph of $y = \\log_a x$ cuts the graph of $y = a^x$ and the $x$-axis at the points $P$ and $Q$ respectively, where $a$ is a positive constant. Denote the origin by $O$. Which of the following are true?\nI. $a < 1$\nII. $OQ > a$\nIII. $\\angle POQ = 45^\\circ$\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
+   "html": "<p>On the same rectangular coordinate system, the graph of $y = \\log_a x$ cuts the graph of $y = a^x$ and the $x$-axis at the points $P$ and $Q$ respectively, where $a$ is a positive constant. Denote the origin by $O$. Which of the following are true?\nI. $a &lt; 1$\nII. $OQ &gt; a$\nIII. $\\angle POQ = 45^\\circ$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 34, many candidates were not aware that $OQ = 1$, and hence wrongly gave Option B as the answer.",
    "answer": "D",
@@ -41517,8 +41515,8 @@ window.QB = {
    "tags": [
     "複數"
    ],
-   "text": "$i^{9}+i^{10}+i^{11}+\\cdots+i^{999}=$\n\n- A. $-1$\n- B. $0$\n- C. $1$\n- D. $i$",
-   "html": "<p>$i^{9}+i^{10}+i^{11}+\\cdots+i^{999}=$</p>\n<ul>\n<li>A. $-1$</li>\n<li>B. $0$</li>\n<li>C. $1$</li>\n<li>D. $i$</li>\n</ul>",
+   "text": "$i^9+i^{10}+i^{11}+\\cdots+i^{999}=$\n\n- A. $-1$。\n- B. $0$。\n- C. $1$。\n- D. $i$。",
+   "html": "<p>$i^9+i^{10}+i^{11}+\\cdots+i^{999}=$</p>\n<ul>\n<li>A. $-1$。</li>\n<li>B. $0$。</li>\n<li>C. $1$。</li>\n<li>D. $i$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 41
@@ -41534,8 +41532,8 @@ window.QB = {
    "tags": [
     "複數"
    ],
-   "text": "$ i^9 + i^{10} + i^{11} + \\cdots + i^{999} = $\n\n- A. $-1$\n- B. $0$\n- C. $1$\n- D. $i$",
-   "html": "<p>$ i^9 + i^{10} + i^{11} + \\cdots + i^{999} = $</p>\n<ul>\n<li>A. $-1$</li>\n<li>B. $0$</li>\n<li>C. $1$</li>\n<li>D. $i$</li>\n</ul>",
+   "text": "$i^9 + i^{10} + i^{11} + \\cdots + i^{999} =$\n\n- A. $-1$.\n- B. $0$.\n- C. $1$.\n- D. $i$.",
+   "html": "<p>$i^9 + i^{10} + i^{11} + \\cdots + i^{999} =$</p>\n<ul>\n<li>A. $-1$.</li>\n<li>B. $0$.</li>\n<li>C. $1$.</li>\n<li>D. $i$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 41
@@ -41553,8 +41551,8 @@ window.QB = {
     "坐標幾何",
     "直線方程"
    ],
-   "text": "考慮以下的不等式組：\n\n$\\begin{cases}x\\leq11\\\\4x+5y-19\\geq0\\\\7x-6y+11\\leq0\\end{cases}$\n\n設$D$為表示以上的不等式組的解之區域。若$(x,y)$為$D$中的一點，則$8x-6y+11$的最大值為\n\n- A. $1$\n- B. $11$\n- C. $15$\n- D. $129$",
-   "html": "<p>考慮以下的不等式組：</p>\n<p>$\\begin{cases}x\\leq11\\\\4x+5y-19\\geq0\\\\7x-6y+11\\leq0\\end{cases}$</p>\n<p>設$D$為表示以上的不等式組的解之區域。若$(x,y)$為$D$中的一點，則$8x-6y+11$的最大值為</p>\n<ul>\n<li>A. $1$</li>\n<li>B. $11$</li>\n<li>C. $15$</li>\n<li>D. $129$</li>\n</ul>",
+   "text": "考慮以下的不等式組：\n\n$\\begin{cases}x\\leq 11\\\\4x+5y-19\\geq 0\\\\7x-6y+11\\leq 0\\end{cases}$\n\n設 $D$ 為表示以上的不等式組的解之區域。若 $(x,y)$ 為 $D$ 中的一點，則 $8x-6y+11$ 的最大值為\n\n- A. $1$。\n- B. $11$。\n- C. $15$。\n- D. $129$。",
+   "html": "<p>考慮以下的不等式組：</p>\n<p>$\\begin{cases}x\\leq 11\\\\4x+5y-19\\geq 0\\\\7x-6y+11\\leq 0\\end{cases}$</p>\n<p>設 $D$ 為表示以上的不等式組的解之區域。若 $(x,y)$ 為 $D$ 中的一點，則 $8x-6y+11$ 的最大值為</p>\n<ul>\n<li>A. $1$。</li>\n<li>B. $11$。</li>\n<li>C. $15$。</li>\n<li>D. $129$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 36 題中，很多考生誤以為 (11, -5) 是 D 中的一點，因此錯誤地選 D 為答案。",
    "answer": "B",
@@ -41573,8 +41571,8 @@ window.QB = {
     "坐標幾何",
     "直線方程"
    ],
-   "text": "Consider the following system of inequalities:\n\n$$\n\n\\begin{cases}\n\nx \\leq 11 \\\\\n\n4x + 5y - 19 \\geq 0 \\\\\n\n7x - 6y + 11 \\leq 0\n\n\\end{cases}\n\n$$\n\nLet $ D $ be the region which represents the solution of the above system of inequalities. If $ (x, y) $ is a point lying in $ D $, then the greatest value of $ 8x - 6y + 11 $ is\n\n- A. $1$\n- B. $11$\n- C. $15$\n- D. $129$",
-   "html": "<p>Consider the following system of inequalities:</p>\n<p>$$\\begin{cases}\nx \\leq 11 \\\\\n4x + 5y - 19 \\geq 0 \\\\\n7x - 6y + 11 \\leq 0\n\\end{cases}$$</p>\n<p>Let $ D $ be the region which represents the solution of the above system of inequalities. If $ (x, y) $ is a point lying in $ D $, then the greatest value of $ 8x - 6y + 11 $ is</p>\n<ul>\n<li>A. $1$</li>\n<li>B. $11$</li>\n<li>C. $15$</li>\n<li>D. $129$</li>\n</ul>",
+   "text": "Consider the following system of inequalities:\n\n$$\\begin{cases} x \\leq 11 \\\\ 4x + 5y - 19 \\geq 0 \\\\ 7x - 6y + 11 \\leq 0 \\end{cases}$$\n\nLet $D$ be the region which represents the solution of the above system of inequalities. If $(x, y)$ is a point lying in $D$, then the greatest value of $8x - 6y + 11$ is\n\n- A. $1$.\n- B. $11$.\n- C. $15$.\n- D. $129$.",
+   "html": "<p>Consider the following system of inequalities:</p>\n<p>$$\\begin{cases} x \\leq 11 \\\\ 4x + 5y - 19 \\geq 0 \\\\ 7x - 6y + 11 \\leq 0 \\end{cases}$$</p>\n<p>Let $D$ be the region which represents the solution of the above system of inequalities. If $(x, y)$ is a point lying in $D$, then the greatest value of $8x - 6y + 11$ is</p>\n<ul>\n<li>A. $1$.</li>\n<li>B. $11$.</li>\n<li>C. $15$.</li>\n<li>D. $129$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 36, many candidates wrongly thought that $(11, -5)$ was a point lying in $D$, and hence wrongly gave Option D as the answer.",
    "answer": "B",
@@ -41592,8 +41590,8 @@ window.QB = {
     "數列",
     "指數函數"
    ],
-   "text": "設 $ p $ 、$ q $ 及 $ r $ 均為非零的實數。若 $ p $ 、$ q $ 、$ r $ 為一等差數列，則下列何者必為正確？\nI. $ 3^p $ 、$ 3^q $ 、$ 3^r $ 為一等比數列。\nII. $ \\frac{5}{p} $ 、$ \\frac{5}{q} $ 、$ \\frac{5}{r} $ 為一等比數列。\nIII. $ p-q $ 、$ q-r $ 、$ r-p $ 為一等差數列。\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
-   "html": "<p>設 $ p $ 、$ q $ 及 $ r $ 均為非零的實數。若 $ p $ 、$ q $ 、$ r $ 為一等差數列，則下列何者必為正確？\nI. $ 3^p $ 、$ 3^q $ 、$ 3^r $ 為一等比數列。\nII. $ \\frac{5}{p} $ 、$ \\frac{5}{q} $ 、$ \\frac{5}{r} $ 為一等比數列。\nIII. $ p-q $ 、$ q-r $ 、$ r-p $ 為一等差數列。</p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
+   "text": "設 $p$、$q$ 及 $r$ 均為非零的實數。若 $p,q,r$ 為一等差數列，則下列何者必為正確？\n\nI. $3^p,3^q,3^r$ 為一等比數列。\nII. $\\frac{5}{p},\\frac{5}{q},\\frac{5}{r}$ 為一等比數列。\nIII. $p-q,q-r,r-p$ 為一等差數列。\n\n- A. 只有 I\n- B. 只有 II\n- C. 只有 I 及 III\n- D. 只有 II 及 III",
+   "html": "<p>設 $p$、$q$ 及 $r$ 均為非零的實數。若 $p,q,r$ 為一等差數列，則下列何者必為正確？</p>\n<p>I. $3^p,3^q,3^r$ 為一等比數列。\nII. $\\frac{5}{p},\\frac{5}{q},\\frac{5}{r}$ 為一等比數列。\nIII. $p-q,q-r,r-p$ 為一等差數列。</p>\n<ul>\n<li>A. 只有 I</li>\n<li>B. 只有 II</li>\n<li>C. 只有 I 及 III</li>\n<li>D. 只有 II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 55
@@ -41610,8 +41608,8 @@ window.QB = {
     "數列",
     "指數函數"
    ],
-   "text": "Let $ p $, $ q $ and $ r $ be non-zero real numbers. If $ p $, $ q $, $ r $ is an arithmetic sequence, which of the following must be true?\nI. $ 3^p $, $ 3^q $, $ 3^r $ is a geometric sequence.\nII. $ \\dfrac{5}{p} $, $ \\dfrac{5}{q} $, $ \\dfrac{5}{r} $ is a geometric sequence.\nIII. $ p-q $, $ q-r $, $ r-p $ is an arithmetic sequence.\n\n- A. I only\n- B. II only\n- C. I and III only\n- D. II and III only",
-   "html": "<p>Let $ p $, $ q $ and $ r $ be non-zero real numbers. If $ p $, $ q $, $ r $ is an arithmetic sequence, which of the following must be true?\nI. $ 3^p $, $ 3^q $, $ 3^r $ is a geometric sequence.\nII. $ \\dfrac{5}{p} $, $ \\dfrac{5}{q} $, $ \\dfrac{5}{r} $ is a geometric sequence.\nIII. $ p-q $, $ q-r $, $ r-p $ is an arithmetic sequence.</p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
+   "text": "Let $p$, $q$ and $r$ be non-zero real numbers. If $p$, $q$, $r$ is an arithmetic sequence, which of the following must be true?\nI. $3^p$, $3^q$, $3^r$ is a geometric sequence.\nII. $\\dfrac{5}{p}$, $\\dfrac{5}{q}$, $\\dfrac{5}{r}$ is a geometric sequence.\nIII. $p-q$, $q-r$, $r-p$ is an arithmetic sequence.\n\n- A. I only\n- B. II only\n- C. I and III only\n- D. II and III only",
+   "html": "<p>Let $p$, $q$ and $r$ be non-zero real numbers. If $p$, $q$, $r$ is an arithmetic sequence, which of the following must be true?\nI. $3^p$, $3^q$, $3^r$ is a geometric sequence.\nII. $\\dfrac{5}{p}$, $\\dfrac{5}{q}$, $\\dfrac{5}{r}$ is a geometric sequence.\nIII. $p-q$, $q-r$, $r-p$ is an arithmetic sequence.</p>\n<ul>\n<li>A. I only</li>\n<li>B. II only</li>\n<li>C. I and III only</li>\n<li>D. II and III only</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 55
@@ -41628,8 +41626,8 @@ window.QB = {
     "圓的性質",
     "三角比"
    ],
-   "text": "圖中，$ AC $ 為圓 $ ABCD $ 的一直徑。將 $ AC $ 與 $ BD $ 的交點記為 $ E $。已知 $ TD $ 為該圓在 $ D $ 的切線。若 $ \\angle BEC = 96^\\circ $ 及 $ \\angle CDT = 41^\\circ $，則 $ \\angle CDE = $\n\n\n![Figure Q38 (as printed)](2025P2_zh_figs/Q38.png)\n\n- A. $ 47^\\circ $\n- B. $ 48^\\circ $\n- C. $ 52^\\circ $\n- D. $ 55^\\circ $",
-   "html": "<p>圖中，$ AC $ 為圓 $ ABCD $ 的一直徑。將 $ AC $ 與 $ BD $ 的交點記為 $ E $。已知 $ TD $ 為該圓在 $ D $ 的切線。若 $ \\angle BEC = 96^\\circ $ 及 $ \\angle CDT = 41^\\circ $，則 $ \\angle CDE = $</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2025P2_zh_figs/Q38.png\" /></p>\n<ul>\n<li>A. $ 47^\\circ $</li>\n<li>B. $ 48^\\circ $</li>\n<li>C. $ 52^\\circ $</li>\n<li>D. $ 55^\\circ $</li>\n</ul>",
+   "text": "圖中，$AC$ 為圓 $ABCD$ 的一直徑。將 $AC$ 與 $BD$ 的交點記為 $E$。已知 $TD$ 為該圓在 $D$ 的切線。若 $\\angle BEC=96^\\circ$ 及 $\\angle CDT=41^\\circ$，則 $\\angle CDE=$\n\n![Figure Q38](2025P2_zh_figs_svg/2025P2_zh_Q38.svg)\n\n- A. $47^\\circ$。\n- B. $48^\\circ$。\n- C. $52^\\circ$。\n- D. $55^\\circ$。",
+   "html": "<p>圖中，$AC$ 為圓 $ABCD$ 的一直徑。將 $AC$ 與 $BD$ 的交點記為 $E$。已知 $TD$ 為該圓在 $D$ 的切線。若 $\\angle BEC=96^\\circ$ 及 $\\angle CDT=41^\\circ$，則 $\\angle CDE=$</p>\n<p><p><img alt=\"Figure Q38\" src=\"2025P2_zh_figs_svg/2025P2_zh_Q38.svg\" /></p></p>\n<ul>\n<li>A. $47^\\circ$。</li>\n<li>B. $48^\\circ$。</li>\n<li>C. $52^\\circ$。</li>\n<li>D. $55^\\circ$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 45,
@@ -41647,8 +41645,8 @@ window.QB = {
     "圓的性質",
     "三角比"
    ],
-   "text": "In the figure, $ AC $ is a diameter of the circle $ ABCD $. Denote the point of intersection of $ AC $ and $ BD $ by $ E $. It is given that $ TD $ is the tangent to the circle at $ D $. If $ \\angle BEC = 96^\\circ $ and $ \\angle CDT = 41^\\circ $, then $ \\angle CDE = $\n\n![Figure Q38 (as printed)](2025P2_figs/Q38.png)\n\n- A. $ 47^\\circ $\n- B. $ 48^\\circ $\n- C. $ 52^\\circ $\n- D. $ 55^\\circ $",
-   "html": "<p>In the figure, $ AC $ is a diameter of the circle $ ABCD $. Denote the point of intersection of $ AC $ and $ BD $ by $ E $. It is given that $ TD $ is the tangent to the circle at $ D $. If $ \\angle BEC = 96^\\circ $ and $ \\angle CDT = 41^\\circ $, then $ \\angle CDE = $</p>\n<p><img alt=\"Figure Q38 (as printed)\" src=\"2025P2_figs/Q38.png\" /></p>\n<ul>\n<li>A. $ 47^\\circ $</li>\n<li>B. $ 48^\\circ $</li>\n<li>C. $ 52^\\circ $</li>\n<li>D. $ 55^\\circ $</li>\n</ul>",
+   "text": "In the figure, $AC$ is a diameter of the circle $ABCD$. Denote the point of intersection of $AC$ and $BD$ by $E$. It is given that $TD$ is the tangent to the circle at $D$. If $\\angle BEC = 96^\\circ$ and $\\angle CDT = 41^\\circ$, then $\\angle CDE =$\n\n![Figure Q38 (as printed)](2025P2_figs_svg/2025P2_en_Q38.svg)\n\n- A. $47^\\circ$.\n- B. $48^\\circ$.\n- C. $52^\\circ$.\n- D. $55^\\circ$.",
+   "html": "<p>In the figure, $AC$ is a diameter of the circle $ABCD$. Denote the point of intersection of $AC$ and $BD$ by $E$. It is given that $TD$ is the tangent to the circle at $D$. If $\\angle BEC = 96^\\circ$ and $\\angle CDT = 41^\\circ$, then $\\angle CDE =$</p>\n<p><p><img alt=\"Figure Q38 (as printed)\" src=\"2025P2_figs_svg/2025P2_en_Q38.svg\" /></p></p>\n<ul>\n<li>A. $47^\\circ$.</li>\n<li>B. $48^\\circ$.</li>\n<li>C. $52^\\circ$.</li>\n<li>D. $55^\\circ$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 45,
@@ -41667,8 +41665,8 @@ window.QB = {
     "因式分解",
     "函數與圖像"
    ],
-   "text": "當 $ 90^\\circ < \\theta < 270^\\circ $ 時，方程 $ \\tan^3 \\theta = 2 \\tan \\theta $ 有多少個根？\n\n- A. 2\n- B. 3\n- C. 4\n- D. 5",
-   "html": "<p>當 $ 90^\\circ &lt; \\theta &lt; 270^\\circ $ 時，方程 $ \\tan^3 \\theta = 2 \\tan \\theta $ 有多少個根？</p>\n<ul>\n<li>A. 2</li>\n<li>B. 3</li>\n<li>C. 4</li>\n<li>D. 5</li>\n</ul>",
+   "text": "當 $90^\\circ<\\theta<270^\\circ$ 時，方程 $\\tan^3\\theta=2\\tan\\theta$ 有多少個根？\n\n- A. $2$\n- B. $3$\n- C. $4$\n- D. $5$",
+   "html": "<p>當 $90^\\circ&lt;\\theta&lt;270^\\circ$ 時，方程 $\\tan^3\\theta=2\\tan\\theta$ 有多少個根？</p>\n<ul>\n<li>A. $2$</li>\n<li>B. $3$</li>\n<li>C. $4$</li>\n<li>D. $5$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 39
@@ -41686,8 +41684,8 @@ window.QB = {
     "因式分解",
     "函數與圖像"
    ],
-   "text": "For $ 90^\\circ < \\theta < 270^\\circ $, how many roots does the equation $ \\tan^3 \\theta = 2 \\tan \\theta $ have?\n\n- A. 2\n- B. 3\n- C. 4\n- D. 5",
-   "html": "<p>For $ 90^\\circ &lt; \\theta &lt; 270^\\circ $, how many roots does the equation $ \\tan^3 \\theta = 2 \\tan \\theta $ have?</p>\n<ul>\n<li>A. 2</li>\n<li>B. 3</li>\n<li>C. 4</li>\n<li>D. 5</li>\n</ul>",
+   "text": "For $90^\\circ < \\theta < 270^\\circ$, how many roots does the equation $\\tan^3 \\theta = 2 \\tan \\theta$ have?\n\n- A. 2\n- B. 3\n- C. 4\n- D. 5",
+   "html": "<p>For $90^\\circ &lt; \\theta &lt; 270^\\circ$, how many roots does the equation $\\tan^3 \\theta = 2 \\tan \\theta$ have?</p>\n<ul>\n<li>A. 2</li>\n<li>B. 3</li>\n<li>C. 4</li>\n<li>D. 5</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 39
@@ -41703,8 +41701,8 @@ window.QB = {
    "tags": [
     "代數化簡"
    ],
-   "text": "若 $(3c+1)(d-4)=2d(5c-1)$ ，則 $c=$\n\n- A. $\\frac{3d-4}{7d+12}$ 。\n- B. $\\frac{3d+4}{7d-12}$ 。\n- C. $\\frac{7d-12}{3d+4}$ 。\n- D. $\\frac{7d+12}{3d-4}$ 。",
-   "html": "<p>若 $(3c+1)(d-4)=2d(5c-1)$ ，則 $c=$</p>\n<ul>\n<li>A. $\\frac{3d-4}{7d+12}$ 。</li>\n<li>B. $\\frac{3d+4}{7d-12}$ 。</li>\n<li>C. $\\frac{7d-12}{3d+4}$ 。</li>\n<li>D. $\\frac{7d+12}{3d-4}$ 。</li>\n</ul>",
+   "text": "若 $(3c+1)(d-4)=2d(5c-1)$，則 $c=$\n\n- A. $\\frac{3d-4}{7d+12}$。\n- B. $\\frac{3d+4}{7d-12}$。\n- C. $\\frac{7d-12}{3d+4}$。\n- D. $\\frac{7d+12}{3d-4}$。",
+   "html": "<p>若 $(3c+1)(d-4)=2d(5c-1)$，則 $c=$</p>\n<ul>\n<li>A. $\\frac{3d-4}{7d+12}$。</li>\n<li>B. $\\frac{3d+4}{7d-12}$。</li>\n<li>C. $\\frac{7d-12}{3d+4}$。</li>\n<li>D. $\\frac{7d+12}{3d-4}$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 80
@@ -41720,8 +41718,8 @@ window.QB = {
    "tags": [
     "代數化簡"
    ],
-   "text": "If $(3c+1)(d-4)=2d(5c-1)$, then $c=$\n\n- A. $\\dfrac{3d-4}{7d+12}$\n- B. $\\dfrac{3d+4}{7d-12}$\n- C. $\\dfrac{7d-12}{3d+4}$\n- D. $\\dfrac{7d+12}{3d-4}$",
-   "html": "<p>If $(3c+1)(d-4)=2d(5c-1)$, then $c=$</p>\n<ul>\n<li>A. $\\dfrac{3d-4}{7d+12}$</li>\n<li>B. $\\dfrac{3d+4}{7d-12}$</li>\n<li>C. $\\dfrac{7d-12}{3d+4}$</li>\n<li>D. $\\dfrac{7d+12}{3d-4}$</li>\n</ul>",
+   "text": "If $(3c+1)(d-4)=2d(5c-1)$, then $c=$\n\n- A. $\\dfrac{3d-4}{7d+12}$.\n- B. $\\dfrac{3d+4}{7d-12}$.\n- C. $\\dfrac{7d-12}{3d+4}$.\n- D. $\\dfrac{7d+12}{3d-4}$.",
+   "html": "<p>If $(3c+1)(d-4)=2d(5c-1)$, then $c=$</p>\n<ul>\n<li>A. $\\dfrac{3d-4}{7d+12}$.</li>\n<li>B. $\\dfrac{3d+4}{7d-12}$.</li>\n<li>C. $\\dfrac{7d-12}{3d+4}$.</li>\n<li>D. $\\dfrac{7d+12}{3d-4}$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "A",
    "answer_pct": 80
@@ -41738,8 +41736,8 @@ window.QB = {
     "三角比",
     "立體圖形"
    ],
-   "text": "$PQRS$ 為一正四面體。求 $PQ$ 與 $\\Delta QRS$ 間的交角準確至最接近的度。\n\n- A. $35^\\circ$\n- B. $55^\\circ$\n- C. $60^\\circ$\n- D. $71^\\circ$",
-   "html": "<p>$PQRS$ 為一正四面體。求 $PQ$ 與 $\\Delta QRS$ 間的交角準確至最接近的度。</p>\n<ul>\n<li>A. $35^\\circ$</li>\n<li>B. $55^\\circ$</li>\n<li>C. $60^\\circ$</li>\n<li>D. $71^\\circ$</li>\n</ul>",
+   "text": "$PQRS$ 為一正四面體。求 $PQ$ 與 $\\triangle QRS$ 間的交角準確至最接近的度。\n\n- A. $35^\\circ$\n- B. $55^\\circ$\n- C. $60^\\circ$\n- D. $71^\\circ$",
+   "html": "<p>$PQRS$ 為一正四面體。求 $PQ$ 與 $\\triangle QRS$ 間的交角準確至最接近的度。</p>\n<ul>\n<li>A. $35^\\circ$</li>\n<li>B. $55^\\circ$</li>\n<li>C. $60^\\circ$</li>\n<li>D. $71^\\circ$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 36
@@ -41756,8 +41754,8 @@ window.QB = {
     "三角比",
     "立體圖形"
    ],
-   "text": "$PQRS$ is a regular tetrahedron. Find the angle between $PQ$ and $\\DeltaQRS$ correct to the nearest degree.\n\n- A. $35^\\circ$\n- B. $55^\\circ$\n- C. $60^\\circ$\n- D. $71^\\circ$",
-   "html": "<p>$PQRS$ is a regular tetrahedron. Find the angle between $PQ$ and $\\DeltaQRS$ correct to the nearest degree.</p>\n<ul>\n<li>A. $35^\\circ$</li>\n<li>B. $55^\\circ$</li>\n<li>C. $60^\\circ$</li>\n<li>D. $71^\\circ$</li>\n</ul>",
+   "text": "$PQRS$ is a regular tetrahedron. Find the angle between $PQ$ and $\\triangle QRS$ correct to the nearest degree.\n\n- A. $35^\\circ$\n- B. $55^\\circ$\n- C. $60^\\circ$\n- D. $71^\\circ$",
+   "html": "<p>$PQRS$ is a regular tetrahedron. Find the angle between $PQ$ and $\\triangle QRS$ correct to the nearest degree.</p>\n<ul>\n<li>A. $35^\\circ$</li>\n<li>B. $55^\\circ$</li>\n<li>C. $60^\\circ$</li>\n<li>D. $71^\\circ$</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 36
@@ -41774,8 +41772,8 @@ window.QB = {
     "坐標幾何",
     "三角比"
    ],
-   "text": "將原點記為 $O$。點 $U$ 的坐標為 $(20,0)$。設 $V$ 為正 $y$ 軸上的一點使得 $\\Delta OUV$ 的內心的 $x$ 坐標為 $6$。求 $\\Delta OUV$ 的面積。\n\n- A. $70$\n- B. $87$\n- C. $210$\n- D. $250$",
-   "html": "<p>將原點記為 $O$。點 $U$ 的坐標為 $(20,0)$。設 $V$ 為正 $y$ 軸上的一點使得 $\\Delta OUV$ 的內心的 $x$ 坐標為 $6$。求 $\\Delta OUV$ 的面積。</p>\n<ul>\n<li>A. $70$</li>\n<li>B. $87$</li>\n<li>C. $210$</li>\n<li>D. $250$</li>\n</ul>",
+   "text": "將原點記為 $O$。點 $U$ 的坐標為 $(20,0)$。設 $V$ 為正 $y$ 軸上的一點使得 $\\triangle OUV$ 的內心的 $x$ 坐標為 $6$。求 $\\triangle OUV$ 的面積。\n\n- A. $70$\n- B. $87$\n- C. $210$\n- D. $250$",
+   "html": "<p>將原點記為 $O$。點 $U$ 的坐標為 $(20,0)$。設 $V$ 為正 $y$ 軸上的一點使得 $\\triangle OUV$ 的內心的 $x$ 坐標為 $6$。求 $\\triangle OUV$ 的面積。</p>\n<ul>\n<li>A. $70$</li>\n<li>B. $87$</li>\n<li>C. $210$</li>\n<li>D. $250$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 36
@@ -41792,8 +41790,8 @@ window.QB = {
     "坐標幾何",
     "三角比"
    ],
-   "text": "Denote the origin by $O$. The coordinates of the point $U$ are $(20,0)$. Let $V$ be a point lying on the positive $y$-axis such that the $x$-coordinate of the in-centre of $\\Delta OUV$ is 6. Find the area of $\\Delta OUV$.\n\n- A. $70$\n- B. $87$\n- C. $210$\n- D. $250$",
-   "html": "<p>Denote the origin by $O$. The coordinates of the point $U$ are $(20,0)$. Let $V$ be a point lying on the positive $y$-axis such that the $x$-coordinate of the in-centre of $\\Delta OUV$ is 6. Find the area of $\\Delta OUV$.</p>\n<ul>\n<li>A. $70$</li>\n<li>B. $87$</li>\n<li>C. $210$</li>\n<li>D. $250$</li>\n</ul>",
+   "text": "Denote the origin by $O$. The coordinates of the point $U$ are $(20, 0)$. Let $V$ be a point lying on the positive $y$-axis such that the $x$-coordinate of the in-centre of $\\triangle OUV$ is $6$. Find the area of $\\triangle OUV$.\n\n- A. $70$\n- B. $87$\n- C. $210$\n- D. $250$",
+   "html": "<p>Denote the origin by $O$. The coordinates of the point $U$ are $(20, 0)$. Let $V$ be a point lying on the positive $y$-axis such that the $x$-coordinate of the in-centre of $\\triangle OUV$ is $6$. Find the area of $\\triangle OUV$.</p>\n<ul>\n<li>A. $70$</li>\n<li>B. $87$</li>\n<li>C. $210$</li>\n<li>D. $250$</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 36
@@ -41809,8 +41807,8 @@ window.QB = {
    "tags": [
     "排列與組合"
    ],
-   "text": "某委員會由 $2$ 名經理、$4$ 名主任及 $12$ 名文員組成。若從該委員會中選出 $7$ 名委員組成一個有至少 $1$ 名經理的工作小組，則可組成多少個不同的工作小組？\n\n- A. $16016$\n- B. $20384$\n- C. $22880$\n- D. $31824$",
-   "html": "<p>某委員會由 $2$ 名經理、$4$ 名主任及 $12$ 名文員組成。若從該委員會中選出 $7$ 名委員組成一個有至少 $1$ 名經理的工作小組，則可組成多少個不同的工作小組？</p>\n<ul>\n<li>A. $16016$</li>\n<li>B. $20384$</li>\n<li>C. $22880$</li>\n<li>D. $31824$</li>\n</ul>",
+   "text": "某委員會由 $2$ 名經理、$4$ 名主任及 $12$ 名文員組成。若從該委員會中選出 $7$ 名委員組成一個有至少 $1$ 名經理的工作小組，則可組成多少個不同的工作小組？\n\n- A. $16\\,016$\n- B. $20\\,384$\n- C. $22\\,880$\n- D. $31\\,824$",
+   "html": "<p>某委員會由 $2$ 名經理、$4$ 名主任及 $12$ 名文員組成。若從該委員會中選出 $7$ 名委員組成一個有至少 $1$ 名經理的工作小組，則可組成多少個不同的工作小組？</p>\n<ul>\n<li>A. $16\\,016$</li>\n<li>B. $20\\,384$</li>\n<li>C. $22\\,880$</li>\n<li>D. $31\\,824$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "B",
    "answer_pct": 55
@@ -41826,8 +41824,8 @@ window.QB = {
    "tags": [
     "排列與組合"
    ],
-   "text": "A committee is formed by 2 managers, 4 officers and 12 clerks. If 7 members are selected from the committee to form a working group consisting of at least 1 manager, how many different working groups can be formed?\n\n- A. $16 016$\n- B. $20 384$\n- C. $22 880$\n- D. $31824$",
-   "html": "<p>A committee is formed by 2 managers, 4 officers and 12 clerks. If 7 members are selected from the committee to form a working group consisting of at least 1 manager, how many different working groups can be formed?</p>\n<ul>\n<li>A. $16 016$</li>\n<li>B. $20 384$</li>\n<li>C. $22 880$</li>\n<li>D. $31824$</li>\n</ul>",
+   "text": "A committee is formed by 2 managers, 4 officers and 12 clerks. If 7 members are selected from the committee to form a working group consisting of at least 1 manager, how many different working groups can be formed?\n\n- A. 16 016\n- B. 20 384\n- C. 22 880\n- D. 31 824",
+   "html": "<p>A committee is formed by 2 managers, 4 officers and 12 clerks. If 7 members are selected from the committee to form a working group consisting of at least 1 manager, how many different working groups can be formed?</p>\n<ul>\n<li>A. 16 016</li>\n<li>B. 20 384</li>\n<li>C. 22 880</li>\n<li>D. 31 824</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "B",
    "answer_pct": 55
@@ -41844,8 +41842,8 @@ window.QB = {
     "概率",
     "排列與組合"
    ],
-   "text": "某袋子內有 9 罐蘋果汁及 4 罐提子汁。若從該袋子中隨機同時取出 6 罐，求取出至多 3 罐提子汁的概率。\n\n- A. $\\frac{9}{13}$\n- B. $\\frac{133}{143}$\n- C. $\\frac{140}{143}$\n- D. $\\frac{714}{715}$",
-   "html": "<p>某袋子內有 9 罐蘋果汁及 4 罐提子汁。若從該袋子中隨機同時取出 6 罐，求取出至多 3 罐提子汁的概率。</p>\n<ul>\n<li>A. $\\frac{9}{13}$</li>\n<li>B. $\\frac{133}{143}$</li>\n<li>C. $\\frac{140}{143}$</li>\n<li>D. $\\frac{714}{715}$</li>\n</ul>",
+   "text": "某袋子內有 $9$ 罐蘋果汁及 $4$ 罐提子汁。若從該袋子中隨機同時取出 $6$ 罐，求取出至多 $3$ 罐提子汁的概率。\n\n- A. $\\frac{9}{13}$\n- B. $\\frac{133}{143}$\n- C. $\\frac{140}{143}$\n- D. $\\frac{714}{715}$",
+   "html": "<p>某袋子內有 $9$ 罐蘋果汁及 $4$ 罐提子汁。若從該袋子中隨機同時取出 $6$ 罐，求取出至多 $3$ 罐提子汁的概率。</p>\n<ul>\n<li>A. $\\frac{9}{13}$</li>\n<li>B. $\\frac{133}{143}$</li>\n<li>C. $\\frac{140}{143}$</li>\n<li>D. $\\frac{714}{715}$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 66
@@ -41879,8 +41877,8 @@ window.QB = {
    "tags": [
     "標準分"
    ],
-   "text": "某男生及某女生在數學測驗的標準分分別為 -2 及 z。數學測驗的得分的標準差為 2 分。若該男生的測驗得分與該女生的測驗得分之差為 6 分，求 z。\n\n- A. -5 或 1\n- B. -5 或 3\n- C. -3 或 1\n- D. -3 或 3",
-   "html": "<p>某男生及某女生在數學測驗的標準分分別為 -2 及 z。數學測驗的得分的標準差為 2 分。若該男生的測驗得分與該女生的測驗得分之差為 6 分，求 z。</p>\n<ul>\n<li>A. -5 或 1</li>\n<li>B. -5 或 3</li>\n<li>C. -3 或 1</li>\n<li>D. -3 或 3</li>\n</ul>",
+   "text": "某男生及某女生在數學測驗的標準分分別為 $-2$ 及 $z$。數學測驗的得分的標準差為 $2$ 分。若該男生的測驗得分與該女生的測驗得分之差為 $6$ 分，求 $z$。\n\n- A. $-5$ 或 $1$\n- B. $-5$ 或 $3$\n- C. $-3$ 或 $1$\n- D. $-3$ 或 $3$",
+   "html": "<p>某男生及某女生在數學測驗的標準分分別為 $-2$ 及 $z$。數學測驗的得分的標準差為 $2$ 分。若該男生的測驗得分與該女生的測驗得分之差為 $6$ 分，求 $z$。</p>\n<ul>\n<li>A. $-5$ 或 $1$</li>\n<li>B. $-5$ 或 $3$</li>\n<li>C. $-3$ 或 $1$</li>\n<li>D. $-3$ 或 $3$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 43
@@ -41915,8 +41913,8 @@ window.QB = {
     "集中趨勢",
     "離差"
    ],
-   "text": "已知 a、b、c 及 d 為四個相異的實數。設 m1、r1 及 v1 分別為 {a, b, c, d} 這組數的平均值、分佈域及方差，而 m2、r2 及 v2 分別為 {2a, 2b, 2c, 2d} 這組數的平均值、分佈域及方差。將 {a+3, b+3, c+3, d+3} 這組數的平均值、分佈域及方差分別記為 m3、r3 及 v3。下列何者正確？\nI. m1 + m3 > m2\nII. r1 + r3 = r2\nIII. v1 + v3 < v2\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
-   "html": "<p>已知 a、b、c 及 d 為四個相異的實數。設 m1、r1 及 v1 分別為 {a, b, c, d} 這組數的平均值、分佈域及方差，而 m2、r2 及 v2 分別為 {2a, 2b, 2c, 2d} 這組數的平均值、分佈域及方差。將 {a+3, b+3, c+3, d+3} 這組數的平均值、分佈域及方差分別記為 m3、r3 及 v3。下列何者正確？\nI. m1 + m3 &gt; m2\nII. r1 + r3 = r2\nIII. v1 + v3 &lt; v2</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
+   "text": "已知 $a$、$b$、$c$ 及 $d$ 為四個相異的實數。設 $m_1$、$r_1$ 及 $v_1$ 分別為 $\\{a,b,c,d\\}$ 這組數的平均值、分佈域及方差，而 $m_2$、$r_2$ 及 $v_2$ 分別為 $\\{2a,2b,2c,2d\\}$ 這組數的平均值、分佈域及方差。將 $\\{a+3,b+3,c+3,d+3\\}$ 這組數的平均值、分佈域及方差分別記為 $m_3$、$r_3$ 及 $v_3$。下列何者正確？\n\nI. $m_1+m_3>m_2$\nII. $r_1+r_3=r_2$\nIII. $v_1+v_3<v_2$\n\n- A. 只有 I 及 II\n- B. 只有 I 及 III\n- C. 只有 II 及 III\n- D. I、II 及 III",
+   "html": "<p>已知 $a$、$b$、$c$ 及 $d$ 為四個相異的實數。設 $m_1$、$r_1$ 及 $v_1$ 分別為 $\\{a,b,c,d\\}$ 這組數的平均值、分佈域及方差，而 $m_2$、$r_2$ 及 $v_2$ 分別為 $\\{2a,2b,2c,2d\\}$ 這組數的平均值、分佈域及方差。將 $\\{a+3,b+3,c+3,d+3\\}$ 這組數的平均值、分佈域及方差分別記為 $m_3$、$r_3$ 及 $v_3$。下列何者正確？</p>\n<p>I. $m_1+m_3&gt;m_2$\nII. $r_1+r_3=r_2$\nIII. $v_1+v_3&lt;v_2$</p>\n<ul>\n<li>A. 只有 I 及 II</li>\n<li>B. 只有 I 及 III</li>\n<li>C. 只有 II 及 III</li>\n<li>D. I、II 及 III</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "report": "在第 45 題中，很多考生未有察覺 r₁ + r₃ = 2r₁ = r₂ ，因此錯誤地選 B 為答案。",
    "answer": "D",
@@ -41936,7 +41934,7 @@ window.QB = {
     "離差"
    ],
    "text": "It is given that $a$, $b$, $c$ and $d$ are four distinct real numbers. Let $m_1$, $r_1$ and $v_1$ be the mean, the range and the variance of the group of numbers $\\{a, b, c, d\\}$ respectively while $m_2$, $r_2$ and $v_2$ be the mean, the range and the variance of the group of numbers $\\{2a, 2b, 2c, 2d\\}$ respectively. Denote the mean, the range and the variance of the group of numbers $\\{a+3, b+3, c+3, d+3\\}$ by $m_3$, $r_3$ and $v_3$ respectively. Which of the following are true?\nI. $m_1 + m_3 > m_2$\nII. $r_1 + r_3 = r_2$\nIII. $v_1 + v_3 < v_2$\n\n- A. I and II only\n- B. I and III only\n- C. II and III only\n- D. I, II and III",
-   "html": "<p>It is given that $a$, $b$, $c$ and $d$ are four distinct real numbers. Let $m_1$, $r_1$ and $v_1$ be the mean, the range and the variance of the group of numbers ${a, b, c, d}$ respectively while $m_2$, $r_2$ and $v_2$ be the mean, the range and the variance of the group of numbers ${2a, 2b, 2c, 2d}$ respectively. Denote the mean, the range and the variance of the group of numbers ${a+3, b+3, c+3, d+3}$ by $m_3$, $r_3$ and $v_3$ respectively. Which of the following are true?\nI. $m_1 + m_3 &gt; m_2$\nII. $r_1 + r_3 = r_2$\nIII. $v_1 + v_3 &lt; v_2$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
+   "html": "<p>It is given that $a$, $b$, $c$ and $d$ are four distinct real numbers. Let $m_1$, $r_1$ and $v_1$ be the mean, the range and the variance of the group of numbers $\\{a, b, c, d\\}$ respectively while $m_2$, $r_2$ and $v_2$ be the mean, the range and the variance of the group of numbers $\\{2a, 2b, 2c, 2d\\}$ respectively. Denote the mean, the range and the variance of the group of numbers $\\{a+3, b+3, c+3, d+3\\}$ by $m_3$, $r_3$ and $v_3$ respectively. Which of the following are true?\nI. $m_1 + m_3 &gt; m_2$\nII. $r_1 + r_3 = r_2$\nIII. $v_1 + v_3 &lt; v_2$</p>\n<ul>\n<li>A. I and II only</li>\n<li>B. I and III only</li>\n<li>C. II and III only</li>\n<li>D. I, II and III</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "report": "In Item 45, many candidates were not aware that $r_1 + r_3 = 2r_1 = r_2$, and hence wrongly gave Option B as the answer.",
    "answer": "D",
@@ -41955,8 +41953,8 @@ window.QB = {
     "代數化簡",
     "因式分解"
    ],
-   "text": "設 $k$ 為一常數。解方程 $x^2+4x=k^2-2k-3$ 。\n\n- A. $x=k-3$ 或 $x=-k-1$\n- B. $x=k-3$ 或 $x=-k+1$\n- C. $x=k+3$ 或 $x=-k-1$\n- D. $x=k+3$ 或 $x=-k+1$",
-   "html": "<p>設 $k$ 為一常數。解方程 $x^2+4x=k^2-2k-3$ 。</p>\n<ul>\n<li>A. $x=k-3$ 或 $x=-k-1$</li>\n<li>B. $x=k-3$ 或 $x=-k+1$</li>\n<li>C. $x=k+3$ 或 $x=-k-1$</li>\n<li>D. $x=k+3$ 或 $x=-k+1$</li>\n</ul>",
+   "text": "設 $k$ 為一常數。解方程 $x^2+4x=k^2-2k-3$。\n\n- A. $x=k-3$ 或 $x=-k-1$\n- B. $x=k-3$ 或 $x=-k+1$\n- C. $x=k+3$ 或 $x=-k-1$\n- D. $x=k+3$ 或 $x=-k+1$",
+   "html": "<p>設 $k$ 為一常數。解方程 $x^2+4x=k^2-2k-3$。</p>\n<ul>\n<li>A. $x=k-3$ 或 $x=-k-1$</li>\n<li>B. $x=k-3$ 或 $x=-k+1$</li>\n<li>C. $x=k+3$ 或 $x=-k-1$</li>\n<li>D. $x=k+3$ 或 $x=-k+1$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "A",
    "answer_pct": 59
@@ -41991,8 +41989,8 @@ window.QB = {
    "tags": [
     "不等式"
    ],
-   "text": "若 $x=5.67$ （準確至二位小數），求 $x$ 值的範圍。\n\n- A. $5.66<x\\leq5.68$\n- B. $5.66\\leq x<5.68$\n- C. $5.665<x\\leq5.675$\n- D. $5.665\\leq x<5.675$",
-   "html": "<p>若 $x=5.67$ （準確至二位小數），求 $x$ 值的範圍。</p>\n<ul>\n<li>A. $5.66&lt;x\\leq5.68$</li>\n<li>B. $5.66\\leq x&lt;5.68$</li>\n<li>C. $5.665&lt;x\\leq5.675$</li>\n<li>D. $5.665\\leq x&lt;5.675$</li>\n</ul>",
+   "text": "若 $x=5.67$（準確至二位小數），求 $x$ 值的範圍。\n\n- A. $5.66<x\\leq5.68$\n- B. $5.66\\leq x<5.68$\n- C. $5.665<x\\leq5.675$\n- D. $5.665\\leq x<5.675$",
+   "html": "<p>若 $x=5.67$（準確至二位小數），求 $x$ 值的範圍。</p>\n<ul>\n<li>A. $5.66&lt;x\\leq5.68$</li>\n<li>B. $5.66\\leq x&lt;5.68$</li>\n<li>C. $5.665&lt;x\\leq5.675$</li>\n<li>D. $5.665\\leq x&lt;5.675$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
    "answer_pct": 81
@@ -42025,8 +42023,8 @@ window.QB = {
    "tags": [
     "不等式"
    ],
-   "text": "$4y+1<5y-3\\leq8y-9$ 的解為\n\n- A. $y>-4$\n- B. $y\\geq-2$\n- C. $y\\geq2$\n- D. $y>4$",
-   "html": "<p>$4y+1&lt;5y-3\\leq8y-9$ 的解為</p>\n<ul>\n<li>A. $y&gt;-4$</li>\n<li>B. $y\\geq-2$</li>\n<li>C. $y\\geq2$</li>\n<li>D. $y&gt;4$</li>\n</ul>",
+   "text": "$4y+1<5y-3\\leq8y-9$ 的解為\n\n- A. $y>-4$。\n- B. $y\\geq-2$。\n- C. $y\\geq2$。\n- D. $y>4$。",
+   "html": "<p>$4y+1&lt;5y-3\\leq8y-9$ 的解為</p>\n<ul>\n<li>A. $y&gt;-4$。</li>\n<li>B. $y\\geq-2$。</li>\n<li>C. $y\\geq2$。</li>\n<li>D. $y&gt;4$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
    "answer_pct": 66
@@ -42042,8 +42040,8 @@ window.QB = {
    "tags": [
     "不等式"
    ],
-   "text": "The solution of $4y+1<5y-3\\leq8y-9$ is\n\n- A. $y>-4$\n- B. $y\\geq-2$\n- C. $y\\geq2$\n- D. $y>4$",
-   "html": "<p>The solution of $4y+1&lt;5y-3\\leq8y-9$ is</p>\n<ul>\n<li>A. $y&gt;-4$</li>\n<li>B. $y\\geq-2$</li>\n<li>C. $y\\geq2$</li>\n<li>D. $y&gt;4$</li>\n</ul>",
+   "text": "The solution of $4y+1<5y-3\\leq8y-9$ is\n\n- A. $y>-4$.\n- B. $y\\geq-2$.\n- C. $y\\geq2$.\n- D. $y>4$.",
+   "html": "<p>The solution of $4y+1&lt;5y-3\\leq8y-9$ is</p>\n<ul>\n<li>A. $y&gt;-4$.</li>\n<li>B. $y\\geq-2$.</li>\n<li>C. $y\\geq2$.</li>\n<li>D. $y&gt;4$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "D",
    "answer_pct": 66
@@ -42059,8 +42057,8 @@ window.QB = {
    "tags": [
     "代數化簡"
    ],
-   "text": "設 $f(x) = x^2 + 7x + k$ ，其中 $k$ 為一常數。若 $f(4) + f(-4) = 38$ ，求 $k$ 。\n\n- A. $-6$\n- B. $-3$\n- C. $3$\n- D. $6$",
-   "html": "<p>設 $f(x) = x^2 + 7x + k$ ，其中 $k$ 為一常數。若 $f(4) + f(-4) = 38$ ，求 $k$ 。</p>\n<ul>\n<li>A. $-6$</li>\n<li>B. $-3$</li>\n<li>C. $3$</li>\n<li>D. $6$</li>\n</ul>",
+   "text": "設 $\\mathrm{f}(x)=x^2+7x+k$，其中 $k$ 為一常數。若 $\\mathrm{f}(4)+\\mathrm{f}(-4)=38$，求 $k$。\n\n- A. $-6$\n- B. $-3$\n- C. $3$\n- D. $6$",
+   "html": "<p>設 $\\mathrm{f}(x)=x^2+7x+k$，其中 $k$ 為一常數。若 $\\mathrm{f}(4)+\\mathrm{f}(-4)=38$，求 $k$。</p>\n<ul>\n<li>A. $-6$</li>\n<li>B. $-3$</li>\n<li>C. $3$</li>\n<li>D. $6$</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "C",
    "answer_pct": 85
@@ -42076,8 +42074,8 @@ window.QB = {
    "tags": [
     "代數化簡"
    ],
-   "text": "Let $ f(x) = x^2 + 7x + k $, where $ k $ is a constant. If $ f(4) + f(-4) = 38 $, find $ k $.\n\n- A. $-6$\n- B. $-3$\n- C. $3$\n- D. $6$",
-   "html": "<p>Let $ f(x) = x^2 + 7x + k $, where $ k $ is a constant. If $ f(4) + f(-4) = 38 $, find $ k $.</p>\n<ul>\n<li>A. $-6$</li>\n<li>B. $-3$</li>\n<li>C. $3$</li>\n<li>D. $6$</li>\n</ul>",
+   "text": "Let $\\mathrm{f}(x) = x^2 + 7x + k$, where $k$ is a constant. If $\\mathrm{f}(4) + \\mathrm{f}(-4) = 38$, find $k$.\n\n- A. $-6$\n- B. $-3$\n- C. $3$\n- D. $6$",
+   "html": "<p>Let $\\mathrm{f}(x) = x^2 + 7x + k$, where $k$ is a constant. If $\\mathrm{f}(4) + \\mathrm{f}(-4) = 38$, find $k$.</p>\n<ul>\n<li>A. $-6$</li>\n<li>B. $-3$</li>\n<li>C. $3$</li>\n<li>D. $6$</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "C",
    "answer_pct": 85
@@ -42094,8 +42092,8 @@ window.QB = {
     "多項式",
     "餘式定理"
    ],
-   "text": "設 $p(x) = nx^3 - 3nx + 36$ ，其中 $n$ 為一常數。若 $x + 3$ 為 $p(x)$ 的因式，則 $p(3)=$\n\n- A. $-2$\n- B. $0$\n- C. $2$\n- D. $72$",
-   "html": "<p>設 $p(x) = nx^3 - 3nx + 36$ ，其中 $n$ 為一常數。若 $x + 3$ 為 $p(x)$ 的因式，則 $p(3)=$</p>\n<ul>\n<li>A. $-2$</li>\n<li>B. $0$</li>\n<li>C. $2$</li>\n<li>D. $72$</li>\n</ul>",
+   "text": "設 $\\mathrm{p}(x)=nx^3-3nx+36$，其中 $n$ 為一常數。若 $x+3$ 為 $\\mathrm{p}(x)$ 的因式，則 $\\mathrm{p}(3)=$\n\n- A. $-2$。\n- B. $0$。\n- C. $2$。\n- D. $72$。",
+   "html": "<p>設 $\\mathrm{p}(x)=nx^3-3nx+36$，其中 $n$ 為一常數。若 $x+3$ 為 $\\mathrm{p}(x)$ 的因式，則 $\\mathrm{p}(3)=$</p>\n<ul>\n<li>A. $-2$。</li>\n<li>B. $0$。</li>\n<li>C. $2$。</li>\n<li>D. $72$。</li>\n</ul>",
    "file": "2025_P2_題目中文卷.md",
    "answer": "D",
    "answer_pct": 74
@@ -42112,8 +42110,8 @@ window.QB = {
     "多項式",
     "餘式定理"
    ],
-   "text": "Let $ p(x) = nx^3 - 3nx + 36 $, where $ n $ is a constant. If $ x + 3 $ is a factor of $ p(x) $, then $ p(3) = $\n\n- A. $-2$\n- B. $0$\n- C. $2$\n- D. $72$",
-   "html": "<p>Let $ p(x) = nx^3 - 3nx + 36 $, where $ n $ is a constant. If $ x + 3 $ is a factor of $ p(x) $, then $ p(3) = $</p>\n<ul>\n<li>A. $-2$</li>\n<li>B. $0$</li>\n<li>C. $2$</li>\n<li>D. $72$</li>\n</ul>",
+   "text": "Let $\\mathrm{p}(x) = nx^3 - 3nx + 36$, where $n$ is a constant. If $x + 3$ is a factor of $\\mathrm{p}(x)$, then $\\mathrm{p}(3) =$\n\n- A. $-2$.\n- B. $0$.\n- C. $2$.\n- D. $72$.",
+   "html": "<p>Let $\\mathrm{p}(x) = nx^3 - 3nx + 36$, where $n$ is a constant. If $x + 3$ is a factor of $\\mathrm{p}(x)$, then $\\mathrm{p}(3) =$</p>\n<ul>\n<li>A. $-2$.</li>\n<li>B. $0$.</li>\n<li>C. $2$.</li>\n<li>D. $72$.</li>\n</ul>",
    "file": "2025_P2_題目英文卷.md",
    "answer": "D",
    "answer_pct": 74
@@ -45298,6 +45296,766 @@ window.QB = {
    "html": "<p><img src=\"econ/2012/qimg/Q09.png\" alt=\"Q9\"></p><p style=\"font-size:.85em;color:#666\">Country A requires 2 working-hours to produce a unit of shirts while Country B requires 1 working-hour. On the other hand, Country A requires 10 working-hours to produce a unit of watches while Country B requires 4 working-hours. Suppose labour is the only resource required for the production of shirts and watches. (a) Calculate the opportunity costs of producing 1 unit of shirts (in terms of watches) for Country A and Country B. (2 marks) State the principle of comparative advantage. According to this principle, explain which country (b) would export shirts. (3 marks) (c) Find the range of terms of trade over which exchange between both countries is mutually beneficial. (2 marks) Én   ed Éns ed. END OF SECTION A 23</p>",
    "file": "2012_P2_QU(ENG).md",
    "page": 7
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 1,
+   "title": "第 1 題",
+   "section": "Paper 1",
+   "tags": [
+    "基本經濟問題",
+    "生產什麼",
+    "怎樣生產",
+    "為誰生產"
+   ],
+   "text": "The Hong Kong government proposes to build new towns with residential flats and shopping malls in the North District. However, there are concerns about the ratio of public housing to private housing. Some people are also worried about the size of shopping malls, which may mainly serve mainland tourists.\n\nThe above case is related to the \\_\\_\\_\\_\\_\\_\\_\\_\\_ question(s) in Economics.\n\n- A. \"for whom to produce\"\n- B. \"what to produce\" and \"how to produce\"\n- C. \"what to produce\" and \"for whom to produce\"\n- D. \"how to produce\" and \"for whom to produce\"",
+   "html": "<p>1.&nbsp;&nbsp;&nbsp;The Hong Kong government proposes to build new towns with residential flats and shopping malls in the North District. However, there are concerns about the ratio of public housing to private housing. Some people are also worried about the size of shopping malls, which may mainly serve mainland tourists.</p>\n<p>The above case is related to the _________ question(s) in Economics.</p>\n<ul>\n<li>A. \"for whom to produce\"</li>\n<li>B. \"what to produce\" and \"how to produce\"</li>\n<li>C. \"what to produce\" and \"for whom to produce\"</li>\n<li>D. \"how to produce\" and \"for whom to produce\"</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 76
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 2,
+   "title": "第 2 題",
+   "section": "Paper 1",
+   "tags": [
+    "機會成本"
+   ],
+   "text": "Jeremy is going to watch a tennis match in which Li Na (李娜), a Grand Slam (大滿貫) winner, will play. Which of the following will increase the cost to Jeremy of watching the tennis match?\n\n- A. He is 30 minutes late for the match due to traffic congestion.\n- B. His view is blocked by the spectators in front of him.\n- C. Due to a rainstorm, the match is extended by an hour.\n- D. Li Na is injured and does not show up for the match.",
+   "html": "<p>2.&nbsp;&nbsp;&nbsp;Jeremy is going to watch a tennis match in which Li Na (李娜), a Grand Slam (大滿貫) winner, will play. Which of the following will increase the cost to Jeremy of watching the tennis match?</p>\n<ul>\n<li>A. He is 30 minutes late for the match due to traffic congestion.</li>\n<li>B. His view is blocked by the spectators in front of him.</li>\n<li>C. Due to a rainstorm, the match is extended by an hour.</li>\n<li>D. Li Na is injured and does not show up for the match.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 74
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 3,
+   "title": "第 3 題",
+   "section": "Paper 1",
+   "tags": [
+    "成本結構",
+    "固定成本",
+    "平均成本"
+   ],
+   "text": "The following table shows the cost-output relationship of a firm.\n\n| Outputs (units) | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| Total cost (\\$) | 10 | 28 | 42 | 52 | 60 | 72 |\n\nBased on the above table, we can conclude that\n\n- A. the firm enjoys the benefits of economies of scale.\n- B. the firm's optimal scale of production is 5 units of outputs.\n- C. the average variable cost is increasing.\n- D. the total fixed cost is \\$10.",
+   "html": "<p>3.&nbsp;&nbsp;&nbsp;The following table shows the cost-output relationship of a firm.</p>\n<table>\n<thead>\n<tr>\n<th>Outputs (units)</th>\n<th>0</th>\n<th>1</th>\n<th>2</th>\n<th>3</th>\n<th>4</th>\n<th>5</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Total cost (\\$)</td>\n<td>10</td>\n<td>28</td>\n<td>42</td>\n<td>52</td>\n<td>60</td>\n<td>72</td>\n</tr>\n</tbody>\n</table>\n<p>Based on the above table, we can conclude that</p>\n<ul>\n<li>A. the firm enjoys the benefits of economies of scale.</li>\n<li>B. the firm's optimal scale of production is 5 units of outputs.</li>\n<li>C. the average variable cost is increasing.</li>\n<li>D. the total fixed cost is \\$10.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 45
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 4,
+   "title": "第 4 題",
+   "section": "Paper 1",
+   "tags": [
+    "短期長期",
+    "報酬遞減定律",
+    "規模經濟"
+   ],
+   "text": "| Machines (units) | Labour (units) | Average Product (units) |\n|---|---|---|\n| 2 | 3 | 30 |\n| 2 | 4 | 40 |\n| 2 | 5 | 50 |\n| 2 | 6 | 55 |\n\nThe above table shows a \\_\\_\\_\\_\\_\\_\\_\\_\\_ situation in which \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\n- A. short run … the law of diminishing returns does not apply\n- B. short run … the law of diminishing returns applies\n- C. long run … economies of scale exists\n- D. long run … diseconomies of scale exists",
+   "html": "<p><strong>4.</strong></p>\n<table>\n<thead>\n<tr>\n<th>Machines (units)</th>\n<th>Labour (units)</th>\n<th>Average Product (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>3</td>\n<td>30</td>\n</tr>\n<tr>\n<td>2</td>\n<td>4</td>\n<td>40</td>\n</tr>\n<tr>\n<td>2</td>\n<td>5</td>\n<td>50</td>\n</tr>\n<tr>\n<td>2</td>\n<td>6</td>\n<td>55</td>\n</tr>\n</tbody>\n</table>\n<p>The above table shows a _________ situation in which _________.</p>\n<ul>\n<li>A. short run … the law of diminishing returns does not apply</li>\n<li>B. short run … the law of diminishing returns applies</li>\n<li>C. long run … economies of scale exists</li>\n<li>D. long run … diseconomies of scale exists</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 82
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 5,
+   "title": "第 5 題",
+   "section": "Paper 1",
+   "tags": [
+    "規模經濟",
+    "外部經濟"
+   ],
+   "text": "In order to increase the number of nurses for expanding medical services, the government has allocated more resources to expand the nursing programme in universities. In this case, private hospitals will\n\n- A. enjoy internal economies of scale.\n- B. suffer internal diseconomies of scale.\n- C. enjoy external economies of scale.\n- D. suffer external diseconomies of scale.",
+   "html": "<p>5.&nbsp;&nbsp;&nbsp;In order to increase the number of nurses for expanding medical services, the government has allocated more resources to expand the nursing programme in universities. In this case, private hospitals will</p>\n<ul>\n<li>A. enjoy internal economies of scale.</li>\n<li>B. suffer internal diseconomies of scale.</li>\n<li>C. enjoy external economies of scale.</li>\n<li>D. suffer external diseconomies of scale.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 71
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 6,
+   "title": "第 6 題",
+   "section": "Paper 1",
+   "tags": [
+    "物品分類",
+    "公共物品",
+    "私人物品",
+    "免費物品"
+   ],
+   "text": "The television broadcast of European football matches is\n\n- A. a public good if citizens can enjoy the broadcast of matches in public areas like restaurants and Karaoke lounges.\n- B. a private good if a local television broadcasting company has purchased the exclusive right to broadcast in Hong Kong.\n- C. a free good because there is no cost in serving an additional viewer.\n- D. a producer good if the broadcast is used to teach the children in a football training school.",
+   "html": "<p>6.&nbsp;&nbsp;&nbsp;The television broadcast of European football matches is</p>\n<ul>\n<li>A. a public good if citizens can enjoy the broadcast of matches in public areas like restaurants and Karaoke lounges.</li>\n<li>B. a private good if a local television broadcasting company has purchased the exclusive right to broadcast in Hong Kong.</li>\n<li>C. a free good because there is no cost in serving an additional viewer.</li>\n<li>D. a producer good if the broadcast is used to teach the children in a football training school.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 55
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 7,
+   "title": "第 7 題",
+   "section": "Paper 1",
+   "tags": [
+    "工資制度",
+    "計時工資"
+   ],
+   "text": "Teachers in secondary schools are usually paid by time rate because\n\n- A. this can improve their work incentive.\n- B. they prefer a stable income.\n- C. most teachers are hardworking.\n- D. it is costly to measure their outputs.",
+   "html": "<p>7.&nbsp;&nbsp;&nbsp;Teachers in secondary schools are usually paid by time rate because</p>\n<ul>\n<li>A. this can improve their work incentive.</li>\n<li>B. they prefer a stable income.</li>\n<li>C. most teachers are hardworking.</li>\n<li>D. it is costly to measure their outputs.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 83
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 8,
+   "title": "第 8 題",
+   "section": "Paper 1",
+   "tags": [
+    "廠商擴張",
+    "縱向合併",
+    "橫向合併"
+   ],
+   "text": "A firm can ensure a steady supply of raw materials by engaging in \\_\\_\\_\\_\\_\\_\\_\\_ while it can increase its market share by engaging in \\_\\_\\_\\_\\_\\_\\_\\_\\_.\n\n- A. backward integration … horizontal integration\n- B. backward integration … lateral integration\n- C. forward integration … horizontal integration\n- D. forward integration … lateral integration",
+   "html": "<p>8.&nbsp;&nbsp;&nbsp;A firm can ensure a steady supply of raw materials by engaging in ________ while it can increase its market share by engaging in _________.</p>\n<ul>\n<li>A. backward integration … horizontal integration</li>\n<li>B. backward integration … lateral integration</li>\n<li>C. forward integration … horizontal integration</li>\n<li>D. forward integration … lateral integration</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 82
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 9,
+   "title": "第 9 題",
+   "section": "Paper 1",
+   "tags": [
+    "企業形態",
+    "有限公司",
+    "合夥"
+   ],
+   "text": "If a partnership is turned into a private limited company,\n\n(1) the company will become an independent legal entity.\n\n(2) the company will be at a higher risk of being taken over.\n\n(3) the company will pay a higher profits tax rate.\n\n(4) the number of owners will increase.\n\n- A. (1) and (3) only\n- B. (1) and (4) only\n- C. (2) and (3) only\n- D. (2) and (4) only",
+   "html": "<p>9.&nbsp;&nbsp;&nbsp;If a partnership is turned into a private limited company,</p>\n<p>(1) the company will become an independent legal entity.</p>\n<p>(2) the company will be at a higher risk of being taken over.</p>\n<p>(3) the company will pay a higher profits tax rate.</p>\n<p>(4) the number of owners will increase.</p>\n<ul>\n<li>A. (1) and (3) only</li>\n<li>B. (1) and (4) only</li>\n<li>C. (2) and (3) only</li>\n<li>D. (2) and (4) only</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 84
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 10,
+   "title": "第 10 題",
+   "section": "Paper 1",
+   "tags": [
+    "需求",
+    "需求函數",
+    "假設不變"
+   ],
+   "text": "Which of the following is assumed to be constant when the market demand curve of a good is derived?\n\n(1) the income of the consumers\n\n(2) the price of the good\n\n(3) prices of related goods\n\n(4) preference of the consumers\n\n- A. (1) and (3) only\n- B. (2) and (3) only\n- C. (1), (2) and (4) only\n- D. (1), (3) and (4) only",
+   "html": "<p>10.&nbsp;&nbsp;&nbsp;Which of the following is assumed to be constant when the market demand curve of a good is derived?</p>\n<p>(1) the income of the consumers</p>\n<p>(2) the price of the good</p>\n<p>(3) prices of related goods</p>\n<p>(4) preference of the consumers</p>\n<ul>\n<li>A. (1) and (3) only</li>\n<li>B. (2) and (3) only</li>\n<li>C. (1), (2) and (4) only</li>\n<li>D. (1), (3) and (4) only</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 60
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 11,
+   "title": "第 11 題",
+   "section": "Paper 1",
+   "tags": [
+    "供求圖",
+    "市場均衡",
+    "供需變動"
+   ],
+   "text": "Refer to the following demand-supply diagram showing the market of luxury watches in Hong Kong. The initial equilibrium point is $E_0$.\n\n![fig_2013P1_q11](2013_P1_images/fig_2013P1_q11.png)\n\nSuppose the rental of shopping premises in Hong Kong rises sharply and the economy in the mainland experiences a recession. The new equilibrium point will be \\_\\_\\_\\_\\_\\_\\_\\_.\n\n- A. $E_1$\n- B. $E_2$\n- C. $E_3$\n- D. $E_4$",
+   "html": "<p>11.&nbsp;&nbsp;&nbsp;Refer to the following demand-supply diagram showing the market of luxury watches in Hong Kong. The initial equilibrium point is $E_0$.</p>\n<p><p><img alt=\"fig_2013P1_q11\" src=\"2013_P1_images/fig_2013P1_q11.png\" /></p></p>\n<p>Suppose the rental of shopping premises in Hong Kong rises sharply and the economy in the mainland experiences a recession. The new equilibrium point will be ________.</p>\n<ul>\n<li>A. $E_1$</li>\n<li>B. $E_2$</li>\n<li>C. $E_3$</li>\n<li>D. $E_4$</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 87
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 12,
+   "title": "第 12 題",
+   "section": "Paper 1",
+   "tags": [
+    "相關物品",
+    "替代品",
+    "輔助品",
+    "競爭性供給",
+    "聯合供給"
+   ],
+   "text": "A drop in the price for good X will lead to a drop in the price of good Y if\n\n(1) good X and good Y are substitutes.\n\n(2) good X and good Y are complements.\n\n(3) good X and good Y are in competitive supply.\n\n(4) good X and good Y are in joint supply.\n\n- A. (1) and (3) only\n- B. (1) and (4) only\n- C. (2) and (3) only\n- D. (2) and (4) only",
+   "html": "<p>12.&nbsp;&nbsp;&nbsp;A drop in the price for good X will lead to a drop in the price of good Y if</p>\n<p>(1) good X and good Y are substitutes.</p>\n<p>(2) good X and good Y are complements.</p>\n<p>(3) good X and good Y are in competitive supply.</p>\n<p>(4) good X and good Y are in joint supply.</p>\n<ul>\n<li>A. (1) and (3) only</li>\n<li>B. (1) and (4) only</li>\n<li>C. (2) and (3) only</li>\n<li>D. (2) and (4) only</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 25
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 13,
+   "title": "第 13 題",
+   "section": "Paper 1",
+   "tags": [
+    "銷售稅",
+    "從量稅",
+    "總收入"
+   ],
+   "text": "The following table shows the demand and supply schedule of good X.\n\n| Price (\\$) | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|\n| Quantity demanded (units) | 90 | 80 | 70 | 60 | 50 | 40 | 30 |\n| Quantity supplied (units) | 30 | 40 | 50 | 60 | 70 | 80 | 90 |\n\nSuppose the government imposes a \\$2 per-unit sales tax on each unit of good X sold. The total sales revenue net of tax is \\_\\_\\_\\_\\_\\_\\_\\_.\n\n- A. \\$180\n- B. \\$200\n- C. \\$280\n- D. \\$300",
+   "html": "<p>13.&nbsp;&nbsp;&nbsp;The following table shows the demand and supply schedule of good X.</p>\n<table>\n<thead>\n<tr>\n<th>Price (\\$)</th>\n<th>2</th>\n<th>3</th>\n<th>4</th>\n<th>5</th>\n<th>6</th>\n<th>7</th>\n<th>8</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Quantity demanded (units)</td>\n<td>90</td>\n<td>80</td>\n<td>70</td>\n<td>60</td>\n<td>50</td>\n<td>40</td>\n<td>30</td>\n</tr>\n<tr>\n<td>Quantity supplied (units)</td>\n<td>30</td>\n<td>40</td>\n<td>50</td>\n<td>60</td>\n<td>70</td>\n<td>80</td>\n<td>90</td>\n</tr>\n</tbody>\n</table>\n<p>Suppose the government imposes a \\$2 per-unit sales tax on each unit of good X sold. The total sales revenue net of tax is ________.</p>\n<ul>\n<li>A. \\$180</li>\n<li>B. \\$200</li>\n<li>C. \\$280</li>\n<li>D. \\$300</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 63
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 14,
+   "title": "第 14 題",
+   "section": "Paper 1",
+   "tags": [
+    "價格下限",
+    "最低價格",
+    "總收入"
+   ],
+   "text": "Refer to the following demand-supply diagram:\n\n![fig_2013P1_q14](2013_P1_images/fig_2013P1_q14.png)\n\nIf the government raises the price floor from $P_2$ to $P_1$, the total revenue received by the sellers\n\n- A. will rise.\n- B. will fall.\n- C. will remain unchanged.\n- D. may rise or fall, depending on the price elasticity of demand.",
+   "html": "<p>14.&nbsp;&nbsp;&nbsp;Refer to the following demand-supply diagram:</p>\n<p><p><img alt=\"fig_2013P1_q14\" src=\"2013_P1_images/fig_2013P1_q14.png\" /></p></p>\n<p>If the government raises the price floor from $P_2$ to $P_1$, the total revenue received by the sellers</p>\n<ul>\n<li>A. will rise.</li>\n<li>B. will fall.</li>\n<li>C. will remain unchanged.</li>\n<li>D. may rise or fall, depending on the price elasticity of demand.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 41
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 15,
+   "title": "第 15 題",
+   "section": "Paper 1",
+   "tags": [
+    "租務管制",
+    "價格上限",
+    "短缺"
+   ],
+   "text": "Suppose the government introduces an effective rent control which sets a maximum rental per square feet the landlords can charge to any tenants. Which of the following statements is correct?\n\n(1) There will be a shortage of rental units.\n\n(2) The landlords will have less incentive to rent out their flats.\n\n(3) The landlords will spend less on maintenance of the rental flats.\n\n- A. (1) and (2) only\n- B. (1) and (3) only\n- C. (2) and (3) only\n- D. (1), (2) and (3)",
+   "html": "<p>15.&nbsp;&nbsp;&nbsp;Suppose the government introduces an effective rent control which sets a maximum rental per square feet the landlords can charge to any tenants. Which of the following statements is correct?</p>\n<p>(1) There will be a shortage of rental units.</p>\n<p>(2) The landlords will have less incentive to rent out their flats.</p>\n<p>(3) The landlords will spend less on maintenance of the rental flats.</p>\n<ul>\n<li>A. (1) and (2) only</li>\n<li>B. (1) and (3) only</li>\n<li>C. (2) and (3) only</li>\n<li>D. (1), (2) and (3)</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 54
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 16,
+   "title": "第 16 題",
+   "section": "Paper 1",
+   "tags": [
+    "需求定律",
+    "反例"
+   ],
+   "text": "Which of the following is **INCONSISTENT** with the law of demand?\n\n- A. When a higher per-unit import tariff is imposed, the quality of garment imports worsens.\n- B. When a government reduces the unemployment benefit, the number of unemployed people drops.\n- C. When political unrest in a country causes riots in its major cities, the number of tourists visiting the country drops.\n- D. When people expect the price of the shares of a listed company to rise, the price of those shares rises.",
+   "html": "<p>16.&nbsp;&nbsp;&nbsp;Which of the following is <strong>INCONSISTENT</strong> with the law of demand?</p>\n<ul>\n<li>A. When a higher per-unit import tariff is imposed, the quality of garment imports worsens.</li>\n<li>B. When a government reduces the unemployment benefit, the number of unemployed people drops.</li>\n<li>C. When political unrest in a country causes riots in its major cities, the number of tourists visiting the country drops.</li>\n<li>D. When people expect the price of the shares of a listed company to rise, the price of those shares rises.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 46
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 17,
+   "title": "第 17 題",
+   "section": "Paper 1",
+   "tags": [
+    "市場結構",
+    "壟斷",
+    "寡頭壟斷"
+   ],
+   "text": "The market structure of the electric power industry in Hong Kong is\n\n- A. an oligopoly because there are two dominating companies in the market.\n- B. an oligopoly because the pricing strategies of the companies are interdependent.\n- C. a monopoly because the companies can increase the price without losing customers.\n- D. a monopoly because there is only one electric company providing electricity in any district.",
+   "html": "<p>17.&nbsp;&nbsp;&nbsp;The market structure of the electric power industry in Hong Kong is</p>\n<ul>\n<li>A. an oligopoly because there are two dominating companies in the market.</li>\n<li>B. an oligopoly because the pricing strategies of the companies are interdependent.</li>\n<li>C. a monopoly because the companies can increase the price without losing customers.</li>\n<li>D. a monopoly because there is only one electric company providing electricity in any district.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 40
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 18,
+   "title": "第 18 題",
+   "section": "Paper 1",
+   "tags": [
+    "市場失衡",
+    "效率",
+    "社會盈餘"
+   ],
+   "text": "Suppose the market equilibrium output level is greater than the efficient output level. It implies that\n\n- A. total social surplus will increase if output is reduced towards the efficient output level.\n- B. at the equilibrium output level, marginal benefit is greater than marginal cost.\n- C. the sum of consumer surplus and producer surplus is maximized as the market output level satisfies the equilibrium condition.\n- D. government intervention is necessary to reduce output as there is over-production.",
+   "html": "<p>18.&nbsp;&nbsp;&nbsp;Suppose the market equilibrium output level is greater than the efficient output level. It implies that</p>\n<ul>\n<li>A. total social surplus will increase if output is reduced towards the efficient output level.</li>\n<li>B. at the equilibrium output level, marginal benefit is greater than marginal cost.</li>\n<li>C. the sum of consumer surplus and producer surplus is maximized as the market output level satisfies the equilibrium condition.</li>\n<li>D. government intervention is necessary to reduce output as there is over-production.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 52
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 19,
+   "title": "第 19 題",
+   "section": "Paper 1",
+   "tags": [
+    "配額",
+    "限量",
+    "社會盈餘",
+    "消費者盈餘"
+   ],
+   "text": "Refer to the following demand-supply diagram of a good with the government setting a quota at $Q_1$.\n\n![fig_2013P1_q19](2013_P1_images/fig_2013P1_q19.png)\n\nWhich of the following will be the result of a reduction in quota on the good?\n\n(1) The total expenditure on the good may increase or decrease.\n\n(2) The consumer surplus will decrease.\n\n(3) The total social surplus may increase or decrease.\n\n- A. (1) only\n- B. (1) and (2) only\n- C. (2) and (3) only\n- D. (1), (2) and (3)",
+   "html": "<p>19.&nbsp;&nbsp;&nbsp;Refer to the following demand-supply diagram of a good with the government setting a quota at $Q_1$.</p>\n<p><p><img alt=\"fig_2013P1_q19\" src=\"2013_P1_images/fig_2013P1_q19.png\" /></p></p>\n<p>Which of the following will be the result of a reduction in quota on the good?</p>\n<p>(1) The total expenditure on the good may increase or decrease.</p>\n<p>(2) The consumer surplus will decrease.</p>\n<p>(3) The total social surplus may increase or decrease.</p>\n<ul>\n<li>A. (1) only</li>\n<li>B. (1) and (2) only</li>\n<li>C. (2) and (3) only</li>\n<li>D. (1), (2) and (3)</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 59
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 20,
+   "title": "第 20 題",
+   "section": "Paper 1",
+   "tags": [
+    "外部效益",
+    "正面外部性",
+    "產權"
+   ],
+   "text": "A beekeeper keeps the bees for their honey. The bee-keeping benefits the farmers in the orchard nearby because the bees help pollinate the fruits in the orchard. Which of the following statements about this case is correct?\n\n- A. There will be a divergence between private and social benefits and the honey is over-produced.\n- B. The beekeeper should be subsidized by the government to improve economic efficiency.\n- C. If the value of honey is higher than the value of fruits, there is no need for the government to intervene to correct the externality.\n- D. There will be no divergence between private and social benefits if the orchard nearby is owned by the beekeeper.",
+   "html": "<p>20.&nbsp;&nbsp;&nbsp;A beekeeper keeps the bees for their honey. The bee-keeping benefits the farmers in the orchard nearby because the bees help pollinate the fruits in the orchard. Which of the following statements about this case is correct?</p>\n<ul>\n<li>A. There will be a divergence between private and social benefits and the honey is over-produced.</li>\n<li>B. The beekeeper should be subsidized by the government to improve economic efficiency.</li>\n<li>C. If the value of honey is higher than the value of fruits, there is no need for the government to intervene to correct the externality.</li>\n<li>D. There will be no divergence between private and social benefits if the orchard nearby is owned by the beekeeper.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 69
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 21,
+   "title": "第 21 題",
+   "section": "Paper 1",
+   "tags": [
+    "本地居民生產總值",
+    "對外要素收益",
+    "淨對外要素收益"
+   ],
+   "text": "Which of the following items is **NOT** included in the calculation of Hong Kong's net factor income from abroad for the current year?\n\n- A. the income received by a Japanese teacher who worked in a language school in Hong Kong for one year\n- B. rental income earned from real estate holdings in Canada owned by a Hong Kong resident\n- C. salary received by an Indian consultant who worked for the Hong Kong Airport Authority for three months\n- D. dividends earned from shares in Hong Kong held by a US resident",
+   "html": "<p>21.&nbsp;&nbsp;&nbsp;Which of the following items is <strong>NOT</strong> included in the calculation of Hong Kong's net factor income from abroad for the current year?</p>\n<ul>\n<li>A. the income received by a Japanese teacher who worked in a language school in Hong Kong for one year</li>\n<li>B. rental income earned from real estate holdings in Canada owned by a Hong Kong resident</li>\n<li>C. salary received by an Indian consultant who worked for the Hong Kong Airport Authority for three months</li>\n<li>D. dividends earned from shares in Hong Kong held by a US resident</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 22
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 22,
+   "title": "第 22 題",
+   "section": "Paper 1",
+   "tags": [
+    "GDP",
+    "支出計算法",
+    "政府消費開支"
+   ],
+   "text": "Consider the following Gross Domestic Product (GDP) data about a country.\n\n| Components | \\$ million |\n|---|---|\n| GDP at market price | 200 |\n| Private consumption expenditure | 120 |\n| Gross domestic fixed capital formation | 40 |\n| Changes in inventories | 10 |\n| Total exports of goods | 80 |\n| Domestic exports of goods | 70 |\n| Imports of goods | 60 |\n| Exports of services | 20 |\n| Imports of services | 30 |\n| Net income from abroad | 25 |\n| Depreciation | 35 |\n| Indirect business tax | 28 |\n| Subsidies | 18 |\n\nThe government consumption expenditure for that year is \\$ \\_\\_\\_\\_\\_\\_\\_\\_ million.\n\n- A. 20\n- B. 30\n- C. 40\n- D. 50",
+   "html": "<p>22.&nbsp;&nbsp;&nbsp;Consider the following Gross Domestic Product (GDP) data about a country.</p>\n<table>\n<thead>\n<tr>\n<th>Components</th>\n<th>\\$ million</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>GDP at market price</td>\n<td>200</td>\n</tr>\n<tr>\n<td>Private consumption expenditure</td>\n<td>120</td>\n</tr>\n<tr>\n<td>Gross domestic fixed capital formation</td>\n<td>40</td>\n</tr>\n<tr>\n<td>Changes in inventories</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Total exports of goods</td>\n<td>80</td>\n</tr>\n<tr>\n<td>Domestic exports of goods</td>\n<td>70</td>\n</tr>\n<tr>\n<td>Imports of goods</td>\n<td>60</td>\n</tr>\n<tr>\n<td>Exports of services</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Imports of services</td>\n<td>30</td>\n</tr>\n<tr>\n<td>Net income from abroad</td>\n<td>25</td>\n</tr>\n<tr>\n<td>Depreciation</td>\n<td>35</td>\n</tr>\n<tr>\n<td>Indirect business tax</td>\n<td>28</td>\n</tr>\n<tr>\n<td>Subsidies</td>\n<td>18</td>\n</tr>\n</tbody>\n</table>\n<p>The government consumption expenditure for that year is \\$ ________ million.</p>\n<ul>\n<li>A. 20</li>\n<li>B. 30</li>\n<li>C. 40</li>\n<li>D. 50</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 60
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 23,
+   "title": "第 23 題",
+   "section": "Paper 1",
+   "tags": [
+    "總需求",
+    "總需求曲線移動"
+   ],
+   "text": "The aggregate demand curve will shift to the right if\n\n- A. there is a fall in the price level.\n- B. there is an improvement in technology.\n- C. the government reduces the import tariff.\n- D. the government reduces the salaries tax rate.",
+   "html": "<p>23.&nbsp;&nbsp;&nbsp;The aggregate demand curve will shift to the right if</p>\n<ul>\n<li>A. there is a fall in the price level.</li>\n<li>B. there is an improvement in technology.</li>\n<li>C. the government reduces the import tariff.</li>\n<li>D. the government reduces the salaries tax rate.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 76
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 24,
+   "title": "第 24 題",
+   "section": "Paper 1",
+   "tags": [
+    "AD-AS模型",
+    "通脹缺口",
+    "通縮缺口",
+    "長期均衡"
+   ],
+   "text": "The diagram below shows the aggregate demand (AD) curve, the short run aggregate supply (SRAS) curve and the long run aggregate supply (LRAS) curve of an economy.\n\n![fig_2013P1_q24](2013_P1_images/fig_2013P1_q24.png)\n\nSuppose initially the economy operates at $E_0$. There is a/an \\_\\_\\_\\_\\_\\_\\_\\_ and \\_\\_\\_\\_\\_\\_\\_\\_ can help restore the long run equilibrium.\n\n- A. inflationary (output) gap … a rise in transfer payments to the poor\n- B. inflationary (output) gap … a rise in the discount rate\n- C. deflationary (output) gap … a rise in transfer payments to the poor\n- D. deflationary (output) gap … a rise in the discount rate",
+   "html": "<p>24.&nbsp;&nbsp;&nbsp;The diagram below shows the aggregate demand (AD) curve, the short run aggregate supply (SRAS) curve and the long run aggregate supply (LRAS) curve of an economy.</p>\n<p><p><img alt=\"fig_2013P1_q24\" src=\"2013_P1_images/fig_2013P1_q24.png\" /></p></p>\n<p>Suppose initially the economy operates at $E_0$. There is a/an ________ and ________ can help restore the long run equilibrium.</p>\n<ul>\n<li>A. inflationary (output) gap … a rise in transfer payments to the poor</li>\n<li>B. inflationary (output) gap … a rise in the discount rate</li>\n<li>C. deflationary (output) gap … a rise in transfer payments to the poor</li>\n<li>D. deflationary (output) gap … a rise in the discount rate</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 65
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 25,
+   "title": "第 25 題",
+   "section": "Paper 1",
+   "tags": [
+    "貨幣供應",
+    "M2",
+    "貨幣定義"
+   ],
+   "text": "Which of the following is included in the money supply M2?\n\n(1) legal tender held by licensed banks\n\n(2) demand deposits with licensed banks\n\n(3) time deposits with restricted licence banks\n\n(4) negotiable certificates of deposit issued by licensed banks held by the non-bank public\n\n- A. (2) and (3) only\n- B. (2) and (4) only\n- C. (1), (2) and (4) only\n- D. (1), (3) and (4) only",
+   "html": "<p>25.&nbsp;&nbsp;&nbsp;Which of the following is included in the money supply M2?</p>\n<p>(1) legal tender held by licensed banks</p>\n<p>(2) demand deposits with licensed banks</p>\n<p>(3) time deposits with restricted licence banks</p>\n<p>(4) negotiable certificates of deposit issued by licensed banks held by the non-bank public</p>\n<ul>\n<li>A. (2) and (3) only</li>\n<li>B. (2) and (4) only</li>\n<li>C. (1), (2) and (4) only</li>\n<li>D. (1), (3) and (4) only</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 41
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 26,
+   "title": "第 26 題",
+   "section": "Paper 1",
+   "tags": [
+    "銀行體系",
+    "超額儲備",
+    "貨幣創造",
+    "貨幣供應"
+   ],
+   "text": "Initially, a banking system has an excess reserve of \\$160 million and the public holds \\$200 million cash. The balance sheet of the banking system is as follows:\n\n| Assets (\\$million) | | Liabilities (\\$million) | |\n|---|---|---|---|\n| Reserves | 400 | Deposits | 1 200 |\n| Loans | 800 | | |\n\nSuppose \\$100 million is withdrawn from the banking system and held as cash by the public. What will the money supply be if the banks lend out all excess reserves?\n\n- A. \\$1 500 million\n- B. \\$1 700 million\n- C. \\$1 800 million\n- D. \\$2 300 million",
+   "html": "<p>26.&nbsp;&nbsp;&nbsp;Initially, a banking system has an excess reserve of \\$160 million and the public holds \\$200 million cash. The balance sheet of the banking system is as follows:</p>\n<table>\n<thead>\n<tr>\n<th>Assets (\\$million)</th>\n<th></th>\n<th>Liabilities (\\$million)</th>\n<th></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Reserves</td>\n<td>400</td>\n<td>Deposits</td>\n<td>1 200</td>\n</tr>\n<tr>\n<td>Loans</td>\n<td>800</td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\n<p>Suppose \\$100 million is withdrawn from the banking system and held as cash by the public. What will the money supply be if the banks lend out all excess reserves?</p>\n<ul>\n<li>A. \\$1 500 million</li>\n<li>B. \\$1 700 million</li>\n<li>C. \\$1 800 million</li>\n<li>D. \\$2 300 million</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 58
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 27,
+   "title": "第 27 題",
+   "section": "Paper 1",
+   "tags": [
+    "貨幣需求",
+    "貨幣需求曲線移動"
+   ],
+   "text": "Refer to the following diagram.\n\n![fig_2013P1_q27](2013_P1_images/fig_2013P1_q27.png)\n\nWhich of the following will cause the money demand curve to shift from $D_1$ to $D_2$?\n\n- A. a fall in the nominal interest rate\n- B. a rise in national income\n- C. more widespread use of electronic money\n- D. an open market purchase of bonds by the central bank",
+   "html": "<p>27.&nbsp;&nbsp;&nbsp;Refer to the following diagram.</p>\n<p><p><img alt=\"fig_2013P1_q27\" src=\"2013_P1_images/fig_2013P1_q27.png\" /></p></p>\n<p>Which of the following will cause the money demand curve to shift from $D_1$ to $D_2$?</p>\n<ul>\n<li>A. a fall in the nominal interest rate</li>\n<li>B. a rise in national income</li>\n<li>C. more widespread use of electronic money</li>\n<li>D. an open market purchase of bonds by the central bank</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 67
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 28,
+   "title": "第 28 題",
+   "section": "Paper 1",
+   "tags": [
+    "擴張性貨幣政策",
+    "貨幣政策工具"
+   ],
+   "text": "An expansionary monetary policy is adopted in China when\n\n(1) the Ministry of Finance (財政部) provides cash subsidies to agricultural workers.\n\n(2) the People's Bank of China (中國人民銀行) reduces the required reserve ratio of all commercial banks.\n\n(3) the Bank of China lowers its lending rate to small and medium-sized enterprises.\n\n- A. (1) only\n- B. (2) only\n- C. (3) only\n- D. (1), (2) and (3)",
+   "html": "<p>28.&nbsp;&nbsp;&nbsp;An expansionary monetary policy is adopted in China when</p>\n<p>(1) the Ministry of Finance (財政部) provides cash subsidies to agricultural workers.</p>\n<p>(2) the People's Bank of China (中國人民銀行) reduces the required reserve ratio of all commercial banks.</p>\n<p>(3) the Bank of China lowers its lending rate to small and medium-sized enterprises.</p>\n<ul>\n<li>A. (1) only</li>\n<li>B. (2) only</li>\n<li>C. (3) only</li>\n<li>D. (1), (2) and (3)</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 43
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 29,
+   "title": "第 29 題",
+   "section": "Paper 1",
+   "tags": [
+    "AD-AS模型",
+    "稅項寬免",
+    "長短期總供給"
+   ],
+   "text": "Suppose the government greatly increases the tax allowance on continuing education. Which of the following can best explain the effect of the above change on the price and output levels?\n\n![fig_2013P1_q29](2013_P1_images/fig_2013P1_q29.png)",
+   "html": "<p>29.&nbsp;&nbsp;&nbsp;Suppose the government greatly increases the tax allowance on continuing education. Which of the following can best explain the effect of the above change on the price and output levels?</p>\n<p><p><img alt=\"fig_2013P1_q29\" src=\"2013_P1_images/fig_2013P1_q29.png\" /></p></p>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 56
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 30,
+   "title": "第 30 題",
+   "section": "Paper 1",
+   "tags": [
+    "消費意慾",
+    "淨出口",
+    "交易性貨幣需求"
+   ],
+   "text": "If there is a decrease in the desire to consume, the net exports of an economy will \\_\\_\\_\\_\\_\\_\\_ and the amount of money held for transaction purposes will \\_\\_\\_\\_\\_\\_\\_\\_.\n\n- A. decrease … decrease\n- B. decrease … remain constant\n- C. increase … increase\n- D. increase … decrease",
+   "html": "<p>30.&nbsp;&nbsp;&nbsp;If there is a decrease in the desire to consume, the net exports of an economy will _______ and the amount of money held for transaction purposes will ________.</p>\n<ul>\n<li>A. decrease … decrease</li>\n<li>B. decrease … remain constant</li>\n<li>C. increase … increase</li>\n<li>D. increase … decrease</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 59
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 31,
+   "title": "第 31 題",
+   "section": "Paper 1",
+   "tags": [
+    "通縮缺口",
+    "財政赤字",
+    "充分就業"
+   ],
+   "text": "Initially an economy operates at the full-employment equilibrium and the government expenditure equals its tax revenue. Which of the following will result in a coexistence of deflationary (output) gap and budget deficit?\n\n- A. a reduction in taxes\n- B. a reduction in money supply\n- C. a reduction in government expenditure\n- D. a reduction in desire to import",
+   "html": "<p>31.&nbsp;&nbsp;&nbsp;Initially an economy operates at the full-employment equilibrium and the government expenditure equals its tax revenue. Which of the following will result in a coexistence of deflationary (output) gap and budget deficit?</p>\n<ul>\n<li>A. a reduction in taxes</li>\n<li>B. a reduction in money supply</li>\n<li>C. a reduction in government expenditure</li>\n<li>D. a reduction in desire to import</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 45
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 32,
+   "title": "第 32 題",
+   "section": "Paper 1",
+   "tags": [
+    "貨幣數量論",
+    "通脹",
+    "名義產出"
+   ],
+   "text": "The real output of an economy grows at a lower rate than the money supply. According to the quantity theory of money, we can conclude that\n\n(1) the price level is increasing.\n\n(2) the unemployment rate is decreasing.\n\n(3) the velocity of circulation of money is decreasing.\n\n(4) the nominal output is increasing.\n\n- A. (1) and (2) only\n- B. (1) and (4) only\n- C. (2) and (3) only\n- D. (3) and (4) only",
+   "html": "<p>32.&nbsp;&nbsp;&nbsp;The real output of an economy grows at a lower rate than the money supply. According to the quantity theory of money, we can conclude that</p>\n<p>(1) the price level is increasing.</p>\n<p>(2) the unemployment rate is decreasing.</p>\n<p>(3) the velocity of circulation of money is decreasing.</p>\n<p>(4) the nominal output is increasing.</p>\n<ul>\n<li>A. (1) and (2) only</li>\n<li>B. (1) and (4) only</li>\n<li>C. (2) and (3) only</li>\n<li>D. (3) and (4) only</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "B",
+   "answer_pct": 74
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 33,
+   "title": "第 33 題",
+   "section": "Paper 1",
+   "tags": [
+    "經濟週期",
+    "衰退",
+    "谷底",
+    "復甦",
+    "頂峰"
+   ],
+   "text": "The following phenomena are observed in an economy:\n\n(1) The unemployment rate is increasing.\n\n(2) The inflation rate is no longer rising but falling instead.\n\n(3) The inventories of producers are accumulating.\n\n(4) The forecast of economic growth is revised downward.\n\nThe economy is in the \\_\\_\\_\\_\\_\\_\\_\\_ phase of a business cycle.\n\n- A. recession\n- B. trough\n- C. recovery\n- D. peak",
+   "html": "<p>33.&nbsp;&nbsp;&nbsp;The following phenomena are observed in an economy:</p>\n<p>(1) The unemployment rate is increasing.</p>\n<p>(2) The inflation rate is no longer rising but falling instead.</p>\n<p>(3) The inventories of producers are accumulating.</p>\n<p>(4) The forecast of economic growth is revised downward.</p>\n<p>The economy is in the ________ phase of a business cycle.</p>\n<ul>\n<li>A. recession</li>\n<li>B. trough</li>\n<li>C. recovery</li>\n<li>D. peak</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 91
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 34,
+   "title": "第 34 題",
+   "section": "Paper 1",
+   "tags": [
+    "預期通脹",
+    "通脹影響分配"
+   ],
+   "text": "Which of the following people will benefit from unanticipated inflation?\n\n- A. A loan shark who lends out a sum of money at a floating interest rate\n- B. A manager who receives a fixed salary with the period of a two-year contract\n- C. A flat-owner who repays a fixed-rate mortgage loan\n- D. A retired teacher who receives dividends from various listed companies",
+   "html": "<p>34.&nbsp;&nbsp;&nbsp;Which of the following people will benefit from unanticipated inflation?</p>\n<ul>\n<li>A. A loan shark who lends out a sum of money at a floating interest rate</li>\n<li>B. A manager who receives a fixed salary with the period of a two-year contract</li>\n<li>C. A flat-owner who repays a fixed-rate mortgage loan</li>\n<li>D. A retired teacher who receives dividends from various listed companies</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 82
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 35,
+   "title": "第 35 題",
+   "section": "Paper 1",
+   "tags": [
+    "課稅原則",
+    "亞當史密斯",
+    "環保稅"
+   ],
+   "text": "In July 2009, the government introduced an environmental levy of 50 cents on each plastic shopping bag at the retail level, with the first phase covering chain or large supermarkets, convenience stores and personal health and beauty product stores. Small shops are exempted in the first phase. Customers can pay the levy, with the original amount of purchase of goods, by credit card, Easy Pay System (EPS) or cash.\n\nThe collection of the above environmental levy is **LEAST** in line with the \\_\\_\\_\\_\\_\\_\\_\\_ principle of taxation put forward by Adam Smith.\n\n- A. equality\n- B. economy\n- C. convenience\n- D. certainty",
+   "html": "<p>35.&nbsp;&nbsp;&nbsp;In July 2009, the government introduced an environmental levy of 50 cents on each plastic shopping bag at the retail level, with the first phase covering chain or large supermarkets, convenience stores and personal health and beauty product stores. Small shops are exempted in the first phase. Customers can pay the levy, with the original amount of purchase of goods, by credit card, Easy Pay System (EPS) or cash.</p>\n<p>The collection of the above environmental levy is <strong>LEAST</strong> in line with the ________ principle of taxation put forward by Adam Smith.</p>\n<ul>\n<li>A. equality</li>\n<li>B. economy</li>\n<li>C. convenience</li>\n<li>D. certainty</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 70
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 36,
+   "title": "第 36 題",
+   "section": "Paper 1",
+   "tags": [
+    "薪俸稅",
+    "稅制結構",
+    "稅基",
+    "間接稅"
+   ],
+   "text": "The following diagram shows the change in the salaries tax structure of an economy.\n\n![fig_2013P1_q36](2013_P1_images/fig_2013P1_q36.png)\n\nCompared to the old salaries tax structure, the new tax structure\n\n- A. has a smaller personal allowance.\n- B. has a lower standard tax rate.\n- C. will narrow the income gap between the rich and the poor.\n- D. will widen the tax base.",
+   "html": "<p>36.&nbsp;&nbsp;&nbsp;The following diagram shows the change in the salaries tax structure of an economy.</p>\n<p><p><img alt=\"fig_2013P1_q36\" src=\"2013_P1_images/fig_2013P1_q36.png\" /></p></p>\n<p>Compared to the old salaries tax structure, the new tax structure</p>\n<ul>\n<li>A. has a smaller personal allowance.</li>\n<li>B. has a lower standard tax rate.</li>\n<li>C. will narrow the income gap between the rich and the poor.</li>\n<li>D. will widen the tax base.</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 80
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 37,
+   "title": "第 37 題",
+   "section": "Paper 1",
+   "tags": [
+    "匯率",
+    "進口需求彈性",
+    "進口總值"
+   ],
+   "text": "A country's currency appreciates against its trading partners' currencies. If the country's demand for imports is \\_\\_\\_\\_\\_\\_\\_\\_, the appreciation of its currency will lead to \\_\\_\\_\\_\\_\\_\\_\\_ in the total import value (in terms of domestic currency).\n\n- A. unitarily elastic … a rise\n- B. inelastic … a rise\n- C. elastic … a fall\n- D. inelastic … a fall",
+   "html": "<p>37.&nbsp;&nbsp;&nbsp;A country's currency appreciates against its trading partners' currencies. If the country's demand for imports is ________, the appreciation of its currency will lead to ________ in the total import value (in terms of domestic currency).</p>\n<ul>\n<li>A. unitarily elastic … a rise</li>\n<li>B. inelastic … a rise</li>\n<li>C. elastic … a fall</li>\n<li>D. inelastic … a fall</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "D",
+   "answer_pct": 52
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 38,
+   "title": "第 38 題",
+   "section": "Paper 1",
+   "tags": [
+    "比較優勢",
+    "絕對優勢",
+    "貿易得益"
+   ],
+   "text": "Answer Questions 38 and 39 by referring to the following information.\n\nBefore trade, the output of Thailand and Japan with all their resources evenly allocated between the production of rice and computers is shown below:\n\n| | Rice (units) | | Computers (units) |\n|---|---|---|---|\n| Thailand | 15 | AND | 5 |\n| Japan | 24 | AND | 12 |\n\nWhich of the following statements about the above case is correct?\n\n(1) Japan has a comparative advantage in producing computers.\n\n(2) Japan has an absolute advantage in producing computers.\n\n(3) With complete specialization in the two countries, the total output of both rice and computers will increase.\n\n- A. (1) only\n- B. (1) and (2) only\n- C. (2) and (3) only\n- D. (1), (2) and (3)",
+   "html": "<p>38.&nbsp;&nbsp;&nbsp;Answer Questions 38 and 39 by referring to the following information.</p>\n<p>Before trade, the output of Thailand and Japan with all their resources evenly allocated between the production of rice and computers is shown below:</p>\n<table>\n<thead>\n<tr>\n<th></th>\n<th>Rice (units)</th>\n<th></th>\n<th>Computers (units)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Thailand</td>\n<td>15</td>\n<td>AND</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Japan</td>\n<td>24</td>\n<td>AND</td>\n<td>12</td>\n</tr>\n</tbody>\n</table>\n<p>Which of the following statements about the above case is correct?</p>\n<p>(1) Japan has a comparative advantage in producing computers.</p>\n<p>(2) Japan has an absolute advantage in producing computers.</p>\n<p>(3) With complete specialization in the two countries, the total output of both rice and computers will increase.</p>\n<ul>\n<li>A. (1) only</li>\n<li>B. (1) and (2) only</li>\n<li>C. (2) and (3) only</li>\n<li>D. (1), (2) and (3)</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 50
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 39,
+   "title": "第 39 題",
+   "section": "Paper 1",
+   "tags": [
+    "貿易條件",
+    "運輸成本",
+    "貿易得益"
+   ],
+   "text": "Suppose the terms of trade is 1 unit of computers = 2.4 units of rice and the computer-exporting country has to pay a transportation cost of 0.1 units of rice for each unit of export. To export 5 units of computers, the net gain of the country is \\_\\_\\_\\_\\_\\_\\_\\_ units of rice.\n\n- A. 1.5\n- B. 2\n- C. 2.5\n- D. 3",
+   "html": "<p>39.&nbsp;&nbsp;&nbsp;Suppose the terms of trade is 1 unit of computers = 2.4 units of rice and the computer-exporting country has to pay a transportation cost of 0.1 units of rice for each unit of export. To export 5 units of computers, the net gain of the country is ________ units of rice.</p>\n<ul>\n<li>A. 1.5</li>\n<li>B. 2</li>\n<li>C. 2.5</li>\n<li>D. 3</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "A",
+   "answer_pct": 64
+  },
+  {
+   "subject": "經濟",
+   "year": 2013,
+   "paper": "Paper 1",
+   "type": "題目",
+   "qno": 40,
+   "title": "第 40 題",
+   "section": "Paper 1",
+   "tags": [
+    "聯繫匯率制度",
+    "貨幣發行局制度"
+   ],
+   "text": "Which of the following statements about the linked exchange rate system of Hong Kong is correct?\n\n(1) Hong Kong dollar banknotes are fully backed by Renminbi and the US dollar.\n\n(2) The Hong Kong Monetary Authority holds a considerable amount of foreign exchange reserves.\n\n(3) All note-issuing banks can exchange for US dollars at the linked rate with the Hong Kong Monetary Authority.\n\n(4) The exchange rate of the Hong Kong dollar to the US dollar in the foreign exchange market is fixed.\n\n- A. (1) and (2) only\n- B. (1) and (4) only\n- C. (2) and (3) only\n- D. (3) and (4) only",
+   "html": "<p>40.&nbsp;&nbsp;&nbsp;Which of the following statements about the linked exchange rate system of Hong Kong is correct?</p>\n<p>(1) Hong Kong dollar banknotes are fully backed by Renminbi and the US dollar.</p>\n<p>(2) The Hong Kong Monetary Authority holds a considerable amount of foreign exchange reserves.</p>\n<p>(3) All note-issuing banks can exchange for US dollars at the linked rate with the Hong Kong Monetary Authority.</p>\n<p>(4) The exchange rate of the Hong Kong dollar to the US dollar in the foreign exchange market is fixed.</p>\n<ul>\n<li>A. (1) and (2) only</li>\n<li>B. (1) and (4) only</li>\n<li>C. (2) and (3) only</li>\n<li>D. (3) and (4) only</li>\n</ul>",
+   "file": "2013_P1_QU(ENG).md",
+   "answer": "C",
+   "answer_pct": 70
   },
   {
    "subject": "經濟",

@@ -45,7 +45,7 @@ function pdfSubjects() {
 /* sid → 題庫用的科目名（CATALOG 顯示名可能係「數學（必修部分）」，QB 用「數學」） */
 const QB_SUBJECT = { math: "數學", econ: "經濟", chem: "化學", bio: "生物", phys: "物理",
                      eng: "英語", chi: "中文", bafs: "企會財", geog: "地理", hist: "歷史",
-                     chist: "中史", ict: "ICT", toursm: "旅遊與款待", m1: "M1" };
+                     chist: "中史", ict: "ICT", toursm: "旅遊與款待", m1: "M1", m2: "M2" };
 const CATALOG_PAPER_MAP = {
   "卷一": "Paper 1",
   "卷二": "Paper 2",

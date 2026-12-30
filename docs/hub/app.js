@@ -452,6 +452,14 @@ const PAPER_VIDEOS = {
     label: "單題解題系列 12 題",
     note: "抽象數學條件與原創推導（一題一片獨立解題；全片數學符號以 LaTeX 排版）· 本頻道獨立教學，與考評局無關。",
   },
+  "m2|2024|M2": {
+    id: "PLIVQWOx-XX9g",
+    url: "https://www.youtube.com/playlist?list=PLIVQWOx-XX9g",
+    embed: "https://www.youtube-nocookie.com/embed/videoseries?list=PLIVQWOx-XX9g",
+    title: "2024 DSE Maths M2 單題解題系列（13 條獨立影片）｜Dr. HKDSE",
+    label: "單題解題系列 13 題",
+    note: "抽象數學條件與原創推導（一題一片獨立解題；全片數學符號以 LaTeX 排版）· 本頻道獨立教學，與考評局無關。",
+  },
 };
 function rowHtml(r) {
   const en = r.lang === "英文";

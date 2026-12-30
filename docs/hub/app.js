@@ -428,6 +428,14 @@ const PAPER_VIDEOS = {
     label: "全卷解題影片 24:26",
     note: "原創同構 MC 拆解（即時刪錯項＋MC 捷徑＋乙部 3s 思路倒數）· 本頻道獨立教學，與考評局無關。",
   },
+  "math|2024|卷一": {
+    id: "PLXTWhlKuTP2Q",
+    url: "https://www.youtube.com/playlist?list=PLXTWhlKuTP2Q",
+    embed: "https://www.youtube-nocookie.com/embed/videoseries?list=PLXTWhlKuTP2Q",
+    title: "2024 DSE Maths 卷一 單題解題系列（19 條獨立影片）｜Dr. HKDSE",
+    label: "單題解題系列 19 題",
+    note: "抽象數學條件與原創推導（一題一片獨立解題；全片數學符號以 LaTeX 排版）· 本頻道獨立教學，與考評局無關。",
+  },
 };
 function rowHtml(r) {
   const en = r.lang === "英文";

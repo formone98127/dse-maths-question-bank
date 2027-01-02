@@ -1,0 +1,23 @@
+# Single-hop 301 redirects (Cloudflare Pages / static mirrors)
+/maths  /math/  301
+/maths/*  /math/:splat  301
+/hub/maths  /math/core/  301
+/hub/maths/*  /math/core/:splat  301
+/m1  /math/m1/  301
+/m1/PP  /math/m1/pp/paper-1-en/  301
+/m1/PP/  /math/m1/pp/paper-1-en/  301
+/m1/PP/*  /math/m1/pp/:splat  301
+/m1/*  /math/m1/:splat  301
+/m2  /math/m2/  301
+/m2/*  /math/m2/:splat  301
+/hub/math/:year/paper-1m-en/*  /math/m1/:year/paper-1-en/:splat  301
+/hub/math/:year/paper-2m-en/*  /math/m2/:year/paper-1-en/:splat  301
+/hub/math/2024/paper-2-zh/  /math/core/2024/paper-2/  301
+/hub/math/PP/*  /math/core/pp/:splat  301
+/hub/math/SP/*  /math/core/sp/:splat  301
+/hub/math  /math/core/  301
+/hub/math/*  /math/core/:splat  301
+/math/formulas/  /math/core/formulas/  301
+/questions/math/2022/paper-2/q:qno/  /math/core/2022/paper-2-en/q:qno/  301
+/questions/math/2025/paper-1/q:qno/  /math/core/2025/paper-1-en/q:qno/  301
+/questions/math/:year/:paper/q:qno/  /math/core/:year/:paper/q:qno/  301

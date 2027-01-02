@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="Demand-supply diagram with quota at Q1">
+ <defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+   <path d="M 0 1.2 L 9.2 5 L 0 8.8 L 2.2 5 z" fill="#000"/>
+  </marker>
+ </defs>
+ <rect x="0" y="0" width="720" height="520" fill="#ffffff"/>
+ <line x1="84.0" y1="444.0" x2="84.0" y2="54.0" stroke="#000" stroke-width="1.90" stroke-linecap="round" marker-end="url(#arr)"/>
+ <line x1="84.0" y1="444.0" x2="594.0" y2="444.0" stroke="#000" stroke-width="1.90" stroke-linecap="round" marker-end="url(#arr)"/>
+ <text x="84.0" y="38.0" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="21.0" fill="#000">Price</text>
+ <text x="74.0" y="464.0" text-anchor="end" font-family="Times New Roman, Georgia, serif" font-size="19.0" fill="#000">0</text>
+ <text x="604.0" y="450.0" text-anchor="start" font-family="Times New Roman, Georgia, serif" font-size="21.0" fill="#000">Quantity</text>
+ <line x1="152.0" y1="396.0" x2="494.0" y2="88.0" stroke="#000" stroke-width="1.60" stroke-linecap="round"/>
+ <text x="498.0" y="76.0" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="20.0" fill="#000">S<tspan dy="4.4" font-size="14.4">0</tspan></text>
+ <line x1="152.0" y1="102.0" x2="488.0" y2="404.0" stroke="#000" stroke-width="1.60" stroke-linecap="round"/>
+ <text x="496.0" y="410.0" text-anchor="start" font-family="Times New Roman, Georgia, serif" font-size="20.0" fill="#000">D<tspan dy="4.4" font-size="14.4">0</tspan></text>
+ <polyline points="152.0,396.0 248.0,309.5 248.0,68.0" fill="none" stroke="#000" stroke-width="3.20" stroke-linejoin="miter" stroke-linecap="round"/>
+ <text x="248.0" y="56.0" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="20.0" fill="#000">S<tspan dy="4.4" font-size="14.4">1</tspan></text>
+ <line x1="248.0" y1="309.5" x2="248.0" y2="444.0" stroke="#000" stroke-width="1.60" stroke-linecap="round" stroke-dasharray="6,5"/>
+ <text x="248.0" y="470.0" text-anchor="middle" font-family="Times New Roman, Georgia, serif" font-size="20.0" fill="#000">Q<tspan dy="4.4" font-size="14.4">1</tspan></text>
+
+ <g id="dsepaper-hk-wm" pointer-events="none" aria-hidden="true">
+  <text x="705.600" y="509.600" text-anchor="end" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" font-size="23.400" font-weight="700" fill="#3d8bfd" fill-opacity="0.28">hkdse.exampaper.cloud</text>
+ </g>
+</svg>

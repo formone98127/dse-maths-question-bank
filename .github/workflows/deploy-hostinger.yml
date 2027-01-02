@@ -82,7 +82,7 @@ jobs:
             git diff --name-only --diff-filter=D "$BEFORE" "$SHA" -- docs/ | sed 's#^docs/##' > /tmp/delete.txt
           fi
           # 使用者與 SEO 關鍵檔一律重上，即使這個 commit 冇改
-          for f in data.js hub/data.js hub/index.html hub/math/index.html hub/app.js hub/style.css index.html sw.js pwa.js robots.txt sitemap.xml .htaccess; do
+          for f in data.js hub/data.js hub/index.html math/core/index.html hub/app.js hub/style.css index.html sw.js pwa.js robots.txt sitemap.xml .htaccess; do
             [ -f "docs/$f" ] && echo "$f" >> /tmp/upload.txt
           done
           # 所有年／卷頁一律重上：卷數與導覽改動最易被「只上傳改動檔」漏掉
@@ -246,8 +246,11 @@ jobs:
           # 首頁目錄與科目頁的「卷數」及 hub/app.js 版本號一定要同本地一致
           for page, pattern, label in (("hub/", r"共 (\d+) 卷", "hub 共 N 卷"),
                                        ("hub/", r"/hub/app\.js\?v=(\d+)", "hub app.js?v"),
-                                       ("hub/math/", r"/hub/app\.js\?v=(\d+)", "hub/math app.js?v"),
+                                       ("math/core/", r"/hub/app\.js\?v=(\d+)", "math/core app.js?v"),
                                        ("math/", r'數學<span class="n">(\d+) 卷', "math 卷數")):
+              if not os.path.isfile(f"docs/{page}index.html"):
+                  print(f"SKIP {page}index.html（已不存在）")
+                  continue
               local_html = open(f"docs/{page}index.html", encoding="utf-8").read()
               lm = re.search(pattern, local_html)
               lv = re.search(pattern, fetch(page))
